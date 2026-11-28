@@ -459,6 +459,13 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
       <h1>{a.h1}</h1>
       <p class="lead">{a.intro}</p>
       <p style="color:#9fb4c9; font-size:.9rem; margin-top:10px;">Bijgewerkt: {bijgewerktTekst} · door <a href="/over/" style="color:inherit; text-decoration:underline;">{SITE.eigenaar}</a>, dakdekker <a href="/werkgebied/den-bosch/" style="color:inherit; text-decoration:underline;">regio Den Bosch</a></p>
+      {/* 29-11-2026 ronde 1: de regel 'Dag en nacht bereikbaar (24/7)' met het nummer bovenaan, zoals op de homepage, de plaatspagina's en de spoedpagina's per plaats en klus (les 109). De best bezochte lekkage-artikelen kregen sinds 25-11 geen tik op Bellen of WhatsApp, en op de telefoon staan de knoppen aan de zijkant pas onder het artikel. */}
+      {(LEK_ARTIKELEN.has(a.slug) || STORM_ARTIKELEN.has(a.slug)) && (
+        <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Lekt het nu, of is er iets kapot na de storm?</strong> Dag en nacht bereikbaar (24/7): bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>. Je krijgt mij zelf aan de lijn, Rens, dakdekker uit 's-Hertogenbosch.</p>
+      )}
+      {!LEK_ARTIKELEN.has(a.slug) && !STORM_ARTIKELEN.has(a.slug) && GOOT_ZIJBLOK.has(a.slug) && (
+        <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Lekt je goot of loopt hij over?</strong> Stuur een foto via <a href={waHref("Hallo, ik heb een vraag over mijn dakgoot. Ik stuur je een foto.")} style="color:inherit; text-decoration:underline;">WhatsApp</a> of bel <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>, dag en nacht. Dan hoor je vooraf wat het kost.</p>
+      )}
     </div>
   </section>
 
