@@ -191,6 +191,12 @@ const DEN_BOSCH_GOOT_ZIN: Record<string, string> = {
   "dakgoot-coaten": 'Woon je in Den Bosch zelf? Of coaten, solderen of een nieuw stuk goot bij jou het beste past, lees je bij <a href="/werkgebied/den-bosch/dakgoot-vervangen/">dakgoot repareren in Den Bosch</a>.',
 };
 const denBoschGootZin = !d.verborgen && DEN_BOSCH_GOOT_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "den-bosch" && c.dienst === "dakgoot-vervangen") ? DEN_BOSCH_GOOT_ZIN[d.slug] : "";
+// 29-11-2026 ronde 3: één gewone zin naar dezelfde klus in Rosmalen, alleen als die pagina in MATRIX staat ('daklekkage rosmalen' van plek 16 op 29-10 naar 68,5, 'dakreparatie rosmalen' plek 27,5, dakreparatie in Rosmalen 45 binnenkomende links).
+const ROSMALEN_ZIN: Record<string, string> = {
+  daklekkage: `Woon je in Rosmalen of De Groote Wielen? Wat ik bij een lek in de rijtjes van Molenhoek en Sparrenburg als eerste nakijk, lees je bij <a href="/werkgebied/rosmalen/daklekkage/">daklekkage in Rosmalen</a>.`,
+  dakreparatie: `Woon je in Rosmalen? Hoe ik daar een losse pan langs de windveer of een kapotte pan aanpak, lees je bij <a href="/werkgebied/rosmalen/dakreparatie/">dakreparatie in Rosmalen</a>.`,
+};
+const rosmalenZin = !d.verborgen && ROSMALEN_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "rosmalen" && c.dienst === d.slug) ? ROSMALEN_ZIN[d.slug] : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -242,6 +248,7 @@ const denBoschGootZin = !d.verborgen && DEN_BOSCH_GOOT_ZIN[d.slug] && MATRIX.som
         </p>
         {denBoschZin && <p set:html={denBoschZin} />}
         {denBoschGootZin && <p set:html={denBoschGootZin} />}
+        {rosmalenZin && <p set:html={rosmalenZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
