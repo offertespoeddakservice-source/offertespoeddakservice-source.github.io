@@ -391,6 +391,11 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   "lekkage-overgang-schuin-plat-dak": ["5927e8"],
   "dakgoot-losgeraakt": ["ae9944"],
   "water-uit-stopcontact-bij-regen": ["f9152c"],
+  // 29-11-2026 ronde 2: echte foto's bij vier artikelen zonder foto, alleen waar het bijschrift past: 9edf07 (dak opmeten, vaste prijs vooraf) bij de kosten van een dakinspectie en offertes vergelijken, 6b7483 (folie, tengels en panlatten op een nieuw dak) bij zolder verbouwen en een vergunning voor je dak.
+  "wat-kost-een-dakinspectie": ["9edf07"],
+  "offerte-dakdekker-vergelijken": ["9edf07"],
+  "dak-nakijken-voor-zolder-verbouwen": ["6b7483"],
+  "vergunning-dak-vernieuwen": ["6b7483"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
