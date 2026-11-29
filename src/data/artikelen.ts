@@ -33,7 +33,7 @@ export const ARTIKELEN: Artikel[] = [
   {
     slug: "daklekkage-opsporen",
     titel: "Daklekkage opsporen",
-    h1: "Daklekkage opsporen: zo vind je de oorzaak (zonder sloopwerk)",
+    h1: "Daklekkage opsporen: zo vind je de oorzaak (zonder onnodig sloopwerk)",
     metaTitle: "Daklekkage opsporen: aanpak en kosten | Spoed Dak Service",
     metaDescription:
       "Daklekkage opsporen? De natte plek zit zelden onder het echte lek. Dit zijn de meest voorkomende oorzaken en zo vind ik het lek zonder onnodig sloopwerk.",
@@ -48,7 +48,7 @@ export const ARTIKELEN: Artikel[] = [
         'Een gebroken of verschoven dakpan zie ik verreweg het vaakst. Daarna: gescheurd of losgelaten lood bij de schoorsteen of het dakraam, een verstopte of overlopende goot, en versleten kitwerk of naden bij een plat dak. Lekt het bij de schoorsteen? Lees dan <a href="/kennisbank/lekkage-bij-schoorsteen/">lekkage bij de schoorsteen</a>.',
         "Bij platte daken zit het lek vaak bij een naad of opstand, terwijl het water verderop naar binnen komt, dat maakt opsporen lastiger.",
       ] },
-      { kop: "Zo spoor je het op, zonder sloopwerk", tekst: [
+      { kop: "Zo spoor je het op, zonder onnodig sloopwerk", tekst: [
         "Ik werk van buiten naar binnen: eerst het dak na op losse pannen, lood en naden, dan de zolder op natte sporen. Vaak is een gerichte controle genoeg en hoeft er niks opengebroken te worden.",
         "Lukt het visueel niet, dan zijn er technieken (water gericht aanbrengen, rook- of vochtmeting) om de exacte plek te vinden. Eerst de schade beperken, dan de oorzaak aanpakken.",
       ] },

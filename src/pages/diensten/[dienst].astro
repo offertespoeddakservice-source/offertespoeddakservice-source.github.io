@@ -57,7 +57,7 @@ const viaNaam = viaDienst === "dakreparatie" ? "Dakreparatie" : viaDienst === "g
 const matrixVia = viaDienst ? MATRIX.filter((c) => c.dienst === viaDienst).map((c) => getPlaats(c.plaats)).filter((p) => p) : [];
 const relArtikel = ({
   "goten-reinigen": { label: "Hoe vaak moet je goten reinigen?", href: "/kennisbank/hoe-vaak-dakgoot-reinigen/" },
-  "daklekkage": { label: "Daklekkage opsporen zonder sloopwerk", href: "/kennisbank/daklekkage-opsporen/" },
+  "daklekkage": { label: "Daklekkage opsporen zonder onnodig sloopwerk", href: "/kennisbank/daklekkage-opsporen/" },
   "dakreparatie": { label: "Wat kost daklekkage repareren?", href: "/kennisbank/wat-kost-daklekkage-repareren/" },
   "platte-daken": { label: "Plat dak: repareren of vervangen?", href: "/kennisbank/plat-dak-vervangen-of-repareren/" },
   "stormschade": { label: "Stormschade: eerste hulp", href: "/kennisbank/stormschade-eerste-hulp/" },

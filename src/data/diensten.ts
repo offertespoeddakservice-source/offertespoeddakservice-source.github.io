@@ -137,7 +137,8 @@ export const DIENSTEN: Dienst[] = [
     ],
     // 26-11-2026 ronde 4: kop zonder 'Den Bosch', net als de titel sinds 16-11, zodat de pagina daklekkage in Den Bosch op die plaats kan ranken ('daklekkage den bosch' plek 57, 0 kliks).
     h1: "Daklekkage met spoed verhelpen: lek opsporen en dichten, vaak dezelfde dag langs",
-    kort: "Lek opsporen zonder sloopwerk en snel dichten, ook bij spoed.",
+    // 29-11-2026 ronde 4: 'zonder onnodig sloopwerk', zoals in de rest van de site (geen absolute belofte).
+    kort: "Lek opsporen zonder onnodig sloopwerk en snel dichten, ook bij spoed.",
     metaTitle: "Daklekkage spoed: lek zoeken en dichten | Spoed Dak Service",
     metaDescription:
       "Daklekkage? Ik spoor het lek op zonder onnodig sloopwerk en dicht het, bij spoed vaak nog dezelfde dag in de regio Den Bosch. Bel of WhatsApp me.",
