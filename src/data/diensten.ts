@@ -456,7 +456,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
     ],
     h1: "Dakgoot repareren of vervangen: bij lekkende naden, roest of een goot die blijft overlopen",
-    kort: "Versleten of lekkende goot? Nieuwe zinken, kunststof of pvc goot, netjes gemonteerd.",
+    // 29-11-2026 ronde 4: kaarttekst eerst over repareren, zoals mensen zoeken ('dakgoot reparatie den bosch' 399, 'dakgoot repareren' 330 vertoningen).
+    kort: "Lekt je goot bij een naad, een hoek of de uitloop? Vaak repareer ik dat stuk, en is de goot op, dan komt er een nieuwe van zink of kunststof.",
     // 27-11-2026 ronde 2: titel zoals mensen zoeken ('lekkende dakgoot' 278, 'dakgoot repareren' 245 en 'dakgoot reparatie' 234 vertoningen op plek 56 tot 62; pagina 409 vertoningen op plek 58, 0 kliks; titel sinds oktober ongewijzigd). Zonder plaatsnaam, zodat dakgoot repareren in Den Bosch op die plaats blijft ranken.
     metaTitle: "Lekkende dakgoot repareren of vervangen | Spoed Dak Service",
     // 23-11-2026 ronde 4: omschrijving met de reparaties waar mensen op zoeken (sinds oktober ongewijzigd).
@@ -474,7 +475,8 @@ export const DIENSTEN: Dienst[] = [
     ],
     faq: [
       { v: "Wat kost een dakgoot repareren of vervangen?", a: "Dat hangt af van wat er mis is. Een lekkende naad plakken of solderen, een goot die nog goed is van binnen coaten of de hele goot vervangen: dat zijn verschillende klussen. Stuur een foto van de plek waar het lekt en van de goot vanaf de straat, dan hoor je wat het kost. Je weet de prijs voordat ik begin." },
-      { v: "Reinigen of vervangen?", a: "Zit er alleen blad in, dan volstaat reinigen. Is de goot doorgeroest of lek op de naden, dan is vervangen op termijn goedkoper. Ik zeg eerlijk wat in jouw geval slim is." },
+      // 29-11-2026 ronde 4: antwoord in lijn met solderen en coaten, zonder 'op termijn goedkoper'. Deze vraag staat ook op de tien gootpagina's per plaats.
+      { v: "Leegmaken, repareren of vervangen?", a: "Zit er alleen blad in, dan is leegmaken genoeg. Lekt de goot bij één naad, een hoek of de uitloop, dan is dat stuk vaak te repareren: een zinken naad soldeer ik opnieuw, een kunststof verbinding of hoekstuk vervang ik. Pas als de goot doorgeroest, bros of op veel plekken lek is, is een nieuwe goot slimmer. Ik zeg eerlijk wat bij jouw goot past, en je hoort vooraf wat het kost." },
       { v: "Welk materiaal kies ik?", a: "Zink gaat het langst mee en oogt klassiek; kunststof/pvc is voordeliger en onderhoudsarm. Ik help je kiezen wat bij je huis past." },
       { v: "Kun je een lekkende dakgoot ook repareren in plaats van vervangen?", a: "Vaak wel. Een lekkende naad, een losse hoek, een losse beugel of een lekkende uitloop naar de regenpijp is meestal goed te herstellen. Is de goot op meerdere plekken lek of doorgeroest, dan zeg ik eerlijk dat vervangen slimmer is." },
       { v: "Mijn dakgoot lekt bij de regenpijp, wat is dat?", a: "Meestal zit de uitloop los, het stuk waar de goot overgaat in de regenpijp, of lekt de verbinding. Soms zit de uitloop gewoon vol blad. Ik kijk wat het is en maak het weer dicht." },
