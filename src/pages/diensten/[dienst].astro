@@ -34,7 +34,7 @@ if (minPrice) serviceSchema.offers = { "@type": "Offer", priceSpecification: { "
 if ((d.vanafPrijs ?? "").includes("p/")) delete serviceSchema.offers;
 // Spoedklussen: dag en nacht bereikbaar, net als op /spoed/
 // 24-11-2026 ronde 3: dag en nacht bereikbaar ook bij de dienstpagina's met een regel Spoed in In het kort (dezelfde lijst als SPOED_DIENSTEN).
-if (["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren"].includes(d.slug)) serviceSchema.hoursAvailable = { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" };
+if (["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren", "windveer-vervangen", "golfplaten-vervangen"].includes(d.slug)) serviceSchema.hoursAvailable = { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" };
 const faqSchema = d.faq.length
   ? {
       "@context": "https://schema.org",
@@ -144,7 +144,8 @@ const watZin = WAT_PER_DIENST[d.slug] ?? d.titel.toLowerCase();
 // Knoppen naar de pagina's per plaats: de namen waarop mensen zoeken, net als op de plaatspagina's.
 const KNOP_NAAM: Record<string, string> = { "goten-reinigen": "Dakgoot schoonmaken", "dakgoot-vervangen": "Dakgoot repareren of vervangen", daklekkage: "Daklekkage" };
 // 18-11-2026 ronde 5: bij de klussen waar het vaak om een lek of schade gaat een regel Spoed in 'In het kort', net als op de plaatspagina's.
-const SPOED_DIENSTEN = ["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren"];
+// 29-11-2026 ronde 2: ook windveer vervangen en golfplaten vervangen (een losgewaaide windveer of plaat is na een storm vaak spoed; beide pagina's tonen onderaan al Bellen en WhatsApp). Dezelfde twee staan in de lijst voor hoursAvailable bovenaan.
+const SPOED_DIENSTEN = ["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren", "windveer-vervangen", "golfplaten-vervangen"];
 // 20-11-2026 ronde 4: bij de goot- en plat-dakdiensten een gewone zin naar de uitleg om je goot of dakbedekking te herkennen, alleen als dat artikel bestaat.
 const HERKEN_GOOT = ["dakgoot-vervangen", "dakgoot-solderen", "dakgoot-coaten", "bakgoot-repareren", "regenpijp-vervangen", "goten-reinigen"];
 const HERKEN_PLAT = ["platte-daken", "dakbeschot-vervangen"];
