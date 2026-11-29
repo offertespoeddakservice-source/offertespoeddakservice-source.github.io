@@ -473,6 +473,8 @@ if (["daklekkage", "stormschade", "dakreparatie", "dakgoot-vervangen"].includes(
       <ul>
         <li><strong>Wie:</strong> Spoed Dak Service, het bedrijf van {SITE.eigenaar}, dakdekker uit 's-Hertogenbosch.</li>
         <li><strong>Klus:</strong> {KLUS_NAAM[d.slug] ?? d.titel} in {p.naam}{gemeente && gemeente !== p.naam ? ` (gemeente ${gemeente})` : ""}.</li>
+        {/* 29-11-2026 ronde 5: bij dakgoot schoonmaken per plaats ook wanneer je het laat doen, zoals de uitleg over hoe vaak en in de winter al zegt (14 pagina's, 0 kliks). Geen belofte over wanneer ik kan komen. */}
+        {d.slug === "goten-reinigen" && (<li><strong>Wanneer:</strong> het liefst als de bomen in de buurt kaal zijn, meestal laat in de herfst of in december, op een droge dag zonder ijs in de goot. Loopt je goot nu al over, dan hoef je daar niet op te wachten.</li>)}
         <li><strong>Afstand:</strong> {p.reistijd ?? SITE.regioOmschrijving}.</li>
         <li><strong>Contact:</strong> bellen of WhatsApp op <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht bereikbaar.</li>
         {/* 29-11-2026 ronde 5: ook dakreparatie per plaats krijgt de regel Spoed, gelijk aan de regel 'Dag en nacht bereikbaar' bovenaan en hoursAvailable in de gegevens ('spoed dakreparatie' 358 vertoningen op plek 46, 0 kliks). */}
