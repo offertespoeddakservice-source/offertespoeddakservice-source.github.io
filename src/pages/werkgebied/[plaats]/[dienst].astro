@@ -374,7 +374,8 @@ const faq = [
         ? `${p.naam} ligt aan de rand van mijn werkgebied (${p.reistijd}). Ook hier kom ik voor lekkage en ander dakwerk. Stuur eerst een foto via WhatsApp of bel even, dan hoor je eerlijk wanneer ik kan komen.`
         : `Ja, ${p.naam} ligt in mijn vaste werkgebied rond Den Bosch${p.reistijd ? ` (${p.reistijd})` : ""}, dus vaak ben ik al in de buurt. Bij spoed kom ik regelmatig nog dezelfde dag.`,
   },
-  ...d.faq.slice(0, 2),
+  // 29-11-2026 ronde 4: plaatsen verder weg (verweg of '±' in de reistijd) krijgen bij daklekkage niet de algemene vraag 'Kun je vandaag nog komen?', want hun eigen eerste vraag zegt al dat de klus vooraf wordt ingepland.
+  ...d.faq.slice(0, 2).filter((f) => !(d.slug === "daklekkage" && (p.verweg || p.reistijd?.startsWith("±")) && f.v === "Kun je vandaag nog komen?")),
   ...faqExtra,
   {
     v: `Werk je in heel ${p.naam}?`,
