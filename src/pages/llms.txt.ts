@@ -92,6 +92,16 @@ const GOTEN_SCHOON = [
   { slug: "kerstverlichting-dakgoot", tekst: "Lichtjes aan de goot hang je met klemmen over de voorrand, zonder te boren en zonder iets onder de dakpannen te schuiven. Maak de goot vooraf leeg, zodat het smeltwater bij vorst en dooi weg kan." },
 ];
 const GOTEN_SCHOON_ZICHTBAAR = GOTEN_SCHOON.filter((r) => ARTIKELEN.some((a) => a.slug === r.slug && !a.verborgen));
+// 29-11-2026 ronde 1: blok Lood en de schoorsteen, uit de korte antwoorden van de schoorsteen- en loodartikelen. Een artikel dat niet bestaat of verborgen is, valt weg. Geen prijzen, geen beloftes.
+const LOOD_SCHOORSTEEN = [
+  { slug: "lekkage-bij-schoorsteen", tekst: "Lekt het naast de schoorsteen, dan zit het meestal in het lood rond de voet, dat na jaren scheurt, omkrult of loslaat. Soms komt het water door de kop van de schoorsteen of door het kanaal zelf naar binnen." },
+  { slug: "lood-op-dak", tekst: "Lood ligt overal waar de pannen ophouden: rond de schoorsteen, onder een dakraam, langs een muur en soms in de kilgoot. Dat het op is, zie je aan scheurtjes in de vouwen, een kier tussen het lood en de steen of lood dat omhoog krult. Vaak hoeft alleen dat stuk vastgezet of vervangen te worden." },
+  { slug: "lood-schoorsteen-vervangen", tekst: "Bij het vervangen gaat het oude lood eraf, komen er nieuwe stroken rond de voet van de schoorsteen en worden de pannen eromheen weer goed gelegd. Staat alleen de bovenrand los, dan is vastzetten vaak genoeg." },
+  { slug: "lood-of-loodvervanger", tekst: "Lood en loodvervanger doen hetzelfde werk: ze leiden het water bij een schoorsteen, muur of dakraam over de pannen. De eigenaar gebruikt meestal loodvervanger, dat lichter is en niet interessant voor dieven, en op wens echt lood, bijvoorbeeld bij een monument." },
+  { slug: "lekkage-gedeelde-schoorsteen", tekst: "Lekt het naast een schoorsteen op de muur met de buren, dan kan het lek ook aan hun kant zitten, want onder de pannen loopt het water vaak opzij. Laat beide kanten nakijken en spreek met de buren af wie wat betaalt." },
+  { slug: "vochtplek-schoorsteen-binnen", tekst: "Een vochtplek op de schoorsteen binnen die alleen na regen nat wordt, komt meestal van buiten: los of gescheurd lood, of regen in een open kanaal. Is de plek geel of bruin en ook bij droog weer nat, vooral als er gestookt wordt, laat dan eerst het kanaal nakijken door een schoorsteenveger." },
+];
+const LOOD_SCHOORSTEEN_ZICHTBAAR = LOOD_SCHOORSTEEN.filter((r) => ARTIKELEN.some((a) => a.slug === r.slug && !a.verborgen));
 
 export const GET: APIRoute = () => {
   const u = SITE.url;
@@ -148,6 +158,7 @@ export const GET: APIRoute = () => {
     ...(PANNEN_ZICHTBAAR.length > 0 ? ["## Losse pannen, nok en de rand van je dak", ...PANNEN_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/kennisbank/${r.slug}/`), ""] : []),
     ...(GOTEN_ZICHTBAAR.length > 0 ? ["## Lekt of loopt je dakgoot over?", ...GOTEN_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/kennisbank/${r.slug}/`), ""] : []),
     ...(GOTEN_SCHOON_ZICHTBAAR.length > 0 ? ["## Dakgoten schoonmaken", ...GOTEN_SCHOON_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/kennisbank/${r.slug}/`), ""] : []),
+    ...(LOOD_SCHOORSTEEN_ZICHTBAAR.length > 0 ? ["## Lood en de schoorsteen", ...LOOD_SCHOORSTEEN_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/kennisbank/${r.slug}/`), "- Aan de stenen van de schoorsteen en aan het vegen van het kanaal werkt de eigenaar niet; het lood en de pannen rond de schoorsteen doet hij wel.", ""] : []),
     ...(NA_STORM_ZICHTBAAR.length > 0 ? ["## Na een storm", ...NA_STORM_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/kennisbank/${r.slug}/`), ""] : []),
     ...(ARTIKELEN.some((a) => ["dak-lekt-bij-sneeuw-of-vorst", "ijspegels-aan-dakgoot", "dakgoot-schoonmaken-in-de-winter", "dak-winterklaar-maken", "vochtplek-hoek-plafond-buitenmuur"].includes(a.slug) && !a.verborgen) ? ["## In de winter"] : []),
     ...(ARTIKELEN.some((a) => a.slug === "dak-lekt-bij-sneeuw-of-vorst" && !a.verborgen) ? [`- Lekt het bij sneeuw of dooi, dan is het vaak stuifsneeuw die bij harde wind tussen de pannen door op zolder waait, of smeltwater dat niet weg kan omdat de goot of kilgoot vol ijs zit. Uitleg: ${u}/kennisbank/dak-lekt-bij-sneeuw-of-vorst/`] : []),
