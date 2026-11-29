@@ -25,11 +25,21 @@ const kop = d.slug === "goten-reinigen" ? `Dakgoot schoonmaken in ${p.naam}` : t
 const LEK_H1_PLAATSEN = ["oss", "rosmalen", "vught", "berlicum", "vlijmen", "drunen", "boxtel", "schijndel", "heusden", "sint-michielsgestel", "oisterwijk", "den-bosch", "uden", "veghel", "eindhoven", "waalwijk", "tilburg", "helmond", "breda", "wijchen"];
 // Kop (h1) van de gootpagina's per plaats zoals mensen zoeken ('dakgoot reparatie den bosch'), gelijk aan de titel. Alleen pagina's die ouder zijn dan 14 dagen en waarvan de kop nooit is aangepast (12-11-2026). Sinds 14-11-2026 ook Waalwijk en Uden (gemaakt 31-10). Sinds 17-11-2026 ook Rosmalen (kop nooit aangepast).
 const GOOT_H1_PLAATSEN = ["den-bosch", "vught", "veghel", "oisterwijk", "boxtel", "sint-michielsgestel", "oss", "waalwijk", "uden", "rosmalen"];
+// 29-11-2026 ronde 3: kop (h1) van dakreparatie per plaats gelijk aan de titel voor Google, zoals bij de gootpagina's sinds 12-11 (les 117). Alleen pagina's waarvan de kop nooit is aangepast en die vannacht niet zijn veranderd ('dakreparatie den bosch' 174 vertoningen op plek 82,7, 'dakreparatie rosmalen' 68 op plek 27,5, 'dakreparatie vlijmen' 46 op plek 58, alle 0 kliks). De h2 eronder blijft de standaard.
+const REPARATIE_H1: Record<string, string> = {
+  "den-bosch": "Dakreparatie in Den Bosch: kapotte en losse dakpannen",
+  rosmalen: "Dakreparatie in Rosmalen: dakpannen en windveer",
+  vlijmen: "Dakreparatie in Vlijmen: losse pannen en nok",
+  boxtel: "Dakreparatie in Boxtel: kapotte en verschoven pannen",
+  waalwijk: "Dakreparatie in Waalwijk: dakpannen en nok",
+};
 const h1 = d.slug === "daklekkage" && LEK_H1_PLAATSEN.includes(p.slug)
   ? `Daklekkage in ${p.naam}: lek opsporen en repareren`
   : d.slug === "dakgoot-vervangen" && GOOT_H1_PLAATSEN.includes(p.slug)
     ? `Dakgoot repareren of vervangen in ${p.naam}`
-    : kop;
+    : d.slug === "dakreparatie" && REPARATIE_H1[p.slug]
+      ? REPARATIE_H1[p.slug]
+      : kop;
 // Titel en omschrijving per dienst waar de standaardzin niet goed loopt; de andere diensten houden de standaard.
 const gotenPrijs = PRIJZEN.find((r) => r.sleutel === "goot_reinigen")?.prijs ?? "";
 const metaTitelPerDienst: Record<string, string> = {
