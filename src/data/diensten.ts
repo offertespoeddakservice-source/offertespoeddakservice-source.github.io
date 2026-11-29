@@ -1112,8 +1112,9 @@ export const DIENSTEN: Dienst[] = [
     metaDescription:
       "Vogelwering plaatsen onder dakpannen en zonnepanelen in de regio Den Bosch. Voorkomt schade aan panlatten, isolatie en bekabeling. Vaste prijs vooraf.",
     icoon: "🐦",
+    // 29-11-2026 ronde 4: inleiding met de standaard kunststof vogelwering en het seizoen, zoals de vragen eronder al zeggen.
     intro:
-      "Vogels (en hun nesten) onder je pannen of zonnepanelen beschadigen panlatten, isolatie en bekabeling, en geven overlast. Ik plaats nette vogelwering die het netjes afsluit, zonder dat het lelijk wordt.",
+      "Vogels en hun nesten onder je pannen of zonnepanelen beschadigen panlatten, isolatie en kabels, en duiven laten veel vuil achter in je goot. Ik sluit de rij onder de onderste pannen of de rand rond je panelen af met kunststof vogelwering, zodat vogels er in de regel niet meer onder komen en er wel lucht onder de pannen blijft. De herfst en de winter zijn daar de beste tijd voor, buiten het broedseizoen. Zitten er mussen of gierzwaluwen, dan vraag je eerst bij de gemeente na wat er mag.",
     punten: [
       "Vogelwering onder dakpannen en zonnepanelen",
       "Voorkomt schade aan latten, isolatie en kabels",
