@@ -6,6 +6,8 @@ import { MATRIX } from "../../data/matrix.ts";
 import { getDienst } from "../../data/diensten.ts";
 import type { Dienst } from "../../data/diensten.ts";
 import type { Plaats } from "../../data/plaatsen.ts";
+import EchteFotos from "../../components/EchteFotos.astro";
+import { FOTOS } from "../../data/fotos.ts";
 // Per klus de plaatsen die een eigen pagina hebben (uit MATRIX), zodat die pagina's vanaf het overzicht te vinden zijn.
 const perDienst = [...new Set(MATRIX.map((c) => c.dienst))]
   .map((slug) => ({ d: getDienst(slug), plaatsen: MATRIX.filter((c) => c.dienst === slug).map((c) => getPlaats(c.plaats)).filter((p): p is Plaats => !!p) }))
@@ -55,6 +57,10 @@ const lijstSchema = {
   },
 };
 // 28-11-2026 ronde 3: titel zonder 'regio Den Bosch' (zeven pagina's hadden 'dakdekker' en 'Den Bosch' in de titel). Omschrijving en kop blijven.
+// 29-11-2026 ronde 3: echte foto's van Rens op het werkgebied-overzicht, op code uit de bestandsnaam zoals op de plaatspagina's. Het pad komt uit fotos.ts, dus alleen foto's die Rens goedkeurde: verschoven pan, schoorsteen met lood, goot met staand water.
+const werkgebiedFotos = ["31e323", "742508", "ae9944"]
+  .map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
+  .filter((b): b is string => !!b);
 ---
 
 <Base
@@ -96,6 +102,14 @@ const lijstSchema = {
       <p style="margin-top:24px;">
         Staat je plaats er niet tussen? <a href={telHref}>Bel {SITE.telefoonWeergave}</a>, dan kijk ik graag of ik kan komen.
       </p>
+      {/* 29-11-2026 ronde 3: echte foto's van Rens (uit fotos.ts) op het werkgebied-overzicht, dat nog geen foto toonde. Andere drie dan op de homepage en de plaatspagina's. */}
+      {werkgebiedFotos.length > 0 && (
+        <>
+          <h2 style="margin-top:36px;">Foto's uit mijn werk</h2>
+          <p>Foto's die ik zelf maakte bij klussen in de regio Den Bosch: een pan die scheef lag, het lood rond een schoorsteen en een goot waarin het water bleef staan.</p>
+          <EchteFotos bestanden={werkgebiedFotos} max={3} inline />
+        </>
+      )}
     </div>
   </section>
   <section class="section section--soft">
