@@ -236,9 +236,10 @@ export const DIENSTEN: Dienst[] = [
       "Aansluitingen rond pijpen, dakramen en muren weer waterdicht, niet met alleen een rand kit",
     ],
     faq: [
+      // 29-11-2026 ronde 4: zonder 'verder rijden' (Rens: geen reiskosten op de site; de homepage zegt geen voorrijkosten). Het bedrag blijft uit prijzen.ts.
       {
         v: "Wat kost het vervangen van een dakpan?",
-        a: `Een paar losse pannen vervangen is vaak een kort klusje: ${inclBtw("dakpan")}. Meer pannen of verder rijden, dan wordt het meer. Je hoort vooraf de vaste prijs.`,
+        a: `Een paar losse pannen vervangen is vaak een kort klusje: ${inclBtw("dakpan")}. Gaat het om meer pannen, dan wordt het meer. Je hoort vooraf de vaste prijs.`,
       },
       {
         v: "Kun je met spoed een dakreparatie doen?",
@@ -678,8 +679,8 @@ export const DIENSTEN: Dienst[] = [
       "Meteen een blik op nok, lood en goten",
     ],
     faq: [
-      { v: "Wat kost een dakpan vervangen?", a: `Een paar losse pannen vervangen, of een nokvorst weer vastzetten, kost ${inclBtw("dakpan")}. Meer pannen of verder rijden, dan wordt het meer. Stuur een foto, dan hoor je de prijs vooraf.` },
-      { v: "Heb je mijn type pan nog?", a: "Voor de meeste daken vind ik passende pannen, ook bij oudere of bijzondere modellen. Lukt het echt niet, dan kijken we samen naar de beste oplossing." },
+      { v: "Wat kost een dakpan vervangen?", a: `Een paar losse pannen vervangen, of een nokvorst weer vastzetten, kost ${inclBtw("dakpan")}. Gaat het om meer pannen, dan wordt het meer. Stuur een foto, dan hoor je de prijs vooraf.` },
+      { v: "Heb je mijn type pan nog?", a: "Vaak wel. Eerst zoek ik een pan die in vorm en kleur past bij wat er op je dak ligt. Wordt jouw model niet meer gemaakt, dan kan ik een goede pan weghalen op een plek die je vanaf de straat niet ziet, die op de kapotte plek leggen en op de verborgen plek een pan leggen die er zo dicht mogelijk bij komt. Stuur een foto van je dak vanaf de straat en, als het lukt, van de kapotte pan, dan zie ik welk model het is." },
       { v: "Er is een dakpan kapot of verschoven, is dat spoed?", a: "Lekt het al of zit er een gat in je dak, dan is het spoed: bel of WhatsApp me met een foto. Is het één verschoven pan en blijft het binnen droog, dan kan het meestal een paar dagen wachten. Wacht alleen niet tot de volgende storm, want dan waaien er vaak meer los." },
       { v: "Waarom verschuiven dakpannen?", a: "Door harde wind, door een losse of rotte panlat eronder, of doordat er iemand op het dak heeft gelopen, bijvoorbeeld bij het plaatsen van zonnepanelen of een antenne. Ik leg ze recht en kijk meteen of de oorzaak eronder zit." },
       { v: "Kan ik zelf een dakpan terugleggen?", a: "Liever niet. Op een schuin, nat dak ben je zo uitgegleden, en een pan die niet goed in de sluiting ligt, schuift bij de volgende bui weer. Stuur een foto, dan zeg ik wat er nodig is." },

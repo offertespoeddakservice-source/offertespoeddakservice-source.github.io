@@ -766,7 +766,7 @@ export const ARTIKELEN: Artikel[] = [
         "Een nieuwe pan moet in vorm en maat passen bij de pannen die er al liggen, anders sluit hij niet. Van veel modellen zijn nog passende pannen te krijgen. Is een oud model echt niet meer te vinden, dan is er vaak nog een oplossing: een pan van een plek die je niet ziet, zoals de achterkant van het dak, naar voren halen en daar een pan leggen die er het meest op lijkt. Dat bespreek ik dan eerst met je.",
       ] },
       { kop: "Wat kost het?", tekst: [
-        `Een paar losse of kapotte pannen vervangen kost ${panPrijs}. Meer pannen of verder rijden, dan wordt het meer. Is het water al een tijd naar binnen gelopen en zijn de panlatten of de folie eronder ook nat of rot, dan is het meer werk. Je hoort de vaste prijs vooraf.`,
+        `Een paar losse of kapotte pannen vervangen kost ${panPrijs}. Gaat het om meer pannen, dan wordt het meer. Is het water al een tijd naar binnen gelopen en zijn de panlatten of de folie eronder ook nat of rot, dan is het meer werk. Je hoort de vaste prijs vooraf.`,
       ] },
     ],
     dienst: { label: "Bekijk: dakpannen vervangen", href: "/diensten/dakpannen-vervangen/" },
@@ -1763,7 +1763,7 @@ export const ARTIKELEN: Artikel[] = [
       `Wil je eerst weten hoe je dak ervoor staat? Dat is bij mij de Dak-APK: ${apkPrijs} voor een compleet keuringsrapport met foto's van elke risicoplek, binnen een dagdeel. Voor de rest staan hieronder de vanaf-prijzen per klus, inclusief btw. Geen vaag bedrag per meter, en bij elke klus hoor je de vaste prijs voordat ik begin.`,
     secties: [
       { kop: "Kleine klussen en reparaties", tekst: [
-        `Een paar losse pannen vervangen of een nokvorst weer vastzetten kost ${panPrijs}. Meer pannen of verder rijden, dan wordt het meer.`,
+        `Een paar losse pannen vervangen of een nokvorst weer vastzetten kost ${panPrijs}. Gaat het om meer pannen, dan wordt het meer.`,
         `Een dakgoot reinigen is ${GOTEN_PRIJS} voor één goot, en terwijl ik bezig ben zie ik vaak meteen of er verder nog iets aan je dak speelt. Beide goten of een groter huis? Vaste prijs vooraf.`,
       ] },
       { kop: "Waar de prijs van een dakreparatie van afhangt", tekst: [
