@@ -33,13 +33,17 @@ const REPARATIE_H1: Record<string, string> = {
   boxtel: "Dakreparatie in Boxtel: kapotte en verschoven pannen",
   waalwijk: "Dakreparatie in Waalwijk: dakpannen en nok",
 };
-const h1 = d.slug === "daklekkage" && LEK_H1_PLAATSEN.includes(p.slug)
+// 29-11-2026 ronde 4: kop (h1) van de stormpagina's per plaats gelijk aan hun titel voor Google (sinds 17-11 'Stormschade dak <plaats>: afdekken en herstellen'), voor de winterstormen. Den Bosch en Vught niet: die stormpagina's zijn vannacht al aangepast. De h2 eronder blijft 'Stormschade in <plaats>'.
+const STORM_H1_PLAATSEN = ["oss", "rosmalen", "berlicum", "vlijmen", "drunen", "boxtel", "schijndel", "heusden", "sint-michielsgestel", "oisterwijk", "waalwijk", "veghel"];
+const h1 =d.slug === "daklekkage" && LEK_H1_PLAATSEN.includes(p.slug)
   ? `Daklekkage in ${p.naam}: lek opsporen en repareren`
   : d.slug === "dakgoot-vervangen" && GOOT_H1_PLAATSEN.includes(p.slug)
     ? `Dakgoot repareren of vervangen in ${p.naam}`
     : d.slug === "dakreparatie" && REPARATIE_H1[p.slug]
       ? REPARATIE_H1[p.slug]
-      : kop;
+      : d.slug === "stormschade" && STORM_H1_PLAATSEN.includes(p.slug)
+        ? `Stormschade aan je dak in ${p.naam}: afdekken en herstellen`
+        : kop;
 // Titel en omschrijving per dienst waar de standaardzin niet goed loopt; de andere diensten houden de standaard.
 const gotenPrijs = PRIJZEN.find((r) => r.sleutel === "goot_reinigen")?.prijs ?? "";
 const metaTitelPerDienst: Record<string, string> = {
