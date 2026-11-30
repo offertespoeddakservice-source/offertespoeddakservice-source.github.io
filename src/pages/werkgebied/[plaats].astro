@@ -37,6 +37,8 @@ const H1_PER_PLAATS: Record<string, string> = {
   eindhoven: "Dakreparatie en dakgoten in Eindhoven",
   helmond: "Dakreparatie en dakgoten in Helmond",
   breda: "Dakreparatie en dakgoten in Breda",
+  // 30-11-2026 ronde 1: ook Wijchen, dat op 28-11 alleen werd overgeslagen omdat de pagina die nacht al was aangepast ('dakreparatie wijchen' 111 vertoningen op plek 85,6).
+  wijchen: "Dakreparatie en dakgoten in Wijchen",
 };
 const metaTitel = `${METATITEL_PER_PLAATS[p.slug] ?? `Dakdekker ${p.naam}: lekkage en dakwerk`} | ${SITE.bedrijfsnaam}`;
 const apkPrijs = PRIJZEN.find((r) => r.sleutel === "apk")?.prijs ?? "";
