@@ -805,7 +805,8 @@ export const DIENSTEN: Dienst[] = [
     vanafPrijs: "stuur een foto",
     h1: "Lekkend dakraam repareren: de aansluiting op je dak weer dicht",
     kort: "Lekt het bij je dakraam? Meestal zit het in het gootstuk, het lood of een pan ernaast, en die aansluiting maak ik weer dicht.",
-    metaTitle: "Dakraam lekt? Lekkage dakraam repareren | Spoed Dak Service",
+    // 30-11-2026 ronde 5: titel met de klus vooraan, gelijk aan de link in de voettekst, zodat hij niet meer met dezelfde woorden begint als de uitleg 'dakraam lekt' ('lekkage dakraam' 119 vertoningen; uitleg op plek 60,4; deze pagina niet in de lijst van Search Console; titel sinds 12-11 ongewijzigd).
+    metaTitle: "Lekkend dakraam repareren: lood, gootstuk en pannen | Spoed Dak Service",
     metaDescription:
       "Lekt het bij je dakraam? Meestal zit het in het gootstuk, het lood of een pan ernaast, niet in het raam zelf. Ik maak de aansluiting weer dicht. Stuur een foto.",
     icoon: "🪟",
