@@ -139,7 +139,8 @@ export const DIENSTEN: Dienst[] = [
     h1: "Daklekkage met spoed verhelpen: lek opsporen en dichten, vaak dezelfde dag langs",
     // 29-11-2026 ronde 4: 'zonder onnodig sloopwerk', zoals in de rest van de site (geen absolute belofte).
     kort: "Lek opsporen zonder onnodig sloopwerk en snel dichten, ook bij spoed.",
-    metaTitle: "Daklekkage spoed: lek zoeken en dichten | Spoed Dak Service",
+    // 30-11-2026 ronde 1: titel op 'daklekkage repareren' (236 vertoningen op plek 51), zodat /spoed/ de enige titel op 'daklekkage spoed' is (les 190).
+    metaTitle: "Daklekkage repareren: lek opsporen en dichten | Spoed Dak Service",
     metaDescription:
       "Daklekkage? Ik spoor het lek op zonder onnodig sloopwerk en dicht het, bij spoed vaak nog dezelfde dag in de regio Den Bosch. Bel of WhatsApp me.",
     icoon: "💧",
