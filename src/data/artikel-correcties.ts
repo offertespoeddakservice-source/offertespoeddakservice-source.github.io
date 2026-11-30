@@ -124,7 +124,31 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "veranda-of-overkapping-lekt": { metaTitle: "Veranda of overkapping lekt? Zo vind je het lek | Spoed Dak Service" },
   "water-uit-lamp-plafond": { metaTitle: "Water uit lamp of spotje? Doe eerst dit | Spoed Dak Service" },
   "lekkage-bij-schoorsteen": { metaTitle: "Lekkage bij schoorsteen: waar zit het? | Spoed Dak Service" },
-  "lekkage-bij-dakdoorvoer": { dienst: { label: "Bekijk: lekkende dakdoorvoer laten repareren", href: "/diensten/dakdoorvoer/" }, metaDescription: "Druppelt het langs de ontluchting, de afzuiging of de cv-pijp door je dak? Meestal zit het in de kraag of de doorvoerpan. Zo zie je of het een lek is of condens." },
+  // 30-11-2026 ronde 4: secties via de correctie (artikelen.ts is te groot voor de controle), met de link naar de dienst dakdoorvoer en 'Bij jou in de buurt' zonder ervaring die niet uit het klantenboek komt.
+  "lekkage-bij-dakdoorvoer": {
+    secties: [
+      { kop: "Lekt het nu? Eerst dit", tekst: ['Zet een emmer onder de druppel en maak een foto van de pijp en de natte plek eromheen. Ga niet zelf het dak op. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.'] },
+      { kop: "Welke pijpen gaan er door je dak?", tekst: ["De ontluchtingspijp van het riool zie je op bijna elk huis: een grijze of zwarte pijp die een stukje boven de pannen uitsteekt. Daarnaast heb je vaak de afvoer van de cv-ketel, meestal een dikkere pijp met een kap erop, en soms de afzuiging van de badkamer of de ventilatie. Liggen er zonnepanelen op je dak, dan gaat ook de kabel ergens door het dak naar binnen."] },
+      { kop: "Waar het meestal lekt", tekst: [
+        "Op een pannendak gaat de pijp door een speciale pan: de doorvoerpan. Rond de pijp zit een rubberen of kunststof kraag, of een stuk lood. Na jaren in de zon droogt dat rubber uit en scheurt het, of het zakt een stukje omlaag langs de pijp. Dan loopt het water bij een bui langs de pijp naar binnen.",
+        "Ook de doorvoerpan zelf kan gebarsten of verschoven zijn, bijvoorbeeld na een storm of als er iemand op het dak heeft gestaan. En soms heeft iemand de kier rond de pijp ooit met kit dichtgesmeerd. Dat houdt een paar jaar, en daarna laat de kit los.",
+        'Op een plat dak zit rond de pijp een manchet die in de dakbedekking is opgenomen. Laat die aansluiting los of scheurt de dakbedekking rond de pijp, dan komt het water erachter. Blijft er water rond de pijp staan, lees dan ook <a href="/kennisbank/water-blijft-staan-op-plat-dak/">water blijft staan op je platte dak</a>.',
+        'Staat er een warmtepomp of airco op je platte dak en gaan de leidingen door het dak, lees dan <a href="/kennisbank/lekkage-warmtepomp-of-airco/">lekkage sinds de warmtepomp of airco</a>.',
+      ] },
+      { kop: "Lek of condens in de pijp?", tekst: [
+        "Een ontluchtingspijp of afzuigpijp die door een koude zolder loopt, wordt zelf ook koud. Warme, vochtige lucht slaat daar tegen neer, en die druppels lopen langs de pijp naar beneden. Dat lijkt op een lek, maar het komt van binnen.",
+        'Het verschil: condens zie je ook op droge, koude dagen, vaak verspreid over de hele pijp. Een lek komt bij of vlak na regen, en de natte plek begint bovenaan, waar de pijp door het dak gaat. Meer over het verschil lees je in <a href="/kennisbank/condens-of-lekkage-op-zolder/">condens of lekkage op zolder</a>.',
+      ] },
+      { kop: "Bij de afvoer van je cv-ketel", tekst: ["Druppelt het bij de afvoer van je cv-ketel, dan kan het ook uit de pijp zelf komen. Een ketel maakt bij het stoken waterdamp, en dat water hoort via de ketel weg te lopen. Lekt het binnen uit een verbinding van de pijp, dan is dat werk voor je installateur. De aansluiting van die pijp op het dak, de doorvoerpan en de kraag eromheen, maak ik wel weer dicht."] },
+      { kop: "Bij jou in de buurt", tekst: [
+        `Woon je in Helmond, bijvoorbeeld in Dierdonk, Brouwhuis of Rijpelberg, dan lees je hoe ik daar een lek zoek bij <a href="/werkgebied/helmond/daklekkage/">daklekkage in Helmond</a>. Gaat er bij jouw huis in Rosmalen een leiding van een warmtepomp of airco door het dak, kijk dan bij <a href="/werkgebied/rosmalen/dakreparatie/">dakreparatie in Rosmalen</a>. En woon je in Nuland of Vinkel, die bij de gemeente 's-Hertogenbosch horen, en lekt het waar de kabel van je zonnepanelen het dak in gaat, lees dan <a href="/werkgebied/den-bosch/">dakdekker in Den Bosch</a>.`,
+      ] },
+      { kop: "Hoe ik het aanpak", tekst: ['Ik kijk eerst of het water van buiten komt of van binnen. Is de kraag uitgedroogd of de doorvoerpan gebarsten, dan vervang ik die door een passende. Zit er lood rond de pijp, dan zet ik dat weer goed om de pijp en over de pannen. Op een plat dak maak ik de aansluiting rond de pijp opnieuw dicht. Alleen een rand kit erom vind ik geen goede oplossing, want die laat na een paar jaar weer los. Wat ik bij een lekkende doorvoer doe, lees je bij <a href="/diensten/dakdoorvoer/">lekkende dakdoorvoer laten repareren</a>.'] },
+      { kop: "Wat kost het?", tekst: ['Een nieuwe kraag of doorvoerpan is meestal een overzichtelijke klus. Is het water al een tijd langs de pijp naar binnen gelopen en zijn het hout of de isolatie eromheen nat, dan is het meer werk. Je hoort vooraf de vaste prijs, voordat ik begin. Richtprijzen staan op de <a href="/prijzen/">prijzenpagina</a>.'] },
+    ],
+    dienst: { label: "Bekijk: lekkende dakdoorvoer laten repareren", href: "/diensten/dakdoorvoer/" },
+    metaDescription: "Druppelt het langs de ontluchting, de afzuiging of de cv-pijp door je dak? Meestal zit het in de kraag of de doorvoerpan. Zo zie je of het een lek is of condens.",
+  },
   "dakleer-repareren": { metaTitle: "Dakleer reparatie: scheur, blaas of lek? | Spoed Dak Service" },
   "dakgoot-lekt": { metaTitle: "Dakgoot lekt: oorzaak vinden en wat nu? | Spoed Dak Service" },
   "druppelen-horen-plafond": { metaTitle: "Druppelen in plafond, maar geen vlek? | Spoed Dak Service" },
