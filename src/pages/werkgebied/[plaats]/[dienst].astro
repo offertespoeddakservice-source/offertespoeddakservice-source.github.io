@@ -32,9 +32,15 @@ const REPARATIE_H1: Record<string, string> = {
   vlijmen: "Dakreparatie in Vlijmen: losse pannen en nok",
   boxtel: "Dakreparatie in Boxtel: kapotte en verschoven pannen",
   waalwijk: "Dakreparatie in Waalwijk: dakpannen en nok",
+  // 30-11-2026 ronde 1: de vier pagina's die op 29-11 werden overgeslagen omdat ze die nacht een vraag kregen. Kop gelijk aan de titel voor Google.
+  vught: "Dakreparatie in Vught: dakpannen, nok en hoekvorsten",
+  oss: "Dakreparatie in Oss: dakpannen en nok",
+  veghel: "Dakreparatie in Veghel: losse en kapotte dakpannen",
+  oisterwijk: "Dakreparatie in Oisterwijk: pannen onder bomen en klimop",
 };
 // 29-11-2026 ronde 4: kop (h1) van de stormpagina's per plaats gelijk aan hun titel voor Google (sinds 17-11 'Stormschade dak <plaats>: afdekken en herstellen'), voor de winterstormen. Den Bosch en Vught niet: die stormpagina's zijn vannacht al aangepast. De h2 eronder blijft 'Stormschade in <plaats>'.
-const STORM_H1_PLAATSEN = ["oss", "rosmalen", "berlicum", "vlijmen", "drunen", "boxtel", "schijndel", "heusden", "sint-michielsgestel", "oisterwijk", "waalwijk", "veghel"];
+// 30-11-2026 ronde 1: ook Den Bosch en Vught, die op 29-11 alleen werden overgeslagen omdat ze die nacht een vraag kregen.
+const STORM_H1_PLAATSEN = ["oss", "rosmalen", "berlicum", "vlijmen", "drunen", "boxtel", "schijndel", "heusden", "sint-michielsgestel", "oisterwijk", "waalwijk", "veghel", "den-bosch", "vught"];
 const h1 =d.slug === "daklekkage" && LEK_H1_PLAATSEN.includes(p.slug)
   ? `Daklekkage in ${p.naam}: lek opsporen en repareren`
   : d.slug === "dakgoot-vervangen" && GOOT_H1_PLAATSEN.includes(p.slug)
