@@ -123,7 +123,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "isolatie-nat-na-lekkage": { metaTitle: "Natte isolatie na een daklek: wat nu? | Spoed Dak Service", metaDescription: "Isolatie nat door een daklek? Een klein stuk droogt vaak weer, maar is het ingezakt of ruikt het muf, dan moet het eruit. Eerst moet het lek dicht." },
   "plat-dak-vervangen-of-repareren": { metaTitle: "Dakbedekking vervangen of nog repareren? | Spoed Dak Service" },
   "veranda-of-overkapping-lekt": { metaTitle: "Veranda of overkapping lekt? Zo vind je het lek | Spoed Dak Service" },
-  "water-uit-lamp-plafond": { metaTitle: "Water uit lamp of spotje? Doe eerst dit | Spoed Dak Service" },
+  // 30-11-2026 ronde 5: knop in de woorden van wie een lek heeft, net als bij de dakdoorvoer op 26-11 (29 bezoeken, 20 kliks op plek 4,4, 0 tikken). Het label begint met 'Bekijk:', zodat [slug].astro de naam in de gegevens voor Google goed maakt. De titel blijft.
+  "water-uit-lamp-plafond": { metaTitle: "Water uit lamp of spotje? Doe eerst dit | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lekkage-bij-schoorsteen": { metaTitle: "Lekkage bij schoorsteen: waar zit het? | Spoed Dak Service" },
   // 30-11-2026 ronde 4: secties via de correctie (artikelen.ts is te groot voor de controle), met de link naar de dienst dakdoorvoer en 'Bij jou in de buurt' zonder ervaring die niet uit het klantenboek komt.
   "lekkage-bij-dakdoorvoer": {
