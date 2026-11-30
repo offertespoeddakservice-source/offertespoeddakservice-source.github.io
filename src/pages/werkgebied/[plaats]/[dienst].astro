@@ -71,7 +71,8 @@ if (d.slug === "daklekkage" && !nieuweLekPaginas.includes(p.slug)) {
 // Dakgoot repareren in Den Bosch: titel en omschrijving zoals mensen zoeken ('dakgoot reparatie den bosch'). Gemaakt op 22-10, dus vanaf 05-11 mag de titel. De andere gootpagina's meten we eerst.
 if (d.slug === "dakgoot-vervangen" && p.slug === "den-bosch") {
   metaTitelPerDienst["dakgoot-vervangen"] = "Dakgoot reparatie of vervanging in Den Bosch";
-  omschrijvingPerDienst["dakgoot-vervangen"] = "Dakgoot lekt in Den Bosch? Ik repareer een lekkende naad, hoek of uitloop, of vervang de goot als hij op is. Zink of kunststof. Stuur een foto voor de prijs.";
+  // 30-11-2026 ronde 1: omschrijving met ''s-Hertogenbosch' ('dakgoot lekkage 's-hertogenbosch' 247 vertoningen op plek 44,6). De titel blijft.
+  omschrijvingPerDienst["dakgoot-vervangen"] = "Lekt je dakgoot in 's-Hertogenbosch? Ik repareer een lekkende naad, hoek of uitloop, of vervang de goot als hij op is. Zink of kunststof. Stuur een foto voor de prijs.";
 }
 // Dakgoot repareren in Vught: gemaakt op 23-10, dus vanaf 06-11 mag de titel ('dakgoot reparatie vught' plek 18,5). De andere gootpagina's meten we eerst.
 if (d.slug === "dakgoot-vervangen" && p.slug === "vught") {
@@ -96,6 +97,16 @@ const GOOT_OMSCHRIJVING_NIEUW: Record<string, string> = {
 if (d.slug === "dakgoot-vervangen" && GOOT_OMSCHRIJVING_NIEUW[p.slug]) {
   metaTitelPerDienst["dakgoot-vervangen"] = `Dakgoot repareren of vervangen in ${p.naam}`;
   omschrijvingPerDienst["dakgoot-vervangen"] = GOOT_OMSCHRIJVING_NIEUW[p.slug];
+}
+// 30-11-2026 ronde 1: titel in de woorden van wie een lekkende goot heeft. 'dakgoot lekkage <plaats>' is daar het grootste gootzoekwoord (Veghel 188, Waalwijk 156, Boxtel 116, Uden 111 vertoningen, 0 kliks). Den Bosch, Vught en de andere gootpagina's houden hun titel.
+const GOOT_TITEL_LEKKEND: Record<string, string> = {
+  veghel: "Lekkende dakgoot in Veghel? Repareren of vervangen",
+  waalwijk: "Lekkende dakgoot in Waalwijk? Repareren of vervangen",
+  boxtel: "Lekkende dakgoot in Boxtel? Repareren of vervangen",
+  uden: "Lekkende dakgoot in Uden? Repareren of vervangen",
+};
+if (d.slug === "dakgoot-vervangen" && GOOT_TITEL_LEKKEND[p.slug]) {
+  metaTitelPerDienst["dakgoot-vervangen"] = GOOT_TITEL_LEKKEND[p.slug];
 }
 // Dakgoot schoonmaken in Oisterwijk, Vught, Oss en Den Bosch: een eigen omschrijving in plaats van dezelfde zin met alleen een andere plaatsnaam (13-11-2026). De titel blijft gelijk, de andere gootpagina's houden de standaard. Sinds 14-11-2026 (ronde 4) ook Veghel, Boxtel, Sint-Michielsgestel, Waalwijk, Rosmalen en Drunen. Sinds 21-11-2026 (ronde 3) ook Vlijmen, Schijndel, Heusden en Berlicum, die nog de standaardzin hadden.
 const GOOT_SCHOON_OMSCHRIJVING: Record<string, string> = {
