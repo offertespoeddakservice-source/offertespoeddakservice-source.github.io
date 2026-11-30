@@ -191,8 +191,9 @@ export const PLAATSEN: Plaats[] = [
   {
     slug: "oss",
     naam: "Oss",
+    // 30-11-2026 ronde 3: zonder 'veelgevraagd' (een ervaring die niet uit het klantenboek komt), alleen het soort huizen dat er staat.
     lokaal:
-      "Veel ruime naoorlogse wijken met schuine daken; goten reinigen en pannen vervangen zijn hier veelgevraagd.",
+      "Rond het centrum van Oss staan oudere rijtjes, zoals in Schadewijk. De Ruwaard is grotendeels in de jaren '70 en '80 gebouwd, met veel huizen met een dakraam en een platte uitbouw. In Berghem, Geffen en de dorpen richting de Maas staan meer vrijstaande huizen met een breed pannendak.",
     wijken: ["Ruwaard", "Ussen", "Schadewijk", "Berghem"],
     reistijd: "25 min vanaf Den Bosch",
     omschrijving: "Dakdekker in Oss, Berghem en Geffen: lekkage bij lood of een dakraam, goten vol blad en losse pannen na storm. Vaste prijs vooraf. Bel of app Rens.",
@@ -260,8 +261,9 @@ export const PLAATSEN: Plaats[] = [
   {
     slug: "waalwijk",
     naam: "Waalwijk",
+    // 30-11-2026 ronde 3: zonder 'veelgevraagd' (een ervaring die niet uit het klantenboek komt), alleen het soort huizen dat er staat.
     lokaal:
-      "Mix van naoorlogse wijken met schuine daken; goten reinigen en losse pannen na storm vanaf de Langstraat zijn veelgevraagd.",
+      "In en rond de Grotestraat staan nog huizen uit de tijd van de schoenindustrie, soms met een oude werkplaats erachter. Daaromheen liggen buurten met rijtjes en twee-onder-een-kappers uit de jaren '50 en '60, en in Sprang-Capelle en Waspik staan meer vrijstaande huizen en boerderijen.",
     wijken: ["Besoyen", "Baardwijk", "Laageinde", "Sprang-Capelle"],
     reistijd: "25 min vanaf Den Bosch",
     omschrijving: "Dakdekker in Waalwijk, Sprang-Capelle en Waspik: lekkage bij oud lood of een plat dak, volle goten en losse pannen. Vaste prijs vooraf. Bel of app Rens.",
@@ -330,8 +332,9 @@ export const PLAATSEN: Plaats[] = [
   {
     slug: "veghel",
     naam: "Veghel",
+    // 30-11-2026 ronde 3: zonder 'veelgevraagd' (een ervaring die niet uit het klantenboek komt), alleen het soort huizen dat er staat.
     lokaal:
-      "Veel jaren-'70/'80 woningen met schuine daken; goten reinigen, pannen vervangen en lekkage opsporen zijn hier veelgevraagd.",
+      "Veghel heeft veel woonwijken uit de jaren '70 en '80, met rijtjes en twee-onder-een-kappers onder een schuin pannendak. Langs de Zuid-Willemsvaart in het centrum staan oudere panden, en in kerkdorpen als Erp, Zijtaart en Eerde veel vrijstaande huizen en boerderijen.",
     wijken: ["De Bunders", "Bolken", "Veghel-Zuid", "Mariaheide"],
     reistijd: "20 min vanaf Den Bosch",
     extra:
