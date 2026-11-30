@@ -397,7 +397,8 @@ const faq = [
       ? `Vaak wel. Den Bosch is mijn thuisbasis, en bij spoed kan ik er in de regel nog dezelfde dag zijn. Stuur een foto via WhatsApp, dan hoor je meteen wanneer ik kom.`
       : (p.verweg || p.reistijd?.startsWith("±"))
         ? `${p.naam} ligt aan de rand van mijn werkgebied (${p.reistijd}). Ook hier kom ik voor lekkage en ander dakwerk. Stuur eerst een foto via WhatsApp of bel even, dan hoor je eerlijk wanneer ik kan komen.`
-        : `Ja, ${p.naam} ligt in mijn vaste werkgebied rond Den Bosch${p.reistijd ? ` (${p.reistijd})` : ""}, dus vaak ben ik al in de buurt. Bij spoed kom ik regelmatig nog dezelfde dag.`,
+        // 30-11-2026 ronde 3: zonder 'vaak ben ik al in de buurt' en 'regelmatig', een ervaring die niet uit het klantenboek komt (vaste regels). Gelijk aan het 'vaak' van de rest van de site.
+        : `Ja, ${p.naam} ligt in mijn vaste werkgebied rond Den Bosch${p.reistijd ? ` (${p.reistijd})` : ""}. Bij spoed kan ik vaak nog dezelfde dag komen. Stuur een foto via WhatsApp, dan hoor je meteen wanneer ik kan.`,
   },
   // 29-11-2026 ronde 4: plaatsen verder weg (verweg of '±' in de reistijd) krijgen bij daklekkage niet de algemene vraag 'Kun je vandaag nog komen?', want hun eigen eerste vraag zegt al dat de klus vooraf wordt ingepland.
   ...d.faq.slice(0, 2).filter((f) => !(d.slug === "daklekkage" && (p.verweg || p.reistijd?.startsWith("±")) && f.v === "Kun je vandaag nog komen?")),
