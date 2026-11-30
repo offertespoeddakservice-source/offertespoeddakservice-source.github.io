@@ -182,6 +182,8 @@ const toonSpoedregel = LEK_ARTIKELEN.has(a.slug) && !(a.secties[0]?.tekst ?? [])
 // 22-11-2026 ronde 4: blok 'Handig bij een lek' aan de zijkant van de lekkage-artikelen, met links naar noodreparatie (56 binnenkomende links) en lekdetectie (29). Een artikel linkt niet naar zichzelf.
 const toonNoodLink = ARTIKELEN.some((x) => x.slug === "noodreparatie-dak" && !x.verborgen) && a.slug !== "noodreparatie-dak";
 const toonLekdetectieLink = ARTIKELEN.some((x) => x.slug === "lekdetectie-daklek" && !x.verborgen) && a.slug !== "lekdetectie-daklek";
+// 30-11-2026 ronde 4: in het zijblok 'Handig bij een lek' ook de uitleg over een lek repareren in de regen (nieuw op 30-11, alleen links vanuit Lees ook en /kennisbank/).
+const toonRegenLink = ARTIKELEN.some((x) => x.slug === "lek-repareren-in-de-regen" && !x.verborgen) && a.slug !== "lek-repareren-in-de-regen";
 // Gootartikelen: een gewone zin met links naar dakgoot repareren of vervangen per plaats. Niet bij bakgoot-lekt, die heeft de lekkagezin al.
 // 27-11-2026 ronde 1: meer artikelen naar dakgoot repareren per plaats (48 tot 51 binnenkomende links, tegen 144 tot 150 bij daklekkage per plaats).
 // 28-11-2026 ronde 5: ook water van de buren op je dak en regenpijp kapot door vorst (gootgroep, nog in geen enkele linkset voor gootpagina's per plaats).
@@ -599,11 +601,12 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
             <p>Stuur me een foto van je dak vanaf de straat, het liefst met de zoom van je telefoon, via <a href={waHref("Hallo, er ligt een pan of nokvorst los of kapot op mijn dak. Ik stuur je een foto.")}>WhatsApp</a>, of bel <a href={telHref}>{SITE.telefoonWeergave}</a>. Dan zie ik vaak al welke pan of nokvorst het is en neem ik een passende mee. Je hoort vooraf wat het kost.</p>
           </div>
         )}
-        {LEK_ARTIKELEN.has(a.slug) && (toonNoodLink || toonLekdetectieLink) && (
+        {LEK_ARTIKELEN.has(a.slug) && (toonNoodLink || toonLekdetectieLink || toonRegenLink) && (
           <div class="card" style="margin-top:16px;">
             <h3>Handig bij een lek</h3>
             {toonNoodLink && <p>Moet het eerst dicht? Wat ik dan doe en hoe lang dat houdt, lees je bij <a href="/kennisbank/noodreparatie-dak/">noodreparatie aan je dak</a>.</p>}
             {toonLekdetectieLink && <p>Twijfel je of je een lekdetectiebedrijf nodig hebt? Lees eerst <a href="/kennisbank/lekdetectie-daklek/">lekdetectie of dakdekker</a>.</p>}
+            {toonRegenLink && <p>Regent het nog? Wat ik in de regen al kan doen en wat moet wachten op een droge dag, lees je bij <a href="/kennisbank/lek-repareren-in-de-regen/">een lek repareren in de regen</a>.</p>}
           </div>
         )}
         <div class="card" style="margin-top:16px;"><h3>Dakdekker bij jou in de buurt</h3><p>Ik werk vanuit 's-Hertogenbosch en kom onder meer in {buurtPlaatsen.map((pl, i) => (<>{i > 0 && (i === buurtPlaatsen.length - 1 ? " en " : ", ")}<a href={`/werkgebied/${pl.slug}/`}>{pl.naam}</a></>))}. Alle plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.</p></div>
