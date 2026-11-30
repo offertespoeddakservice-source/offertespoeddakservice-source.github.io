@@ -38,6 +38,7 @@
 // 30-11-2026 ronde 1: titel voor Google van veranda of overkapping lekt met 'overkapping' erin (487 vertoningen op plek 6,3, 1,2% klikt) en van natte isolatie (436 op plek 6,5, 1,15%). De omschrijving van natte isolatie blijft.
 // 30-11-2026 ronde 3: titel voor Google van gedeelde dakgoot met het woord repareert ('dakgoot reparatie buren' 95 vertoningen op plek 20,2; artikel 122 op plek 19,9, 1 klik, titel nooit aangepast), en de knop onder lichtkoepel lekt naar platte daken (een lichtkoepel zit op een plat dak).
 // 30-11-2026 ronde 5: titel voor Google van dakonderhoud per seizoen zonder 'Dakonderhoud:' vooraan, zodat de dienst dakonderhoud die woorden voor zich heeft (uitleg 285 vertoningen op plek 46, dienst 74 op plek 74,3, allebei 0 kliks). 'Hoe vaak' blijft erin.
+// 01-12-2026 ronde 1: knop onder nat achter het knieschot en natte plek op de schuine wand in de woorden van wie een lek heeft (elk 14 bezoeken en 8 kliks, 0 tikken), net als bij water uit je lamp op 30-11; en de knop onder wat kost een dakdekker (titel 'Dakreparatie kosten') naar de dienstpagina dakreparatie in plaats van naar /prijzen/.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
 import { prijsVan } from "./prijzen";
@@ -125,6 +126,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "veranda-of-overkapping-lekt": { metaTitle: "Veranda of overkapping lekt? Zo vind je het lek | Spoed Dak Service" },
   // 30-11-2026 ronde 5: knop in de woorden van wie een lek heeft, net als bij de dakdoorvoer op 26-11 (29 bezoeken, 20 kliks op plek 4,4, 0 tikken). Het label begint met 'Bekijk:', zodat [slug].astro de naam in de gegevens voor Google goed maakt. De titel blijft.
   "water-uit-lamp-plafond": { metaTitle: "Water uit lamp of spotje? Doe eerst dit | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  "nat-achter-knieschot": { dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  "natte-plek-schuine-wand-zolder": { dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lekkage-bij-schoorsteen": { metaTitle: "Lekkage bij schoorsteen: waar zit het? | Spoed Dak Service" },
   // 30-11-2026 ronde 4: secties via de correctie (artikelen.ts is te groot voor de controle), met de link naar de dienst dakdoorvoer en 'Bij jou in de buurt' zonder ervaring die niet uit het klantenboek komt.
   "lekkage-bij-dakdoorvoer": {
@@ -241,7 +244,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakgoot-zelf-schoonmaken": { metaTitle: "Dakgoot zelf schoonmaken, ook zonder ladder? | Spoed Dak Service" },
   "bladvanger-dakgoot": { metaTitle: "Dakgoot gaas of bladvanger: helpt het? | Spoed Dak Service" },
   "dakgoot-zink-of-kunststof": { metaTitle: "Zink of kunststof dakgoot: wat is beter? | Spoed Dak Service" },
-  "wat-kost-een-dakdekker": { metaTitle: "Dakreparatie kosten: prijs per klus | Spoed Dak Service" },
+  "wat-kost-een-dakdekker": { metaTitle: "Dakreparatie kosten: prijs per klus | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie, je hoort de prijs vooraf", href: "/diensten/dakreparatie/" } },
   "lekkende-dakgoot-tijdelijk-oplossen": { metaTitle: "Lekkende dakgoot: tijdelijke oplossing | Spoed Dak Service" },
   "lekkende-dakgoot-verzekering": { metaTitle: "Natte muur door lekkende dakgoot: verzekerd? | Spoed Dak Service" },
   "nokvorsten-los": { metaTitle: "Nokvorst los of scheef na een storm? | Spoed Dak Service" },
