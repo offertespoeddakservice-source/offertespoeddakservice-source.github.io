@@ -36,6 +36,7 @@
 // 26-11-2026 ronde 5: knop onder lekkage bij een dakdoorvoer in de woorden van wie een lek heeft (43 bezoeken, 0 tikken). Het label begint met 'Bekijk:', zodat [slug].astro de naam in het schema goed maakt (de reden van afkeuren van tip 60 in ronde 4).
 // 27-11-2026 ronde 2: titel voor Google van water in de open haard met 'bij regen' erin, zoals in de kop ('lekkage schoorsteen open haard' 189 vertoningen op plek 27,8, 'schoorsteen lekt regen' 50 op plek 27,1; artikel 619 vertoningen op plek 13,9, 1,3% kliks; titel sinds 27-10 niet aangepast).
 // 30-11-2026 ronde 1: titel voor Google van veranda of overkapping lekt met 'overkapping' erin (487 vertoningen op plek 6,3, 1,2% klikt) en van natte isolatie (436 op plek 6,5, 1,15%). De omschrijving van natte isolatie blijft.
+// 30-11-2026 ronde 3: titel voor Google van gedeelde dakgoot met het woord repareert ('dakgoot reparatie buren' 95 vertoningen op plek 20,2; artikel 122 op plek 19,9, 1 klik, titel nooit aangepast), en de knop onder lichtkoepel lekt naar platte daken (een lichtkoepel zit op een plat dak).
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
 import { prijsVan } from "./prijzen";
@@ -127,7 +128,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakleer-repareren": { metaTitle: "Dakleer reparatie: scheur, blaas of lek? | Spoed Dak Service" },
   "dakgoot-lekt": { metaTitle: "Dakgoot lekt: oorzaak vinden en wat nu? | Spoed Dak Service" },
   "druppelen-horen-plafond": { metaTitle: "Druppelen in plafond, maar geen vlek? | Spoed Dak Service" },
-  "lichtkoepel-lekt": { metaTitle: "Lichtkoepel lekt: rand of condens? | Spoed Dak Service" },
+  "lichtkoepel-lekt": { metaTitle: "Lichtkoepel lekt: rand of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkend plat dak repareren", href: "/diensten/platte-daken/" } },
   "wat-kost-dakgoot-schoonmaken": { metaTitle: `Dakgoot schoonmaken kosten: ${prijsVan("goot_reinigen")} voor één goot` },
   "wat-kost-een-dakinspectie": { metaTitle: `Dakinspectie kosten: Dak-APK voor ${prijsVan("apk")} | Spoed Dak Service` },
   "dakterras-lekt": { metaTitle: "Balkon of dakterras lekt naar beneden? | Spoed Dak Service" },
@@ -148,6 +149,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "nokvorsten-los": { metaTitle: "Nokvorst los of scheef na een storm? | Spoed Dak Service" },
   "dak-lekt-bij-sneeuw-of-vorst": { metaTitle: "Dak lekt bij sneeuw, vorst of dooi? | Spoed Dak Service" },
   "lekkage-na-dakwerk-buren": { metaTitle: "Lekt het sinds dakwerk bij de buren? | Spoed Dak Service" },
+  "gedeelde-dakgoot-lekt": { metaTitle: "Dakgoot met de buren lekt: wie repareert? | Spoed Dak Service" },
   "stormschade-eerste-hulp": { metaTitle: "Stormschade aan je dak: wat nu eerst? | Spoed Dak Service" },
   "dakgoot-hangt-door": { metaTitle: "Dakgoot hangt door, water blijft staan? | Spoed Dak Service" },
   "dakgoot-schoonmaken-huurder-of-verhuurder": { metaTitle: "Dakgoot schoonmaken: huurder of verhuurder? | Spoed Dak Service" },
