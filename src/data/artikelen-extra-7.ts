@@ -4,6 +4,7 @@
  * 24-11-2026 ronde 1: de schade-expert van je verzekeraar komt naar je dak kijken.
  * 24-11-2026 ronde 2: je lichtbuis of daglichtbuis lekt.
  * 24-11-2026 ronde 5: het lekt bij de zonneboiler op je dak.
+ * 30-11-2026 ronde 2: kan een dakdekker in de regen werken?
  */
 import type { Artikel } from "./artikelen";
 
@@ -131,6 +132,39 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Kun je de leidingen van mijn zonneboiler ook verleggen of afkoppelen?`, a: `Nee, aan de installatie zelf werk ik niet. Dat doet je installateur. Ik doe het stuk dak: de doorvoer waar de leidingen door het dak gaan en de pannen eromheen. Spreek vooraf af wie wat doet, dan ligt je dak niet langer open dan nodig.` },
     ],
   },
+  {
+    slug: `lek-repareren-in-de-regen`,
+    datum: `2026-11-30`,
+    titel: `Kan een dakdekker in de regen werken?`,
+    h1: `Het lekt en het blijft regenen: wat een dakdekker in de regen wel en niet kan`,
+    metaTitle: `Kan een dakdekker in de regen werken? | Spoed Dak Service`,
+    metaDescription: `Lekt je dak terwijl het blijft regenen? Wat ik in de regen al doe zodat het binnen droog blijft, wat moet wachten op een droge dag en wat jij intussen doet.`,
+    intro: `Het regent al de hele dag, en nu druppelt het binnen. Dan wil je weten of een dakdekker nu kan komen, of dat je moet wachten tot het droog is. Het korte antwoord: het eerste deel kan meestal gewoon in de regen, de nette reparatie soms niet. Hieronder lees je wat wel kan, wat moet wachten, wanneer ik het dak niet op ga en wat jij intussen doet.`,
+    secties: [
+      { kop: `Wat in de regen meestal wel kan`, tekst: [
+        `Het belangrijkste bij een lek is dat het binnen droog blijft, en dat lukt vaak ook als het regent. Een verschoven pan leg ik terug in de sluiting, en een gebroken pan vervang ik door een die past: pannen leggen kan op een nat dak. Een open plek, bijvoorbeeld waar een pan of nokvorst is weggewaaid, dek ik af en zet ik stevig vast. Zit een goot, een kilgoot of de afvoer van een plat dak vol blad, dan maak ik die leeg, zodat het water weer weg kan in plaats van onder de pannen of over de rand te lopen.`,
+        `Zo'n eerste stap is vaak genoeg om het binnen droog te krijgen. Hoe dat werkt en hoe lang zo'n afdekking houdt, lees je bij <a href="/kennisbank/noodreparatie-dak/">noodreparatie aan je dak</a>.`,
+      ] },
+      { kop: `Wat moet wachten op een droge dag`, tekst: [
+        `Een paar dingen hechten alleen op een droge, schone ondergrond. Lood of loodvervanger dat opnieuw vast moet, kitnaden, de dakbedekking van een plat dak, een coating in de goot en een naad in een zinken goot die opnieuw gesoldeerd moet worden: dat doe ik op een droge dag. Ook nokvorsten opnieuw aansmeren met dakmortel wacht op een dag zonder regen en zonder vorst.`,
+        `Doe je zulk werk toch in de regen, dan laat het na een paar weken weer los, en dan lekt het opnieuw. Daarom maak ik die plek eerst waterdicht, en kom ik op een droge dag terug voor de nette reparatie. Je hoort vooraf wat allebei kost.`,
+      ] },
+      { kop: `Wanneer ik het dak niet op ga`, tekst: [
+        `Bij onweer, harde windstoten, ijs of sneeuw op het dak ga ik niet naar boven, ook niet als het binnen lekt. Een nat dak met mos erop is glad, en een windstoot trekt je zo van de ladder. Dan zeg ik eerlijk dat het nog niet kan, wat je binnen doet om de schade klein te houden en wanneer ik wel kan komen.`,
+        `Werken in de kou heeft nog meer haken en ogen. Lees daarvoor <a href="/kennisbank/dak-repareren-in-de-winter/">je dak repareren in de winter</a>.`,
+      ] },
+      { kop: `Wat jij doet terwijl het regent`, tekst: [
+        `Zet een emmer of bak onder de druppel, met een doek erin tegen het spatten, en schuif spullen en meubels opzij. Druppelt het bij een lamp, spotje of stopcontact, zet dan in de meterkast de groep van die kamer uit. Bolt het plafond op, ga er dan niet onder staan. Ga niet zelf het dak op en leg er geen zeil over, want op een nat dak glijd je zo uit. Wat je binnen en op zolder wel veilig kunt doen, lees je in <a href="/kennisbank/daklek-tijdelijk-dichten/">daklek tijdelijk dichten</a>.`,
+        `Maak een foto van de natte plek en, als het lukt, van je dak vanaf de straat, en stuur die via WhatsApp. Zeg erbij of het bij elke bui gebeurt of alleen bij harde wind. Dan zie ik vaak al waar ik moet zoeken en wat ik mee moet nemen. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+    ],
+    dienst: { label: `Bekijk: daklekkage opsporen en repareren`, href: `/diensten/daklekkage/` },
+    faq: [
+      { v: `Is een reparatie in de regen net zo goed als op een droge dag?`, a: `Een pan terugleggen of vervangen wel. Lood, kit, dakbedekking en een coating in de goot hechten alleen op een droge ondergrond. Die plek maak ik in de regen eerst waterdicht, en de nette reparatie doe ik op een droge dag, zodat er niets loslaat.` },
+      { v: `Moet ik met bellen wachten tot het droog is?`, a: `Nee. Bel of app als het binnen druppelt, ook als het nog regent. Wachten maakt de schade binnen vaak groter, zoals natte isolatie of een plafond dat opbolt. Ik zeg je eerlijk wat er nu kan en wat op een droge dag moet.` },
+      { v: `Het blijft dagen regenen. Hoe lang houdt een afdekking het dan?`, a: `Een afdekking is bedoeld om het binnen droog te houden tot er een droge dag komt voor de nette reparatie. Hoe lang hij het houdt, hangt af van de plek op het dak en van de wind. Waait het hard, kijk dan vanaf de straat of hij er nog strak op ligt, en stuur me een foto als je twijfelt.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -138,4 +172,5 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   "schade-expert-dak": `Stuurt je verzekeraar een schade-expert na stormschade of een lek, dan bekijkt die wat er kapot is, hoe het kwam en wat het herstel mag kosten. Een open plek of lek mag je in de regel eerst laten dichtmaken. Maak vooraf foto's, bewaar kapotte pannen en rekeningen, en laat de nette reparatie wachten tot je verzekeraar akkoord is.`,
   "lichtbuis-lekt": `Druppelt het uit je lichtbuis of langs het rooster in je plafond, dan zit het meestal in de aansluiting van de buis op het dak: de kraag over de pannen of de opstaande rand op een plat dak. Soms is de koepel bovenop gebarsten. Druppelt het vooral op koude ochtenden, ook als het droog is, dan is het vaak condens in de buis.`,
   "zonneboiler-lekt": `Wordt het nat op zolder bij de leidingen van je zonneboiler, kijk dan eerst wanneer. Lekt het alleen bij regen, dan zit het meestal in de doorvoer waar de leidingen door het dak gaan of in een pan bij de beugels van de collector. Dat is dakwerk. Druppelt het ook op droge dagen, dan lekt de installatie zelf, en dan bel je je installateur.`,
+  "lek-repareren-in-de-regen": `Ja, het eerste deel meestal wel. In de regen kan ik een verschoven of gebroken pan terugleggen of vervangen, een open plek afdekken en een volle goot leegmaken, zodat het binnen droog blijft. Lood, kit, dakbedekking en een coating in de goot hechten alleen op een droge ondergrond, dus die reparatie volgt op een droge dag. Bij onweer, harde windstoten of ijs ga ik het dak niet op.`,
 };
