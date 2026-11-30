@@ -509,6 +509,17 @@ if (["daklekkage", "stormschade", "dakreparatie", "dakgoot-vervangen"].includes(
         <li><strong>Verzekerd:</strong> bedrijfsaansprakelijk verzekerd.</li>
         <li><strong>Reviews:</strong> <a href={SITE.werkspotUrl} target="_blank" rel="noopener">{SITE.reviews.score.toString().replace(".", ",")} op Werkspot</a>{SITE.reviews.werkspotAantal > 0 ? ` (${SITE.reviews.werkspotAantal} reviews)` : ""}.</li>
       </ul>
+      {/* 30-11-2026 ronde 3: echte Werkspot-review bij dakgoot schoonmaken per plaats, letterlijk zoals op de dienstpagina (Rens 25-10: ja, met voornaam en plaats zoals op Werkspot). Geen review-schema. 14 pagina's, 0 tikken op Bellen of WhatsApp. */}
+      {d.slug === "goten-reinigen" && (
+        <>
+          <p style="margin-top:18px;">Wat een klant op Werkspot schreef over het schoonmaken van zijn goten:</p>
+          <figure class="reviewkaart" style="margin:12px 0 0;">
+            <span class="rster" aria-label="5 van 5 sterren">★★★★★</span>
+            <blockquote>„Dakgoten keurig netjes schoongemaakt zonder de rommel uit de goten op het terras of in de tuin te morsen. Aanrader!"</blockquote>
+            <figcaption>Ard-Jan, Tiel · goten reinigen · <a href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot</a></figcaption>
+          </figure>
+        </>
+      )}
       {d.slug === "daklekkage" && (
         <>
           <h3>Foto's uit mijn werk</h3>
