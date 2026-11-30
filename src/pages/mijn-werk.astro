@@ -73,6 +73,16 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEn
         {faq.map((f) => (<details><summary>{f.v}</summary><p>{f.a}</p></details>))}
       </div>
 
+      {/* 30-11-2026 ronde 2: blok In het kort, gelijk aan de homepage, /spoed/ en de plaatspagina's. Alleen feiten die al op de site staan. */}
+      <h2 style="margin-top:36px;">In het kort</h2>
+      <ul>
+        <li><strong>Wie:</strong> Spoed Dak Service, het bedrijf van {SITE.eigenaar}, dakdekker uit 's-Hertogenbosch.</li>
+        <li><strong>Wat je hier ziet:</strong> foto's die ik zelf maakte bij klussen in de regio Den Bosch, van pannen en nokvorsten, lood bij de schoorsteen, dakgoten, platte daken en vogelwering.</li>
+        <li><strong>Echte foto's:</strong> geen stockfoto's, en bij de foto's staat geen adres of straat.</li>
+        <li><strong>Contact:</strong> bellen of WhatsApp op <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht bereikbaar.</li>
+        <li><strong>Prijs:</strong> je hoort de vaste prijs voordat ik begin.</li>
+      </ul>
+
       <h2 style="margin-top:36px;">Wat speelt er bij jou?</h2>
       <p>Stuur een foto van je dak vanaf de straat, of van de natte plek binnen, via WhatsApp. Dan hoor je wat ik zie, en wat het kost voordat ik begin. Wat klanten over mij schreven, lees je op <a href={SITE.werkspotUrl} target="_blank" rel="noopener">Werkspot</a>, en wie ik ben op <a href="/over/">over Rens</a>.</p>
       {/* 29-11-2026 ronde 1: deze pagina heeft 383 binnenkomende links, maar linkte nog niet naar de pagina's voor Den Bosch en de plaatsen eromheen, waar 'dakdekker + plaats' nog geen klik haalt. */}
