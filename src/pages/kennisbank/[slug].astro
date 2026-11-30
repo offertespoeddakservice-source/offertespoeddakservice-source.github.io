@@ -400,6 +400,9 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   "vergunning-dak-vernieuwen": ["6b7483"],
   // 30-11-2026 ronde 3: echte foto 653b84 (rookgasafvoer door het pannendak, aansluiting rond de doorvoer) bij nat badkamerplafond, waar het stuk over de pijp van de afzuiging precies daarover gaat.
   "lekkage-badkamer-plafond": ["653b84"],
+  // 30-11-2026 ronde 4: echte foto's bij twee lekkage-artikelen zonder foto, alleen waar het bijschrift past: f9152c (kapotte pan bij de nok, een klein gat laat regen onder de pannen lopen) bij vochtplek in het plafond, 31e323 (verschoven pan die je van beneden bijna niet ziet) bij hoe lang een daklek kan wachten.
+  "vochtplek-plafond": ["f9152c"],
+  "daklek-hoe-lang-wachten": ["31e323"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
