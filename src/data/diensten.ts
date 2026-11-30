@@ -42,8 +42,9 @@ export const DIENSTEN: Dienst[] = [
     kort: "Verstopte of volle goten leeg, en ik meld het eerlijk als er meer speelt op je dak.",
     // 28-11-2026 ronde 1: titel zonder prijs, zodat hij niet meer bijna gelijk is aan het prijsartikel 'wat kost dakgoot schoonmaken' (dienstpagina 1533 vertoningen op plek 77, artikel 2225 op plek 74, samen 1 klik). Het artikel houdt de prijs in de titel.
     metaTitle: "Dakgoot schoonmaken en goten reinigen | Spoed Dak Service",
+    // 30-11-2026 ronde 4: omschrijving zonder 'regio Den Bosch', zodat dakgoot schoonmaken in Den Bosch op die plaats kan ranken ('dakgoot schoonmaken den bosch' 339 vertoningen op plek 49,5; de pagina in Den Bosch 0 vertoningen in 28 dagen). Zelfde ingreep als bij daklekkage op 16-11.
     metaDescription:
-      `Goten laten reinigen in de regio Den Bosch: ${inclBtw("goot_reinigen")} voor één goot, vaste prijs vooraf. Netjes werk en eerlijk advies over je dak. Stuur een foto of app Rens.`,
+      `Volle of verstopte dakgoot? Ik maak hem leeg, maak de uitloop naar de regenpijp vrij en neem de troep mee. Eén goot: ${inclBtw("goot_reinigen")}. Stuur een foto of app Rens.`,
     icoon: "🪣",
     vanafPrijs: GOTEN_PRIJS,
     zieOok: [
@@ -396,8 +397,9 @@ export const DIENSTEN: Dienst[] = [
     h1: "Stormschade aan je dak? Bel direct, ik beperk eerst de schade",
     kort: "Weggewaaide pannen, losse delen of lekkage na storm? Snel actie.",
     metaTitle: "Stormschade aan je dak: noodreparatie | Spoed Dak Service",
+    // 30-11-2026 ronde 4: omschrijving zonder 'Regio Den Bosch', zodat stormschade in Den Bosch die plaats krijgt (0 vertoningen in 28 dagen).
     metaDescription:
-      "Stormschade aan je dak: weggewaaide pannen, een losse nok of lekkage? Ik dek eerst af en herstel daarna netjes, met foto's voor je verzekering. Regio Den Bosch.",
+      "Stormschade aan je dak: weggewaaide pannen, een losse nok of lekkage? Ik dek eerst af en herstel daarna netjes, met foto's voor je verzekering. Dag en nacht bereikbaar.",
     icoon: "🌬️",
     zieOok: [
       { label: "Windveer vervangen of vastzetten", href: "/diensten/windveer-vervangen/" },
