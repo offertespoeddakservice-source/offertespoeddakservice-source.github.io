@@ -37,6 +37,7 @@
 // 27-11-2026 ronde 2: titel voor Google van water in de open haard met 'bij regen' erin, zoals in de kop ('lekkage schoorsteen open haard' 189 vertoningen op plek 27,8, 'schoorsteen lekt regen' 50 op plek 27,1; artikel 619 vertoningen op plek 13,9, 1,3% kliks; titel sinds 27-10 niet aangepast).
 // 30-11-2026 ronde 1: titel voor Google van veranda of overkapping lekt met 'overkapping' erin (487 vertoningen op plek 6,3, 1,2% klikt) en van natte isolatie (436 op plek 6,5, 1,15%). De omschrijving van natte isolatie blijft.
 // 30-11-2026 ronde 3: titel voor Google van gedeelde dakgoot met het woord repareert ('dakgoot reparatie buren' 95 vertoningen op plek 20,2; artikel 122 op plek 19,9, 1 klik, titel nooit aangepast), en de knop onder lichtkoepel lekt naar platte daken (een lichtkoepel zit op een plat dak).
+// 30-11-2026 ronde 5: titel voor Google van dakonderhoud per seizoen zonder 'Dakonderhoud:' vooraan, zodat de dienst dakonderhoud die woorden voor zich heeft (uitleg 285 vertoningen op plek 46, dienst 74 op plek 74,3, allebei 0 kliks). 'Hoe vaak' blijft erin.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
 import { prijsVan } from "./prijzen";
@@ -285,5 +286,5 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
     dienst: { label: "Bekijk: golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" },
   }, "welke-golfplaten-heb-ik": { dienst: { label: "Bekijk: golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" } } } : {}),
-  ...(DAKONDERHOUD_DIENST ? { "dakonderhoud-per-seizoen": { dienst: { label: "Bekijk: dakonderhoud", href: "/diensten/dakonderhoud/" } } } : {}),
+  ...(DAKONDERHOUD_DIENST ? { "dakonderhoud-per-seizoen": { dienst: { label: "Bekijk: dakonderhoud", href: "/diensten/dakonderhoud/" }, metaTitle: "Je dak per seizoen nakijken: wat en hoe vaak? | Spoed Dak Service" } } : {}),
 };
