@@ -49,6 +49,10 @@ const businessSchema: Record<string, unknown> = {
   logo: `${SITE.url}/favicon.svg`,
   founder: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar, url: `${SITE.url}/over/` },
   identifier: { "@type": "PropertyValue", propertyID: "KvK-nummer", value: SITE.kvk },
+  // 30-11-2026 ronde 4: betaalwijze, slogan en de link naar het Google-profiel als kaart, gelijk aan wat al op de site en in sameAs staat.
+  paymentAccepted: "iDEAL",
+  slogan: SITE.slogan,
+  hasMap: SITE.reviewLink.replace(/\/review$/, ""),
   sameAs: [SITE.werkspotUrl, SITE.reviewLink.replace(/\/review$/, "")],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
@@ -151,7 +155,7 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
     <link rel="canonical" href={canonical} />
     <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-snippet:-1, max-image-preview:large"} />
     <meta name="theme-color" content="#0f2742" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={/^\/kennisbank\/[^/]+\/$/.test(huidigPad) ? "article" : "website"} />
     <meta property="og:locale" content="nl_NL" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
