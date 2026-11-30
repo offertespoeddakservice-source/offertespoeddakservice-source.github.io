@@ -79,6 +79,12 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEn
       <h1>Mijn dakdiensten in de regio Den Bosch: van lekkage tot dakgoot</h1>
       <p class="lead">Spoed Dak Service is een dakdekker uit 's-Hertogenbosch. Van een verstopte goot tot een lekkend dak: ik help je er snel en netjes vanaf, met een eerlijke prijs vooraf.</p>
       <p style="margin-top:12px; color:#c2d2e3;"><strong>Lekt het nu?</strong> Op de <a href="/spoed/">spoedpagina</a> lees je wat je meteen kunt doen, of bel of WhatsApp me.</p>
+      {/* 30-11-2026 ronde 5: dag en nacht bereikbaar met het nummer bovenaan, en dezelfde bel- en WhatsApp-knop als op /werkgebied/ en de plaatspagina's (les 109). /diensten/ had bovenaan nog geen knop. */}
+      <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Dag en nacht bereikbaar (24/7):</strong> bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>. In de regio Den Bosch kan ik bij spoed vaak nog dezelfde dag komen, verder weg hoor je eerlijk wanneer ik kan.</p>
+      <div class="btn-row" style="margin-top:22px;">
+        <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
+        <a class="btn btn--wa" href={waHref("Hallo, ik heb een vraag over mijn dak. Ik stuur je een foto.")}>WhatsApp Rens</a>
+      </div>
     </div>
   </section>
   <section class="section">
