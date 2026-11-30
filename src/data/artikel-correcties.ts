@@ -161,7 +161,39 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "wat-kost-nokvorsten-repareren": { metaTitle: "Nok of nokvorsten repareren: wat kost het? | Spoed Dak Service" },
   "daktermen-uitgelegd": { metaTitle: "Daktermen: nokvorst, kil, windveer en meer | Spoed Dak Service" },
   "daklekkage-verzekering": { metaTitle: "Daklekkage en je verzekering: wat wordt vergoed? | Spoed Dak Service" },
-  "kilgoot-lekt": { metaTitle: "Kilgoot lekt? Lekkage in de hoek van je dak | Spoed Dak Service" },
+  // 30-11-2026 ronde 4: secties via de correctie (artikelen.ts is te groot), met de link naar de dienst kilgoot repareren en 'Bij jou in de buurt' zonder ervaring die niet uit het klantenboek komt.
+  "kilgoot-lekt": {
+    secties: [
+      { kop: `Lekt het nu? Eerst dit`, tekst: [
+        `Zet een emmer neer, haal spullen weg en maak een foto van de natte plek. Ga niet zelf het dak op: een kil ligt midden op een schuin dak en is glad als het nat is. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+      { kop: `Wat is een kilgoot?`, tekst: [
+        `Een kilgoot ligt in de hoek waar twee schuine dakvlakken tegen elkaar aan komen, bijvoorbeeld bij een L-vormig huis, een aanbouw of een schuur. Meestal is het een strook lood of zink onder de pannen. Bij nieuwere daken ligt er soms een kunststof kil of zijn er speciale kilpannen gebruikt. Omdat het water van twee kanten komt, krijgt een kil bij een flinke bui veel water te verwerken.`,
+      ] },
+      { kop: `Open of gesloten kil`, tekst: [
+        `Bij een open kil zie je vanaf de straat een strook lood of zink tussen de pannen van de twee dakvlakken. Blad en mos blijven daar minder snel hangen, en je ziet meteen als er iets in ligt.`,
+        `Bij een gesloten kil liggen de pannen van beide kanten bijna tegen elkaar en zit het lood of zink eronder. Dat ziet er strakker uit, maar de opening is smal. Blad, mos en losgekomen specie blijven daar sneller steken, en omdat je de kil zelf niet ziet, merk je dat pas als het binnen nat wordt. Bij zo'n kil is het extra slim om hem na de bladval te laten nakijken.`,
+      ] },
+      { kop: `Zo herken je een lekkende kil`, tekst: [
+        `Een natte plek of bruine kring op het plafond of op zolder, in de hoek waar de daken samenkomen. Het lekt vaak vooral bij een stortbui, of in de herfst als er veel blad valt. Vanaf de straat zie je soms blad of mos in de kil liggen, of pannen langs de kil die scheef liggen.`,
+      ] },
+      { kop: `Waar het meestal zit`, tekst: [
+        `Blad en mos die in de kil blijven liggen. Dan kan het water niet weg, komt het hoger te staan dan de rand van het lood of zink en loopt het opzij onder de pannen door.`,
+        `Lood of zink dat na veel jaren gescheurd of dun geworden is, vooral op plekken waar lang vuil en water bleven liggen.`,
+        `Pannen langs de kil die verschoven zijn, bijvoorbeeld na een storm. Dan waait de regen er bij harde wind onderdoor. Lees ook <a href="/kennisbank/dak-lekt-bij-harde-wind/">dak lekt bij harde wind</a>.`,
+      ] },
+      { kop: `Repareren of vervangen?`, tekst: [
+        `Ligt de kil alleen vol, dan is leegmaken vaak genoeg. Zit er een scheur of een gat in het lood of zink, dan is dat vaak goed te herstellen. Is de kil over een groot stuk op, dan vervang ik dat stuk. Ik kijk eerst wat er echt aan de hand is en zeg eerlijk wat in jouw geval nodig is. Hoe ik een kil leegmaak, herstel of vervang, lees je bij <a href="/diensten/kilgoot-repareren/">kilgoot repareren of vervangen</a>. Weet je niet zeker of het de kil is, lees dan <a href="/kennisbank/daklekkage-opsporen/">daklekkage opsporen</a>.`,
+      ] },
+      { kop: `Bij jou in de buurt`, tekst: [
+        `Woon je in Sint-Michielsgestel, Den Dungen of Gemonde en staan er hoge bomen bij je huis, lees dan hoe ik daar een lek zoek bij <a href="/werkgebied/sint-michielsgestel/daklekkage/">daklekkage in Sint-Michielsgestel</a>. Heeft je huis in Brandevoort in <a href="/werkgebied/helmond/">Helmond</a> of je villa in <a href="/werkgebied/vught/">Vught</a> een hoek waar twee daken samenkomen, kijk dan op die pagina's welk dakwerk ik daar doe. Bij een lek in zo'n hoek neem ik de kil in dezelfde keer mee.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Dat hangt af van wat er mis is, hoe lang de kil is en hoe goed je erbij kunt. Je hoort de vaste prijs vooraf, voordat ik begin. Richtprijzen staan op de <a href="/prijzen/">prijzenpagina</a>.`,
+      ] },
+    ],
+    metaTitle: "Kilgoot lekt? Lekkage in de hoek van je dak | Spoed Dak Service",
+  },
   "lekkage-bij-zonnepanelen": { metaTitle: "Lekkage door of onder zonnepanelen? | Spoed Dak Service" },
   "hoe-lang-gaat-een-dakgoot-mee": { metaTitle: "Hoe lang gaat een zinken of kunststof dakgoot mee? | Spoed Dak Service" },
   "dakgoot-zelf-schoonmaken": { metaTitle: "Dakgoot zelf schoonmaken, ook zonder ladder? | Spoed Dak Service" },
