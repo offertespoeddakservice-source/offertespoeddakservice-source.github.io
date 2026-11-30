@@ -150,7 +150,47 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     metaDescription: "Druppelt het langs de ontluchting, de afzuiging of de cv-pijp door je dak? Meestal zit het in de kraag of de doorvoerpan. Zo zie je of het een lek is of condens.",
   },
   "dakleer-repareren": { metaTitle: "Dakleer reparatie: scheur, blaas of lek? | Spoed Dak Service" },
-  "dakgoot-lekt": { metaTitle: "Dakgoot lekt: oorzaak vinden en wat nu? | Spoed Dak Service" },
+  // 30-11-2026 ronde 4: secties via de correctie (artikelen.ts is te groot), 'Repareren of vervangen?' zonder 'vervangen is op termijn goedkoper' en met solderen en dakgoot van binnen coaten, gelijk aan de dienstpagina's sinds 29-11.
+  "dakgoot-lekt": {
+    secties: [
+      { kop: "Vol of echt lek?", tekst: [
+        'Loopt het water over de voorkant van de goot, over een groot stuk of midden in de goot? Dan zit de goot of de uitloop meestal vol. Lees dan <a href="/kennisbank/verstopte-regenpijp-lekkende-dakgoot/">verstopte regenpijp of lekkende dakgoot</a>.',
+        "Druppelt het op één vaste plek, ook nog een tijdje na de bui? Dan is de goot daar waarschijnlijk echt lek.",
+      ] },
+      { kop: "Waar een goot meestal lekt", tekst: [
+        "Bij de naden, waar twee stukken goot aan elkaar zitten. Bij de hoeken van het huis. En bij de uitloop, het stuk waar de goot overgaat in de regenpijp.",
+        "Bij zinken goten zie je na jaren ook kleine gaatjes of plekken waar het zink dun is geworden. Bij kunststof goten zit het vaker in een verbinding of een rubber dat is uitgedroogd. En een goot die doorhangt door een losse beugel, houdt water vast op de verkeerde plek. Daar loopt het dan over de rand.",
+      ] },
+      { kop: "Lekt het bij de regenpijp?", tekst: [
+        "Druppelt het bij de aansluiting van goot en regenpijp, dan zit de uitloop vaak los of lekt de verbinding. Lekt het verderop uit de regenpijp zelf, bij een verbinding of een scheur, dan moet dat stuk pijp meestal opnieuw vast of vervangen worden.",
+      ] },
+      { kop: `Nat binnen, bovenin de muur?`, tekst: [
+        `Zie je buiten geen druppel, maar wel binnen een natte plek bovenin de muur, vlak onder het plafond? Dan kan het water achter de goot langs de muur in lopen, bijvoorbeeld omdat de goot een stukje is gezakt. Lees dan <a href="/kennisbank/water-achter-dakgoot/">water achter de dakgoot</a> en <a href="/kennisbank/natte-plek-bovenin-muur/">natte plek bovenin de muur</a>.`,
+        `Loopt er aan die kant van je huis geen regenpijp langs de gevel, dan zit hij vaak binnen, in de muur of in een kast. Een lekkende uitloop zie je dan alleen binnen. Hoe je dat herkent, lees je in <a href="/kennisbank/regenpijp-in-de-muur-lekt/">regenpijp in de muur lekt</a>. Wat je meteen doet als het binnen nat wordt, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+      { kop: "Tot het gemaakt is: wat je zelf kunt doen", tekst: [
+        `Druppelt de goot buiten op één plek, dan is het meestal geen ramp als het een paar dagen duurt. Valt de druppel boven je stoep, je terras of je voordeur, zet er dan een emmer of een bak onder. Zo loopt er niemand door een plas, en bij vorst ligt daar anders zo een plek ijs.`,
+        `Maak tijdens een bui een foto of een filmpje van de plek waar het druppelt, het liefst vanaf de straat of uit een raam. Dan zie ik of het bij een naad, een hoek of de uitloop zit, en neem ik meteen het goede materiaal mee.`,
+        `Ga niet met een ladder bij de goot staan om het zelf dicht te maken, zeker niet als het nat of koud is, en trek niet aan een goot die los hangt. Komt het water binnen, bovenin de muur of langs een kozijn, dan is het wel spoed. Kijk dan op de <a href="/spoed/">spoedpagina</a> wat je meteen doet.`,
+      ] },
+      { kop: "In de winter: ijs in de goot", tekst: [
+        "Blijft er water in de goot staan en gaat het vriezen, dan zet het ijs uit. Dat drukt naden en hoeken open, vooral bij zinken goten en bij een goot die een beetje doorhangt. Je merkt het pas als het dooit: dan druppelt het ineens op een plek die eerst droog bleef. Een goot die voor de winter leeg is en goed op afschot hangt, heeft daar veel minder last van.",
+      ] },
+      { kop: "Waarom je het niet laat zitten", tekst: [
+        "Een lekkende goot lijkt klein, maar het water loopt elke bui langs dezelfde plek van je gevel. Dat geeft natte muren, groene aanslag en op den duur schade aan het metselwerk of de houten boeidelen.",
+      ] },
+      { kop: "Repareren of vervangen?", tekst: [
+        'Een lekkende naad, een losse beugel of een lekkende uitloop is vaak goed te herstellen. Lekt een zinken goot bij een naad of een hoek, dan soldeer ik die opnieuw: zie <a href="/diensten/dakgoot-solderen/">dakgoot solderen</a>. Lekt hij op meer plekken een beetje, of wordt het zink dun terwijl de goot nog stevig hangt, dan kan hij vaak van binnen gecoat worden: zie <a href="/diensten/dakgoot-coaten/">dakgoot van binnen coaten</a>. Is de goot doorgeroest, bros of op veel plekken lek, dan is een nieuwe goot slimmer. Ik zeg eerlijk wat in jouw geval past. Zie <a href="/diensten/dakgoot-vervangen/">dakgoot repareren of vervangen</a>.',
+      ] },
+      { kop: "Lekkende dakgoot en je verzekering", tekst: [
+        'Een goot die door ouderdom lek is geraakt, valt bij de meeste verzekeringen niet onder de dekking. Voor de schade aan je gevel of binnen ligt dat soms anders, maar dat verschilt per polis. Waait de goot los bij een storm, dan is het vaak wel plotselinge schade. Meer hierover lees je in <a href="/kennisbank/daklekkage-verzekering/">daklekkage en je verzekering</a>.',
+      ] },
+      { kop: "Wat kost het?", tekst: [
+        `Wat het kost, hangt af van wat er lek is: een naad, een hoek, de uitloop of een losse beugel. Stuur een foto van de plek waar het druppelt, dan hoor je vooraf wat het kost. Dat geldt ook als de goot helemaal vervangen moet worden. Zit de goot alleen vol, dan is het gewoon <a href="/diensten/goten-reinigen/">goten reinigen</a>.`,
+      ] },
+    ],
+    metaTitle: "Dakgoot lekt: oorzaak vinden en wat nu? | Spoed Dak Service",
+  },
   "druppelen-horen-plafond": { metaTitle: "Druppelen in plafond, maar geen vlek? | Spoed Dak Service" },
   "lichtkoepel-lekt": { metaTitle: "Lichtkoepel lekt: rand of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkend plat dak repareren", href: "/diensten/platte-daken/" } },
   "wat-kost-dakgoot-schoonmaken": { metaTitle: `Dakgoot schoonmaken kosten: ${prijsVan("goot_reinigen")} voor één goot` },
