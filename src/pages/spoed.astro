@@ -4,6 +4,7 @@ import { SITE, telHref, waHref } from "../site.config.ts";
 import { prijsVan, inclBtw } from "../data/prijzen.ts";
 import EchteFotos from "../components/EchteFotos.astro";
 import { ARTIKELEN } from "../data/artikelen.ts";
+import { DIENSTEN } from "../data/diensten.ts";
 
 const heeftTijdelijk = ARTIKELEN.some((a) => a.slug === "daklek-tijdelijk-dichten" && !a.verborgen);
 const heeftHuurhuis = ARTIKELEN.some((a) => a.slug === "lekkage-huurhuis" && !a.verborgen);
@@ -11,6 +12,7 @@ const heeftGevelpannen = ARTIKELEN.some((a) => a.slug === "gevelpannen-los" && !
 const heeftGootLos = ARTIKELEN.some((a) => a.slug === "dakgoot-losgeraakt" && !a.verborgen);
 const heeftSchoorsteenStorm = ARTIKELEN.some((a) => a.slug === "schoorsteen-na-storm" && !a.verborgen);
 const bestaat = (slug: string) => ARTIKELEN.some((a) => a.slug === slug && !a.verborgen);
+const heeftDienst = (slug: string) => DIENSTEN.some((d) => d.slug === slug && !d.verborgen);
 
 const lekPrijs = prijsVan("daklekkage");
 const gotenPrijs = prijsVan("goot_reinigen");
@@ -68,7 +70,11 @@ const spoedSchema = {
   url: `${SITE.url}/spoed/`,
   provider: { "@type": "RoofingContractor", "@id": `${SITE.url}/#bedrijf`, name: SITE.bedrijfsnaam, telephone: `+${SITE.telefoonE164}` },
   // 23-11-2026 ronde 2: de plaatsen die de vraag over dag en nacht bellen noemt, ook in de gegevens.
-  areaServed: [{ "@type": "State", name: "Noord-Brabant" }, { "@type": "City", name: SITE.basisplaats }, { "@type": "City", name: "Rosmalen" }, { "@type": "City", name: "Vught" }, { "@type": "City", name: "Vlijmen" }, { "@type": "City", name: "Berlicum" }],
+  areaServed: [
+    { "@type": "State", name: "Noord-Brabant" },
+    // 30-11-2026 ronde 3: Den Bosch als ''s-Hertogenbosch' met 'Den Bosch' als andere naam, net als in Base.astro en op de dienst- en plaatspagina's.
+    { "@type": "City", name: "'s-Hertogenbosch", alternateName: "Den Bosch" },
+    { "@type": "City", name: "Rosmalen" }, { "@type": "City", name: "Vught" }, { "@type": "City", name: "Vlijmen" }, { "@type": "City", name: "Berlicum" }],
   hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" },
 };
 // 22-11-2026 ronde 4: titel voor Google met 'daklekkage' vooraan ('daklekkage spoed' 225 vertoningen op plek 82, 'lekkage spoed' 97 op plek 48; pagina 263 vertoningen, 0 kliks). Omschrijving en h1 niet veranderd.
@@ -228,6 +234,9 @@ const spoedSchema = {
           <p>Water langs de ontluchting, een afzuiging of de pijp van de cv-ketel: vaak zit het in de kraag of de pan rond de pijp.</p>
           <span class="price">prijs vooraf</span>
         </a>
+        {/* 30-11-2026 ronde 3: kaarten naar windveer en golfplaten, die sinds 29-11 een regel Spoed hebben (na een storm is een losse windveer of plaat vaak spoed). Alleen als de dienst bestaat. */}
+        {heeftDienst("windveer-vervangen") && (<a class="card" href="/diensten/windveer-vervangen/"><h3>Windveer los na de storm?</h3><p>Hangt de plank langs de zijkant van je dak los of klappert hij tegen de gevel? Eerst zet ik vast of haal ik weg wat los hangt, daarna herstel ik het netjes.</p><span class="price">prijs vooraf</span></a>)}
+        {heeftDienst("golfplaten-vervangen") && (<a class="card" href="/diensten/golfplaten-vervangen/"><h3>Plaat van je schuur of aanbouw gewaaid?</h3><p>Een golfplaat of dakplaat los of gescheurd na de wind? Eerst dek ik af wat open ligt, daarna komt er een nieuwe plaat. Grijze platen van voor 1994 laat je eerst op asbest onderzoeken.</p><span class="price">prijs vooraf</span></a>)}
       </div>
       <p class="notice" style="margin-top:20px;">
         Buiten kantooruren ('s avonds, 's nachts, weekend en feestdagen) geldt een spoedtoeslag. Ook dan hoor je de vaste prijs vóórdat ik begin. Alle bedragen zijn inclusief btw. Alle prijzen staan op de <a href="/prijzen/">prijzen-pagina</a>.
