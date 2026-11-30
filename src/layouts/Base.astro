@@ -218,6 +218,8 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
 
     <div class="trust-strip">
       Échte dakdekker uit de buurt, géén callcenter · 1 jaar garantie op reparatie, 2 jaar op vervangen
+      {/* 30-11-2026 ronde 5: dag en nacht bereikbaar ook in de balk bovenaan, gelijk aan de regel op de spoed-, plaats- en dienstpagina's. */}
+      <span> · dag en nacht bereikbaar</span>
       <span> · <a href={SITE.werkspotUrl} target="_blank" rel="noopener" style="color:inherit; text-decoration:underline;">{String(SITE.reviews.score).replace(".", ",")} op Werkspot</a></span>
     </div>
 
@@ -258,9 +260,11 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
           <p class="lead" style="margin: 0 auto 24px; color:#c2d2e3;">Wil je eerst zien hoe ik werk? Bekijk <a href="/mijn-werk/" style="color:#ffb486;">foto's van mijn eigen klussen</a>.</p>
         )}
         <div class="btn-row" style="justify-content:center;">
-          {!opQuiz && <a class="btn btn--primary" href="/quiz/">{QUIZ_KNOP}</a>}
+          {/* 30-11-2026 ronde 5: op de spoed- en lekpagina's (belSticky) eerst WhatsApp en Bellen, daarna de quizknop, net als de balk onderaan op de telefoon. De best bezochte lekkage-uitleg kreeg sinds 25-11 geen tik. Op de andere pagina's blijft de volgorde gelijk. */}
+          {!opQuiz && !belSticky && <a class="btn btn--primary" href="/quiz/">{QUIZ_KNOP}</a>}
           <a class="btn btn--wa" href={waHref()}>WhatsApp Rens</a>
           <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
+          {!opQuiz && belSticky && <a class="btn btn--primary" href="/quiz/">{QUIZ_KNOP}</a>}
           <a class="btn btn--ghost" href="/dak-apk/">Bekijk de Dak-APK: {apkPrijs}</a>
         </div>
       </div>
