@@ -584,7 +584,8 @@ export const DIENSTEN: Dienst[] = [
     vanafPrijs: "stuur een foto",
     h1: "Bakgoot repareren: een lekkende zinken bakgoot weer dicht",
     kort: "Lekt je bakgoot in de rand van het dak? Ik soldeer de naad of uitloop, of coat de goot van binnen, zodat het water niet meer de muur in loopt.",
-    metaTitle: "Bakgoot lekt? Bakgoot repareren | Spoed Dak Service",
+    // 30-11-2026 ronde 5: titel met de klus in plaats van 'Bakgoot lekt?', zodat hij niet meer met dezelfde woorden begint als de uitleg 'bakgoot lekt' (dienst 467 vertoningen op plek 75,9, uitleg 227 op plek 48, allebei 0 kliks; titel nooit aangepast). Solderen en van binnen coaten bevestigd door Rens (03-11).
+    metaTitle: "Bakgoot repareren: naad solderen of van binnen coaten | Spoed Dak Service",
     metaDescription:
       "Lekt je zinken bakgoot en is het nat bovenin de muur? Vaak is een naad solderen of de goot van binnen coaten genoeg. Stuur een foto, dan hoor je de prijs.",
     icoon: "🛠",
