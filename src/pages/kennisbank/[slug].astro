@@ -398,6 +398,8 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   "offerte-dakdekker-vergelijken": ["9edf07"],
   "dak-nakijken-voor-zolder-verbouwen": ["6b7483"],
   "vergunning-dak-vernieuwen": ["6b7483"],
+  // 30-11-2026 ronde 3: echte foto 653b84 (rookgasafvoer door het pannendak, aansluiting rond de doorvoer) bij nat badkamerplafond, waar het stuk over de pijp van de afzuiging precies daarover gaat.
+  "lekkage-badkamer-plafond": ["653b84"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
