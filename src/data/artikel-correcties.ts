@@ -35,6 +35,7 @@
 // 24-11-2026 ronde 5: titel voor Google van afzuigkap lekt bij regen (207 vertoningen op plek 6,7, 1,9% klikt, titel nooit aangepast), met de woorden waarop gezocht wordt vooraan.
 // 26-11-2026 ronde 5: knop onder lekkage bij een dakdoorvoer in de woorden van wie een lek heeft (43 bezoeken, 0 tikken). Het label begint met 'Bekijk:', zodat [slug].astro de naam in het schema goed maakt (de reden van afkeuren van tip 60 in ronde 4).
 // 27-11-2026 ronde 2: titel voor Google van water in de open haard met 'bij regen' erin, zoals in de kop ('lekkage schoorsteen open haard' 189 vertoningen op plek 27,8, 'schoorsteen lekt regen' 50 op plek 27,1; artikel 619 vertoningen op plek 13,9, 1,3% kliks; titel sinds 27-10 niet aangepast).
+// 30-11-2026 ronde 1: titel voor Google van veranda of overkapping lekt met 'overkapping' erin (487 vertoningen op plek 6,3, 1,2% klikt) en van natte isolatie (436 op plek 6,5, 1,15%). De omschrijving van natte isolatie blijft.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
 import { prijsVan } from "./prijzen";
@@ -117,9 +118,9 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dak-lekt-bij-harde-wind": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" } },
   "dakpannen-vastzetten-tegen-storm": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" }, metaTitle: "Dakpannen vastzetten met stormhaken? | Spoed Dak Service" },
   "dakpannen-klapperen-bij-wind": { dienst: { label: "Bekijk: spoed dakreparatie", href: "/diensten/dakreparatie/" } },
-  "isolatie-nat-na-lekkage": { metaTitle: "Isolatie nat na daklek: drogen of eruit? | Spoed Dak Service", metaDescription: "Isolatie nat door een daklek? Een klein stuk droogt vaak weer, maar is het ingezakt of ruikt het muf, dan moet het eruit. Eerst moet het lek dicht." },
+  "isolatie-nat-na-lekkage": { metaTitle: "Natte isolatie na een daklek: wat nu? | Spoed Dak Service", metaDescription: "Isolatie nat door een daklek? Een klein stuk droogt vaak weer, maar is het ingezakt of ruikt het muf, dan moet het eruit. Eerst moet het lek dicht." },
   "plat-dak-vervangen-of-repareren": { metaTitle: "Dakbedekking vervangen of nog repareren? | Spoed Dak Service" },
-  "veranda-of-overkapping-lekt": { metaTitle: "Veranda lekt bij de muur, platen of goot? | Spoed Dak Service" },
+  "veranda-of-overkapping-lekt": { metaTitle: "Veranda of overkapping lekt? Zo vind je het lek | Spoed Dak Service" },
   "water-uit-lamp-plafond": { metaTitle: "Water uit lamp of spotje? Doe eerst dit | Spoed Dak Service" },
   "lekkage-bij-schoorsteen": { metaTitle: "Lekkage bij schoorsteen: waar zit het? | Spoed Dak Service" },
   "lekkage-bij-dakdoorvoer": { dienst: { label: "Bekijk: lekkende dakdoorvoer laten repareren", href: "/diensten/dakdoorvoer/" }, metaDescription: "Druppelt het langs de ontluchting, de afzuiging of de cv-pijp door je dak? Meestal zit het in de kraag of de doorvoerpan. Zo zie je of het een lek is of condens." },
