@@ -179,6 +179,14 @@ const LEK_TITEL_NIEUW: Record<string, string> = {
 if (d.slug === "daklekkage" && LEK_TITEL_NIEUW[p.slug]) {
   metaTitelPerDienst.daklekkage = LEK_TITEL_NIEUW[p.slug];
 }
+// 30-11-2026 ronde 5: titel van daklekkage in de thuisbasis Den Bosch en Rosmalen ('daklekkage den bosch' 320 vertoningen op plek 57, pagina op plek 72,7; 'daklekkage rosmalen' 132 vertoningen op plek 69,6, op 29-10 nog plek 16). Beide titels stonden sinds oktober op de standaard. In de woorden van het AI-overzicht bij 'daklekkage den bosch' (24/7 bereikbaar). Kop (h1), omschrijving en vragen blijven.
+const LEK_TITEL_THUISBASIS: Record<string, string> = {
+  "den-bosch": "Daklekkage Den Bosch: dag en nacht bereikbaar bij een lek",
+  rosmalen: "Daklekkage Rosmalen: dag en nacht bereikbaar bij een lek",
+};
+if (d.slug === "daklekkage" && LEK_TITEL_THUISBASIS[p.slug]) {
+  metaTitelPerDienst.daklekkage = LEK_TITEL_THUISBASIS[p.slug];
+}
 // Stormschade per plaats: titel met 'stormschade dak' vooraan, zoals mensen zoeken. Niet voor de stormpagina's die na 23-10 zijn gemaakt (Waalwijk 01-11, Veghel 03-11), die meten we eerst. 17-11-2026: de 14 dagen voor Waalwijk (01-11) en Veghel (03-11) zijn om, dus nu alle stormpagina's.
 const nieuweStormPaginas: string[] = [];
 if (d.slug === "stormschade" && !nieuweStormPaginas.includes(p.slug)) {
