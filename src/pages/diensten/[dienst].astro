@@ -201,6 +201,10 @@ const denBoschGootZin = !d.verborgen && DEN_BOSCH_GOOT_ZIN[d.slug] && MATRIX.som
 const ROSMALEN_ZIN: Record<string, string> = {
   daklekkage: `Woon je in Rosmalen of De Groote Wielen? Wat ik bij een lek in de rijtjes van Molenhoek en Sparrenburg als eerste nakijk, lees je bij <a href="/werkgebied/rosmalen/daklekkage/">daklekkage in Rosmalen</a>.`,
   dakreparatie: `Woon je in Rosmalen? Hoe ik daar een losse pan langs de windveer of een kapotte pan aanpak, lees je bij <a href="/werkgebied/rosmalen/dakreparatie/">dakreparatie in Rosmalen</a>.`,
+  // 30-11-2026 ronde 1: ook dakgoot schoonmaken, dakgoot repareren en stormschade in Rosmalen (goten schoonmaken in Rosmalen 33 vertoningen op plek 43,7, stormschade in Rosmalen geen vertoningen in 28 dagen).
+  "goten-reinigen": `Woon je in Rosmalen? Wat ik daar naast blad nog uit de goot haal, en hoe ik de uitloop naar de regenpijp vrijmaak, lees je bij <a href="/werkgebied/rosmalen/goten-reinigen/">dakgoot schoonmaken in Rosmalen</a>.`,
+  "dakgoot-vervangen": `Woon je in Rosmalen? Wat ik doe als je goot daar zakt of bij een naad gaat lekken, lees je bij <a href="/werkgebied/rosmalen/dakgoot-vervangen/">dakgoot repareren in Rosmalen</a>.`,
+  stormschade: `Woon je in Rosmalen of De Groote Wielen? Waar ik na harde wind daar het eerst naar kijk, lees je bij <a href="/werkgebied/rosmalen/stormschade/">stormschade in Rosmalen</a>.`,
 };
 const rosmalenZin = !d.verborgen && ROSMALEN_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "rosmalen" && c.dienst === d.slug) ? ROSMALEN_ZIN[d.slug] : "";
 ---
