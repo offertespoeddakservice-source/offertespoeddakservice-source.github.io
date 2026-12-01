@@ -222,6 +222,13 @@ const VUGHT_ZIN: Record<string, string> = {
   stormschade: `Is er bij jou in Vught na een storm een tak op het dak gevallen, of hangt de goot uit de beugels? Wat ik dan eerst doe, staat bij <a href="/werkgebied/vught/stormschade/">stormschade in Vught</a>.`,
 };
 const vughtZin = !d.verborgen && VUGHT_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "vught" && c.dienst === d.slug) ? VUGHT_ZIN[d.slug] : "";
+// 02-12-2026 ronde 1: één gewone zin naar de pagina's per plaats die het dichtst bij de eerste pagina van Google staan ('daklekkage boxtel' plek 9,7, 'daklekkage oss' 15,2, 'daklekkage wijchen' 17,6, 'daklekkage uden' 18,2, 'dakgoot schoonmaken sint michielsgestel' 18,1, 'dakgoot schoonmaken oisterwijk' 18,5, 'dakgoot lekkage oss' 19,2; alle 0 kliks).
+const DICHTBIJ_ZIN: Record<string, { plaatsen: string[]; html: string }> = {
+  daklekkage: { plaatsen: ["boxtel", "oss", "uden", "wijchen"], html: `Woon je in Boxtel, Oss, Uden of Wijchen? Ook daar heeft daklekkage een eigen pagina, over de huizen die er staan en waar het daar meestal lekt: <a href="/werkgebied/boxtel/daklekkage/">Boxtel</a>, <a href="/werkgebied/oss/daklekkage/">Oss</a>, <a href="/werkgebied/uden/daklekkage/">Uden</a> en <a href="/werkgebied/wijchen/daklekkage/">Wijchen</a>.` },
+  "goten-reinigen": { plaatsen: ["sint-michielsgestel", "oisterwijk"], html: `Woon je in Sint-Michielsgestel of Oisterwijk, met veel bomen om je huis? Hoe ik daar de goten leegmaak, lees je bij dakgoot schoonmaken in <a href="/werkgebied/sint-michielsgestel/goten-reinigen/">Sint-Michielsgestel</a> en <a href="/werkgebied/oisterwijk/goten-reinigen/">Oisterwijk</a>.` },
+  "dakgoot-vervangen": { plaatsen: ["oss"], html: `Lekt je goot in Oss, Berghem of Geffen? Hoe ik dat daar aanpak, lees je bij <a href="/werkgebied/oss/dakgoot-vervangen/">dakgoot repareren in Oss</a>.` },
+};
+const dichtbijZin = !d.verborgen && DICHTBIJ_ZIN[d.slug] && DICHTBIJ_ZIN[d.slug].plaatsen.every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === d.slug)) ? DICHTBIJ_ZIN[d.slug].html : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -275,6 +282,7 @@ const vughtZin = !d.verborgen && VUGHT_ZIN[d.slug] && MATRIX.some((c) => c.plaat
         {denBoschGootZin && <p set:html={denBoschGootZin} />}
         {rosmalenZin && <p set:html={rosmalenZin} />}
         {vughtZin && <p set:html={vughtZin} />}
+        {dichtbijZin && <p set:html={dichtbijZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
