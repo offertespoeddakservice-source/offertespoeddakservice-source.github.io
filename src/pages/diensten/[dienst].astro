@@ -319,7 +319,8 @@ const vughtZin = !d.verborgen && VUGHT_ZIN[d.slug] && MATRIX.some((c) => c.plaat
       <aside>
         <div class="card">
           <h3>Direct contact</h3>
-          <p>Bel of WhatsApp voor een vaste prijs, of vraag de <a href="/dak-apk/">Dak-APK</a> aan (voor {apkPrijs}) voor een compleet keuringsrapport in de regio Den Bosch en verder in Brabant.</p>
+          {/* 01-12-2026 ronde 2: eerst de gratis foto en bellen, daarna pas de Dak-APK, net als de kaart 'Direct een vraag?' op de uitlegpagina's sinds 28-11. Hero, knoppen en nummer blijven. */}
+          <p>Stuur me een foto via WhatsApp of bel me, dag en nacht. Dan zeg ik eerlijk wat ik zie, en je hoort vooraf wat het kost. Wil je je hele dak laten nakijken, met een rapport met foto's, dan kan dat met de <a href="/dak-apk/">Dak-APK</a> (voor {apkPrijs}).</p>
           <div class="btn-row" style="margin-top:14px; flex-direction:column;">
             <a class="btn btn--wa" href={waHref(`Hallo, ik heb een vraag over ${d.titel.toLowerCase()}.`)}>WhatsApp Rens</a>
             <a class="btn btn--primary" href={telHref}>{SITE.telefoonWeergave}</a>
