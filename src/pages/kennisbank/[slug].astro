@@ -434,6 +434,9 @@ const GOOT_PLEKKEN = [{ slug: "dakgoot-lekt-in-de-hoek", anker: "op de hoek" }, 
 const GOOT_PLEK_SET = new Set(["dakgoot-lekt", ...GOOT_PLEKKEN.map((g) => g.slug), "zinken-dakgoot-lekt", "kunststof-dakgoot-lekt", "dakgoot-hangt-door", "gedeelde-dakgoot-lekt", "lekkende-dakgoot-tijdelijk-oplossen", "wat-kost-dakgoot-repareren"]);
 const gootPlekLinks = GOOT_PLEK_SET.has(a.slug) ? GOOT_PLEKKEN.filter((g) => g.slug !== a.slug && ARTIKELEN.some((x) => x.slug === g.slug && !x.verborgen)) : [];
 const toonGootHub = GOOT_PLEK_SET.has(a.slug) && a.slug !== "dakgoot-lekt" && ARTIKELEN.some((x) => x.slug === "dakgoot-lekt" && !x.verborgen) && !a.secties.some((s) => s.tekst.some((t) => t.includes('href="/kennisbank/dakgoot-lekt/"')));
+// 01-12-2026 ronde 4: storm- en winterartikelen die een oude antenne of het lood bij de schoorsteen noemen, linken naar de dienst antenne of schotel weghalen (plek 8,9, 5,3% klikt, de beste klikratio van de dienstpagina's). Niet als het artikel daar zelf al naar linkt.
+const ANTENNE_ZIN = new Set(["schoorsteen-na-storm", "dakpannen-klapperen-bij-wind", "storm-op-komst-dak", "blikseminslag-dak", "dak-winterklaar-maken"]);
+const toonAntenne = ANTENNE_ZIN.has(a.slug) && !a.secties.some((s) => s.tekst.some((t) => t.includes('/diensten/antenne-verwijderen/')));
 const PLAT_WATER = [{ slug: "noodoverloop-plat-dak", anker: "water uit de noodoverloop" }, { slug: "regenpijp-loost-op-dak", anker: "een regenpijp die op je platte dak uitkomt" }, { slug: "zinken-dak-lekt", anker: "een dakje van zink" }, { slug: "welke-dakbedekking-heb-ik", anker: "welke dakbedekking er op je dak ligt" }];
 const PLAT_WATER_SET = new Set([...PLAT_WATER.map((w) => w.slug), "water-blijft-staan-op-plat-dak", "plat-dak-lekt-bij-afvoer", "wat-kost-plat-dak-repareren", "plat-dak-vervangen-of-repareren", "plat-dak-onderhouden", "plat-dak-met-grind-lekt", "lekkage-bij-aanbouw", "garagebox-dak-lekt", "epdm-dak-lekt", "dakleer-repareren"]);
 const platWaterLinks = PLAT_WATER_SET.has(a.slug) ? PLAT_WATER.filter((w) => w.slug !== a.slug && ARTIKELEN.some((x) => x.slug === w.slug && !x.verborgen)) : [];
@@ -581,6 +584,7 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
         {DAKDEKKER_KIEZEN.has(a.slug) && (
           <p>Woon je verder weg, in <a href="/werkgebied/eindhoven/">Eindhoven</a>, <a href="/werkgebied/helmond/">Helmond</a>, <a href="/werkgebied/breda/">Breda</a> of <a href="/werkgebied/wijchen/">Wijchen</a>? Ook daar kom ik, en zo'n klus plan ik vooraf met je in.</p>
         )}
+        {toonAntenne && (<p>Staat er nog een oude antenne of schotel op je dak die je niet meer gebruikt? Bij storm trekt de wind aan de mast en de beugel, en waar hij vastzit kan het gaan lekken. Ik haal hem weg en maak het dak daar weer dicht: <a href="/diensten/antenne-verwijderen/">antenne of schotel weghalen</a>.</p>)}
         <a class="btn btn--primary" href={a.dienst.href.endsWith("/") ? a.dienst.href : a.dienst.href + "/"} style="margin-top:8px;">{a.dienst.label}</a>
       </article>
       <aside>
