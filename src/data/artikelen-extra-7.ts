@@ -5,6 +5,7 @@
  * 24-11-2026 ronde 2: je lichtbuis of daglichtbuis lekt.
  * 24-11-2026 ronde 5: het lekt bij de zonneboiler op je dak.
  * 30-11-2026 ronde 2: kan een dakdekker in de regen werken?
+ * 01-12-2026 ronde 4: het lekt bij je gashaard of sfeerhaard als het regent.
  */
 import type { Artikel } from "./artikelen";
 
@@ -165,6 +166,43 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Het blijft dagen regenen. Hoe lang houdt een afdekking het dan?`, a: `Een afdekking is bedoeld om het binnen droog te houden tot er een droge dag komt voor de nette reparatie. Hoe lang hij het houdt, hangt af van de plek op het dak en van de wind. Waait het hard, kijk dan vanaf de straat of hij er nog strak op ligt, en stuur me een foto als je twijfelt.` },
     ],
   },
+  {
+    slug: `gashaard-lekt-bij-regen`,
+    datum: `2026-12-01`,
+    titel: `Lekt het bij je gashaard als het regent?`,
+    h1: `Het lekt bij je gashaard of sfeerhaard als het regent: zit het in de afvoer door het dak?`,
+    metaTitle: `Gashaard lekt bij regen: dak of afvoer? | Spoed Dak Service`,
+    metaDescription: `Druppelt het bij je gashaard of langs de pijp erboven als het regent? Vaak zit het in de kraag of de pan rond de afvoer op het dak. Zo herken je het.`,
+    intro: `Een gashaard of sfeerhaard voert zijn rookgas meestal af via een pijp die door het dak naar buiten gaat. Vaak is dat een dubbele pijp: binnenin gaat het rookgas naar buiten, en door de buitenste ring komt verse lucht naar de haard. Op de plek waar die pijp door de pannen of het platte dak gaat, zit een kraag of een speciale pan, net als bij andere pijpen door het dak. Druppelt het bij je haard of langs de pijp als het regent, dan zit het lek meestal daar. Hieronder lees je wat je eerst doet, hoe je regen van condens onderscheidt en wie welk deel oplost.`,
+    secties: [
+      { kop: `Druppelt het nu? Eerst dit`, tekst: [
+        `Zet de haard uit en laat hem uit zolang er water bij het toestel, de bediening of de pijp komt. Zet een bak of handdoek onder de druppel en haal spullen weg. Ga niet zelf het dak op. Maak een foto van de natte plek, van de pijp op zolder als je daar kunt komen, en van je dak vanaf de straat. Twijfel je of je de haard weer mag gebruiken, vraag het dan aan je installateur. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+      { kop: `Waar het water meestal binnenkomt`, tekst: [
+        `In de kraag rond de pijp. Dat is een manchet van rubber of kunststof die om de pijp sluit. Na jaren zon en vorst wordt die hard, scheurt hij of zakt hij een stukje naar beneden, en dan loopt de regen langs de buitenkant van de pijp naar binnen.`,
+        `In de pan rond de pijp. Op een pannendak gaat de pijp door een doorvoerpan. Is die bij het plaatsen niet goed tussen de andere pannen gelegd, of is hij later gaan schuiven of gebarsten, dan waait de regen eronder.`,
+        `Bovenop de pijp. Op de afvoer zit een kap. Staat die na een storm scheef of zit hij los, dan kan er regen in de buitenste ring van de pijp komen.`,
+        `In een oude schoorsteen. Is je gashaard aangesloten via een bestaande schoorsteen, met een pijp door het oude kanaal, dan komt een lek vaker van het lood rond de schoorsteen of van de afdekking bovenop. Meer lees je bij <a href="/kennisbank/lekkage-bij-schoorsteen/">lekkage bij de schoorsteen</a>.`,
+      ] },
+      { kop: `Regen of condens?`, tekst: [
+        `Wordt het alleen nat tijdens of na regen, vaak als het waait uit één richting, en begint de natte plek bovenaan waar de pijp door het dak gaat? Dan is het meestal een lek in de aansluiting op het dak. Druppelt het ook als het droog is, vooral terwijl de haard brandt of kort erna, en zit het water binnenin de pijp of bij het toestel? Dan is het eerder condens of een probleem in de afvoer zelf. Dat is werk voor de installateur en niet voor een dakdekker.`,
+      ] },
+      { kop: `Wie lost het op?`, tekst: [
+        `Is de haard pas geplaatst, meld het lek dan eerst bij het bedrijf dat hem plaatste. Dat hoort de doorvoer door het dak waterdicht af te werken. Maak foto's en meld het schriftelijk.`,
+        `Het toestel, de gasleiding, de pijp zelf en de kap: daarvoor bel je je installateur, want aan een gasafvoer werkt alleen een vakman voor gas.`,
+        `De kraag, de doorvoerpan en de pannen of het lood eromheen: dat is werk voor de dakdekker. Welk vak bij welk werk hoort, lees je in <a href="/kennisbank/welke-vakman-voor-je-dak/">welke vakman bel je voor je dak</a>.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst op zolder waar het hout of de folie rond de pijp nat is, en daarna op het dak naar de kraag en de pan eromheen. Een harde of gescheurde kraag vervang ik, en een doorvoerpan die gebroken is of niet goed ligt, leg ik opnieuw of vervang ik door een pan die bij je dak past. De pijp zelf maak ik niet los, dat laat ik aan je installateur. Gaat de pijp door een plat dak, stuur dan eerst een foto, dan kijk ik mee. Meer over dit werk lees je bij <a href="/diensten/dakdoorvoer/">een lekkende dakdoorvoer laten dichten</a>. Je hoort vooraf wat het kost.`,
+      ] },
+    ],
+    dienst: { label: `Bekijk: lekkende dakdoorvoer laten dichten`, href: `/diensten/dakdoorvoer/` },
+    faq: [
+      { v: `Mag ik mijn gashaard gebruiken als het langs de pijp lekt?`, a: `Komt er water bij het toestel, de bediening of binnenin de pijp, laat de haard dan uit en vraag je installateur om te kijken. Is na een bui alleen het hout op zolder rond de buitenkant van de pijp nat, zeg dat dan ook tegen je installateur en laat de aansluiting op het dak maken. Twijfel je, dan liever uit.` },
+      { v: `Mijn gashaard voert af door de muur, niet door het dak. Kan het dan toch van het dak komen?`, a: `Dan zit er geen doorvoer in je dak, en komt het water bij de haard waarschijnlijk niet van daar. Kijk of het nat wordt waar de pijp door de gevel gaat, of bij een kozijn of de goot erboven. De pijp in de muur is werk voor de installateur, stenen en voegen voor een gevelspecialist. Wordt het hoger in huis nat, vlak onder het dak, stuur me dan een foto.` },
+      { v: `Wie maakt in de regio Den Bosch de doorvoer van een gashaard op het dak dicht?`, a: `Dat kan ik doen: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik vervang de kraag rond de afvoerpijp, leg de doorvoerpan opnieuw of vervang hem, en zet de pannen of het lood eromheen weer goed. Aan de haard, de gasleiding en de pijp zelf werk ik niet, dat doet je installateur. Ik kom in Den Bosch, Rosmalen, Vught, Oss en de rest van de regio, en verder in Brabant op afspraak. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de pijp op je dak vanaf de straat en van de natte plek binnen, dan hoor je vooraf wat het kost.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -173,4 +211,5 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   "lichtbuis-lekt": `Druppelt het uit je lichtbuis of langs het rooster in je plafond, dan zit het meestal in de aansluiting van de buis op het dak: de kraag over de pannen of de opstaande rand op een plat dak. Soms is de koepel bovenop gebarsten. Druppelt het vooral op koude ochtenden, ook als het droog is, dan is het vaak condens in de buis.`,
   "zonneboiler-lekt": `Wordt het nat op zolder bij de leidingen van je zonneboiler, kijk dan eerst wanneer. Lekt het alleen bij regen, dan zit het meestal in de doorvoer waar de leidingen door het dak gaan of in een pan bij de beugels van de collector. Dat is dakwerk. Druppelt het ook op droge dagen, dan lekt de installatie zelf, en dan bel je je installateur.`,
   "lek-repareren-in-de-regen": `Ja, het eerste deel meestal wel. In de regen kan ik een verschoven of gebroken pan terugleggen of vervangen, een open plek afdekken en een volle goot leegmaken, zodat het binnen droog blijft. Lood, kit, dakbedekking en een coating in de goot hechten alleen op een droge ondergrond, dus die reparatie volgt op een droge dag. Bij onweer, harde windstoten of ijs ga ik het dak niet op.`,
+  "gashaard-lekt-bij-regen": `Lekt het bij je gashaard alleen als het regent, dan zit het meestal op het dak: in de kraag rond de afvoerpijp, in de pan eromheen of bij de kap bovenop. Druppelt het ook bij droog weer, vooral als de haard brandt, dan is het eerder condens in de afvoer. Dat is werk voor de installateur.`,
 };
