@@ -598,7 +598,8 @@ export const ARTIKELEN_EXTRA_4: Artikel[] = [
     datum: `2026-11-14`,
     titel: `Water uit je stopcontact als het regent?`,
     h1: `Water uit een stopcontact of schakelaar als het regent: wat doe je en waar komt het vandaan?`,
-    metaTitle: `Water uit stopcontact bij regen? | Spoed Dak Service`,
+    // 01-12-2026 ronde 3: titel met wat je eerst doet (253 vertoningen op plek 9,6, 0 kliks; titel sinds 14-11 ongewijzigd).
+    metaTitle: `Water uit stopcontact bij regen? Eerst de stroom eraf | Spoed Dak Service`,
     metaDescription: `Druppelt er water uit een stopcontact of schakelaar na een bui? Zet eerst de stroom eraf. Zo zoek je of het van het dak, de goot, de gevel of een leiding komt.`,
     intro: `Na een flinke bui zie je water uit een stopcontact of schakelaar komen, of een natte rand eromheen. Dat is schrikken, en terecht: water en stroom gaan niet samen. Het water komt bijna nooit uit het stopcontact zelf. Het loopt hoger in de muur binnen en zakt langs de buis met de draden naar beneden, tot het bij een opening naar buiten komt. Hieronder lees je wat je meteen doet, waar het meestal vandaan komt en wie je belt.`,
     secties: [
