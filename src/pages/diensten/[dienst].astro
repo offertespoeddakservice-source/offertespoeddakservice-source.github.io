@@ -209,6 +209,14 @@ const ROSMALEN_ZIN: Record<string, string> = {
   stormschade: `Woon je in Rosmalen of De Groote Wielen? Waar ik na harde wind daar het eerst naar kijk, lees je bij <a href="/werkgebied/rosmalen/stormschade/">stormschade in Rosmalen</a>.`,
 };
 const rosmalenZin = !d.verborgen && ROSMALEN_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "rosmalen" && c.dienst === d.slug) ? ROSMALEN_ZIN[d.slug] : "";
+// 01-12-2026 ronde 2: één gewone zin naar dezelfde klus in Vught, alleen als die pagina in MATRIX staat, net als Den Bosch (26-11) en Rosmalen (29 en 30-11). Daklekkage bewust niet: die pagina meten we na het terugzetten van de titel op 26-11. De pagina's per klus in Vught hadden 39 tot 58 binnenkomende links ('dakgoot reparatie vught' 249 vertoningen op plek 26, de gootpagina 1294 vertoningen, 0 kliks).
+const VUGHT_ZIN: Record<string, string> = {
+  dakreparatie: `Ligt er op je schilddak in Vught een nok- of hoekvorst los, of zijn er pannen gezakt? Hoe ik dat vastzet en rechtleg, staat bij <a href="/werkgebied/vught/dakreparatie/">dakreparatie in Vught</a>.`,
+  "dakgoot-vervangen": `Heb je in Vught een oudere villa met een zinken goot of een bakgoot achter een houten lijst? Hoe ik die soldeer, van binnen coat of vervang, staat bij <a href="/werkgebied/vught/dakgoot-vervangen/">dakgoot repareren in Vught</a>.`,
+  "goten-reinigen": `Woon je in Vught of Helvoirt onder dennen of eiken? Dennennaalden glijden door een bladvanger heen en zetten de uitloop naar de regenpijp dicht. Hoe ik ze eruit haal, staat bij <a href="/werkgebied/vught/goten-reinigen/">dakgoot schoonmaken in Vught</a>.`,
+  stormschade: `Is er bij jou in Vught na een storm een tak op het dak gevallen, of hangt de goot uit de beugels? Wat ik dan eerst doe, staat bij <a href="/werkgebied/vught/stormschade/">stormschade in Vught</a>.`,
+};
+const vughtZin = !d.verborgen && VUGHT_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "vught" && c.dienst === d.slug) ? VUGHT_ZIN[d.slug] : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -261,6 +269,7 @@ const rosmalenZin = !d.verborgen && ROSMALEN_ZIN[d.slug] && MATRIX.some((c) => c
         {denBoschZin && <p set:html={denBoschZin} />}
         {denBoschGootZin && <p set:html={denBoschGootZin} />}
         {rosmalenZin && <p set:html={rosmalenZin} />}
+        {vughtZin && <p set:html={vughtZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
