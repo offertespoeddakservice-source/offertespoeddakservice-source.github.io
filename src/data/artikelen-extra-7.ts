@@ -7,6 +7,7 @@
  * 30-11-2026 ronde 2: kan een dakdekker in de regen werken?
  * 01-12-2026 ronde 4: het lekt bij je gashaard of sfeerhaard als het regent.
  * 01-12-2026 ronde 4: je dakraam lekt sinds er een rolluik of screen op zit.
+ * 02-12-2026 ronde 1: je zinken regenpijp of een stuk dakgoot is gestolen.
  */
 import type { Artikel } from "./artikelen";
 
@@ -242,6 +243,43 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Wie repareert in de regio Den Bosch een dakraam dat lekt sinds er een rolluik op zit?`, a: `Dat doe ik: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik maak de aansluiting van het raam op het dak weer dicht: het lood of het gootstuk rond het raam, een gaatje bij een beugel en de pannen ernaast. Aan het rolluik zelf werk ik niet. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de natte plek binnen en van het raam vanaf de straat, dan hoor je vooraf wat het kost.` },
     ],
   },
+  {
+    slug: `regenpijp-of-dakgoot-gestolen`,
+    datum: `2026-12-02`,
+    titel: `Regenpijp of dakgoot gestolen?`,
+    h1: `Zinken regenpijp of dakgoot gestolen: wat doe je nu?`,
+    metaTitle: `Zinken regenpijp of goot gestolen: wat nu? | Spoed Dak Service`,
+    metaDescription: `Zinken regenpijp of een stuk goot weggehaald? Zo houd je het water van je muur, regel je aangifte en verzekering en komt er een nieuwe pijp of goot.`,
+    intro: `Zink is geld waard, en daarom komt het voor dat er een regenpijp of een stuk dakgoot van een huis wordt gehaald, vooral waar je vanaf de straat of een achterpad makkelijk bij kunt. Je merkt het meestal bij de eerste bui: het water klettert uit de goot zo tegen de gevel of op het pad. Hieronder lees je wat je nu doet, hoe je het regelt en wat er daarna komt.`,
+    secties: [
+      { kop: `Regent het? Eerst dit`, tekst: [
+        `Zet een emmer of een kliko onder de plek waar het water uit de goot valt, zodat het niet tegen de muur of naast de fundering in de grond loopt. Schuif binnen spullen weg van de muur aan die kant, en kijk of de muur of het kozijn binnen nat wordt. Ga niet zelf met een ladder bij de goot staan, en trek niet aan een stuk goot dat los hangt.`,
+      ] },
+      { kop: `Dek de opening in de grond af`, tekst: [
+        `Liep de regenpijp naar een buis in de grond, dan zit daar nu een open gat, en die buis loopt vaak naar het riool. Leg er een stoeptegel of een omgekeerde emmer over. Zo komen er geen stank, ongedierte of bladeren in, en spoelt er geen zand in de afvoer.`,
+      ] },
+      { kop: `Zo zie je wat er weg is`, tekst: [
+        `Soms is alleen het rechte stuk pijp weg en hangt de bocht onder de goot er nog. Soms zijn ook de beugels, de bak bovenaan de pijp of een stuk van de zinken goot meegenomen. Maak vanaf de straat en vanuit de tuin foto's van de hele gevel, van de goot en van de plek in de grond. Dan zie ik welke maten en onderdelen ik mee moet nemen. Over de bak bovenaan de pijp lees je meer in <a href="/kennisbank/vergaarbak-lekt/">vergaarbak lekt of loopt over</a>.`,
+      ] },
+      { kop: `Aangifte en je verzekering`, tekst: [
+        `Doe aangifte bij de politie, ook als het om één pijp gaat, want veel verzekeraars vragen daarom. Of een nieuwe pijp of goot wordt vergoed, en de schade aan je muur, hangt af van je opstalverzekering. Kijk in je polis of bel je verzekeraar. Ik maak foto's van wat ik aantref en van wat ik vervang, met een korte omschrijving die je kunt meesturen. Lees ook <a href="/kennisbank/lekkende-dakgoot-verzekering/">natte muur door een lekkende dakgoot en je verzekering</a>.`,
+      ] },
+      { kop: `Zink of kunststof?`, tekst: [
+        `Je kunt de pijp weer in zink laten maken, of kiezen voor kunststof. Kunststof is voor dieven niet interessant en hoeft niet geschilderd te worden. Zink past vaak beter bij een ouder huis, en in een beschermd stadsgezicht of bij een monument kan de gemeente zink vragen. Hangt er nog een zinken goot, dan kan er ook een kunststof pijp onder, met een passend overgangsstuk. Wat bij jouw huis past, lees je ook in <a href="/kennisbank/dakgoot-zink-of-kunststof/">zink of kunststof dakgoot</a>.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst wat er weg is en of de goot en de uitloop nog goed zijn. Daarna komt er een nieuwe pijp met beugels, met een bocht naar de goot en onderaan een goede aansluiting op de buis in de grond. Is er ook een stuk goot weg, dan vervang ik dat stuk, of de hele goot als dat nodig is. Zie <a href="/diensten/regenpijp-vervangen/">regenpijp vervangen</a> en <a href="/diensten/dakgoot-vervangen/">dakgoot repareren of vervangen</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Dat hangt af van wat er weg is, hoe lang de pijp is, of je zink of kunststof kiest en hoe goed ik erbij kan. Stuur een foto van de gevel vanaf de straat via WhatsApp, dan hoor je vooraf wat het kost. Richtprijzen staan op de <a href="/prijzen/">prijzenpagina</a>.`,
+      ] },
+    ],
+    dienst: { label: `Bekijk: regenpijp vervangen`, href: `/diensten/regenpijp-vervangen/` },
+    faq: [
+      { v: `Is een gestolen regenpijp spoed?`, a: `Valt het water buiten en blijft het binnen droog, dan kan het meestal een paar dagen wachten. Zet wel iets onder de goot, zodat het water niet tegen de muur klettert. Wordt de muur of het kozijn binnen nat, of hangt er een stuk goot los boven de stoep, bel of app dan meteen.` },
+      { v: `Kan ik zelf tijdelijk een stuk pijp ophangen?`, a: `Liever niet. Daarvoor moet je met een ladder bij de goot, en een losse pijp waait er bij wind zo weer af. Een emmer of kliko onder de goot is genoeg tot er een nieuwe pijp hangt.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -252,4 +290,5 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   "lek-repareren-in-de-regen": `Ja, het eerste deel meestal wel. In de regen kan ik een verschoven of gebroken pan terugleggen of vervangen, een open plek afdekken en een volle goot leegmaken, zodat het binnen droog blijft. Lood, kit, dakbedekking en een coating in de goot hechten alleen op een droge ondergrond, dus die reparatie volgt op een droge dag. Bij onweer, harde windstoten of ijs ga ik het dak niet op.`,
   "gashaard-lekt-bij-regen": `Lekt het bij je gashaard alleen als het regent, dan zit het meestal op het dak: in de kraag rond de afvoerpijp, in de pan eromheen of bij de kap bovenop. Druppelt het ook bij droog weer, vooral als de haard brandt, dan is het eerder condens in de afvoer. Dat is werk voor de installateur.`,
   "dakraam-lekt-sinds-rolluik": `Lekt je dakraam sinds er een rolluik of screen op zit, dan zit het meestal in de aansluiting van het raam op het dak: aan de bovenkant bij de kast, bij een beugel of bij een pan die bij het plaatsen is opgetild. Meld het eerst bij wie het rolluik plaatste. Het rolluik zelf is werk voor de leverancier, de aansluiting op het dak voor de dakdekker.`,
+  "regenpijp-of-dakgoot-gestolen": `Is je zinken regenpijp of een stuk goot weggehaald, zet dan iets onder de goot zodat het water niet tegen je muur klettert, en dek de buis in de grond af. Maak foto's, doe aangifte en kijk in je polis. Daarna komt er een nieuwe pijp, in zink of in kunststof, dat voor dieven niet interessant is.`,
 };
