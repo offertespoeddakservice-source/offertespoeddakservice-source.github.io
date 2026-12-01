@@ -128,6 +128,12 @@ const spoedSchema = {
           <div class="stap"><div class="n">{s.n}</div><h3>{s.titel}</h3><p>{s.tekst}</p></div>
         ))}
       </div>
+      {/* 02-12-2026 ronde 1: direct onder de vier stappen de bestaande WhatsApp- en belknop, voordat de lange rij uitleglinks begint. /spoed/: 8 bezoeken in 28 dagen, 0 tikken op Bellen of WhatsApp. */}
+      <p style="margin-top:20px;"><strong>Druppelt het nu?</strong> Lees niet eerst alles hieronder. Stuur me eerst een foto van de natte plek of bel me, dan zeg ik wat je nu zelf doet en wanneer ik kan komen.</p>
+      <div class="btn-row" style="margin-top:12px;">
+        <a class="btn btn--wa" href={waHref("Hallo, ik heb NU een lekkage/schade aan mijn dak. Ik stuur zo een foto mee.")}>WhatsApp een foto</a>
+        <a class="btn btn--primary" href={telHref}>Bel direct {SITE.telefoonWeergave}</a>
+      </div>
       <p style="margin-top:20px;">
         Wil je alvast weten waar het lek kan zitten? Lees hoe ik <a href="/kennisbank/daklekkage-opsporen/">een daklekkage opspoor</a>, of kijk bij <a href="/kennisbank/lekkage-bij-schoorsteen/">lekkage bij de schoorsteen</a> en <a href="/kennisbank/dakraam-lekt/">een lekkend dakraam</a>. Druppels op zolder terwijl het niet heeft geregend? Dan is het vaak <a href="/kennisbank/condens-of-lekkage-op-zolder/">condens en geen lek</a>. Is het na een storm gebeurd, lees dan <a href="/kennisbank/stormschade-eerste-hulp/">stormschade: eerste hulp</a>.
       </p>
