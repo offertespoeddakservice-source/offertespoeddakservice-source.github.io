@@ -368,6 +368,8 @@ export const DIENSTEN: Dienst[] = [
     icoon: "🔩",
     vanafPrijs: "stuur een foto",
     geenAfbeelding: true,
+    // 01-12-2026 ronde 2: echte foto's van Rens bij dienstpagina's die nog geen eigen foto toonden (EchteFotos kent voor deze diensten geen soort). Alleen foto's waarvan het bijschrift bij de klus past.
+    fotos: ["1be656"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Platte daken repareren", href: "/diensten/platte-daken/" },
       { label: "Rot dakbeschot vervangen", href: "/diensten/dakbeschot-vervangen/" },
@@ -514,6 +516,7 @@ export const DIENSTEN: Dienst[] = [
       "Lekt je zinken goot of bakgoot op een paar plekken, of wordt het zink dun? Vaak kan hij van binnen gecoat worden in plaats van vervangen. Stuur een foto voor de prijs.",
     icoon: "🛠",
     geenAfbeelding: true,
+    fotos: ["973b86"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
       { label: "Goten reinigen", href: "/diensten/goten-reinigen/" },
@@ -595,6 +598,7 @@ export const DIENSTEN: Dienst[] = [
       "Lekt je zinken bakgoot en is het nat bovenin de muur? Vaak is een naad solderen of de goot van binnen coaten genoeg. Stuur een foto, dan hoor je de prijs.",
     icoon: "🛠",
     geenAfbeelding: true,
+    fotos: ["973b86"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
       { label: "Dakgoot van binnen coaten", href: "/diensten/dakgoot-coaten/" },
@@ -816,6 +820,7 @@ export const DIENSTEN: Dienst[] = [
       "Lekt het bij je dakraam? Meestal zit het in het gootstuk, het lood of een pan ernaast, niet in het raam zelf. Ik maak de aansluiting weer dicht. Stuur een foto.",
     icoon: "🪟",
     geenAfbeelding: true,
+    fotos: ["31e323"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Dakraam lekt: zo herken je het", href: "/kennisbank/dakraam-lekt/" },
       { label: "Lood vervangen", href: "/diensten/lood-vervangen/" },
@@ -982,6 +987,7 @@ export const DIENSTEN: Dienst[] = [
       "Windveer los na een storm of rot? Ik zet hem weer vast of vervang hem en leg de pannen langs de rand weer goed. Regio Den Bosch. Stuur een foto voor de prijs.",
     icoon: "🧰",
     geenAfbeelding: true,
+    fotos: ["049fd9"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Stormschade", href: "/diensten/stormschade/" },
       { label: "Dakpannen vervangen", href: "/diensten/dakpannen-vervangen/" },
@@ -1162,6 +1168,7 @@ export const DIENSTEN: Dienst[] = [
       "Dakrenovatie in de regio Den Bosch en verder in Brabant: versleten pannen, lood en nok vernieuwd, op wens met nieuwe folie en panlatten. Prijs vooraf.",
     icoon: "🏚",
     // 23-11-2026 ronde 2: blok Hoort hier ook bij (had er nog geen).
+    fotos: ["6b7483", "9edf07"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Dakpannen vervangen of repareren", href: "/diensten/dakpannen-vervangen/" },
       { label: "Nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
@@ -1205,6 +1212,7 @@ export const DIENSTEN: Dienst[] = [
     icoon: "🔧",
     vanafPrijs: "stuur een foto",
     geenAfbeelding: true,
+    fotos: ["ae9944", "a56a3a"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
       { label: "Nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
