@@ -185,6 +185,8 @@ const toonNoodLink = ARTIKELEN.some((x) => x.slug === "noodreparatie-dak" && !x.
 const toonLekdetectieLink = ARTIKELEN.some((x) => x.slug === "lekdetectie-daklek" && !x.verborgen) && a.slug !== "lekdetectie-daklek";
 // 30-11-2026 ronde 4: in het zijblok 'Handig bij een lek' ook de uitleg over een lek repareren in de regen (nieuw op 30-11, alleen links vanuit Lees ook en /kennisbank/).
 const toonRegenLink = ARTIKELEN.some((x) => x.slug === "lek-repareren-in-de-regen" && !x.verborgen) && a.slug !== "lek-repareren-in-de-regen";
+// 01-12-2026 ronde 3: in de kaart 'Lekt het nu?' een gewone zin naar de uitleg over foto's van je dak maken (22 binnenkomende links). Bijna elke lekkagepagina vraagt om een foto via WhatsApp.
+const toonFotoUitleg = ARTIKELEN.some((x) => x.slug === "foto-van-je-dak-maken" && !x.verborgen) && a.slug !== "foto-van-je-dak-maken";
 // Gootartikelen: een gewone zin met links naar dakgoot repareren of vervangen per plaats. Niet bij bakgoot-lekt, die heeft de lekkagezin al.
 // 27-11-2026 ronde 1: meer artikelen naar dakgoot repareren per plaats (48 tot 51 binnenkomende links, tegen 144 tot 150 bij daklekkage per plaats).
 // 28-11-2026 ronde 5: ook water van de buren op je dak en regenpijp kapot door vorst (gootgroep, nog in geen enkele linkset voor gootpagina's per plaats).
@@ -568,6 +570,7 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
             <>
               <h3>Lekt het nu?</h3>
               <p>Stuur me een foto van de natte plek of bel me. In de regio Den Bosch kan ik bij spoed vaak nog dezelfde dag komen. Wat je zelf meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.</p>
+              {toonFotoUitleg && <p>Welke foto's mij het meest helpen en hoe je ze veilig vanaf de grond maakt, lees je bij <a href="/kennisbank/foto-van-je-dak-maken/">foto's van je dak maken</a>.</p>}
             </>
           ) : GOOT_ZIJBLOK.has(a.slug) ? (
             <>
