@@ -201,10 +201,13 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
             <span style="font-family:var(--font-display);font-weight:800;color:var(--navy);font-size:.9rem;margin-left:4px;">Menu</span>
           </summary>
           <div class="m-menu-panel">
+            {/* 01-12-2026 ronde 3: op de spoed- en lekpagina's (belSticky) Bellen en WhatsApp bovenaan in het menu, vóór de quizknop. Op de andere pagina's blijft de volgorde gelijk. De knoppen zelf veranderen niet. */}
+            {belSticky && <a class="btn btn--primary" href={telHref} style="margin-top:4px;">Bel {SITE.telefoonWeergave}</a>}
+            {belSticky && <a class="btn btn--wa" href={waHref()}>WhatsApp Rens</a>}
             <a class="btn btn--primary" href="/quiz/" style="margin-top:4px;">{QUIZ_KNOP}</a>
             {navItems.map((item) => <a href={item.href}>{item.label}</a>)}
-            <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
-            <a class="btn btn--wa" href={waHref()}>WhatsApp Rens</a>
+            {!belSticky && <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>}
+            {!belSticky && <a class="btn btn--wa" href={waHref()}>WhatsApp Rens</a>}
           </div>
         </details>
       </div>
