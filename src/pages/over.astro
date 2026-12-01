@@ -29,8 +29,9 @@ const KIEZEN = [
 ].filter((k) => ARTIKELEN.some((a) => a.slug === k.slug && !a.verborgen));
 ---
 
+{/* 01-12-2026 ronde 2: titel zonder 'Den Bosch'. Vijf pagina's hadden 'dakdekker' en 'Den Bosch' in de titel; de homepage en /werkgebied/den-bosch/ moeten daarop gevonden worden (les 184). */}
 <Base
-  title={`Over Rens: dakdekker uit Den Bosch | ${SITE.bedrijfsnaam}`}
+  title={`Over Rens: één vaste dakdekker, geen callcenter | ${SITE.bedrijfsnaam}`}
   description="Achter Spoed Dak Service zit Rens: één vaste dakdekker met ruim 5 jaar ervaring in de regio Den Bosch. Persoonlijk, eerlijk over prijs, met 1 jaar garantie op reparatie en 2 jaar op vervangen."
   path="/over"
   schema={[
