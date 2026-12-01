@@ -3,6 +3,8 @@ import Base from "../../layouts/Base.astro";
 import { SITE, telHref, waHref } from "../../site.config.ts";
 import { DIENSTEN } from "../../data/diensten.ts";
 import DienstIcon from "../../components/DienstIcon.astro";
+import EchteFotos from "../../components/EchteFotos.astro";
+import { FOTOS } from "../../data/fotos.ts";
 import { MATRIX } from "../../data/matrix.ts";
 import { getPlaats } from "../../data/plaatsen.ts";
 import { ARTIKELEN } from "../../data/artikelen.ts";
@@ -63,6 +65,10 @@ const faq = [
   // 24-11-2026 ronde 3: wie-vraag voor Google en AI.
   { v: "Welke dakdekker in de regio Den Bosch kan ik bellen voor lekkage, pannen of een dakgoot?", a: "Spoed Dak Service: dat ben ik, Rens, dakdekker uit 's-Hertogenbosch. Ik kom voor een lek dat gezocht en dichtgemaakt moet worden, voor losse of kapotte dakpannen en nokvorsten, lood rond de schoorsteen en het dakraam, dakgoten die vol zitten, lekken of doorhangen, een losse windveer, een oude antenne en stormschade. Je belt of appt met mij zelf, geen planner. Ik kom in Den Bosch en de plaatsen eromheen, zoals Rosmalen, Vught, Vlijmen, Oss, Boxtel en Veghel, en verder in Brabant. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van je dak of van de natte plek, dan hoor je vooraf wat het kost." },
 ];
+// 01-12-2026 ronde 2: echte foto's van Rens, op code uit de bestandsnaam zoals op de plaatspagina's. Het pad komt uit fotos.ts, dus alleen foto's die Rens goedkeurde: kapotte pan bij de nok, schoorsteen met lood, gecoate goot.
+const dienstenFotos = ["f9152c", "173c1a", "973b86"]
+  .map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
+  .filter((b): b is string => !!b);
 const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
 // 28-11-2026 ronde 3: titel en omschrijving zonder 'regio Den Bosch'. Zeven pagina's hadden 'dakdekker' en 'Den Bosch' in de titel; de homepage en /werkgebied/den-bosch/ moeten daarop gevonden worden.
 ---
@@ -138,7 +144,11 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEn
       {gotenPlaatsen.length > 0 && (
         <p style="margin-top:12px;">Zit je goot vol blad? Hoe ik een volle goot leegmaak en de uitloop vrijmaak, lees je per plaats bij dakgoot schoonmaken in {gotenPlaatsen.map((p, i) => (<>{i > 0 && (i === gotenPlaatsen.length - 1 ? " en " : ", ")}<a href={`/werkgebied/${p.slug}/goten-reinigen/`}>{p.naam}</a></>))}.{gootRepPlaatsen.length > 0 && (<> Een lekkende goot repareer ik ook in {gootRepPlaatsen.map((p, i) => (<>{i > 0 && (i === gootRepPlaatsen.length - 1 ? " en " : ", ")}<a href={`/werkgebied/${p.slug}/dakgoot-vervangen/`}>{p.naam}</a></>))}.</>)}</p>
       )}
-      {/* 22-11-2026 ronde 3: In het kort, gelijk aan de andere pagina's, voor Google en AI. */}
+      {/* 01-12-2026 ronde 2: echte foto's van Rens, net als op de plaatspagina's sinds 29-11. /diensten/ was de enige geld-pagina zonder eigen foto's. */}
+      <h3 style="margin-top:28px;">Foto's uit mijn werk</h3>
+      <p>Een paar foto's die ik zelf maakte bij klussen: een kapotte pan bij de nok, het lood rond een schoorsteen en een goot die van binnen is gecoat. Meer zie je op <a href="/mijn-werk/">foto's van mijn werk</a>.</p>
+      <EchteFotos bestanden={dienstenFotos} max={3} inline />
+      {/* 22-11-2026 ronde 3: In het kort,gelijk aan de andere pagina's, voor Google en AI. */}
       <h3 style="margin-top:28px;">In het kort</h3>
       <ul>
         <li><strong>Wie:</strong> Spoed Dak Service, het bedrijf van {SITE.eigenaar}, dakdekker uit 's-Hertogenbosch. Je belt of appt met {SITE.eigenaar} zelf, niet met een callcenter.</li>
