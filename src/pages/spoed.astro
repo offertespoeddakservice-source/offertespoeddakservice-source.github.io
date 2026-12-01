@@ -78,6 +78,13 @@ const spoedSchema = {
     { "@type": "City", name: "'s-Hertogenbosch", alternateName: "Den Bosch" },
     { "@type": "City", name: "Rosmalen" }, { "@type": "City", name: "Vught" }, { "@type": "City", name: "Vlijmen" }, { "@type": "City", name: "Berlicum" }],
   hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" },
+  // 01-12-2026 ronde 5: hoe je de spoeddienst bereikt, gelijk aan de plaatspagina's (ronde 3) en aan 'Bereikbaar' in 'In het kort'.
+  availableChannel: {
+    "@type": "ServiceChannel",
+    serviceUrl: `${SITE.url}/spoed/`,
+    availableLanguage: { "@type": "Language", name: "Nederlands", alternateName: "nl" },
+    servicePhone: { "@type": "ContactPoint", telephone: `+${SITE.telefoonE164}`, contactType: "customer service", availableLanguage: ["nl"], hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" } },
+  },
 };
 // 22-11-2026 ronde 4: titel voor Google met 'daklekkage' vooraan ('daklekkage spoed' 225 vertoningen op plek 82, 'lekkage spoed' 97 op plek 48; pagina 263 vertoningen, 0 kliks). Omschrijving en h1 niet veranderd.
 ---
