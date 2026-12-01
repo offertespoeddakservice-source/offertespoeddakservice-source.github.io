@@ -14,12 +14,15 @@ import { SITE, telHref, waHref } from "../site.config.ts";
       <p class="eyebrow" style="color:#ffb486;">404</p>
       <h1>Deze pagina bestaat niet</h1>
       <p class="lead">Misschien een typefout in het adres. Ga terug naar de start, of bel/app me gewoon even.</p>
+      {/* 01-12-2026 ronde 2: dag en nacht bereikbaar met het nummer, zoals op de homepage en /werkgebied/. Oude adressen van verborgen pagina's komen hier nog uit (dak reinigen in Den Bosch 354 vertoningen in 28 dagen). */}
+      <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Dag en nacht bereikbaar (24/7):</strong> bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>.</p>
       <div class="btn-row" style="margin-top:22px;">
         <a class="btn btn--primary" href="/">Naar de homepage</a>
         <a class="btn btn--wa" href={waHref()}>WhatsApp Rens</a>
         <a class="btn btn--ghost" href={telHref}>Bel {SITE.telefoonWeergave}</a>
       </div>
       <p style="margin-top:22px; color:#c2d2e3;">Lekt je dak nu? Op de <a href="/spoed/">spoedpagina</a> zie je wat je meteen zelf kunt doen. Of ga naar <a href="/diensten/daklekkage/">daklekkage</a>, <a href="/diensten/goten-reinigen/">goten reinigen</a>, de <a href="/kennisbank/">kennisbank</a> of het <a href="/werkgebied/">werkgebied</a>.</p>
+      <p style="margin-top:12px; color:#c2d2e3;">Woon je in Den Bosch? Lees dan hoe ik daar een lek aanpak: <a href="/werkgebied/den-bosch/daklekkage/">daklekkage in Den Bosch</a>.</p>
       {/* 27-11-2026 ronde 3: oude adressen van verborgen pagina's per plaats (dak reinigen en schoorsteen vegen) krijgen nog vertoningen en komen hier uit. Gewone links naar plaatspagina's, zodat zo'n bezoeker toch een dakdekker in zijn plaats vindt. */}
       <p style="margin-top:12px; color:#c2d2e3;">Zocht je een dakdekker bij jou in de buurt? Kijk bij <a href="/werkgebied/den-bosch/">Den Bosch</a>, <a href="/werkgebied/rosmalen/">Rosmalen</a>, <a href="/werkgebied/vught/">Vught</a>, <a href="/werkgebied/oss/">Oss</a> of <a href="/werkgebied/veghel/">Veghel</a>. Wil je je dakgoot laten leegmaken, kijk dan bij <a href="/werkgebied/den-bosch/goten-reinigen/">dakgoot schoonmaken in Den Bosch</a>.</p>
     </div>
