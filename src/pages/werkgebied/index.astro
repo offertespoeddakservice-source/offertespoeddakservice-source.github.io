@@ -56,6 +56,15 @@ const lijstSchema = {
     itemListElement: PLAATSEN.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}/werkgebied/${p.slug}/`, name: `Dakdekker in ${p.naam}` })),
   },
 };
+// 01-12-2026 ronde 3: ook de pagina's per klus en plaats als lijst in de gegevens voor Google en AI, in dezelfde volgorde als onder 'Per klus en plaats' op de pagina.
+const klussenSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Dakwerk per klus en plaats",
+  itemListElement: perDienst
+    .flatMap((x) => x.plaatsen.map((p) => ({ name: `${KLUS_NAAM[x.d.slug] ?? x.d.titel} in ${p.naam}`, url: `${SITE.url}/werkgebied/${p.slug}/${x.d.slug}/` })))
+    .map((item, i) => ({ "@type": "ListItem", position: i + 1, ...item })),
+};
 // 28-11-2026 ronde 3: titel zonder 'regio Den Bosch' (zeven pagina's hadden 'dakdekker' en 'Den Bosch' in de titel). Omschrijving en kop blijven.
 // 29-11-2026 ronde 3: echte foto's van Rens op het werkgebied-overzicht, op code uit de bestandsnaam zoals op de plaatspagina's. Het pad komt uit fotos.ts, dus alleen foto's die Rens goedkeurde: verschoven pan, schoorsteen met lood, goot met staand water.
 const werkgebiedFotos = ["31e323", "742508", "ae9944"]
@@ -67,7 +76,7 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
   title={`Dakdekker in Brabant en omgeving | ${SITE.bedrijfsnaam}`}
   description="Dakdekker uit Den Bosch voor lekkage, pannen en goten: van Rosmalen, Vught en Oss tot Tilburg, Eindhoven, Breda en Nijmegen. Ook je dorp? App me gerust."
   path="/werkgebied"
-  schema={[faqSchema, lijstSchema]}
+  schema={[faqSchema, lijstSchema, klussenSchema]}
 >
   <section class="hero">
     <div class="wrap">
