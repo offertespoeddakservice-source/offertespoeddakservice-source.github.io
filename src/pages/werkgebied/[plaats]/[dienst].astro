@@ -195,6 +195,8 @@ const LEK_TITEL_THUISBASIS: Record<string, string> = {
 if (d.slug === "daklekkage" && LEK_TITEL_THUISBASIS[p.slug]) {
   metaTitelPerDienst.daklekkage = LEK_TITEL_THUISBASIS[p.slug];
 }
+// 01-12-2026 ronde 5: bij daklekkage per plaats ook het nummer in de alinea 'Komt er nu water binnen?', net als bij stormschade sinds 30-11. Niet bij Den Bosch en Rosmalen (titels van 30-11) en niet bij Vught, Oisterwijk, Vlijmen en Schijndel (meting na het terugzetten van 26-11).
+const LEK_BEL_NIET = ["den-bosch", "rosmalen", "vught", "oisterwijk", "vlijmen", "schijndel"];
 // Stormschade per plaats: titel met 'stormschade dak' vooraan, zoals mensen zoeken. Niet voor de stormpagina's die na 23-10 zijn gemaakt (Waalwijk 01-11, Veghel 03-11), die meten we eerst. 17-11-2026: de 14 dagen voor Waalwijk (01-11) en Veghel (03-11) zijn om, dus nu alle stormpagina's.
 const nieuweStormPaginas: string[] = [];
 if (d.slug === "stormschade" && !nieuweStormPaginas.includes(p.slug)) {
@@ -492,7 +494,7 @@ if (["daklekkage", "stormschade", "dakreparatie", "dakgoot-vervangen"].includes(
       <p>{d.intro}</p>
       {/* 30-11-2026 ronde 5: naast WhatsApp ook het nummer in de alinea's over wat je nu doet, op de pagina's over stormschade en dakreparatie per plaats. Daklekkage per plaats bewust niet (titels Den Bosch en Rosmalen vannacht, meting Vught, Oisterwijk, Vlijmen en Schijndel). */}
       {(d.slug === "daklekkage" || d.slug === "stormschade") && (
-        <p><strong>Komt er nu water binnen?</strong> Zet een emmer onder de druppel, haal spullen weg en ga niet zelf het dak op. Maak een foto van de natte plek en, als het lukt, van je dak vanaf de straat, en stuur die via <a href={waHref(`Hallo, ik heb een lek of schade aan mijn dak in ${p.naam}. Ik stuur je een foto.`)}>WhatsApp</a>{d.slug === "stormschade" && <>, of bel <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht</>}. Dan zeg ik wat je nu zelf kunt doen en wanneer ik kan komen.</p>
+        <p><strong>Komt er nu water binnen?</strong> Zet een emmer onder de druppel, haal spullen weg en ga niet zelf het dak op. Maak een foto van de natte plek en, als het lukt, van je dak vanaf de straat, en stuur die via <a href={waHref(`Hallo, ik heb een lek of schade aan mijn dak in ${p.naam}. Ik stuur je een foto.`)}>WhatsApp</a>{(d.slug === "stormschade" || (d.slug === "daklekkage" && !LEK_BEL_NIET.includes(p.slug))) && <>, of bel <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht</>}. Dan zeg ik wat je nu zelf kunt doen en wanneer ik kan komen.</p>
       )}
       {d.slug === "stormschade" && (
         <p><strong>Na de storm: waar kijk je naar?</strong> Ga aan de overkant van de straat staan en zoom met je telefoon in op vijf plekken. De pannen langs de zijkant van je dak, die bij een storm het eerst gaan schuiven: zie <a href="/kennisbank/gevelpannen-los/">gevelpannen los</a>. De nok bovenop, en of er specie in de goot ligt: zie <a href="/kennisbank/nokvorsten-los/">losse nokvorsten</a>. De kap en het lood van de schoorsteen: zie <a href="/kennisbank/schoorsteen-na-storm/">schoorsteen na een storm</a>. De plank langs de schuine rand van je dak: zie <a href="/kennisbank/windveer-los-of-rot/">windveer los of rot</a>. En de goot, of die nog recht en vast hangt: zie <a href="/kennisbank/dakgoot-losgeraakt/">dakgoot losgeraakt</a>. Zie je iets, stuur dan een foto via <a href={waHref(`Hallo, ik zie na de storm iets aan mijn dak in ${p.naam}. Ik stuur je een foto.`)}>WhatsApp</a> of bel <a href={telHref}>{SITE.telefoonWeergave}</a>.</p>
