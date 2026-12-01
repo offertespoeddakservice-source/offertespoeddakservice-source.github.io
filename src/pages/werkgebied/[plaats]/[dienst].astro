@@ -462,7 +462,11 @@ if (["daklekkage", "stormschade", "dakreparatie", "dakgoot-vervangen"].includes(
 >
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow" style="color:#ffb486;">{p.naam} · {p.reistijd ?? SITE.regioOmschrijving}</p>
+      {/* 01-12-2026 ronde 3: de Werkspot-score bovenaan, in dezelfde vorm als bovenaan de plaatspagina's. Op de pagina's per plaats en klus kwam sinds 25-11 geen tik op Bellen of WhatsApp. */}
+      <div class="topline">
+        <span class="eyebrow" style="color:#ffb486; margin:0;">{p.naam} · {p.reistijd ?? SITE.regioOmschrijving}</span>
+        <span class="stars"><span class="ster">★★★★★</span> <b>{SITE.reviews.score.toString().replace(".", ",")}</b> <a class="bron" href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot</a></span>
+      </div>
       <h1>{h1}</h1>
       <p class="lead" style="margin-bottom:12px;">Spoed Dak Service is een dakdekker uit 's-Hertogenbosch voor {watZin} {waarZin}.</p>
       <p class="lead">{hook}</p>
