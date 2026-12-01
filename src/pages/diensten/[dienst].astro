@@ -34,7 +34,8 @@ if (minPrice) serviceSchema.offers = { "@type": "Offer", priceSpecification: { "
 if ((d.vanafPrijs ?? "").includes("p/")) delete serviceSchema.offers;
 // Spoedklussen: dag en nacht bereikbaar, net als op /spoed/
 // 24-11-2026 ronde 3: dag en nacht bereikbaar ook bij de dienstpagina's met een regel Spoed in In het kort (dezelfde lijst als SPOED_DIENSTEN).
-if (["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren", "windveer-vervangen", "golfplaten-vervangen"].includes(d.slug)) serviceSchema.hoursAvailable = { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" };
+// 01-12-2026 ronde 5: ook dakgoot repareren of vervangen dag en nacht bereikbaar in de gegevens, gelijk aan de tien gootpagina's per plaats sinds 29-11.
+if (["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren", "windveer-vervangen", "golfplaten-vervangen", "dakgoot-vervangen"].includes(d.slug)) serviceSchema.hoursAvailable = { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" };
 const faqSchema = d.faq.length
   ? {
       "@context": "https://schema.org",
@@ -148,6 +149,8 @@ const KNOP_NAAM: Record<string, string> = { "goten-reinigen": "Dakgoot schoonmak
 // 18-11-2026 ronde 5: bij de klussen waar het vaak om een lek of schade gaat een regel Spoed in 'In het kort', net als op de plaatspagina's.
 // 29-11-2026 ronde 2: ook windveer vervangen en golfplaten vervangen (een losgewaaide windveer of plaat is na een storm vaak spoed; beide pagina's tonen onderaan al Bellen en WhatsApp). Dezelfde twee staan in de lijst voor hoursAvailable bovenaan.
 const SPOED_DIENSTEN = ["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren", "windveer-vervangen", "golfplaten-vervangen"];
+// 01-12-2026 ronde 5: bovenaan de 24/7-regel en de belknop ook bij dakgoot repareren of vervangen (506 vertoningen op plek 64,7, 0 kliks), net als de gootpagina's per plaats. SPOED_DIENSTEN zelf (regel Spoed in In het kort) blijft gelijk.
+const BEL_BOVENAAN = [...SPOED_DIENSTEN, "dakgoot-vervangen"];
 // 20-11-2026 ronde 4: bij de goot- en plat-dakdiensten een gewone zin naar de uitleg om je goot of dakbedekking te herkennen, alleen als dat artikel bestaat.
 const HERKEN_GOOT = ["dakgoot-vervangen", "dakgoot-solderen", "dakgoot-coaten", "bakgoot-repareren", "regenpijp-vervangen", "goten-reinigen"];
 const HERKEN_PLAT = ["platte-daken", "dakbeschot-vervangen"];
@@ -241,14 +244,14 @@ const vughtZin = !d.verborgen && VUGHT_ZIN[d.slug] && MATRIX.some((c) => c.plaat
         </p>
       )}
       {/* 26-11-2026 ronde 3: bij de spoeddiensten bovenaan 'Dag en nacht bereikbaar (24/7)' met het nummer in gewone tekst, net als op de plaatspagina's en de pagina's per plaats en klus sinds 24-11 (les 109). */}
-      {!d.verborgen && SPOED_DIENSTEN.includes(d.slug) && (
+      {!d.verborgen && BEL_BOVENAAN.includes(d.slug) && (
         <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Dag en nacht bereikbaar (24/7):</strong> bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>. Woon je verder weg, dan hoor je eerlijk wanneer ik kan komen.</p>
       )}
       <div class="btn-row" style="margin-top:22px;">
         {!d.verborgen && <a class="btn btn--primary" href="/quiz/">Gratis prijsindicatie, vaak binnen 10 minuten</a>}
         <a class="btn btn--wa" href={waHref(`Hallo, ik heb een vraag over ${d.titel.toLowerCase()}. Ik stuur een foto mee.`)}>Stuur een foto via WhatsApp</a>
         {/* 21-11-2026 ronde 2: bij de spoed-diensten ook bovenaan een belknop, naast de quiz en WhatsApp. */}
-        {(d.verborgen || SPOED_DIENSTEN.includes(d.slug)) && <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>}
+        {(d.verborgen || BEL_BOVENAAN.includes(d.slug)) && <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>}
       </div>
       {!d.geenAfbeelding && <img src={d.afbeelding ?? `/img/${d.slug}.jpg`} alt={`${d.titel}, Spoed Dak Service`} loading="eager" fetchpriority="high" width="1000" height="746" style="margin-top:28px;border-radius:12px;width:100%;max-width:820px;height:auto;display:block;" />}
     </div>
