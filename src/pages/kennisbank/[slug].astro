@@ -577,6 +577,10 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
         {DAKDEKKER_KIEZEN.has(a.slug) && (
           <p>Woon je in <a href="/werkgebied/oisterwijk/">Oisterwijk</a>, <a href="/werkgebied/schijndel/">Schijndel</a>, <a href="/werkgebied/sint-michielsgestel/">Sint-Michielsgestel</a>, <a href="/werkgebied/vlijmen/">Vlijmen</a>, <a href="/werkgebied/drunen/">Drunen</a>, <a href="/werkgebied/uden/">Uden</a> of <a href="/werkgebied/waalwijk/">Waalwijk</a>? Ook voor die plaatsen staat er een eigen pagina, met de klussen die ik daar doe en hoe je mij bereikt.</p>
         )}
+        {/* 01-12-2026 ronde 4: ook de plaatspagina's van de grote steden verder weg (Eindhoven 2091 vertoningen op plek 59,6, Helmond 666, Wijchen 567, Breda 405, allemaal 53 tot 62 binnenkomende links). Zonder spoedbelofte. Tilburg, Berlicum en Heusden niet: hun titel hoort bij de vergelijkingsgroep (les 208). */}
+        {DAKDEKKER_KIEZEN.has(a.slug) && (
+          <p>Woon je verder weg, in <a href="/werkgebied/eindhoven/">Eindhoven</a>, <a href="/werkgebied/helmond/">Helmond</a>, <a href="/werkgebied/breda/">Breda</a> of <a href="/werkgebied/wijchen/">Wijchen</a>? Ook daar kom ik, en zo'n klus plan ik vooraf met je in.</p>
+        )}
         <a class="btn btn--primary" href={a.dienst.href.endsWith("/") ? a.dienst.href : a.dienst.href + "/"} style="margin-top:8px;">{a.dienst.label}</a>
       </article>
       <aside>
