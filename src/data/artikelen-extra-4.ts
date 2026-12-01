@@ -55,7 +55,8 @@ export const ARTIKELEN_EXTRA_4: Artikel[] = [
     datum: `2026-11-13`,
     titel: `Fluit of giert het op je zolder bij wind?`,
     h1: `Fluitend of gierend geluid op zolder bij harde wind: waar komt het vandaan?`,
-    metaTitle: `Dak fluit of giert bij harde wind? | Spoed Dak Service`,
+    // 01-12-2026 ronde 1: titel die zegt wat je vindt (plek 6,1, 286 vertoningen, 1,4% klikt; gaf een tik op Bellen of WhatsApp). Kop, omschrijving en tekst blijven.
+    metaTitle: `Dak fluit bij harde wind? Zo vind je de kier | Spoed Dak Service`,
     metaDescription: `Gefluit of gegier op zolder bij storm? Vaak waait de wind langs een kier bij de nok, een pan, een pijp of de schoorsteen. Zo vind je het en zie je of het erg is.`,
     intro: `Het stormt, en ergens boven je klinkt een hoog gefluit of een laag gegier. Getik of geklapper wijst meestal op iets wat los zit. Gefluit komt van wind die met kracht door een smalle opening blaast. Vaak is dat onschuldig, maar soms wijst het op een kier waar bij de volgende bui ook regen of stuifsneeuw door kan komen. Hieronder lees je waar het meestal vandaan komt, hoe je het vindt en wanneer je er iets aan laat doen.`,
     secties: [
