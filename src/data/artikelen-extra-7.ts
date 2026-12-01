@@ -6,6 +6,7 @@
  * 24-11-2026 ronde 5: het lekt bij de zonneboiler op je dak.
  * 30-11-2026 ronde 2: kan een dakdekker in de regen werken?
  * 01-12-2026 ronde 4: het lekt bij je gashaard of sfeerhaard als het regent.
+ * 01-12-2026 ronde 4: je dakraam lekt sinds er een rolluik of screen op zit.
  */
 import type { Artikel } from "./artikelen";
 
@@ -203,6 +204,44 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Wie maakt in de regio Den Bosch de doorvoer van een gashaard op het dak dicht?`, a: `Dat kan ik doen: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik vervang de kraag rond de afvoerpijp, leg de doorvoerpan opnieuw of vervang hem, en zet de pannen of het lood eromheen weer goed. Aan de haard, de gasleiding en de pijp zelf werk ik niet, dat doet je installateur. Ik kom in Den Bosch, Rosmalen, Vught, Oss en de rest van de regio, en verder in Brabant op afspraak. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de pijp op je dak vanaf de straat en van de natte plek binnen, dan hoor je vooraf wat het kost.` },
     ],
   },
+  {
+    slug: `dakraam-lekt-sinds-rolluik`,
+    datum: `2026-12-01`,
+    titel: `Lekt je dakraam sinds er een rolluik of screen op zit?`,
+    h1: `Je dakraam lekt sinds er een rolluik of screen op zit: waar zit het, en wie lost het op?`,
+    metaTitle: `Dakraam lekt sinds rolluik of screen? | Spoed Dak Service`,
+    metaDescription: `Lekt je dakraam sinds er een rolluik, screen of zonwering aan de buitenkant zit? Vaak zit het bij de bovenkant of een beugel. Zo zie je waar en wie het oplost.`,
+    intro: `Aan de buitenkant van een dakraam kun je een rolluik, een screen of andere zonwering laten zetten. Daarvoor komt er een kast boven het raam, en langs de zijkanten zitten geleiders of beugels. Bij een elektrisch rolluik loopt er soms ook een kabel naar binnen. Wordt het daarna nat bij je dakraam, dan zit het meestal niet in het rolluik zelf, maar in de aansluiting van het raam op je dak. Hieronder lees je waar je kijkt en wie welk deel oplost.`,
+    secties: [
+      { kop: `Druppelt het nu? Eerst dit`, tekst: [
+        `Zet een bak onder de druppel en leg een handdoek op de vensterbank. Laat het rolluik zoals het is en ga niet uit het raam hangen of het dak op. Maak een foto van de natte plek binnen en, als het lukt, van het raam vanaf de straat met de zoom van je telefoon. Druppelt het bij een lamp of stopcontact in de buurt, zet dan in de meterkast de groep van die kamer uit. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+      { kop: `Waar het meestal zit`, tekst: [
+        `Aan de bovenkant. De kast van het rolluik zit vlak boven het raam. Is daar bij het plaatsen een pan opgetild, of is de strook boven het raam verbogen, dan loopt het water bij een bui achter die strook naar binnen. Binnen zie je het dan vaak bovenaan het raam of op de betimmering erboven.`,
+        `Bij een beugel of schroef. Zijn de geleiders of beugels vastgezet door het lood, het gootstuk of de strook langs het raam, dan kan daar een gaatje zitten waar de regen langs loopt.`,
+        `Bij een pan naast of boven het raam. Wie het rolluik plaatst, staat of leunt soms op de pannen eromheen. Een pan die daarbij is gebroken of een stukje uit de sluiting is geschoven, laat bij harde wind regen door. Meer lees je bij <a href="/kennisbank/lekt-sinds-iemand-op-dak/">het lekt sinds er iemand op je dak was</a>.`,
+        `Bij de kabel. Loopt de kabel van een elektrisch rolluik onder een pan door naar binnen, dan tilt die pan vaak een klein stukje op.`,
+        `Blad boven de kast. Op de kast blijft blad en vuil liggen. Ligt dat tegen het raam, dan kan het water niet meer om het raam heen lopen en zoekt het een weg onder de pannen. Hoe een dakraam verder kan lekken, lees je bij <a href="/kennisbank/dakraam-lekt/">dakraam lekt</a>.`,
+      ] },
+      { kop: `Lek of condens?`, tekst: [
+        `Druppels op de binnenkant van het glas op koude ochtenden, ook als het droog is geweest, zijn meestal condens. Wordt het alleen nat tijdens of na regen, en zit het langs het kozijn of op de betimmering, dan is het eerder een lek.`,
+      ] },
+      { kop: `Wie lost het op?`, tekst: [
+        `Is het rolluik of de screen pas geplaatst, meld het lek dan eerst bij wie het plaatste. Die hoort het raam en het dak eromheen dicht achter te laten. Maak foto's en meld het schriftelijk.`,
+        `Het rolluik zelf, de motor, de bediening of de kast: daarvoor ga je naar de leverancier of de installateur.`,
+        `De aansluiting van het raam op het dak, het lood of het gootstuk en de pannen eromheen: dat is werk voor de dakdekker.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik zoek eerst waar het water echt binnenkomt, binnen bij het raam of op zolder, en daarna buiten rond het raam. Een opgetilde of gebroken pan leg ik terug of vervang ik, een gaatje bij een beugel maak ik dicht, en is het lood of het gootstuk beschadigd, dan herstel of vervang ik dat stuk. Aan het rolluik zelf werk ik niet. Zit het lek in het raam of in de onderdelen van de fabrikant, dan zeg ik dat eerlijk. Meer over dit werk lees je bij <a href="/diensten/dakraam-lekkage/">een lekkend dakraam laten repareren</a>. Je hoort vooraf wat het kost.`,
+      ] },
+    ],
+    dienst: { label: `Bekijk: lekkend dakraam repareren`, href: `/diensten/dakraam-lekkage/` },
+    faq: [
+      { v: `Het rolluik is net geplaatst en nu lekt het. Bel ik jou of het bedrijf dat het plaatste?`, a: `Eerst het bedrijf dat het plaatste, met foto's van de natte plek en van het raam. Komen zij niet, of druppelt het 's avonds of in het weekend flink, dan kun je mij bellen of appen. Ik maak dan foto's van wat ik aantref, die je aan dat bedrijf kunt laten zien.` },
+      { v: `Moet het rolluik eraf om het lek te maken?`, a: `Vaak niet. Kan ik langs de kast en de geleiders bij het lood, het gootstuk en de pannen, dan blijft het rolluik zitten. Zit de kast precies op de plek waar het lekt, dan moet hij er eerst af, en dat laat je doen door de leverancier.` },
+      { v: `Wie repareert in de regio Den Bosch een dakraam dat lekt sinds er een rolluik op zit?`, a: `Dat doe ik: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik maak de aansluiting van het raam op het dak weer dicht: het lood of het gootstuk rond het raam, een gaatje bij een beugel en de pannen ernaast. Aan het rolluik zelf werk ik niet. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de natte plek binnen en van het raam vanaf de straat, dan hoor je vooraf wat het kost.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -212,4 +251,5 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   "zonneboiler-lekt": `Wordt het nat op zolder bij de leidingen van je zonneboiler, kijk dan eerst wanneer. Lekt het alleen bij regen, dan zit het meestal in de doorvoer waar de leidingen door het dak gaan of in een pan bij de beugels van de collector. Dat is dakwerk. Druppelt het ook op droge dagen, dan lekt de installatie zelf, en dan bel je je installateur.`,
   "lek-repareren-in-de-regen": `Ja, het eerste deel meestal wel. In de regen kan ik een verschoven of gebroken pan terugleggen of vervangen, een open plek afdekken en een volle goot leegmaken, zodat het binnen droog blijft. Lood, kit, dakbedekking en een coating in de goot hechten alleen op een droge ondergrond, dus die reparatie volgt op een droge dag. Bij onweer, harde windstoten of ijs ga ik het dak niet op.`,
   "gashaard-lekt-bij-regen": `Lekt het bij je gashaard alleen als het regent, dan zit het meestal op het dak: in de kraag rond de afvoerpijp, in de pan eromheen of bij de kap bovenop. Druppelt het ook bij droog weer, vooral als de haard brandt, dan is het eerder condens in de afvoer. Dat is werk voor de installateur.`,
+  "dakraam-lekt-sinds-rolluik": `Lekt je dakraam sinds er een rolluik of screen op zit, dan zit het meestal in de aansluiting van het raam op het dak: aan de bovenkant bij de kast, bij een beugel of bij een pan die bij het plaatsen is opgetild. Meld het eerst bij wie het rolluik plaatste. Het rolluik zelf is werk voor de leverancier, de aansluiting op het dak voor de dakdekker.`,
 };
