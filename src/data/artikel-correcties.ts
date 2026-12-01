@@ -39,6 +39,7 @@
 // 30-11-2026 ronde 3: titel voor Google van gedeelde dakgoot met het woord repareert ('dakgoot reparatie buren' 95 vertoningen op plek 20,2; artikel 122 op plek 19,9, 1 klik, titel nooit aangepast), en de knop onder lichtkoepel lekt naar platte daken (een lichtkoepel zit op een plat dak).
 // 30-11-2026 ronde 5: titel voor Google van dakonderhoud per seizoen zonder 'Dakonderhoud:' vooraan, zodat de dienst dakonderhoud die woorden voor zich heeft (uitleg 285 vertoningen op plek 46, dienst 74 op plek 74,3, allebei 0 kliks). 'Hoe vaak' blijft erin.
 // 01-12-2026 ronde 1: knop onder nat achter het knieschot en natte plek op de schuine wand in de woorden van wie een lek heeft (elk 14 bezoeken en 8 kliks, 0 tikken), net als bij water uit je lamp op 30-11; en de knop onder wat kost een dakdekker (titel 'Dakreparatie kosten') naar de dienstpagina dakreparatie in plaats van naar /prijzen/.
+// 01-12-2026 ronde 2: knop onder lekkage bij de kachelpijp (23 bezoeken, 12 kliks, 0 tikken), lekkage bij de aanbouw (19 bezoeken, 13 kliks, 0 tikken) en condens of lekkage op zolder (13 bezoeken) in de woorden van wie een lek heeft, net als bij lamp, knieschot en schuine wand. Titels blijven.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
 import { prijsVan } from "./prijzen";
@@ -115,7 +116,9 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakpan-kapot-of-verschoven": { metaTitle: "Dakpan ligt scheef of is kapot: wat nu? | Spoed Dak Service" },
   "lood-op-dak": { dienst: { label: "Bekijk: lood vastzetten of vervangen", href: "/diensten/lood-vervangen/" }, metaTitle: "Lood rond schoorsteen of dakraam lekt? | Spoed Dak Service" },
   "lekkage-gedeelde-schoorsteen": { dienst: { label: "Bekijk: lood vervangen bij de schoorsteen", href: "/diensten/lood-vervangen/" }, metaTitle: "Gedeelde schoorsteen lekt: wie betaalt? | Spoed Dak Service" },
-  "condens-of-lekkage-op-zolder": { metaTitle: "Condens op zolder of een daklek? | Spoed Dak Service" },
+  "condens-of-lekkage-op-zolder": { metaTitle: "Condens op zolder of een daklek? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  "lekkage-bij-kachelpijp": { dienst: { label: "Bekijk: lekkende doorvoer van je kachelpijp laten dichten", href: "/diensten/dakdoorvoer/" } },
+  "lekkage-bij-aanbouw": { dienst: { label: "Bekijk: lekkend dak van je aanbouw laten repareren", href: "/diensten/platte-daken/" } },
   "dak-lekt-bij-hevige-regen": { metaDescription: "Lekt je dak alleen bij hevige regen of een stortbui? Meestal kan het water dan niet snel genoeg weg bij de goot, een kilgoot, de afvoer van een plat dak of een dakraam." },
   "bakgoot-lekt": { dienst: { label: "Bekijk: bakgoot repareren", href: "/diensten/bakgoot-repareren/" } },
   "dak-lekt-bij-harde-wind": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" } },
