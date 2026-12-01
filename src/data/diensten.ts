@@ -338,7 +338,8 @@ export const DIENSTEN: Dienst[] = [
       "Veert het platte dak van je schuur, garage of aanbouw, of is het hout eronder zacht? Dan vervang ik het rotte dakbeschot en maak ik het dak weer dicht. Stuur een foto.",
     icoon: "🪵",
     geenAfbeelding: true,
-    zieOok: [ { label: "Platte daken repareren", href: "/diensten/platte-daken/" } ],
+    // 01-12-2026 ronde 2: ook golfplaten en dakplaten, bij een schuur, garage of aanbouw.
+    zieOok: [ { label: "Platte daken repareren", href: "/diensten/platte-daken/" }, { label: "Golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" } ],
     intro:
       "Het dakbeschot is de laag planken of platen waar de dakbedekking van een plat dak op ligt. Heeft het dak een tijd op één plek gelekt, dan wordt dat hout nat, en na een tijd zacht of rot. Een lapje op de dakbedekking helpt dan niet meer, want daaronder blijft het hout wegrotten. Ik haal de bedekking op die plek weg, vervang het rotte hout en maak het dak daarna weer dicht. Je hoort vooraf wat het kost.",
     punten: [
@@ -1135,6 +1136,12 @@ export const DIENSTEN: Dienst[] = [
       "Vogelwering plaatsen onder dakpannen en zonnepanelen in de regio Den Bosch. Voorkomt schade aan panlatten, isolatie en bekabeling. Vaste prijs vooraf.",
     icoon: "🐦",
     // 29-11-2026 ronde 4: inleiding met de standaard kunststof vogelwering en het seizoen, zoals de vragen eronder al zeggen.
+    // 01-12-2026 ronde 2: blok Hoort hier ook bij (vogelwering had er nog geen).
+    zieOok: [
+      { label: "Dakpannen vervangen of repareren", href: "/diensten/dakpannen-vervangen/" },
+      { label: "Spoed dakreparatie: pannen, nok en lood", href: "/diensten/dakreparatie/" },
+      { label: "Dakonderhoud", href: "/diensten/dakonderhoud/" },
+    ],
     intro:
       "Vogels en hun nesten onder je pannen of zonnepanelen beschadigen panlatten, isolatie en kabels, en duiven laten veel vuil achter in je goot. Ik sluit de rij onder de onderste pannen of de rand rond je panelen af met kunststof vogelwering, zodat vogels er in de regel niet meer onder komen en er wel lucht onder de pannen blijft. De herfst en de winter zijn daar de beste tijd voor, buiten het broedseizoen. Zitten er mussen of gierzwaluwen, dan vraag je eerst bij de gemeente na wat er mag.",
     punten: [
