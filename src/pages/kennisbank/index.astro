@@ -60,6 +60,11 @@ const zonnepanelen = ZONNEPANELEN.map((s) => zichtbaar.find((a) => a.slug === s)
 // 01-12-2026 ronde 4: dakraam-lekt-sinds-rolluik direct na het nieuwe dakraam, alleen als het artikel bestaat.
 const RAMEN = ["dakraam-lekt", "lekt-sinds-nieuw-dakraam", "dakraam-lekt-sinds-rolluik", "dakkapel-lekt", "lichtkoepel-lekt", "lichtstraat-lekt", "dakluik-lekt", "glazen-dakpan-lekt", "lichtbuis-lekt"];
 const ramen = RAMEN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
+// 01-12-2026 ronde 4: twee nieuwe gewone regels: pijpen en kabels door je dak (de best bezochte groep uitleg) en 'lekt het sinds ...'. Een artikel dat verborgen is of niet bestaat, valt vanzelf weg.
+const PIJPEN = ["lekkage-bij-dakdoorvoer", "lekkage-bij-kachelpijp", "gashaard-lekt-bij-regen", "cv-ketel-lekt-bij-regen", "afzuigkap-lekt-bij-regen", "lekkage-warmtepomp-of-airco", "zonneboiler-lekt", "ventilatiepan-lekt", "lekkage-bij-schotel-of-antenne"];
+const pijpen = PIJPEN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
+const LEKT_SINDS = ["lekt-sinds-nieuw-dakraam", "dakraam-lekt-sinds-rolluik", "lekt-sinds-nieuwe-dakgoot", "lekt-sinds-dakisolatie", "lekt-sinds-iemand-op-dak", "dak-lekt-na-reparatie", "dak-lekt-na-schoonmaken", "lekkage-na-dakwerk-buren", "lekt-tijdens-verbouwing", "lekkage-warmtepomp-of-airco"];
+const lektSinds = LEKT_SINDS.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
 // 26-11-2026 ronde 4: onder elke kop een gewone zin naar de dienstpagina die bij die klus hoort. /kennisbank/ linkte nog naar geen enkele dienstpagina.
 const GROEP_DIENST: Record<string, string> = {
   "Lekt je dak?": 'Wil je het lek laten opsporen en dichtmaken? Hoe ik dat aanpak, lees je bij <a href="/diensten/daklekkage/">daklekkage opsporen en repareren</a>. Lekt het nu, kijk dan eerst op de <a href="/spoed/">spoedpagina</a>.',
@@ -144,6 +149,12 @@ const lijstSchema = {
       )}
       {ramen.length > 0 && (
         <p style="margin:0 0 28px;"><strong>Ramen, koepels en lichten in je dak:</strong> {ramen.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
+      )}
+      {pijpen.length > 0 && (
+        <p style="margin:0 0 28px;"><strong>Pijpen en kabels door je dak:</strong> {pijpen.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
+      )}
+      {lektSinds.length > 0 && (
+        <p style="margin:0 0 28px;"><strong>Lekt het sinds er iets aan je huis is gedaan?</strong> {lektSinds.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
       )}
       {groepen.map((g, i) => (
         <>
