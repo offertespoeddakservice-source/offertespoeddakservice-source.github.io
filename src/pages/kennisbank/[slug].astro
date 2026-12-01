@@ -502,6 +502,10 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
       {REPARATIE_ARTIKELEN.has(a.slug) && !LEK_ARTIKELEN.has(a.slug) && !STORM_ARTIKELEN.has(a.slug) && !GOOT_ZIJBLOK.has(a.slug) && a.slug !== "wat-kost-een-dakdekker" && (
         <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Ligt er een pan los, scheef of kapot?</strong> Bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>, ook 's avonds en in het weekend. Je krijgt mij zelf aan de lijn, Rens, dakdekker uit 's-Hertogenbosch.</p>
       )}
+      {/* 01-12-2026 ronde 5: ook de uitleg over een dakdekker kiezen en je dak laten nakijken krijgt bovenaan een regel om te bellen of te appen, zoals de lekkage-, storm-, goot- en pannenartikelen (samen ruim 1400 vertoningen, 0 tikken). */}
+      {DAKDEKKER_KIEZEN.has(a.slug) && !LEK_ARTIKELEN.has(a.slug) && !STORM_ARTIKELEN.has(a.slug) && !GOOT_ZIJBLOK.has(a.slug) && !REPARATIE_ARTIKELEN.has(a.slug) && (
+        <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Zoek je een dakdekker in de regio Den Bosch?</strong> Bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>. Je krijgt mij zelf aan de lijn, Rens, dakdekker uit 's-Hertogenbosch, en je hoort de prijs voordat ik begin.</p>
+      )}
     </div>
   </section>
 
