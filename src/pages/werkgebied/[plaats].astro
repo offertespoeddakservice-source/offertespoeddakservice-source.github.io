@@ -183,6 +183,13 @@ const schema = [
 ];
 // 26-11-2026 ronde 3: dag en nacht bereikbaar ook in de gegevens voor Google en AI, gelijk aan de regel bovenaan de pagina en aan de spoedpagina's per plaats en klus (sinds 19-11).
 (schema[0] as Record<string, unknown>).hoursAvailable = { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" };
+// 01-12-2026 ronde 3: hoe je de dienst in deze plaats bereikt, ook in de gegevens voor Google en AI (availableChannel), gelijk aan 'Contact' in 'In het kort' en de 24/7-regel bovenaan.
+(schema[0] as Record<string, unknown>).availableChannel = {
+  "@type": "ServiceChannel",
+  serviceUrl: `${SITE.url}/werkgebied/${p.slug}/`,
+  availableLanguage: { "@type": "Language", name: "Nederlands", alternateName: "nl" },
+  servicePhone: { "@type": "ContactPoint", telephone: `+${SITE.telefoonE164}`, contactType: "customer service", availableLanguage: ["nl"], hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" } },
+};
 ---
 
 <Base
