@@ -276,7 +276,9 @@ const faqSchema = {
       <p class="eyebrow">Zo werkt het</p>
       <h2>Van belletje tot klaar dak in 4 stappen</h2>
       <div class="stappen">
-        <div class="stap"><div class="n">1</div><h3>Bel of app</h3><p>Je krijgt mij direct aan de lijn. Vertel kort wat er speelt.</p></div>
+        <div class="stap"><div class="n">1</div><h3>Bel of app</h3>
+          {/* 02-12-2026 ronde 1: stap 1 klikbaar (homepage 101 bezoeken in 28 dagen, 1 tik). telHref en FOTO_WA bestaan al op deze pagina. */}
+          <p>Je krijgt mij direct aan de lijn: bel <a href={telHref}>{SITE.telefoonWeergave}</a> of <a href={FOTO_WA}>stuur een foto via WhatsApp</a>. Vertel kort wat er speelt.</p></div>
         <div class="stap"><div class="n">2</div><h3>Dak-APK of meteen aan de slag</h3><p>Twijfel je? Ik kom langs met de Dak-APK ({apkPrijs}) en je krijgt een compleet rapport. Weet je het al? Dan spreken we gelijk de vaste prijs af.</p></div>
         <div class="stap"><div class="n">3</div><h3>Vaste prijs vooraf</h3><p>Je hoort de prijs vóór ik begin. Geen voorrijkosten, geen verrassingen.</p></div>
         <div class="stap"><div class="n">4</div><h3>Netjes gedaan</h3><p>Ik voer het werk uit en ruim op. Je krijgt 1 jaar garantie op reparatie en 2 jaar op vervangen.</p></div>
