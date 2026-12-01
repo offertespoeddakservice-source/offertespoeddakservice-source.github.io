@@ -20,13 +20,24 @@ const faq = [
   { v: `Maak je ook foto's van de klus bij mij?`, a: `Ja. Ik maak foto's van wat ik aantref en van wat ik heb gedaan, met een korte omschrijving. Die kun je meesturen naar je verzekeraar, of laten zien aan je buren of je VvE.` },
 ];
 const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
+// 01-12-2026 ronde 2: de echte foto's op deze pagina ook in de gegevens voor Google en AI, met Rens als maker. Alleen de foto's die hier al staan, met hun eigen bijschrift uit fotos.ts. Geen plaats of adres.
+const opDezePagina = [...PANNEN, ...LOOD, ...GOTEN, ...PLAT, ...VOGEL].map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f);
+const galerijSchema = {
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  name: "Foto's van mijn werk als dakdekker",
+  url: `${SITE.url}/mijn-werk/`,
+  author: { "@id": `${SITE.url}/over/#rens` },
+  publisher: { "@id": `${SITE.url}/#bedrijf` },
+  image: opDezePagina.map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` } })),
+};
 ---
 
 <Base
   title={`Foto's van mijn werk als dakdekker | ${SITE.bedrijfsnaam}`}
   description="Echte foto's van mijn eigen klussen als dakdekker in de regio Den Bosch: pannen en nok, lood bij de schoorsteen, dakgoten, platte daken en vogelwering."
   path="/mijn-werk"
-  schema={faqSchema}
+  schema={[faqSchema, galerijSchema]}
 >
   <section class="hero">
     <div class="wrap">
