@@ -116,6 +116,10 @@ if (d.slug === "dakgoot-vervangen" && GOOT_TITEL_LEKKEND[p.slug]) {
 if (d.slug === "dakgoot-vervangen" && p.slug === "oisterwijk") {
   metaTitelPerDienst["dakgoot-vervangen"] = "Dakgoot repareren of vernieuwen in Oisterwijk";
 }
+// 01-12-2026 ronde 4: Rosmalen in de woorden waarop gezocht wordt ('dakgoot vernieuwen rosmalen' 74 vertoningen op plek 41,2; pagina 754 vertoningen op plek 47,5, 0 kliks). Titel sinds 17-11 ongewijzigd. Kop, omschrijving en vragen blijven.
+if (d.slug === "dakgoot-vervangen" && p.slug === "rosmalen") {
+  metaTitelPerDienst["dakgoot-vervangen"] = "Dakgoot repareren of vernieuwen in Rosmalen";
+}
 // Dakgoot schoonmaken in Oisterwijk, Vught, Oss en Den Bosch: een eigen omschrijving in plaats van dezelfde zin met alleen een andere plaatsnaam (13-11-2026). De titel blijft gelijk, de andere gootpagina's houden de standaard. Sinds 14-11-2026 (ronde 4) ook Veghel, Boxtel, Sint-Michielsgestel, Waalwijk, Rosmalen en Drunen. Sinds 21-11-2026 (ronde 3) ook Vlijmen, Schijndel, Heusden en Berlicum, die nog de standaardzin hadden.
 const GOOT_SCHOON_OMSCHRIJVING: Record<string, string> = {
   oisterwijk: `Dakgoot schoonmaken in Oisterwijk, Moergestel of Haaren? Blad, naalden en mos eruit en de uitloop vrij. Eén goot: ${gotenPrijs} incl. btw. Stuur een foto.`,
