@@ -6,6 +6,7 @@
  */
 
 import { PRIJZEN, prijsVan, inclBtw } from "./prijzen";
+import { FOTOS } from "./fotos";
 
 const GOTEN_PRIJS = prijsVan("goot_reinigen");
 const LEK_PRIJS = prijsVan("daklekkage");
@@ -129,6 +130,8 @@ export const DIENSTEN: Dienst[] = [
     slug: "daklekkage",
     titel: "Daklekkage & spoed",
     vanafPrijs: LEK_PRIJS,
+    // 01-12-2026 ronde 2: echte foto's van Rens op de dienstpagina daklekkage. EchteFotos zoekt hier op soort 'lekkage', maar geen foto in fotos.ts heeft die soort, dus de pagina toonde geen eigen foto's. Alleen foto's waarvan het bijschrift over een plek gaat waar regen binnenkomt. De foto's komen rechtstreeks uit de goedgekeurde lijst FOTOS (fotos.ts), op hun code: rookgasafvoer door het pannendak, schoorsteen met loodslabben, kapotte pan bij de nok.
+    fotos: ["653b84", "173c1a", "f9152c"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
       { label: "Lood bij schoorsteen, muur of dakraam vervangen", href: "/diensten/lood-vervangen/" },
