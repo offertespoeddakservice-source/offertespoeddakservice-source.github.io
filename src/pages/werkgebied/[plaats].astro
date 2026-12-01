@@ -198,13 +198,14 @@ const schema = [
         <span class="stars"><span class="ster">★★★★★</span> <b>{SITE.reviews.score.toString().replace(".", ",")}</b> <a class="bron" href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot</a></span>
       </div>
       <h1>{H1_PER_PLAATS[p.slug] ? H1_PER_PLAATS[p.slug] : <>{titel}: goten, lekkage &amp; reparatie</>}</h1>
+      {/* 01-12-2026 ronde 3: in de inleiding eerst een foto sturen of bellen, daarna pas de Dak-APK. Op 'dakdekker + plaats' kwam in 28 dagen geen klik, en vanaf de plaatspagina's kwam sinds 25-11 geen tik op Bellen of WhatsApp. */}
       <p class="lead">
         {p.slug === "den-bosch"
           ? <>Spoed Dak Service is een dakdekker uit 's-Hertogenbosch voor daklekkage, losse dakpannen en dakgoten in de hele stad en de dorpen eromheen.</>
           : <>Spoed Dak Service is een dakdekker uit 's-Hertogenbosch voor daklekkage, losse dakpannen en dakgoten in {p.naam} en omgeving.</>}
         Zoek je een betrouwbare dakdekker in {p.naam}? Je krijgt mij, Rens, aan de lijn.
-        Twijfel je over de staat van je dak? Vraag de <a href="/dak-apk/">Dak-APK</a> aan (voor {apkPrijs}) voor een compleet fotorapport.
-        Weet je al wat er moet gebeuren? Dan hoor je gelijk een eerlijke, vaste prijs.
+        Stuur een foto van je dak of van de natte plek via WhatsApp, of bel me: dan zeg ik eerlijk wat ik zie, en je hoort de vaste prijs voordat ik begin.
+        Wil je je hele dak laten nakijken, met een rapport met foto's? Dat kan met de <a href="/dak-apk/">Dak-APK</a> (voor {apkPrijs}).
       </p>
       {/* 24-11-2026 ronde 3: dag en nacht bereikbaar met het nummer in gewone tekst bovenaan, zoals op de homepage (les 109). */}
       <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Dag en nacht bereikbaar (24/7):</strong> bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>.{(p.verweg || p.reistijd?.startsWith("±")) ? " Je hoort dan eerlijk wanneer ik kan komen." : ""}</p>
