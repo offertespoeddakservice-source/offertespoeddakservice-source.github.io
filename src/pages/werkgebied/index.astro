@@ -110,6 +110,13 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
           <EchteFotos bestanden={werkgebiedFotos} max={3} inline />
         </>
       )}
+      {/* 01-12-2026 ronde 3: de drie echte Werkspot-reviews, letterlijk zoals op /over/ (Rens 25-10: ja, met naam en plaats zoals op Werkspot). Geen review-schema. /werkgebied/: 632 vertoningen op plek 39,6, 0 tikken op Bellen of WhatsApp. */}
+      <h2 style="margin-top:36px;">Wat klanten op Werkspot zeggen</h2>
+      <p>Wat klanten over mijn werk schreven, letterlijk zoals het op Werkspot staat. Daar heb ik gemiddeld een {SITE.reviews.score.toString().replace(".", ",")} uit {SITE.reviews.werkspotAantal} reviews.</p>
+      <figure class="reviewkaart" style="margin:16px 0 0;"><span class="rster" aria-label="5 van 5 sterren">★★★★★</span><blockquote>„Dakgoten keurig netjes schoongemaakt zonder de rommel uit de goten op het terras of in de tuin te morsen. Aanrader!"</blockquote><figcaption>Ard-Jan, Tiel · goten reinigen</figcaption></figure>
+      <figure class="reviewkaart" style="margin:16px 0 0;"><span class="rster" aria-label="5 van 5 sterren">★★★★★</span><blockquote>„Snel en mooi dak geplaatst voor een hele nette prijs. Blij mee!"</blockquote><figcaption>F. Spolders, Zoetermeer · dakreparatie</figcaption></figure>
+      <figure class="reviewkaart" style="margin:16px 0 0;"><span class="rster" aria-label="5 van 5 sterren">★★★★★</span><blockquote>„Prima werk geleverd. Was flexibel in het plannen, dacht mee en kwam met oplossingen."</blockquote><figcaption>Roos, Oosterbeek · regenpijp vervangen</figcaption></figure>
+      <p style="margin-top:16px;"><a href={SITE.werkspotUrl} target="_blank" rel="noopener">Lees alle reviews op Werkspot</a></p>
     </div>
   </section>
   <section class="section section--soft">
