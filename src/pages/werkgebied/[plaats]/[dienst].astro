@@ -549,6 +549,17 @@ if (["daklekkage", "stormschade", "dakreparatie", "dakgoot-vervangen"].includes(
           </figure>
         </>
       )}
+      {/* 01-12-2026 ronde 3: echte Werkspot-review over een regenpijp vervangen, letterlijk zoals op de homepage en /over/ (Rens 25-10: ja). Geen review-schema. Dakgoot repareren per plaats: samen ruim 4400 vertoningen, 0 kliks en 0 tikken. */}
+      {d.slug === "dakgoot-vervangen" && (
+        <>
+          <p style="margin-top:18px;">Wat een klant op Werkspot schreef over het vervangen van een regenpijp:</p>
+          <figure class="reviewkaart" style="margin:12px 0 0;">
+            <span class="rster" aria-label="5 van 5 sterren">★★★★★</span>
+            <blockquote>„Prima werk geleverd. Was flexibel in het plannen, dacht mee en kwam met oplossingen."</blockquote>
+            <figcaption>Roos, Oosterbeek · regenpijp vervangen · <a href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot</a></figcaption>
+          </figure>
+        </>
+      )}
       {d.slug === "daklekkage" && (
         <>
           <h3>Foto's uit mijn werk</h3>
