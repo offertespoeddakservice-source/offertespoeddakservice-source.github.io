@@ -42,6 +42,7 @@
 // 01-12-2026 ronde 2: knop onder lekkage bij de kachelpijp (23 bezoeken, 12 kliks, 0 tikken), lekkage bij de aanbouw (19 bezoeken, 13 kliks, 0 tikken) en condens of lekkage op zolder (13 bezoeken) in de woorden van wie een lek heeft, net als bij lamp, knieschot en schuine wand. Titels blijven.
 // 01-12-2026 ronde 2: titel voor Google van kerstverlichting aan je dakgoot (680 vertoningen op plek 6,6, 2,65% klikt, titel nooit aangepast) en ijspegels aan je dakgoot (274 op plek 6,5, 1,8%), met wat je in het artikel leest. Kop, omschrijving en tekst blijven.
 // 01-12-2026 ronde 4: titel voor Google van nat badkamerplafond met lekkage vooraan (plek 5,2, 2 kliks uit 123 vertoningen, 1,6%; titel nooit aangepast). Kop, omschrijving en tekst blijven.
+// 01-12-2026 ronde 5: knop onder water achter de dakgoot (19 bezoeken, 14 kliks), water in de open haard (18 bezoeken, 11 kliks) en dak lekt bij sneeuw of vorst (9 bezoeken, 8 kliks) in de woorden van wie een lek heeft, net als bij lamp, knieschot, schuine wand, kachelpijp en aanbouw. Alle drie 0 tikken op Bellen of WhatsApp. Titels blijven.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
 import { prijsVan } from "./prijzen";
@@ -54,6 +55,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "kerstverlichting-dakgoot": { metaTitle: "Kerstverlichting aan je dakgoot zonder schade ophangen | Spoed Dak Service" },
   "ijspegels-aan-dakgoot": { metaTitle: "IJspegels aan je dakgoot: volle goot of lek? | Spoed Dak Service" },
   "lekkage-badkamer-plafond": { metaTitle: "Lekkage badkamerplafond: dak of condens? | Spoed Dak Service" },
+  "water-achter-dakgoot": { dienst: { label: "Bekijk: lekkende dakgoot laten repareren", href: "/diensten/dakgoot-vervangen/" } },
   "mos-op-dak-verwijderen": {
     secties: [
       { kop: "Is mos echt schadelijk?", tekst: [
@@ -256,14 +258,14 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lekkende-dakgoot-tijdelijk-oplossen": { metaTitle: "Lekkende dakgoot: tijdelijke oplossing | Spoed Dak Service" },
   "lekkende-dakgoot-verzekering": { metaTitle: "Natte muur door lekkende dakgoot: verzekerd? | Spoed Dak Service" },
   "nokvorsten-los": { metaTitle: "Nokvorst los of scheef na een storm? | Spoed Dak Service" },
-  "dak-lekt-bij-sneeuw-of-vorst": { metaTitle: "Dak lekt bij sneeuw, vorst of dooi? | Spoed Dak Service" },
+  "dak-lekt-bij-sneeuw-of-vorst": { metaTitle: "Dak lekt bij sneeuw, vorst of dooi? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lekkage-na-dakwerk-buren": { metaTitle: "Lekt het sinds dakwerk bij de buren? | Spoed Dak Service" },
   "gedeelde-dakgoot-lekt": { metaTitle: "Dakgoot met de buren lekt: wie repareert? | Spoed Dak Service" },
   "stormschade-eerste-hulp": { metaTitle: "Stormschade aan je dak: wat nu eerst? | Spoed Dak Service" },
   "dakgoot-hangt-door": { metaTitle: "Dakgoot hangt door, water blijft staan? | Spoed Dak Service" },
   "dakgoot-schoonmaken-huurder-of-verhuurder": { metaTitle: "Dakgoot schoonmaken: huurder of verhuurder? | Spoed Dak Service" },
   "afzuigkap-lekt-bij-regen": { metaTitle: "Afzuigkap lekt bij regen: dak of condens? | Spoed Dak Service" },
-  "schoorsteen-lekt-open-haard": { metaTitle: "Schoorsteen lekt bij regen in je open haard? | Spoed Dak Service" },
+  "schoorsteen-lekt-open-haard": { metaTitle: "Schoorsteen lekt bij regen in je open haard? | Spoed Dak Service", dienst: { label: "Bekijk: lek bij je schoorsteen laten dichtmaken", href: "/diensten/lood-vervangen/" } },
   // 30-11-2026 ronde 4: secties van golfplaten lekken met een zin naar de dienst golfplaten en dakplaten vervangen (artikel 780 vertoningen, 16 kliks; dienst 26 vertoningen).
   ...(GOLFPLATEN_DIENST ? { "golfplaten-lekken": {
     secties: [
