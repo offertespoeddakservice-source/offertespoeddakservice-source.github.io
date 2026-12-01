@@ -40,6 +40,7 @@
 // 30-11-2026 ronde 5: titel voor Google van dakonderhoud per seizoen zonder 'Dakonderhoud:' vooraan, zodat de dienst dakonderhoud die woorden voor zich heeft (uitleg 285 vertoningen op plek 46, dienst 74 op plek 74,3, allebei 0 kliks). 'Hoe vaak' blijft erin.
 // 01-12-2026 ronde 1: knop onder nat achter het knieschot en natte plek op de schuine wand in de woorden van wie een lek heeft (elk 14 bezoeken en 8 kliks, 0 tikken), net als bij water uit je lamp op 30-11; en de knop onder wat kost een dakdekker (titel 'Dakreparatie kosten') naar de dienstpagina dakreparatie in plaats van naar /prijzen/.
 // 01-12-2026 ronde 2: knop onder lekkage bij de kachelpijp (23 bezoeken, 12 kliks, 0 tikken), lekkage bij de aanbouw (19 bezoeken, 13 kliks, 0 tikken) en condens of lekkage op zolder (13 bezoeken) in de woorden van wie een lek heeft, net als bij lamp, knieschot en schuine wand. Titels blijven.
+// 01-12-2026 ronde 2: titel voor Google van kerstverlichting aan je dakgoot (680 vertoningen op plek 6,6, 2,65% klikt, titel nooit aangepast) en ijspegels aan je dakgoot (274 op plek 6,5, 1,8%), met wat je in het artikel leest. Kop, omschrijving en tekst blijven.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
 import { prijsVan } from "./prijzen";
@@ -49,6 +50,8 @@ const GOLFPLATEN_DIENST = DIENSTEN.some((d) => d.slug === "golfplaten-vervangen"
 const DAKONDERHOUD_DIENST = DIENSTEN.some((d) => d.slug === "dakonderhoud" && !d.verborgen);
 
 export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" | "faq" | "dienst" | "metaTitle" | "metaDescription">>> = {
+  "kerstverlichting-dakgoot": { metaTitle: "Kerstverlichting aan je dakgoot zonder schade ophangen | Spoed Dak Service" },
+  "ijspegels-aan-dakgoot": { metaTitle: "IJspegels aan je dakgoot: volle goot of lek? | Spoed Dak Service" },
   "mos-op-dak-verwijderen": {
     secties: [
       { kop: "Is mos echt schadelijk?", tekst: [
