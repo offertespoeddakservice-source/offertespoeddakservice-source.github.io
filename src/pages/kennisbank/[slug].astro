@@ -486,6 +486,10 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
       {!LEK_ARTIKELEN.has(a.slug) && !STORM_ARTIKELEN.has(a.slug) && GOOT_ZIJBLOK.has(a.slug) && (
         <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Lekt je goot of loopt hij over?</strong> Stuur een foto via <a href={waHref("Hallo, ik heb een vraag over mijn dakgoot. Ik stuur je een foto.")} style="color:inherit; text-decoration:underline;">WhatsApp</a> of bel <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>, dag en nacht. Dan hoor je vooraf wat het kost.</p>
       )}
+      {/* 01-12-2026 ronde 3: ook de uitleg over pannen en dakreparatie krijgt bovenaan een regel om te bellen of te appen, zoals de lekkage-, storm- en gootartikelen. Niet bij wat-kost-een-dakdekker, die vannacht al een andere knop kreeg. */}
+      {REPARATIE_ARTIKELEN.has(a.slug) && !LEK_ARTIKELEN.has(a.slug) && !STORM_ARTIKELEN.has(a.slug) && !GOOT_ZIJBLOK.has(a.slug) && a.slug !== "wat-kost-een-dakdekker" && (
+        <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Ligt er een pan los, scheef of kapot?</strong> Bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>, ook 's avonds en in het weekend. Je krijgt mij zelf aan de lijn, Rens, dakdekker uit 's-Hertogenbosch.</p>
+      )}
     </div>
   </section>
 
