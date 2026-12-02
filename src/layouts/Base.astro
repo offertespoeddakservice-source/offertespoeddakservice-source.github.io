@@ -100,6 +100,13 @@ const kruimelNaam = (seg: string) => {
   return tekst.charAt(0).toUpperCase() + tekst.slice(1);
 };
 const crumbs =path !== "/" ? path.split("/").filter(Boolean) : [];
+// 02-12-2026 ronde 2: op de pagina's per plaats en klus (/werkgebied/<plaats>/<klus>/) heet de plaats in het kruimelpad 'Dakdekker in <plaats>' en de laatste stap '<klus> in <plaats>', zichtbaar en in BreadcrumbList. Op alle andere pagina's blijft het kruimelpad gelijk.
+const isKlusPad = crumbs.length === 3 && crumbs[0] === "werkgebied";
+const kruimelLabel = (seg: string, i: number) => {
+  if (isKlusPad && i === 1) return `Dakdekker in ${kruimelNaam(seg)}`;
+  if (isKlusPad && i === 2) return `${kruimelNaam(seg)} in ${kruimelNaam(crumbs[1])}`;
+  return kruimelNaam(seg);
+};
 const breadcrumbSchema = crumbs.length
   ? {
       "@context": "https://schema.org",
@@ -109,7 +116,7 @@ const breadcrumbSchema = crumbs.length
         ...crumbs.map((seg, i) => ({
           "@type": "ListItem",
           position: i + 2,
-          name: kruimelNaam(seg),
+          name: kruimelLabel(seg, i),
           item: new URL("/" + crumbs.slice(0, i + 1).join("/") + "/", SITE.url).href,
         })),
       ],
@@ -237,9 +244,9 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
             <Fragment>
               <span class="sep" aria-hidden="true">›</span>
               {i === crumbs.length - 1 ? (
-                <span aria-current="page">{kruimelNaam(seg)}</span>
+                <span aria-current="page">{kruimelLabel(seg, i)}</span>
               ) : (
-                <a href={"/" + crumbs.slice(0, i + 1).join("/") + "/"}>{kruimelNaam(seg)}</a>
+                <a href={"/" + crumbs.slice(0, i + 1).join("/") + "/"}>{kruimelLabel(seg, i)}</a>
               )}
             </Fragment>
           ))}
