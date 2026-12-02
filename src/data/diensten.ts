@@ -1184,7 +1184,8 @@ export const DIENSTEN: Dienst[] = [
     vanafPrijs: "stuur een foto",
     h1: "Dakrenovatie: versleten pannen, lood, nok en goten in één keer aangepakt",
     kort: "Versleten dak grondig opknappen: pannen, lood, nok en goten in één keer aangepakt.",
-    metaTitle: "Dakrenovatie Den Bosch & regio | Spoed Dak Service",
+    // 02-12-2026 ronde 3: titel met de woorden die al op de pagina staan (244 vertoningen op plek 53,3, 0 kliks; titel nooit aangepast). Zonder 'dak vervangen', de reden van afkeuren op 30-11.
+    metaTitle: "Dakrenovatie: oud pannendak vernieuwen | Spoed Dak Service",
     metaDescription:
       "Dakrenovatie in de regio Den Bosch en verder in Brabant: versleten pannen, lood en nok vernieuwd, op wens met nieuwe folie en panlatten. Prijs vooraf.",
     icoon: "🏚",
