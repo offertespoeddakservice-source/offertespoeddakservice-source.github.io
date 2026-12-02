@@ -953,8 +953,9 @@ export const DIENSTEN: Dienst[] = [
     kort: "Een nieuwe doorvoer door je pannendak, netjes en waterdicht aangesloten op de pannen.",
     // 24-11-2026 ronde 1: titel zoals mensen zoeken ('plaatsen dakdoorvoer pannendak' 41 vertoningen op plek 10,3, 0 kliks).
     metaTitle: "Dakdoorvoer plaatsen in je pannendak | Spoed Dak Service",
+    // 02-12-2026 ronde 3: omschrijving begint met een nieuwe doorvoer plaatsen ('plaatsen dakdoorvoer pannendak' 87 vertoningen op plek 11,6, 0 kliks). Titel, kop, intro en vragen blijven.
     metaDescription:
-      "Lekt het langs een pijp door je dak, of moet er een afvoer voor ventilatie of afzuiging door? Ik maak de doorvoer dicht of plaats een nieuwe. Stuur een foto.",
+      "Nieuwe dakdoorvoer in je pannendak voor ventilatie, afzuiging of een warmtepomp, of een lekkende doorvoer dicht? Ik leg een passende doorvoerpan. Stuur een foto.",
     icoon: "🧰",
     geenAfbeelding: true,
     fotos: ["/fotos/rookgasafvoer-door-pannendak-653b84.webp"],
