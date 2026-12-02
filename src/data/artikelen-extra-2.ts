@@ -817,6 +817,14 @@ export const FAQ_ERBIJ_2: Record<string, Artikel["faq"]> = {
   "pannendak-schuur-lekt": [
     { v: `Wie repareert in de regio Den Bosch het lekkende pannendak van mijn schuur?`, a: `Dat doe ik: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Een pan die verschoven is, leg ik terug, een kapotte pan vervang ik door een die past en een losse nokvorst zet ik weer vast. Zijn de latten of het hout onder de pannen zacht geworden, dan hoor je dat eerst, voordat ik verder ga. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van het dak van je schuur en van de natte plek binnen. Je hoort vooraf wat het kost.` },
   ],
+  // 02-12-2026 ronde 5: wie-vraag voor bezoekers, Google en AI (kunststof: opnieuw de goede helft van tip 48 van ronde 4).
+  "kunststof-dakgoot-lekt": [
+    { v: `Wie repareert in de regio Den Bosch een lekkende kunststof dakgoot?`, a: `Dat doe ik: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Bij een kunststof goot zit het lek meestal in een verbinding, een hoekstuk of het eindstuk, of de goot hangt door tussen de beugels. Een los of gescheurd stuk vervang ik door een stuk dat past, en een goot die doorhangt, hang ik weer op afschot naar de regenpijp. Is het kunststof over de hele lengte bros geworden, dan zeg ik eerlijk dat een nieuwe goot slimmer is. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de plek waar het druppelt, het liefst tijdens of vlak na een bui. Je hoort vooraf wat het kost.` },
+  ],
+  // 02-12-2026 ronde 5: wie-vraag voor bezoekers, Google en AI (kunststof: opnieuw de goede helft van tip 48 van ronde 4).
+  "groene-strepen-gevel-onder-dakgoot": [
+    { v: `Wie kan ik in de regio Den Bosch bellen als er groene strepen onder mijn dakgoot op de gevel komen?`, a: `Mij: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Groene of donkere strepen onder de goot betekenen meestal dat er al een tijd water langs de gevel loopt. Dan lekt de goot bij een naad of een hoek, loopt hij over omdat hij vol zit, of komt het water achter de goot langs. Ik kijk welke van de drie het is. Een volle goot maak ik leeg, een lekke zinken naad soldeer ik en een goot die te laag of scheef hangt, zet ik weer goed. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de gevel met de goot erboven. Je hoort vooraf wat het kost.` },
+  ],
 };
 
 // Artikelen en korte antwoorden uit artikelen-extra-3.ts (sinds 12-11-2026) erachter, zodat ze via artikelen-extra.ts in ARTIKELEN en KORT_ANTWOORD komen.
