@@ -36,6 +36,13 @@ if ((d.vanafPrijs ?? "").includes("p/")) delete serviceSchema.offers;
 // 24-11-2026 ronde 3: dag en nacht bereikbaar ook bij de dienstpagina's met een regel Spoed in In het kort (dezelfde lijst als SPOED_DIENSTEN).
 // 01-12-2026 ronde 5: ook dakgoot repareren of vervangen dag en nacht bereikbaar in de gegevens, gelijk aan de tien gootpagina's per plaats sinds 29-11.
 if (["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren", "windveer-vervangen", "golfplaten-vervangen", "dakgoot-vervangen"].includes(d.slug)) serviceSchema.hoursAvailable = { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" };
+// 02-12-2026 ronde 2: hoe je Rens voor deze klus bereikt, ook in de gegevens voor Google en AI (availableChannel), gelijk aan de plaatspagina's sinds 01-12. Bellen en WhatsApp zijn op de hele site dag en nacht bereikbaar (balk bovenaan).
+serviceSchema.availableChannel = {
+  "@type": "ServiceChannel",
+  serviceUrl: `${SITE.url}/diensten/${d.slug}/`,
+  availableLanguage: { "@type": "Language", name: "Nederlands", alternateName: "nl" },
+  servicePhone: { "@type": "ContactPoint", telephone: `+${SITE.telefoonE164}`, contactType: "customer service", availableLanguage: ["nl"], hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" } },
+};
 const faqSchema = d.faq.length
   ? {
       "@context": "https://schema.org",
