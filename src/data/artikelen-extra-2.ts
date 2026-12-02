@@ -801,6 +801,10 @@ export const FAQ_ERBIJ_2: Record<string, Artikel["faq"]> = {
   "dakgoot-zink-of-kunststof": [
     { v: `Wie hangt in de regio Den Bosch een nieuwe dakgoot op, van zink of van kunststof?`, a: `Dat doe ik: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Eerst kijk ik of je oude goot nog te repareren is, want vaak is een naad solderen of een hoekstuk vervangen genoeg. Moet er een nieuwe goot komen, dan hang ik hem op met een klein beetje afschot naar de regenpijp. Bij zink soldeer ik de naden en hoeken, bij kunststof gaan de stukken in elkaar met passende verbindingen. Woon je in een monument of een beschermd stadsgezicht, vraag dan eerst bij de gemeente na of kunststof mag. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de goot vanaf de straat, dan hoor je vooraf wat het kost.` },
   ],
+  // 02-12-2026 ronde 4: vraag in de woorden van de zoeker ('sneldekpannen laten vervangen' 70 vertoningen op plek 41, 0 kliks). Folie en panlatten alleen als de klant dat wil (Rens 03-11).
+  "sneldekpannen-vervangen": [
+    { v: `Kan ik mijn sneldekpannen laten vervangen door gewone pannen?`, a: `Ja, maar dan gaat het om een heel dakvlak en niet om één pan. Sneldekpannen zijn groter dan de meeste andere pannen, en daarom liggen de panlatten eronder verder uit elkaar. Komen er andere pannen op, dan moeten er nieuwe panlatten op de afstand die bij die pan hoort, en als je dat wilt komt er meteen nieuwe folie onder. Gaat het alleen om een paar kapotte of verschoven sneldekpannen, dan vervang ik die door een pan die past, en hoeft de rest niet te wijken. Stuur een paar foto's van je dak vanaf de straat en, als het lukt, van de onderkant op zolder. Dan zeg ik eerlijk of repareren nog kan of dat vernieuwen slimmer is. Je hoort vooraf wat het kost.` },
+  ],
 };
 
 // Artikelen en korte antwoorden uit artikelen-extra-3.ts (sinds 12-11-2026) erachter, zodat ze via artikelen-extra.ts in ARTIKELEN en KORT_ANTWOORD komen.
