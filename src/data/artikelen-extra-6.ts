@@ -675,7 +675,8 @@ export const ARTIKELEN_EXTRA_6: Artikel[] = [
         `Stuur een foto van het zinken dak vanaf de straat of uit een raam boven, en een foto van de natte plek binnen. Zet erbij of het nat wordt bij elke bui, alleen bij harde wind of ook als het droog is. Dan zie ik vaak al waar ik moet zoeken. Ik kijk eerst waar het water echt binnenkomt, en je hoort vooraf wat het kost. Zie ook <a href="/diensten/dakgoot-solderen/">zink solderen</a> en <a href="/diensten/daklekkage/">daklekkage opsporen en repareren</a>.`,
       ] },
     ],
-    dienst: { label: `Bekijk: daklekkage opsporen en repareren`, href: `/diensten/daklekkage/` },
+    // 02-12-2026 ronde 2: knop naar de klus die bij een lekke zinken naad hoort ('zinken dak repareren' 192 vertoningen op plek 47,3, 0 kliks). De dienstpagina heeft al een vraag over een zinken dakje op een erker of luifel.
+    dienst: { label: `Bekijk: een lekke zinken naad laten solderen`, href: `/diensten/dakgoot-solderen/` },
     faq: [
       { v: `Kan een lek in een zinken dak gesoldeerd worden?`, a: `Vaak wel, als het om een open naad of een klein gaatje gaat en het zink eromheen nog stevig is. Solderen kan alleen op schoon en droog zink, dus bij regen of vorst wacht ik op een droge dag. Is het zink over een groot stuk dun, dan zeg ik eerlijk dat solderen het niet lang houdt.` },
       { v: `Hoe lang gaat een zinken dak mee?`, a: `Vaak tientallen jaren, als het water goed weg kan en er geen blad of mos op blijft liggen. Op plekken waar het lang nat blijft, wordt het zink het eerst dun. Een open naad of een losse strook langs de muur is meestal eerder aan de beurt dan het zink zelf.` },
