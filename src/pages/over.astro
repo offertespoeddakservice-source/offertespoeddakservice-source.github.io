@@ -51,6 +51,8 @@ const KIEZEN = [
         // 30-11-2026 ronde 2: waar Rens werkt en in welke taal, gelijk aan de bedrijfsgegevens in Base.astro.
         workLocation: { "@type": "Place", name: SITE.basisplaats, address: { "@type": "PostalAddress", addressLocality: SITE.basisplaats, addressRegion: "Noord-Brabant", addressCountry: "NL" } },
         knowsLanguage: "nl",
+        // 02-12-2026 ronde 2: het beroep ook als Occupation met de plaats, gelijk aan jobTitle en workLocation hierboven. Geen jaren ervaring (vraag aan Rens staat nog open).
+        hasOccupation: { "@type": "Occupation", name: "Dakdekker", occupationLocation: { "@type": "City", name: "'s-Hertogenbosch" } },
       },
     },
     {
