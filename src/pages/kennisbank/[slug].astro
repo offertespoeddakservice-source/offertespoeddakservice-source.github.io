@@ -444,6 +444,9 @@ const toonGootHub = GOOT_PLEK_SET.has(a.slug) && a.slug !== "dakgoot-lekt" && AR
 // 01-12-2026 ronde 4: storm- en winterartikelen die een oude antenne of het lood bij de schoorsteen noemen, linken naar de dienst antenne of schotel weghalen (plek 8,9, 5,3% klikt, de beste klikratio van de dienstpagina's). Niet als het artikel daar zelf al naar linkt.
 const ANTENNE_ZIN = new Set(["schoorsteen-na-storm", "dakpannen-klapperen-bij-wind", "storm-op-komst-dak", "blikseminslag-dak", "dak-winterklaar-maken"]);
 const toonAntenne = ANTENNE_ZIN.has(a.slug) && !a.secties.some((s) => s.tekst.some((t) => t.includes('/diensten/antenne-verwijderen/')));
+// 02-12-2026 ronde 4: een gewone zin naar de dienst windveer vervangen bij vijf stormartikelen, voor de winterstormen. Niet als het artikel al naar die dienst linkt.
+const WINDVEER_ZIN = new Set(["stormschade-eerste-hulp", "gevelpannen-los", "dakpannen-klapperen-bij-wind", "storm-op-komst-dak", "wachten-op-dakdekker-na-storm"]);
+const toonWindveer = WINDVEER_ZIN.has(a.slug) && !a.secties.some((s) => s.tekst.some((t) => t.includes("/diensten/windveer-vervangen/")));
 const PLAT_WATER = [{ slug: "noodoverloop-plat-dak", anker: "water uit de noodoverloop" }, { slug: "regenpijp-loost-op-dak", anker: "een regenpijp die op je platte dak uitkomt" }, { slug: "zinken-dak-lekt", anker: "een dakje van zink" }, { slug: "welke-dakbedekking-heb-ik", anker: "welke dakbedekking er op je dak ligt" }];
 const PLAT_WATER_SET = new Set([...PLAT_WATER.map((w) => w.slug), "water-blijft-staan-op-plat-dak", "plat-dak-lekt-bij-afvoer", "wat-kost-plat-dak-repareren", "plat-dak-vervangen-of-repareren", "plat-dak-onderhouden", "plat-dak-met-grind-lekt", "lekkage-bij-aanbouw", "garagebox-dak-lekt", "epdm-dak-lekt", "dakleer-repareren"]);
 const platWaterLinks = PLAT_WATER_SET.has(a.slug) ? PLAT_WATER.filter((w) => w.slug !== a.slug && ARTIKELEN.some((x) => x.slug === w.slug && !x.verborgen)) : [];
@@ -600,6 +603,7 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
           <p>Woon je verder weg, in <a href="/werkgebied/eindhoven/">Eindhoven</a>, <a href="/werkgebied/helmond/">Helmond</a>, <a href="/werkgebied/breda/">Breda</a> of <a href="/werkgebied/wijchen/">Wijchen</a>? Ook daar kom ik, en zo'n klus plan ik vooraf met je in.</p>
         )}
         {toonAntenne && (<p>Staat er nog een oude antenne of schotel op je dak die je niet meer gebruikt? Bij storm trekt de wind aan de mast en de beugel, en waar hij vastzit kan het gaan lekken. Ik haal hem weg en maak het dak daar weer dicht: <a href="/diensten/antenne-verwijderen/">antenne of schotel weghalen</a>.</p>)}
+        {toonWindveer && (<p>Hangt na de storm de houten plank langs de schuine zijkant van je dak los, de windveer? Blijf er dan onder weg en trek er niet zelf aan. Hoe ik een losse windveer vastzet of een rotte vervang, en de pannen erboven weer goed leg, lees je bij <a href="/diensten/windveer-vervangen/">windveer vervangen of vastzetten</a>.</p>)}
         <a class="btn btn--primary" href={a.dienst.href.endsWith("/") ? a.dienst.href : a.dienst.href + "/"} style="margin-top:8px;">{a.dienst.label}</a>
       </article>
       <aside>
