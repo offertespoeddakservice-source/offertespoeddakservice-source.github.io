@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { SITE, telHref, waHref } from "../../site.config.ts";
 import { ARTIKELEN } from "../../data/artikelen.ts";
+import EchteFotos from "../../components/EchteFotos.astro";
 // Kennisbank in groepjes per onderwerp, lekkage eerst. Artikelen die nergens in staan komen in de laatste groep.
 // 22-11-2026 ronde 3: lekt tijdens verbouwing, water van de buren op je dak en droge nok of specie gekoppeld (bleven in ronde 2 liggen, omdat de koppel-tip draaide voordat ze bestonden).
 // 22-11-2026 ronde 5: bliksem op je dak, schade door bouwwerk in de straat en dakdekker failliet gekoppeld, altijd toegevoegd.
@@ -186,4 +187,6 @@ const lijstSchema = {
       </ul>
     </div>
   </section>
+  {/* 02-12-2026 ronde 5: echte foto's van Rens (uit fotos.ts), met de kop binnen de component en zonder plaatsnaam. Zonder foto's toont de component niets (opnieuw tip 30 van ronde 2). */}
+  <EchteFotos soort="pannen" max={3} titel="Foto's uit mijn werk" />
 </Base>
