@@ -50,6 +50,8 @@ export const ARTIKELEN_EXTRA_3: Artikel[] = [
       { v: `Kan het ook de kilgoot zijn?`, a: `Een kilgoot ligt in een binnenhoek, waar twee dakvlakken naar elkaar toe aflopen, zoals bij een huis in de vorm van een L. Een hoekkeper is juist een buitenhoek, een rug. Lekt het in een binnenhoek, lees dan het artikel over een lekkende kilgoot.` },
       { v: `Is een lekkende hoekkeper spoed?`, a: `Druppelt het binnen, of ligt er een vorst of een stuk specie op straat of in de tuin, dan wel: bel of app me met een foto. Is het een kleine vlek die na de bui weer opdroogt, dan kan het vaak een paar dagen wachten. Wacht niet tot de volgende storm, want een losse vorst op een schuine lijn waait er makkelijk af.` },
       { v: `Moet ik thuis zijn als je komt?`, a: `Niet per se. Kan ik van buiten bij de hoekkeper en spreken we de prijs vooraf af, dan kan ik een losse vorst ook vastzetten als je niet thuis bent. Lekt het binnen, dan is het fijn als ik even op zolder kan kijken.` },
+      // 02-12-2026 ronde 3: wie-vraag voor bezoekers, Google en AI.
+      { v: `Wie repareert in de regio Den Bosch een hoekkeper die lekt?`, a: `Dat doe ik: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Op de hoekkeper, de schuine hoek waar twee dakvlakken samenkomen, liggen vorsten net als op de nok. Ligt er een vorst los, is de specie eronder gaan brokkelen of is een pan langs de hoek gaan schuiven, dan zet ik die weer vast of vervang ik wat kapot is. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van die hoek van je dak vanaf de straat en van de natte plek binnen. Je hoort vooraf wat het kost.` },
     ],
   },
   {
@@ -348,6 +350,8 @@ export const ARTIKELEN_EXTRA_3: Artikel[] = [
       { v: `Is water uit het zolderluik spoed?`, a: `Druppelt het, of zit de natte plek bij een lamp of stopcontact, dan wel: zet de groep uit en bel of app me met een foto. Gaat het om een paar druppels na een koude nacht die weer opdrogen, dan is het meestal condens en geen spoed, maar laat het wel nakijken.` },
       { v: `Helpt het als het luik beter sluit?`, a: `Tegen condens vaak wel: een luik dat goed sluit, houdt de warme, vochtige lucht beneden. Tegen een lek in het dak helpt het niet, want dan blijft het water op zolder doorlopen. Kijk dus eerst of het alleen bij regen nat wordt.` },
       { v: `Ik heb alleen een klein luik en kom niet goed op zolder. Kun je dan toch kijken?`, a: `Meestal wel. Zet de spullen onder het luik opzij, zodat ik erbij kan. Stuur vooraf een foto van de natte plek en van je dak vanaf de straat, dan weet ik waar ik moet beginnen. Je hoort vooraf wat het kost.` },
+      // 02-12-2026 ronde 3: wie-vraag voor bezoekers, Google en AI.
+      { v: `Wie kan ik in de regio Den Bosch bellen als er bij regen water uit mijn zolderluik komt?`, a: `Mij: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Water uit het zolderluik komt bijna altijd van verder weg: het loopt over de zoldervloer naar het luik, omdat dat de laagste plek of een kier is. Ik ga op zolder na waar het spoor begint, en kijk daarna op het dak naar de pannen, de nok, het lood en de pijpen die erboven zitten. Die plek maak ik dicht. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Zet een bak onder het luik en stuur een foto van de natte plek. Je hoort vooraf wat het kost.` },
     ],
   },
   {
