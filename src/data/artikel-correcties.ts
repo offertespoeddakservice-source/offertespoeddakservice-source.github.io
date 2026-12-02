@@ -44,6 +44,7 @@
 // 01-12-2026 ronde 4: titel voor Google van nat badkamerplafond met lekkage vooraan (plek 5,2, 2 kliks uit 123 vertoningen, 1,6%; titel nooit aangepast). Kop, omschrijving en tekst blijven.
 // 01-12-2026 ronde 5: knop onder water achter de dakgoot (19 bezoeken, 14 kliks), water in de open haard (18 bezoeken, 11 kliks) en dak lekt bij sneeuw of vorst (9 bezoeken, 8 kliks) in de woorden van wie een lek heeft, net als bij lamp, knieschot, schuine wand, kachelpijp en aanbouw. Alle drie 0 tikken op Bellen of WhatsApp. Titels blijven.
 // 02-12-2026 ronde 1: titel voor Google van vorstschade aan dakpannen met wat je in de goot ziet (189 vertoningen op plek 9,4, 1,6% klikt, titel nooit aangepast). Kop, omschrijving en tekst blijven.
+// 02-12-2026 ronde 3: titel voor Google van vijf uitlegpagina's op plek 5 tot 12 met 0 kliks (tak of boom 81 vertoningen op plek 6,4, schotel of antenne 63 op 11, klapperen 43 op 8,3, vuurwerk 42 op 5,6, lood of loodvervanger 53 op 11,6), met de situatie die mensen herkennen. Titels nooit aangepast. Kop, omschrijving en tekst blijven.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
 import { prijsVan } from "./prijzen";
@@ -132,7 +133,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "bakgoot-lekt": { dienst: { label: "Bekijk: bakgoot repareren", href: "/diensten/bakgoot-repareren/" } },
   "dak-lekt-bij-harde-wind": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" } },
   "dakpannen-vastzetten-tegen-storm": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" }, metaTitle: "Dakpannen vastzetten met stormhaken? | Spoed Dak Service" },
-  "dakpannen-klapperen-bij-wind": { dienst: { label: "Bekijk: spoed dakreparatie", href: "/diensten/dakreparatie/" } },
+  "dakpannen-klapperen-bij-wind": { metaTitle: "Getik of geklapper op je dak bij wind: wat zit los? | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie", href: "/diensten/dakreparatie/" } },
   "isolatie-nat-na-lekkage": { metaTitle: "Natte isolatie na een daklek: wat nu? | Spoed Dak Service", metaDescription: "Isolatie nat door een daklek? Een klein stuk droogt vaak weer, maar is het ingezakt of ruikt het muf, dan moet het eruit. Eerst moet het lek dicht." },
   "plat-dak-vervangen-of-repareren": { metaTitle: "Dakbedekking vervangen of nog repareren? | Spoed Dak Service" },
   "veranda-of-overkapping-lekt": { metaTitle: "Veranda of overkapping lekt? Zo vind je het lek | Spoed Dak Service" },
@@ -334,4 +335,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     dienst: { label: "Bekijk: golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" },
   }, "welke-golfplaten-heb-ik": { dienst: { label: "Bekijk: golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" } } } : {}),
   ...(DAKONDERHOUD_DIENST ? { "dakonderhoud-per-seizoen": { dienst: { label: "Bekijk: dakonderhoud", href: "/diensten/dakonderhoud/" }, metaTitle: "Je dak per seizoen nakijken: wat en hoe vaak? | Spoed Dak Service" } } : {}),
+  "tak-of-boom-op-dak": { metaTitle: "Boom of tak op je dak na storm: wie haalt hem weg? | Spoed Dak Service" },
+  "lekkage-bij-schotel-of-antenne": { metaTitle: "Lekt het bij je schotel of antenne? Zo vind je het | Spoed Dak Service" },
+  "vuurwerk-schade-dak": { metaTitle: "Vuurwerkpijl in je goot of een kapotte dakpan? | Spoed Dak Service" },
+  "lood-of-loodvervanger": { metaTitle: "Lood of loodvervanger bij je schoorsteen: wat kies je? | Spoed Dak Service" },
 };
