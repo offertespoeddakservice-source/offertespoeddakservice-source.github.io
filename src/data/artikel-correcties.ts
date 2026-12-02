@@ -436,4 +436,72 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lekkage-bij-schotel-of-antenne": { metaTitle: "Lekt het bij je schotel of antenne? Zo vind je het | Spoed Dak Service" },
   "vuurwerk-schade-dak": { metaTitle: "Vuurwerkpijl in je goot of een kapotte dakpan? | Spoed Dak Service" },
   "lood-of-loodvervanger": { metaTitle: "Lood of loodvervanger bij je schoorsteen: wat kies je? | Spoed Dak Service" },
+  // 02-12-2026 ronde 5: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
+  "daktrim-lekt": {
+    secties: [
+      { kop: `Lekt het nu? Eerst dit`, tekst: [
+        `Zet een emmer onder de druppel, haal spullen weg bij de natte muur en maak een foto van de plek. Ga niet zelf het platte dak op als het nat is of waait, ook niet als het een laag dak is. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+      { kop: `Wat een daktrim doet`, tekst: [
+        `De daktrim is een strip, meestal van aluminium, die rondom op de rand van het platte dak zit. De dakbedekking loopt over de rand en zit onder of tegen de trim vast. Zo kan de wind niet onder de bedekking komen, en loopt het water niet achter de rand langs de muur. De trim bestaat uit losse stukken van een paar meter, met op de naden en in de hoeken een koppelstuk.`,
+      ] },
+      { kop: `Waar het langs de rand meestal lekt`, tekst: [
+        `Op de naad tussen twee stukken trim. Aluminium zet uit als het warm is en krimpt als het koud is. Na een paar jaar staat een naad of een hoekstuk dan een stukje open, en daar loopt het water achter de trim.`,
+        `Waar de dakbedekking op de trim aansluit. Krimpt de bedekking na veel jaren, of is hij aan de rand losgeraakt, dan trekt hij een stukje van de trim af. Het water komt dan onder de bedekking en loopt via de rand naar binnen.`,
+        `Na een storm. Bij harde wind pakt de wind de rand als eerste. Zit de trim niet goed vast, dan gaat hij omhoog en klapt de bedekking eronder een stukje open. Daarna loopt de regen er zo onder.`,
+        `Waar de afvoer door de rand gaat. Daar zit een aansluiting die na jaren kan gaan lekken, vooral als er vaak water blijft staan. Zie ook <a href="/kennisbank/water-blijft-staan-op-plat-dak/">water blijft staan op je platte dak</a>.`,
+      ] },
+      { kop: `Zo zie je het`, tekst: [
+        `Binnen zie je een natte strook of een vochtrand op het plafond langs de buitenmuur van de aanbouw, of een vochtige plek bovenin die muur. Buiten zie je soms een donkere of groene streep op de gevel, net onder de rand. Kijk ook vanuit een raam boven naar de rand van het dak: staat de trim ergens omhoog, zit er een kier op een hoek of ligt er een stuk trim scheef, maak er dan een foto van.`,
+        `Zit de natte plek niet aan de buitenrand, maar langs de muur van het huis, waar het platte dak tegen de gevel aansluit? Dan is het meestal de aansluiting op de muur. Lees dan <a href="/kennisbank/lekkage-bij-aanbouw/">lekkage bij de aanbouw</a>.`,
+      ] },
+      { kop: `Wat je zelf beter niet doet`, tekst: [
+        `Smeer geen kit op de naad van de trim of tussen de trim en de bedekking. Dat houdt soms een paar maanden, maar door het uitzetten en krimpen scheurt het weer open, en dan loopt het water achter de kit verder. Trek ook niet aan een trim die na een storm omhoog staat: dan scheurt de bedekking eronder verder.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst langs de hele rand: de naden en hoeken van de trim, hoe de dakbedekking erop aansluit en of de trim nog stevig vastzit. Zit een stuk trim los, dan zet ik het weer vast. Staat een naad of hoek open, dan maak ik die dicht. Is de dakbedekking aan de rand losgeraakt, dan maak ik die aansluiting weer dicht. Is de bedekking over een groter stuk versleten, dan zeg ik eerlijk dat vervangen slimmer is. Lees ook <a href="/kennisbank/plat-dak-vervangen-of-repareren/">plat dak: repareren of vervangen</a> en <a href="/diensten/platte-daken/">platte daken</a>.`,
+      ] },
+      { kop: `Bij jou in de buurt`, tekst: [
+        `Een daktrim zit op bijna elk plat dak, of het nu om een aanbouw, garage, berging of schuur gaat. Meer over een lekkend plat dak lees je bij <a href="/diensten/platte-daken/">plat dak repareren of vervangen</a>. Staat de rand na een storm omhoog, kijk dan bij stormschade in <a href="/werkgebied/den-bosch/stormschade/">Den Bosch</a>, <a href="/werkgebied/rosmalen/stormschade/">Rosmalen</a> of <a href="/werkgebied/vught/stormschade/">Vught</a>: daar lees je hoe ik eerst afdek en daarna herstel. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Een stuk trim vastzetten of een open naad dichtmaken valt meestal onder een gerichte lekreparatie: ${inclBtw("daklekkage")}, inclusief het zoeken en het materiaal. Moet de trim over de hele lengte nieuw, of een groter stuk van de bedekking langs de rand opnieuw, dan is het meer werk. Ook dan hoor je vooraf de vaste prijs.`,
+      ] },
+    ],
+  },
+  // 02-12-2026 ronde 5: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
+  "erker-lekt": {
+    secties: [
+      { kop: `Lekt het nu? Eerst dit`, tekst: [
+        `Leg een handdoek op de vensterbank of zet een emmer onder de druppel, en haal gordijnen en spullen weg. Maak een foto van de natte plek. Ga niet op het dakje staan: een erker of luifel is vaak licht gebouwd en niet gemaakt om op te lopen, en van een ladder ernaast val je zo. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+      { kop: `Zo zit een erker of luifel aan je huis`, tekst: [
+        `Het dakje ligt tegen de gevel aan. Waar het de muur raakt, zit een strook lood of zink die met de bovenrand in de muur is vastgezet en over het dakje heen valt. Die strook leidt het water dat langs de gevel naar beneden loopt over het dakje heen, in plaats van erachter. Op het dakje zelf ligt dakbedekking, zink of soms een paar pannen, en aan de voorkant zit een klein gootje of een rand waar het water vanaf loopt.`,
+      ] },
+      { kop: `Waar het meestal lekt`, tekst: [
+        `De strook tegen de gevel. Na veel jaren komt de bovenrand los uit de muur, of er komt een scheur in een hoek. Dan loopt het water van de gevel achter de strook langs naar binnen, en dat zie je boven het raam of in een hoek van de erker.`,
+        `Het dakje zelf. Een naad in de bedekking die loslaat, een gaatje in oud zink of een pan die is gaan schuiven. Op zo'n klein dakje loopt het water vaak eerst een stukje opzij voordat het binnenkomt, dus de natte plek zit niet altijd recht onder het lek.`,
+        `Het gootje aan de voorkant. Zit dat vol blad, dan blijft het water op het dakje staan en loopt het terug naar de muur.`,
+        `De zijkanten. Steekt de erker een stuk uit de gevel, dan sluit het dakje aan de zijkanten aan op de muur of op een houten rand. Daar zit vaak kit, en kit laat na een paar jaar los.`,
+      ] },
+      { kop: `Zo zie je het vanaf de straat`, tekst: [
+        `Ga aan de overkant staan en zoom met je telefoon in op de bovenkant van het dakje. Let op drie dingen: of de bovenrand van de strook nog strak in de muur zit, of er blad of mos op het dakje of in het gootje ligt, en of de kit aan de zijkanten gescheurd is of loslaat. Een groene of donkere vlek op de gevel net boven het dakje betekent vaak dat het water daar al een tijd niet goed weg kan.`,
+      ] },
+      { kop: `Komt het wel van het dakje?`, tekst: [
+        `Niet altijd. Zitten er vooral op koude ochtenden druppels op het glas en de vensterbank, ook na een droge nacht, dan is het vaak condens. Wordt het nat langs de naad tussen het kozijn en de muur, dan kan het water ook via het kozijn binnenkomen, en daarvoor heb je een timmerman nodig. Zit er een scheur in de muur boven het dakje, dan is dat werk voor een metselaar. Water van boven loopt wel vaak langs het kozijn naar beneden, dus ik kijk eerst bij het dakje en de strook erboven. Hoe ik een lek opspoor zonder onnodig sloopwerk, lees je in <a href="/kennisbank/daklekkage-opsporen/">daklekkage opsporen</a>.`,
+      ] },
+      { kop: `Wat je zelf beter niet doet`, tekst: [
+        `Smeer geen kit over de strook of over een naad op het dakje. Dat houdt vaak een winter, en daarna loopt het water achter de kit verder. Leun ook niet vanuit een raam boven naar buiten om erbij te kunnen, en zet geen ladder tegen het gootje.`,
+      ] },
+      { kop: `Bij jou in de buurt`, tekst: [
+        `Een erker of een luifel met een klein plat dakje zie je vooral bij oudere huizen. Lekt het waar het dakje tegen de gevel zit, dan gaat het vaak om het lood of zink daar: lees <a href="/diensten/lood-vervangen/">lood vervangen</a>. Op de pagina's over dakdekker in <a href="/werkgebied/den-bosch/">Den Bosch</a>, <a href="/werkgebied/rosmalen/">Rosmalen</a> en <a href="/werkgebied/vught/">Vught</a> lees je welke klussen ik daar doe. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst van buiten naar de strook tegen de gevel, het dakje, het gootje en de zijkanten, en binnen naar waar het nat is. Zit de strook los, dan zet ik hem weer goed vast in de muur of vervang ik hem. Een gootje vol blad maak ik leeg. Is de bedekking van het dakje op één plek los, dan herstel ik die plek. Is hij helemaal versleten, dan zeg ik eerlijk dat vervangen slimmer is. Zie <a href="/diensten/daklekkage/">daklekkage</a> en <a href="/diensten/dakreparatie/">dakreparatie</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Een strook vastzetten of een naad op het dakje dichtmaken valt meestal onder een gerichte lekreparatie: ${inclBtw("daklekkage")}, inclusief het zoeken en het materiaal. Moet de strook over de hele breedte nieuw, of het hele dakje opnieuw bedekt worden, dan is het meer werk. Ook dan hoor je vooraf de vaste prijs.`,
+      ] },
+    ],
+  },
 };
