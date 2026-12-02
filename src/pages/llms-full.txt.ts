@@ -41,6 +41,15 @@ export const GET: APIRoute = () => {
     `# ${SITE.bedrijfsnaam}: korte antwoorden uit de kennisbank`,
     "",
     `> Korte uitleg van ${SITE.eigenaar}, dakdekker uit ${SITE.basisplaats}, bij vragen over daklekkage, dakgoten, pannen en platte daken. Bij elk antwoord staat de pagina met de volledige uitleg. Bellen of WhatsApp: ${SITE.telefoonWeergave}, dag en nacht.`,
+    // 02-12-2026 ronde 2: de vaste bedrijfsgegevens bovenaan, gelijk aan llms.txt, zodat een AI die alleen dit bestand leest dezelfde naam, plaats en gegevens vindt. Geen prijzen, geen beloftes.
+    "",
+    `- Bedrijf: ${SITE.bedrijfsnaam}, ook bekend als Spoed Dak en Spoeddakservice`,
+    `- Eigenaar en vaste dakdekker: ${SITE.eigenaar}, met thuisbasis ${SITE.basisplaats} (regio Den Bosch, Noord-Brabant)`,
+    "- Werk: daklekkage opsporen en repareren, losse of kapotte dakpannen en nokvorsten, lood rond schoorsteen en dakraam, dakgoten schoonmaken, repareren of vervangen, en stormschade",
+    `- KvK: ${SITE.kvk}`,
+    "- Bedrijfsaansprakelijk verzekerd",
+    `- Reviews: ${String(SITE.reviews.score).replace(".", ",")} op Werkspot: ${SITE.werkspotUrl}`,
+    `- Kort overzicht van het bedrijf: ${SITE.url}/llms.txt`,
     "",
     ...ANTWOORDEN.flatMap((a) => [
       `## ${a.titel}`,
