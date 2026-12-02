@@ -299,7 +299,8 @@ export const ARTIKELEN_EXTRA_3: Artikel[] = [
         `Ik ben Rens, dakdekker uit 's-Hertogenbosch, en Spoed Dak Service is mijn eigen bedrijf. Mijn KvK-nummer staat onderaan elke pagina van deze site. Ik ben bedrijfsaansprakelijk verzekerd, je hoort de prijs voordat ik begin en je spreekt met mij, niet met een callcenter. Wat klanten over mij schrijven, lees je op <a href="/over/">over Rens</a>. Meer over hoe je een goede dakdekker herkent, staat in <a href="/kennisbank/hoe-herken-je-een-betrouwbare-dakdekker/">een betrouwbare dakdekker herkennen</a>.`,
       ] },
     ],
-    dienst: { label: `Bekijk: dakreparatie`, href: `/diensten/dakreparatie/` },
+    // 02-12-2026 ronde 2: wie een dakdekker kiest, gaat naar de plaatspagina in de thuisbasis in plaats van naar een klus die niet bij het artikel past ('dakdekker den bosch' staat nog niet tussen de zoekwoorden).
+    dienst: { label: `Bekijk: dakdekker in Den Bosch en omgeving`, href: `/werkgebied/den-bosch/` },
     faq: [
       { v: `Is een dakdekker zonder keurmerk minder goed?`, a: `Niet per se. Veel kleine dakdekkers hebben geen keurmerk en leveren goed werk. Kijk bij elke dakdekker naar de KvK-inschrijving, de verzekering, een prijs vooraf, afspraken op papier en wat andere klanten schrijven.` },
       { v: `Hoe controleer ik of een keurmerk echt is?`, a: `Zoek op de site van het keurmerk of de branchevereniging naar de naam van het bedrijf. Staat het in de lijst met dezelfde naam en plaats, dan klopt het. Zie je alleen een logo op de site of de bus, vraag dan om het lidnummer en kijk het na.` },
