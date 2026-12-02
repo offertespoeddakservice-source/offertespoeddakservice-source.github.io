@@ -73,9 +73,10 @@ const faqSchema = {
 };
 ---
 
+{/* 02-12-2026 ronde 2: omschrijving zonder de Dak-APK-prijs, in de woorden van wie een dakdekker in Den Bosch zoekt (homepage 3018 vertoningen op plek 62,6, 0,23% klikt). Titel en h1 blijven. */}
 <Base
   title={`Dakdekker Den Bosch: spoed en lekkage | ${SITE.bedrijfsnaam}`}
-  description={`Dakdekker in de regio Den Bosch: één vaste man voor lekkage, spoed, goten en pannen. Dag en nacht bereikbaar, bij lekkage vaak dezelfde dag. Dak-APK ${apkPrijs}.`}
+  description={`Dakdekker in 's-Hertogenbosch (Den Bosch): je belt of appt met Rens zelf, dag en nacht. Voor lekkage, losse pannen en nok, lood en dakgoten. Vaste prijs vooraf.`}
   path="/"
   schema={faqSchema}
 >
@@ -290,7 +291,8 @@ const faqSchema = {
   <section class="section">
     <div class="wrap">
       <p class="eyebrow">Werkgebied</p>
-      <h2>In welke plaatsen ik kom</h2>
+      {/* 02-12-2026 ronde 2: kop met het hoofdzoekwoord, het blok eronder blijft gelijk. */}
+      <h2>Dakdekker in Den Bosch en de plaatsen eromheen</h2>
       <p class="lead">Klik op je plaats voor meer info, of bel gerust als je plaats er niet bij staat.</p>
       <div class="chips">
         {PLAATSEN.map((p) => <a class="chip" href={`/werkgebied/${p.slug}/`}>{p.naam}</a>)}
