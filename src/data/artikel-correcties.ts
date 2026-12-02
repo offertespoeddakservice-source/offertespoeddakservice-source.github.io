@@ -47,7 +47,7 @@
 // 02-12-2026 ronde 3: titel voor Google van vijf uitlegpagina's op plek 5 tot 12 met 0 kliks (tak of boom 81 vertoningen op plek 6,4, schotel of antenne 63 op 11, klapperen 43 op 8,3, vuurwerk 42 op 5,6, lood of loodvervanger 53 op 11,6), met de situatie die mensen herkennen. Titels nooit aangepast. Kop, omschrijving en tekst blijven.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
-import { prijsVan } from "./prijzen";
+import { prijsVan, inclBtw } from "./prijzen";
 import { DIENSTEN } from "./diensten";
 
 const GOLFPLATEN_DIENST = DIENSTEN.some((d) => d.slug === "golfplaten-vervangen" && !d.verborgen);
@@ -166,7 +166,37 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dak-lekt-bij-hevige-regen": { metaDescription: "Lekt je dak alleen bij hevige regen of een stortbui? Meestal kan het water dan niet snel genoeg weg bij de goot, een kilgoot, de afvoer van een plat dak of een dakraam." },
   "bakgoot-lekt": { dienst: { label: "Bekijk: bakgoot repareren", href: "/diensten/bakgoot-repareren/" } },
   "dak-lekt-bij-harde-wind": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" } },
-  "dakpannen-vastzetten-tegen-storm": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" }, metaTitle: "Dakpannen vastzetten met stormhaken? | Spoed Dak Service" },
+  // 02-12-2026 ronde 5: secties via de correctie, met 'Bij jou in de buurt' zonder ervaring per wijk die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts, en de prijs komt via inclBtw uit prijzen.ts.
+  "dakpannen-vastzetten-tegen-storm": {
+    dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" },
+    metaTitle: "Dakpannen vastzetten met stormhaken? | Spoed Dak Service",
+    secties: [
+      { kop: "Zo ligt een dakpan op je dak", tekst: [
+        "Een dakpan hangt met twee nokjes aan de achterkant over een houten lat, de panlat. Aan de zijkant haken de pannen in elkaar, en de pan erboven ligt er een stukje overheen. Bij gewone regen en wind is dat genoeg. Maar bij een harde windstoot trekt de wind aan de pannen, en een pan die nergens aan vastzit, kan dan omhoog wippen of wegwaaien.",
+        "Bij nieuwere daken worden de pannen meestal met haken of klemmen vastgezet. Op veel oudere daken liggen ze nog los op de latten.",
+      ] },
+      { kop: "Welke pannen het eerst loskomen", tekst: [
+        "Langs de zijkant van het dak, bij de gevel, waar de wind om de hoek trekt. De onderste rij boven de goot, omdat de wind daar onder de pannen kan komen. De rij vlak onder de nok. En de pannen rond een dakraam, een schoorsteen of zonnepanelen, waar de rij wordt onderbroken.",
+        'Ligt er na een storm een pan scheef of mist er een, dan is het vaak op een van die plekken. Hoe je dat vanaf de straat ziet, lees je in <a href="/kennisbank/dakpan-kapot-of-verschoven/">dakpan kapot of verschoven</a>.',
+      ] },
+      { kop: "Wat een stormhaak doet", tekst: [
+        'Een stormhaak, ook wel panhaak genoemd, is een metalen haak die de pan aan de panlat vastzet. Hij zit grotendeels onder de pan erboven, dus vanaf de straat zie je er weinig van. De pan blijft liggen zoals hij lag, maar kan bij een windstoot niet meer omhoog wippen. Voor de nokvorsten bovenop het dak gaat dat anders. Lees daarover <a href="/kennisbank/nokvorsten-los/">losse nokvorsten</a>.',
+      ] },
+      { kop: "Wanneer vastzetten zin heeft", tekst: [
+        "Waait er bij elke storm wel ergens een pan los, of hoor je bij harde wind getik en geratel boven je zolder, dan liggen er pannen los. Op een ouder dak zonder haken is het dan slim om in elk geval de zijkanten, de onderste rij en de pannen rond een dakraam vast te laten zetten. Daarvoor hoeft meestal niet het hele dak opnieuw gelegd te worden.",
+        "Leg ik na een storm losse pannen terug, dan kijk ik meteen of er een haak bij moet. Gaat het om een groter stuk dak, dan bespreek ik eerst met je wat zin heeft, en je hoort vooraf wat het kost.",
+      ] },
+      { kop: "Wat je zelf beter niet doet", tekst: [
+        "Ga niet zelf het dak op om pannen vast te zetten, en zeker niet als het waait. Plak een losse pan ook niet vast met kit of schuim. Dan zit hij muurvast, en bij een volgende reparatie breken de pannen eromheen als hij eruit moet. Een foto vanaf de straat zegt mij vaak al genoeg.",
+      ] },
+      { kop: `Bij jou in de buurt`, tekst: [
+        `Op oudere daken liggen de pannen vaak nog zonder haken, in de stad en in de dorpen. Hoe ik werk en hoe je mij bereikt, lees je bij dakdekker in <a href="/werkgebied/den-bosch/">Den Bosch</a>, <a href="/werkgebied/rosmalen/">Rosmalen</a> en <a href="/werkgebied/vught/">Vught</a>. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
+      ] },
+      { kop: "Wat kost het?", tekst: [
+        `Een paar losse pannen terugleggen en vastzetten valt meestal onder een kleine reparatie: ${inclBtw("dakpan")}. Moeten er langs alle randen of over een groot stuk dak haken bij, dan is het meer werk. Je hoort de vaste prijs vooraf. Zie ook <a href="/diensten/dakpannen-vervangen/">dakpannen vervangen</a>.`,
+      ] },
+    ],
+  },
   "dakpannen-klapperen-bij-wind": { metaTitle: "Getik of geklapper op je dak bij wind: wat zit los? | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie", href: "/diensten/dakreparatie/" } },
   "isolatie-nat-na-lekkage": { metaTitle: "Natte isolatie na een daklek: wat nu? | Spoed Dak Service", metaDescription: "Isolatie nat door een daklek? Een klein stuk droogt vaak weer, maar is het ingezakt of ruikt het muf, dan moet het eruit. Eerst moet het lek dicht." },
   "plat-dak-vervangen-of-repareren": { metaTitle: "Dakbedekking vervangen of nog repareren? | Spoed Dak Service" },
@@ -317,7 +347,37 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
     metaTitle: "Kilgoot lekt? Lekkage in de hoek van je dak | Spoed Dak Service",
   },
-  "lekkage-bij-zonnepanelen": { metaTitle: "Lekkage door of onder zonnepanelen? | Spoed Dak Service" },
+  // 02-12-2026 ronde 5: secties via de correctie, met 'Bij jou in de buurt' zonder ervaring per wijk die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts, en de prijs komt via inclBtw uit prijzen.ts.
+  "lekkage-bij-zonnepanelen": {
+    metaTitle: "Lekkage door of onder zonnepanelen? | Spoed Dak Service",
+    secties: [
+      { kop: "Waar het meestal zit", tekst: [
+        "Panelen worden vastgezet met dakhaken die onder de pannen door aan het dak worden geschroefd. Ligt zo'n haak net te hoog, dan ligt de pan erboven niet meer goed in de sluiting. Of de pan is gescheurd toen er ruimte voor de haak werd gemaakt. Daar loopt bij een flinke bui water onderdoor.",
+        "Andere bekende plekken: pannen die gebroken zijn doordat er op gelopen is, een kabeldoorvoer door het dak die niet goed is afgewerkt, en blad en vuil dat onder de panelen blijft liggen en het water de verkeerde kant op stuurt.",
+      ] },
+      { kop: "Zo herken je het", tekst: [
+        "De natte plek zit vaak op zolder onder het deel van het dak waar de panelen liggen, of een stukje lager, want water loopt eerst een eind naar beneden voordat het binnenkomt. Lekt het pas sinds de panelen erop liggen, en vooral bij harde regen of regen met wind, dan is dat een sterke aanwijzing.",
+      ] },
+      { kop: "Zonnepanelen op een plat dak", tekst: [
+        'Op een plat dak staan panelen meestal op een frame dat met gewicht op zijn plek blijft, zonder dat er door het dak geschroefd wordt. Lekt het toch, dan zit het vaak op een plek waar het frame of het gewicht de dakbedekking heeft beschadigd, of bij de doorvoer van de kabel naar binnen. Ook blijft er tussen de panelen sneller blad liggen bij de afvoer, en dan blijft het water staan. Lees ook <a href="/kennisbank/water-blijft-staan-op-plat-dak/">water blijft staan op je platte dak</a>.',
+      ] },
+      { kop: "Wat je nu doet", tekst: [
+        'Vang het water op, maak een foto van de natte plek en ga niet zelf het dak op. Tussen de panelen is het glad en je stapt zo een pan kapot. Kijk op de <a href="/spoed/">spoedpagina</a> wat je verder meteen kunt doen.',
+      ] },
+      { kop: "Wie lost het op?", tekst: [
+        "Zijn de panelen pas gelegd, neem dan eerst contact op met je installateur. Lekkage die door het plaatsen komt, hoort de installateur in de regel zelf op te lossen. Komt de installateur niet, of liggen de panelen er al jaren, dan kijk ik waar het lek zit. Moet er voor de reparatie een paneel even los, dan bespreken we eerst samen hoe dat het beste kan.",
+      ] },
+      { kop: `Bij jou in de buurt`, tekst: [
+        `Zonnepanelen liggen inmiddels op heel veel daken, op nieuwe en op oudere huizen. Komen er bij jou binnenkort panelen op, lees dan eerst <a href="/kennisbank/dak-nakijken-voor-zonnepanelen/">je dak nakijken voordat er zonnepanelen op komen</a>. Zoek je iemand in de buurt, dan vind je mij bij dakdekker in <a href="/werkgebied/den-bosch/">Den Bosch</a>, <a href="/werkgebied/rosmalen/">Rosmalen</a> en <a href="/werkgebied/vught/">Vught</a>. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Zit het lek bij een pan die bij een dakhaak gebroken of verschoven is, of bij een kabeldoorvoer die niet goed is afgewerkt, dan is het meestal een gerichte lekreparatie: ${inclBtw("daklekkage")}, inclusief het opsporen en het materiaal. Moet er een paneel los om bij de pan te komen, dan bespreken we dat eerst, en ook dan hoor je de vaste prijs voordat ik begin.`,
+      ] },
+      { kop: "Lekt het niet, maar wil je het voorkomen?", tekst: [
+        'Kijk ik bij je dak, dan neem ik de bevestiging en de pannen onder de panelen mee. Zo zie je een verschoven pan vaak al voordat het binnen nat wordt.',
+      ] },
+    ],
+  },
   "hoe-lang-gaat-een-dakgoot-mee": { metaTitle: "Hoe lang gaat een zinken of kunststof dakgoot mee? | Spoed Dak Service" },
   "dakgoot-zelf-schoonmaken": { metaTitle: "Dakgoot zelf schoonmaken, ook zonder ladder? | Spoed Dak Service" },
   "bladvanger-dakgoot": { metaTitle: "Dakgoot gaas of bladvanger: helpt het? | Spoed Dak Service" },
