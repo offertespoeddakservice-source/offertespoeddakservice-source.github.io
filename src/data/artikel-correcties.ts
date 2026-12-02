@@ -46,7 +46,7 @@
 // 02-12-2026 ronde 1: titel voor Google van vorstschade aan dakpannen met wat je in de goot ziet (189 vertoningen op plek 9,4, 1,6% klikt, titel nooit aangepast). Kop, omschrijving en tekst blijven.
 // 02-12-2026 ronde 3: titel voor Google van vijf uitlegpagina's op plek 5 tot 12 met 0 kliks (tak of boom 81 vertoningen op plek 6,4, schotel of antenne 63 op 11, klapperen 43 op 8,3, vuurwerk 42 op 5,6, lood of loodvervanger 53 op 11,6), met de situatie die mensen herkennen. Titels nooit aangepast. Kop, omschrijving en tekst blijven.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
-import type { Artikel } from "./artikelen";
+import { getArtikel, type Artikel } from "./artikelen";
 import { prijsVan, inclBtw } from "./prijzen";
 import { DIENSTEN } from "./diensten";
 
@@ -428,7 +428,10 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
     dienst: { label: "Bekijk: golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" },
   }, "welke-golfplaten-heb-ik": { dienst: { label: "Bekijk: golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" } } } : {}),
-  ...(DAKONDERHOUD_DIENST ? { "dakonderhoud-per-seizoen": { dienst: { label: "Bekijk: dakonderhoud", href: "/diensten/dakonderhoud/" }, metaTitle: "Je dak per seizoen nakijken: wat en hoe vaak? | Spoed Dak Service" } } : {}),
+  // 02-12-2026 ronde 5: secties van dakonderhoud per seizoen via de correctie, met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
+  ...(DAKONDERHOUD_DIENST ? { "dakonderhoud-per-seizoen": { secties: (getArtikel("dakonderhoud-per-seizoen")?.secties ?? []).map((s) => s.kop === "Bij jou in de buurt" ? { kop: s.kop, tekst: [
+        `Waar je voor de winter op let, hangt meer af van je dak dan van je plaats: hoe oud het is, of er bomen bij staan en of er een plat stuk bij zit. Wil je dat ik het in één keer voor je nakijk, lees dan wat ik doe bij <a href="/diensten/dakonderhoud/">dakonderhoud</a>. Hoe ik je goot leegmaak, lees je bij dakgoot schoonmaken in <a href="/werkgebied/den-bosch/goten-reinigen/">Den Bosch</a>, <a href="/werkgebied/rosmalen/goten-reinigen/">Rosmalen</a> en <a href="/werkgebied/vught/goten-reinigen/">Vught</a>. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
+      ] } : s), dienst: { label: "Bekijk: dakonderhoud", href: "/diensten/dakonderhoud/" }, metaTitle: "Je dak per seizoen nakijken: wat en hoe vaak? | Spoed Dak Service" } } : {}),
   "tak-of-boom-op-dak": { metaTitle: "Boom of tak op je dak na storm: wie haalt hem weg? | Spoed Dak Service" },
   "lekkage-bij-schotel-of-antenne": { metaTitle: "Lekt het bij je schotel of antenne? Zo vind je het | Spoed Dak Service" },
   "vuurwerk-schade-dak": { metaTitle: "Vuurwerkpijl in je goot of een kapotte dakpan? | Spoed Dak Service" },
