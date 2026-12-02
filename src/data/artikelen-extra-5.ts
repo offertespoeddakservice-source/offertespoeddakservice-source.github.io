@@ -63,7 +63,8 @@ export const ARTIKELEN_EXTRA_5: Artikel[] = [
         `Ik kijk eerst waar het water binnenkomt en zorg dat het daar droog blijft. Daarna zeg ik eerlijk of het meteen netjes kan, of dat er een tweede keer nodig is, bijvoorbeeld voor een passende pan, nieuw lood of dakmortel op een droge dag zonder vorst. Je hoort vooraf wat elke stap kost, en voor de nette reparatie spreken we samen een dag af. Zie <a href="/diensten/daklekkage/">daklekkage</a> en, na een storm, <a href="/diensten/stormschade/">stormschade</a>.`,
       ] },
     ],
-    dienst: { label: `Bekijk: daklekkage & spoed`, href: `/diensten/daklekkage/` },
+    // 02-12-2026 ronde 2: knop naar de spoedpagina, want wie een noodreparatie zoekt heeft nu een lek of een open dak ('noodreparatie dak' 218 vertoningen op plek 75,9, 0 kliks).
+    dienst: { label: `Bekijk: spoed bij een lek of stormschade`, href: `/spoed/` },
     faq: [
       { v: `Gaat het altijd in twee keer?`, a: `Nee. Vaak kan het lek meteen goed dicht. Alleen als het weer, het materiaal of de veiligheid het niet toelaat, maak ik het eerst waterdicht en kom ik terug voor de nette reparatie. Je hoort vooraf wat elke stap kost.` },
       { v: `Kan ik zelf een zeil over mijn dak leggen?`, a: `Liever niet. Op een nat dak glij je zo uit, en een groot zeil werkt bij wind als een zeil op een boot: het rukt aan alles wat het vasthoudt, ook aan jou. Vang het water binnen op, en kun je veilig op zolder komen, zet daar dan een bak onder de plek waar het druppelt. Het afdekken laat je aan mij over.` },
