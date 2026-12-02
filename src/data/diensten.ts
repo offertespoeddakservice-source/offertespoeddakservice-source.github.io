@@ -684,7 +684,8 @@ export const DIENSTEN: Dienst[] = [
     ],
     h1: "Dakpannen vervangen of recht leggen: voorkom lekkage",
     kort: "Gebroken, verschoven of versleten pannen vervangen of opnieuw recht leggen.",
-    metaTitle: "Dakpannen vervangen of repareren | Spoed Dak Service",
+    // 02-12-2026 ronde 2: 'repareren' vooraan, zoals er gezocht wordt ('dakpannen repareren' 141 vertoningen op plek 69,7, 0 kliks). Titel nooit eerder aangepast. h1, omschrijving en vragen blijven.
+    metaTitle: "Dakpannen repareren of vervangen | Spoed Dak Service",
     metaDescription:
       "Gebroken of verschoven dakpannen vervangen en recht leggen in de regio Den Bosch. Voorkomt lekkage en tocht. Vaste prijs vooraf. Bel of WhatsApp Rens.",
     icoon: "🧱",
