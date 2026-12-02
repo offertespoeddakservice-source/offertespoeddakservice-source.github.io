@@ -280,6 +280,47 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Kan ik zelf tijdelijk een stuk pijp ophangen?`, a: `Liever niet. Daarvoor moet je met een ladder bij de goot, en een losse pijp waait er bij wind zo weer af. Een emmer of kliko onder de goot is genoeg tot er een nieuwe pijp hangt.` },
     ],
   },
+  // 02-12-2026 ronde 3: nieuw artikel, een schuur, carport of aanbouw zonder dakgoot (stond nog nergens op de site). Koppelen in tip 15.
+  {
+    slug: `schuur-of-aanbouw-zonder-dakgoot`,
+    datum: `2026-12-02`,
+    titel: `Geen dakgoot aan je schuur of aanbouw?`,
+    h1: `Schuur, carport of aanbouw zonder dakgoot: wat het water doet en wanneer er een goot aan moet`,
+    metaTitle: `Schuur of aanbouw zonder dakgoot: goot eraan? | Spoed Dak Service`,
+    metaDescription: `Valt het water van je schuur, carport of aanbouw zo naar beneden? Wat dat doet met je muur, je pad en de buren, en wanneer er een goot met regenpijp aan moet.`,
+    intro: `Aan veel schuren, carports, tuinhuizen en aanbouwen hangt geen goot. Het water valt dan bij elke bui in een lijn van de rand van het dak naar beneden. Bij een kleine bui merk je dat nauwelijks, maar na een paar jaar zie je het aan de muur, het hout en de tegels eronder. Hieronder lees je wat er gebeurt, waar je op let en wanneer er beter een goot aan kan.`,
+    secties: [
+      { kop: `Wat er gebeurt zonder goot`, tekst: [
+        `Het water valt elke keer op dezelfde plek. Staat de schuur of aanbouw met die kant tegen een muur of een schutting, dan spat het daartegenaan, en na een tijd zie je groene aanslag en een natte voet van de muur. Valt het op de tegels, dan spoelt het zand tussen en onder de tegels weg en gaan ze verzakken. Ligt er grond, dan spoelt er een geul uit vlak naast de fundering.`,
+        `Bij een houten schuur trekt het opspattende water in de onderkant van de planken, en daar begint het hout het eerst te rotten. En in de winter bevriest het water op het pad of de oprit, precies waar je loopt. Zie je groene strepen op een gevel, lees dan ook <a href="/kennisbank/groene-strepen-gevel-onder-dakgoot/">groene strepen op je gevel</a>.`,
+      ] },
+      { kop: `Loopt het water naar de buren?`, tekst: [
+        `Staat je schuur of carport op of vlak bij de erfgrens, kijk dan waar het water heen gaat. In de regel mag het regenwater van je dak niet zomaar op het erf van de buren terechtkomen. Een goot met een regenpijp die op je eigen erf uitkomt, lost dat meestal op. Twijfel je, praat er dan eerst met je buren over. Loopt het water van hun dak juist op dat van jou, lees dan <a href="/kennisbank/water-van-buren-op-je-dak/">water van de buren op je dak</a>.`,
+      ] },
+      { kop: `Kan er een goot aan?`, tekst: [
+        `Vaak wel. Er moet langs de rand een stevige plank of balk zitten waar de beugels aan kunnen, en het dak moet een stukje over die rand steken, zodat het water in de goot valt en niet erachter. De goot hangt met een klein beetje afschot naar de kant waar de regenpijp komt. Is het hout langs de rand zacht of rot, dan moet dat eerst hersteld worden, en dat hoor je vooraf.`,
+        `Ligt er op de schuur of carport een dak van golfplaten of dakplaten, dan kijk ik ook of de platen ver genoeg over de rand steken en of ze nog goed vastzitten. Lekken de platen zelf, lees dan <a href="/kennisbank/golfplaten-lekken/">golfplaten lekken</a>.`,
+      ] },
+      { kop: `Zink of kunststof`, tekst: [
+        `Aan een schuur, carport of aanbouw hangt meestal een kunststof goot: licht, weinig onderhoud en voor dieven niet interessant. Hangt er aan je huis een zinken goot en wil je dat het erbij past, dan kan zink ook. Het verschil lees je in <a href="/kennisbank/dakgoot-zink-of-kunststof/">dakgoot van zink of kunststof</a>.`,
+      ] },
+      { kop: `Waar laat je het water?`, tekst: [
+        `Onderaan de regenpijp moet het water ergens heen. Dat kan een regenton zijn, of een buis onder de bestrating die aansluit op een afvoer die er al ligt. Waar je hem het beste op aansluit, hangt af van wat er bij jou onder de grond ligt, en dat bekijken we samen. Kies je een regenton, zorg dan dat hij bij een flinke bui kan overlopen zonder dat het water tegen de muur loopt. Lees ook <a href="/kennisbank/goot-loopt-over-door-regenton/">goot loopt over door een regenton</a>.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst naar de rand van het dak, het hout en de plek waar de regenpijp het beste kan komen. Daarna zet ik de beugels op afschot, hang ik de goot op met een eindstuk en een uitloop, en komt er een regenpijp met beugels langs de muur of de paal. Onderaan sluit ik hem aan op de regenton of de buis in de grond. Zie <a href="/diensten/dakgoot-vervangen/">dakgoot repareren of vervangen</a> en <a href="/diensten/regenpijp-vervangen/">regenpijp vervangen</a>. Moeten de platen op de schuur ook nieuw, dan kan dat in dezelfde keer: <a href="/diensten/golfplaten-vervangen/">golfplaten en dakplaten vervangen</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Dat hangt af van hoe lang de goot wordt, of het hout langs de rand goed is, waar de regenpijp komt en hoe goed ik erbij kan. Stuur via WhatsApp een foto van de schuur of aanbouw vanaf de zijkant en een van de plek waar het water nu naar beneden valt, dan hoor je vooraf wat het kost.`,
+      ] },
+    ],
+    dienst: { label: `Bekijk: dakgoot repareren of vervangen`, href: `/diensten/dakgoot-vervangen/` },
+    faq: [
+      { v: `Is het erg als er geen goot aan mijn tuinhuis of schuur hangt?`, a: `Bij een klein tuinhuis midden in de tuin vaak niet. Staat het tegen een muur, een schutting of op de erfgrens, of valt het water op een pad, dan wel: daar zie je na een paar jaar natte muren, verzakte tegels of rot hout aan de onderkant. Kijk tijdens een bui waar het water heen gaat. Valt het ergens waar het kwaad kan, dan is een goot met een regenpijp vaak de eenvoudigste oplossing.` },
+      { v: `Mijn carport heeft een goot, maar geen regenpijp. Is dat genoeg?`, a: `Meestal niet. Zonder regenpijp loopt de goot bij een bui aan het eind over, en dan valt al het water op één plek naar beneden, vaak precies op het pad of tegen een paal. Hangt de goot op afschot, dan kan er aan het laagste eind een uitloop met een regenpijp onder. Stuur een foto van het eind van de goot, dan zeg ik of dat kan.` },
+      { v: `Wie hangt in de regio Den Bosch een goot aan een schuur, carport of aanbouw?`, a: `Dat kan ik doen: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik kijk naar de rand van het dak en het hout, hang de goot op afschot op en zet er een regenpijp onder, die ik aansluit op een regenton of een afvoer in de grond. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de schuur of aanbouw vanaf de zijkant, dan hoor je vooraf wat het kost.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -291,4 +332,6 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   "gashaard-lekt-bij-regen": `Lekt het bij je gashaard alleen als het regent, dan zit het meestal op het dak: in de kraag rond de afvoerpijp, in de pan eromheen of bij de kap bovenop. Druppelt het ook bij droog weer, vooral als de haard brandt, dan is het eerder condens in de afvoer. Dat is werk voor de installateur.`,
   "dakraam-lekt-sinds-rolluik": `Lekt je dakraam sinds er een rolluik of screen op zit, dan zit het meestal in de aansluiting van het raam op het dak: aan de bovenkant bij de kast, bij een beugel of bij een pan die bij het plaatsen is opgetild. Meld het eerst bij wie het rolluik plaatste. Het rolluik zelf is werk voor de leverancier, de aansluiting op het dak voor de dakdekker.`,
   "regenpijp-of-dakgoot-gestolen": `Is je zinken regenpijp of een stuk goot weggehaald, zet dan iets onder de goot zodat het water niet tegen je muur klettert, en dek de buis in de grond af. Maak foto's, doe aangifte en kijk in je polis. Daarna komt er een nieuwe pijp, in zink of in kunststof, dat voor dieven niet interessant is.`,
+  // 02-12-2026 ronde 3: nieuw artikel, een schuur, carport of aanbouw zonder dakgoot (stond nog nergens op de site). Koppelen in tip 15.
+  "schuur-of-aanbouw-zonder-dakgoot": `Hangt er geen goot aan je schuur, carport of aanbouw, dan valt het water bij elke bui op dezelfde plek. Staat die kant tegen een muur, een schutting of de erfgrens, of valt het op een pad, dan geeft dat na een tijd natte muren, verzakte tegels of rot hout. Vaak kan er een goot met een regenpijp aan, als er langs de rand een stevige plank zit voor de beugels.`,
 };
