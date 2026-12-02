@@ -475,6 +475,7 @@ const nieuwste = ARTIKELEN
   .slice(0, 6);
 
 // 21-11-2026 ronde 2: bij de schrijver ook het beroep, net als op /over/.
+// 02-12-2026 ronde 5: de dienst in 'about' krijgt ook het werkgebied, gelijk aan Base.astro en de plaatspagina's ('s-Hertogenbosch met de andere naam Den Bosch, en Noord-Brabant).
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
@@ -485,7 +486,7 @@ const articleSchema = {
   author: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar, jobTitle: "Dakdekker", url: `${SITE.url}/over/`, worksFor: { "@id": `${SITE.url}/#bedrijf` } },
   publisher: { "@type": "Organization", "@id": `${SITE.url}/#bedrijf`, name: SITE.bedrijfsnaam, logo: { "@type": "ImageObject", url: `${SITE.url}/favicon.svg` } },
   mainEntityOfPage: new URL(path + "/", SITE.url).href,
-  ...(a.dienst?.href ? { about: { "@type": "Service", name: a.dienst.label.replace(/^Bekijk:\s*/, ""), url: `${SITE.url}${a.dienst.href.endsWith("/") ? a.dienst.href : a.dienst.href + "/"}`, provider: { "@id": `${SITE.url}/#bedrijf` } } } : {}),
+  ...(a.dienst?.href ? { about: { "@type": "Service", name: a.dienst.label.replace(/^Bekijk:\s*/, ""), url: `${SITE.url}${a.dienst.href.endsWith("/") ? a.dienst.href : a.dienst.href + "/"}`, provider: { "@id": `${SITE.url}/#bedrijf` }, areaServed: [{ "@type": "City", name: "'s-Hertogenbosch", alternateName: "Den Bosch" }, { "@type": "State", name: "Noord-Brabant" }] } } : {}),
   image: `${SITE.url}/og.png`,
   datePublished: a.datum ?? "2026-06-19",
   dateModified: bijgewerkt ?? "2026-06-20",
