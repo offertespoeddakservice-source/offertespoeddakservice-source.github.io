@@ -140,7 +140,38 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "water-uit-lamp-plafond": { metaTitle: "Water uit lamp of spotje? Doe eerst dit | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "nat-achter-knieschot": { dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "natte-plek-schuine-wand-zolder": { dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
-  "lekkage-bij-schoorsteen": { metaTitle: "Lekkage bij schoorsteen: waar zit het? | Spoed Dak Service" },
+  // 02-12-2026 ronde 2: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
+  "lekkage-bij-schoorsteen": {
+    metaTitle: "Lekkage bij schoorsteen: waar zit het? | Spoed Dak Service",
+    secties: [
+      { kop: "Lekt het nu? Eerst dit", tekst: [
+        'Zet een emmer neer, leg handdoeken en maak een foto van de natte plek. Ga niet zelf het dak op. Stuur de foto via WhatsApp of bel me, of kijk bij <a href="/spoed/">spoed</a> wat je nu zelf kunt doen.',
+      ] },
+      { kop: "Waar het meestal zit", tekst: [
+        "Bijna altijd bij het lood: de loodslabben rond de schoorsteen drogen uit, scheuren of komen los uit de muur. Daar loopt het water dan langs naar binnen.",
+        "Andere plekken: de kop of afdekplaat bovenop de schoorsteen, pannen rond de schoorsteen die verschoven zijn, of scheuren in het metselwerk zelf. Zit het in het metselwerk, dan zeg ik dat eerlijk: daarvoor heb je een metselaar nodig.",
+      ] },
+      { kop: "Zo herken je het", tekst: [
+        "Het lekt vaak vooral bij regen met wind uit één richting. Je ziet vocht op de muur of het plafond naast het kanaal, soms pas een paar uur na de bui. Vanaf de grond zie je soms lood dat los staat of omhoog wijst.",
+      ] },
+      { kop: "Aan welke kant van de schoorsteen zit het?", tekst: [
+        `Kijk na een bui op zolder waar het hout of de muur rond de schoorsteen nat is. Dat zegt vaak al welk stuk lood het is.`,
+        `Nat aan de onderkant, de kant van de goot: daar ligt een brede strook lood over de pannen, die het water van de schoorsteen af over het dak leidt. Krult die strook omhoog of zit er een scheur in een hoek, dan loopt het water eronder door.`,
+        `Nat langs een zijkant: langs de zijkanten liggen kleine stukken lood die trapsgewijs in de schoorsteen zijn vastgezet. Zit er een stuk los, of is de bovenrand uit de schoorsteen gekomen, dan loopt het water langs de schoorsteen naar beneden.`,
+        `Nat aan de bovenkant, de kant van de nok: achter de schoorsteen komt al het water van het dak erboven samen, en daar blijven ook blad en mos liggen. Ligt daar geen goed stuk lood dat het water om de schoorsteen heen leidt, of zit het vol vuil, dan staat het water er na een flinke bui tegen de schoorsteen aan en zoekt het een weg naar binnen.`,
+        `Hoe je ziet dat lood op is, lees je in <a href="/kennisbank/lood-op-dak/">lood op je dak</a>. Komt het water in de haard zelf naar beneden, kijk dan bij <a href="/kennisbank/schoorsteen-lekt-open-haard/">water in je open haard</a>.`,
+      ] },
+      { kop: `Bij jou in de buurt`, tekst: [
+        `Een schoorsteen per huis zie je vooral op huizen van voor de jaren '60, toen er nog met kolen of hout werd gestookt. Op zulke huizen kan het lood rond de voet van de schoorsteen al tientallen jaren oud zijn. Woon je in de regio Den Bosch, lees dan bij dakdekker in <a href="/werkgebied/den-bosch/">Den Bosch</a>, <a href="/werkgebied/rosmalen/">Rosmalen</a> of <a href="/werkgebied/vught/">Vught</a> hoe ik werk. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
+      ] },
+      { kop: "Hoe ik het aanpak", tekst: [
+        'Ik kijk van buiten naar het lood, de pannen en de kop van de schoorsteen. Loszittend lood zet ik opnieuw goed vast of ik vervang de loodslabben, en verschoven pannen leg ik recht. Zie <a href="/diensten/lood-vervangen/">lood vervangen</a> en <a href="/diensten/dakreparatie/">dakreparatie</a>.',
+      ] },
+      { kop: "Wat kost het?", tekst: [
+        'Dat hangt af van wat er mis is: een stuk lood vastzetten is iets anders dan nieuwe loodslabben. Je hoort de vaste prijs vooraf. Richtprijzen staan op de <a href="/prijzen/">prijzenpagina</a>.',
+      ] },
+    ],
+  },
   // 30-11-2026 ronde 4: secties via de correctie (artikelen.ts is te groot voor de controle), met de link naar de dienst dakdoorvoer en 'Bij jou in de buurt' zonder ervaring die niet uit het klantenboek komt.
   "lekkage-bij-dakdoorvoer": {
     secties: [
