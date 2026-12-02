@@ -128,7 +128,41 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lekkage-gedeelde-schoorsteen": { dienst: { label: "Bekijk: lood vervangen bij de schoorsteen", href: "/diensten/lood-vervangen/" }, metaTitle: "Gedeelde schoorsteen lekt: wie betaalt? | Spoed Dak Service" },
   "condens-of-lekkage-op-zolder": { metaTitle: "Condens op zolder of een daklek? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lekkage-bij-kachelpijp": { dienst: { label: "Bekijk: lekkende doorvoer van je kachelpijp laten dichten", href: "/diensten/dakdoorvoer/" } },
-  "lekkage-bij-aanbouw": { dienst: { label: "Bekijk: lekkend dak van je aanbouw laten repareren", href: "/diensten/platte-daken/" } },
+  // 02-12-2026 ronde 5: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt, en met links naar dakdekker in Den Bosch, Rosmalen en Vught. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
+  "lekkage-bij-aanbouw": {
+    dienst: { label: "Bekijk: lekkend dak van je aanbouw laten repareren", href: "/diensten/platte-daken/" },
+    secties: [
+      { kop: "Lekt het nu? Eerst dit", tekst: [
+        'Zet een emmer neer, haal spullen weg bij de natte muur en maak een foto van de plek. Ga niet zelf het platte dak op als het nat of glad is. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.',
+      ] },
+      { kop: "Hoe de aansluiting op de muur in elkaar zit", tekst: [
+        "Langs de muur loopt de dakbedekking van de aanbouw een stukje omhoog, tegen de gevel aan. Daaroverheen zit meestal een strook lood of zink die met de bovenrand in de muur vastzit. Die strook zorgt dat het water dat langs de gevel naar beneden loopt, over de dakbedekking heen het dak op gaat en niet erachter.",
+      ] },
+      { kop: "Waar het meestal lekt", tekst: [
+        "Het lood of zink is losgekomen uit de muur. Dan staat er een kier tussen de strook en de gevel, en loopt het water bij elke bui achter de strook langs naar binnen.",
+        "De dakbedekking onder het lood is losgeraakt of gescheurd, vaak in een hoek. Juist op die plek werkt het dak bij warmte en kou het meest.",
+        'Er blijft water staan tegen de gevel, omdat het dak niet goed afloopt of de afvoer vol zit. Dan staat de aansluiting steeds onder water. Zie <a href="/kennisbank/water-blijft-staan-op-plat-dak/">water blijft staan op je platte dak</a>.',
+      ] },
+      { kop: "Of komt het door de muur erboven?", tekst: [
+        "Soms is het dak helemaal dicht en komt het water door de gevel van het huis. Een buitenmuur neemt bij een flinke bui met wind water op. Dat zakt binnen in de muur naar beneden en komt eruit op de plek waar het dak van de aanbouw tegen de muur zit. Je herkent het doordat het vooral lekt als de regen tegen die gevel aan slaat, en soms pas een dag later. Zit het in de muur zelf, in de voegen of de stenen, dan zeg ik dat eerlijk: daarvoor heb je een metselaar nodig.",
+      ] },
+      { kop: `Is het een veranda of overkapping?`, tekst: [
+        `Heb je geen stenen aanbouw, maar een veranda of overkapping met platen tegen je huis? Daar werkt de aansluiting op de muur net iets anders, en lekt het ook vaak bij een naad tussen de platen of bij het smalle gootje aan de voorkant. Hoe je ziet waar het bij jou zit, lees je in <a href="/kennisbank/veranda-of-overkapping-lekt/">veranda of overkapping lekt</a>.`,
+      ] },
+      { kop: "Wat je zelf beter niet doet", tekst: [
+        "Kit tussen het lood en de muur lijkt een snelle oplossing, maar lost het zelden op. Zit het lek in de dakbedekking onder het lood of in de muur erboven, dan kit je de verkeerde plek dicht. Maak liever een foto van de natte plek binnen en van de muur boven de aanbouw, en stuur die via WhatsApp.",
+      ] },
+      { kop: "Hoe ik het aanpak", tekst: [
+        'Ik kijk eerst of het water door het dak komt of door de muur. Is het lood of zink losgekomen, dan zet ik het weer goed vast, of ik vervang de strook. Is de dakbedekking langs de muur los of gescheurd, dan maak ik die aansluiting opnieuw dicht. Zie <a href="/diensten/platte-daken/">platte daken</a>.',
+      ] },
+      { kop: `Bij jou in de buurt`, tekst: [
+        `Een platte aanbouw, garage of berging tegen het huis staat bij heel veel huizen, van een rijtjeshuis tot een vrijstaand huis. Meer over een lekkend plat dak lees je bij <a href="/diensten/platte-daken/">plat dak repareren of vervangen</a>. Woon je in of rond Den Bosch? Kijk dan ook bij dakdekker in <a href="/werkgebied/den-bosch/">Den Bosch</a>, <a href="/werkgebied/rosmalen/">Rosmalen</a> of <a href="/werkgebied/vught/">Vught</a>. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
+      ] },
+      { kop: "Wat kost het?", tekst: [
+        'Een losse strook lood weer vastzetten is meestal een overzichtelijke klus. Moet de aansluiting over de hele breedte opnieuw, dan is het meer werk. Je hoort vooraf de vaste prijs, voordat ik begin. Of je verzekering meebetaalt, lees je in <a href="/kennisbank/daklekkage-verzekering/">daklekkage en je verzekering</a>.',
+      ] },
+    ],
+  },
   "dak-lekt-bij-hevige-regen": { metaDescription: "Lekt je dak alleen bij hevige regen of een stortbui? Meestal kan het water dan niet snel genoeg weg bij de goot, een kilgoot, de afvoer van een plat dak of een dakraam." },
   "bakgoot-lekt": { dienst: { label: "Bekijk: bakgoot repareren", href: "/diensten/bakgoot-repareren/" } },
   "dak-lekt-bij-harde-wind": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" } },
