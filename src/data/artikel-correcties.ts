@@ -43,6 +43,7 @@
 // 01-12-2026 ronde 2: titel voor Google van kerstverlichting aan je dakgoot (680 vertoningen op plek 6,6, 2,65% klikt, titel nooit aangepast) en ijspegels aan je dakgoot (274 op plek 6,5, 1,8%), met wat je in het artikel leest. Kop, omschrijving en tekst blijven.
 // 01-12-2026 ronde 4: titel voor Google van nat badkamerplafond met lekkage vooraan (plek 5,2, 2 kliks uit 123 vertoningen, 1,6%; titel nooit aangepast). Kop, omschrijving en tekst blijven.
 // 01-12-2026 ronde 5: knop onder water achter de dakgoot (19 bezoeken, 14 kliks), water in de open haard (18 bezoeken, 11 kliks) en dak lekt bij sneeuw of vorst (9 bezoeken, 8 kliks) in de woorden van wie een lek heeft, net als bij lamp, knieschot, schuine wand, kachelpijp en aanbouw. Alle drie 0 tikken op Bellen of WhatsApp. Titels blijven.
+// 02-12-2026 ronde 1: titel voor Google van vorstschade aan dakpannen met wat je in de goot ziet (189 vertoningen op plek 9,4, 1,6% klikt, titel nooit aangepast). Kop, omschrijving en tekst blijven.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import type { Artikel } from "./artikelen";
 import { prijsVan } from "./prijzen";
@@ -55,6 +56,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "kerstverlichting-dakgoot": { metaTitle: "Kerstverlichting aan je dakgoot zonder schade ophangen | Spoed Dak Service" },
   "ijspegels-aan-dakgoot": { metaTitle: "IJspegels aan je dakgoot: volle goot of lek? | Spoed Dak Service" },
   "lekkage-badkamer-plafond": { metaTitle: "Lekkage badkamerplafond: dak of condens? | Spoed Dak Service" },
+  "vorstschade-dakpannen": { metaTitle: "Vorstschade dakpannen: schilfers in je goot? | Spoed Dak Service" },
   "water-achter-dakgoot": { dienst: { label: "Bekijk: lekkende dakgoot laten repareren", href: "/diensten/dakgoot-vervangen/" } },
   "mos-op-dak-verwijderen": {
     secties: [
