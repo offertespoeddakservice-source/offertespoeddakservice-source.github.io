@@ -805,6 +805,18 @@ export const FAQ_ERBIJ_2: Record<string, Artikel["faq"]> = {
   "sneldekpannen-vervangen": [
     { v: `Kan ik mijn sneldekpannen laten vervangen door gewone pannen?`, a: `Ja, maar dan gaat het om een heel dakvlak en niet om één pan. Sneldekpannen zijn groter dan de meeste andere pannen, en daarom liggen de panlatten eronder verder uit elkaar. Komen er andere pannen op, dan moeten er nieuwe panlatten op de afstand die bij die pan hoort, en als je dat wilt komt er meteen nieuwe folie onder. Gaat het alleen om een paar kapotte of verschoven sneldekpannen, dan vervang ik die door een pan die past, en hoeft de rest niet te wijken. Stuur een paar foto's van je dak vanaf de straat en, als het lukt, van de onderkant op zolder. Dan zeg ik eerlijk of repareren nog kan of dat vernieuwen slimmer is. Je hoort vooraf wat het kost.` },
   ],
+  // 02-12-2026 ronde 5: wie-vraag voor bezoekers, Google en AI.
+  "licht-tussen-dakpannen": [
+    { v: `Wie kan ik in de regio Den Bosch bellen als ik op zolder licht tussen mijn dakpannen zie?`, a: `Mij: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Zie je op zolder daglicht tussen de pannen, dan ligt er vaak een pan scheef, is er een gebroken of zit er een kier bij de nok of de rand. Een verschoven pan leg ik terug in de sluiting, een gebroken pan vervang ik door een die past en een losse nokvorst zet ik weer vast. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de plek op zolder en van je dak vanaf de straat. Je hoort vooraf wat het kost.` },
+  ],
+  // 02-12-2026 ronde 5: wie-vraag voor bezoekers, Google en AI.
+  "garagebox-dak-lekt": [
+    { v: `Wie kijkt in de regio Den Bosch naar het lekkende dak van mijn garagebox?`, a: `Dat doe ik: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Bij een garagebox kijk ik eerst waar het water binnenkomt: bij de rand, bij de afvoer, bij een naad in de dakbedekking of waar jouw dak aansluit op dat van de box ernaast. Daarna hoor je wat er nodig is en wat het kost, voordat er iets gebeurt. Liggen de boxen in een rij onder één dak, dan is het vaak slim om het samen met de andere eigenaren te regelen. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de natte plek binnen en, als het kan, van het dak.` },
+  ],
+  // 02-12-2026 ronde 5: wie-vraag voor bezoekers, Google en AI.
+  "pannendak-schuur-lekt": [
+    { v: `Wie repareert in de regio Den Bosch het lekkende pannendak van mijn schuur?`, a: `Dat doe ik: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Een pan die verschoven is, leg ik terug, een kapotte pan vervang ik door een die past en een losse nokvorst zet ik weer vast. Zijn de latten of het hout onder de pannen zacht geworden, dan hoor je dat eerst, voordat ik verder ga. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van het dak van je schuur en van de natte plek binnen. Je hoort vooraf wat het kost.` },
+  ],
 };
 
 // Artikelen en korte antwoorden uit artikelen-extra-3.ts (sinds 12-11-2026) erachter, zodat ze via artikelen-extra.ts in ARTIKELEN en KORT_ANTWOORD komen.
