@@ -155,6 +155,13 @@ const spoedSchema = {
         </p>
       )}
       <p style="margin-top:16px;">Is het nat bovenin de muur, net onder het plafond? Dan komt het water vaak van de goot erboven: lees <a href="/kennisbank/water-achter-dakgoot/">water achter de dakgoot</a>. Zit de natte plek boven een raam met een erker of luifel, kijk dan bij <a href="/kennisbank/erker-lekt/">erker of luifel lekt</a>. En is het nat langs de muur met de buren, lees dan <a href="/kennisbank/lekkage-muur-buren/">lekkage langs de muur met de buren</a>.</p>
+      {/* 03-12-2026 ronde 4: twee lekplekken die je van beneden niet ziet, met eerst de klus (dienstpagina) en daarna de uitleg. /spoed/ linkte nog nergens naar kilgoot repareren (472 vertoningen op plek 55) of bakgoot repareren (600 op plek 77), allebei 0 kliks. */}
+      {(heeftDienst("kilgoot-repareren") || heeftDienst("bakgoot-repareren")) && (
+        <p style="margin-top:16px;">
+          {heeftDienst("kilgoot-repareren") && <>Druppelt het in een hoek van je zolder, onder de plek waar twee daken tegen elkaar aan komen? Dan zit het vaak in de kilgoot, waar blad blijft liggen of waar het lood of zink is gescheurd. Hoe ik zo'n kil leegmaak en weer dicht krijg, lees je bij <a href="/diensten/kilgoot-repareren/">kilgoot repareren</a>{bestaat("kilgoot-lekt") && <>, en wat je zelf kunt zien in <a href="/kennisbank/kilgoot-lekt/">kilgoot lekt</a></>}.</>}
+          {heeftDienst("bakgoot-repareren") && <> Heb je een ouder huis waar de goot in de rand van het dak ligt, en wordt de muur bovenin nat als het regent? Dan lekt vaak die bakgoot. Lees <a href="/diensten/bakgoot-repareren/">bakgoot repareren</a>{bestaat("bakgoot-lekt") && <> en <a href="/kennisbank/bakgoot-lekt/">bakgoot lekt</a></>}.</>}
+        </p>
+      )}
       <p style="margin-top:16px;">Hoor je water druppelen, maar zie je nog geen natte plek? Lees dan <a href="/kennisbank/druppelen-horen-plafond/">druppelen horen in je plafond</a>. Lekt het nog terwijl je dak net is gerepareerd, kijk dan bij <a href="/kennisbank/dak-lekt-na-reparatie/">dak lekt na de reparatie</a>. Lekt het platte dak van je aanbouw, garage of schuur, lees dan <a href="/kennisbank/epdm-dak-lekt/">EPDM-dak lekt</a> of <a href="/kennisbank/dakleer-repareren/">dakleer repareren</a>. En is het lek gemaakt, maar zit er nog een natte plek, dan lees je in <a href="/kennisbank/plafond-drogen-na-lekkage/">plafond drogen na een lekkage</a> hoe lang dat duurt.</p>
       {(bestaat("lekkage-bij-kachelpijp") || bestaat("lekkage-bij-dakdoorvoer") || bestaat("cv-ketel-lekt-bij-regen") || bestaat("afzuigkap-lekt-bij-regen") || bestaat("water-uit-zolderluik") || bestaat("vochtplek-schoorsteen-binnen") || bestaat("hoekkeper-lekt")) && (
         <p style="margin-top:16px;">
