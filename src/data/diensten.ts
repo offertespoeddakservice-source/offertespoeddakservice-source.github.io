@@ -52,6 +52,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
       { label: "Zinken dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
       { label: "Regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      // 03-12-2026 ronde 2: link naar dakonderhoud ('dakgoot onderhoud' 238 en 'dak onderhoud' 277 vertoningen; dienst dakonderhoud plek 73,5).
+      { label: "Dakonderhoud: goten en dak in één keer", href: "/diensten/dakonderhoud/" },
     ],
     intro:
       "Volle of verstopte dakgoten zorgen voor overlopend water, vochtige muren en op den duur lekkage. Ik maak je goten leeg, controleer de afvoer en kijk meteen of er nog iets aan je dak speelt. Geen verrassingen: je weet vooraf wat het kost.",
