@@ -165,6 +165,37 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       ] },
     ],
   },
+  // 03-12-2026 ronde 4: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt, en met links naar dakreparatie in de thuisbasis. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
+  "lekkage-muur-buren": {
+    secties: [
+      { kop: `Zo herken je het`, tekst: [
+        `Kijk na een flinke bui op zolder langs de muur met de buren. Zie je een donkere strook op de stenen, een natte plek op de vloer vlak langs die muur of een kring op het plafond van de kamer eronder, dan komt het water vaak van boven die muur. Wordt het alleen nat bij wind uit één richting, dan waait de regen ergens onder een pan of een strook door.`,
+        `Is het ook nat na een paar droge dagen, dan komt het vaker van een leiding, bijvoorbeeld van de badkamer van de buren. Twijfel je, lees dan <a href="/kennisbank/vochtplek-plafond/">vochtplek in het plafond</a>.`,
+      ] },
+      { kop: `Waar het op de grens meestal zit`, tekst: [
+        `Op de overgang tussen twee soorten pannen. Hebben de buren hun dak laten vernieuwen, dan liggen er op de grens twee soorten pannen naast elkaar. Die passen niet vanzelf op elkaar, en daarom hoort daar een overgang die het water tegenhoudt. Is die niet goed gemaakt of na een paar jaar losgekomen, dan loopt het water erlangs naar binnen.`,
+        `Bij de nok. De nokvorsten lopen over de grens door. Ligt er bij de buren een nieuwe nok en bij jou nog een oude in specie, dan zit de zwakke plek vaak precies waar die twee op elkaar aansluiten. Meer daarover in <a href="/kennisbank/nokvorsten-los/">losse nokvorsten</a>.`,
+        `In de goot. Loopt jouw goot door in die van de buren, dan zit er op de grens een naad. Daar gaat een goot vaak als eerste lekken, en het water loopt dan langs de muur naar binnen. Hoe je dat ziet, lees je in <a href="/kennisbank/dakgoot-lekt/">dakgoot lekt</a>.`,
+        `Bij een muur die boven het dak uitsteekt. Bij sommige oudere rijtjes steekt de muur tussen de huizen een stukje boven de pannen uit. Langs die muur ligt lood of zink dat het water op de pannen moet leiden. Laat dat los of is het gescheurd, dan loopt het water erachter naar binnen. Zie <a href="/kennisbank/lood-op-dak/">lood op je dak</a>. En staat er een schoorsteen op de muur tussen jullie in, lees dan <a href="/kennisbank/lekkage-gedeelde-schoorsteen/">lekkage bij een gedeelde schoorsteen</a>.`,
+      ] },
+      { kop: `Waarom het lek soms bij de buren zit`, tekst: [
+        `Water zoekt zijn eigen weg. Het kan aan de kant van de buren onder de pannen komen, over de latten of langs de muur naar jouw kant lopen en pas bij jou te zien zijn. Andersom kan ook: het lek zit aan jouw kant, en de buren hebben de natte plek. Daarom kijk ik bij een lek op de grens naar het stuk dak aan allebei de kanten.`,
+      ] },
+      { kop: `Zo regel je het met de buren`, tekst: [
+        `Praat er eerst even over met je buren. Vraag of zij ook iets zien op hun zolder, en of er onlangs iets aan hun dak is gedaan. Ga niet zelf op hun dak, en ook niet op dat van jezelf. Zit het lek aan hun kant, dan zeg ik dat eerlijk, zodat jullie het samen kunnen oplossen. Zit het precies op de grens, zoals in de overgang of de naad in de goot, dan is het vaak het handigst om het in één keer samen te laten doen.`,
+        `Wie de schade binnen betaalt, hangt af van de oorzaak en van jullie verzekeringen. Daarover lees je meer in <a href="/kennisbank/daklekkage-verzekering/">daklekkage en je verzekering</a>.`,
+      ] },
+      { kop: `Bij jou in de buurt`, tekst: [
+        `Een lek op de grens met de buren speelt bij rijtjeshuizen en twee-onder-een-kappers, en die staan in elke plaats in de regio. Hoe ik verschoven pannen, een losse nok of een lekkende overgang op de grens herstel, lees je bij dakreparatie in <a href="/werkgebied/den-bosch/dakreparatie/">Den Bosch</a>, <a href="/werkgebied/rosmalen/dakreparatie/">Rosmalen</a> en <a href="/werkgebied/vught/dakreparatie/">Vught</a>. Lekt de goot op de naad met de buren, kijk dan bij <a href="/werkgebied/den-bosch/dakgoot-vervangen/">dakgoot repareren in Den Bosch</a>. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst van buiten naar de grens: de pannen aan beide kanten, de overgang, de nok, de goot en het lood. Daarna kijk ik op zolder waar het water binnenkomt. Vaak gaat het dan om één overgang die opnieuw moet, een paar pannen die niet goed liggen of één naad in de goot. Ik zeg je eerlijk wat ik zie en aan wiens kant het zit. Zie ook <a href="/diensten/daklekkage/">daklekkage</a> en <a href="/diensten/dakreparatie/">dakreparatie</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Eén lek opsporen en dichten kost meestal ${inclBtw("daklekkage")}, inclusief materiaal. Gaat het alleen om een paar pannen op de grens die niet goed liggen, dan valt het vaak onder een kleine reparatie: ${inclBtw("dakpan")}. Je hoort vooraf de vaste prijs, en zit het aan allebei de kanten, dan hoort ieder vooraf wat zijn deel kost.`,
+      ] },
+    ],
+  },
   "dak-lekt-bij-hevige-regen": { metaDescription: "Lekt je dak alleen bij hevige regen of een stortbui? Meestal kan het water dan niet snel genoeg weg bij de goot, een kilgoot, de afvoer van een plat dak of een dakraam." },
   "bakgoot-lekt": { dienst: { label: "Bekijk: bakgoot repareren", href: "/diensten/bakgoot-repareren/" } },
   "dak-lekt-bij-harde-wind": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" } },
