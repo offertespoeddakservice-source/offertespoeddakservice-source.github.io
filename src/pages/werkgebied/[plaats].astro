@@ -224,6 +224,19 @@ const schema = [
     </div>
   </section>
 
+  {/* 04-12-2026 ronde 1: de knoppen naar de klussen in deze plaats direct onder de hero, in plaats van onder ruim 2000 woorden. Plaatspagina's: 0 tikken op Bellen of WhatsApp sinds 25-11 en 0 kliks op 'dakdekker + plaats'; de pagina's per klus buiten Den Bosch hebben maar 46 tot 78 binnenkomende links. */}
+  {matrixVoorPlaats.length > 0 && (
+    <section class="section">
+      <div class="wrap">
+        <h2>Veelgevraagd in {p.naam}</h2>
+        <p class="lead">Direct naar de meestgevraagde klussen in {p.naam}:</p>
+        <div class="chips">
+          {matrixVoorPlaats.map((d) => <a class="chip" href={`/werkgebied/${p.slug}/${d.slug}/`}>{klusNaam(d)} in {p.naam}</a>)}
+        </div>
+      </div>
+    </section>
+  )}
+
   <section class="section">
     <div class="wrap prose">
       <h2>Dakdekker in {p.naam}</h2>
@@ -315,18 +328,6 @@ const schema = [
       </ul>
     </div>
   </section>
-
-  {matrixVoorPlaats.length > 0 && (
-    <section class="section">
-      <div class="wrap">
-        <h2>Veelgevraagd in {p.naam}</h2>
-        <p class="lead">Direct naar de meestgevraagde klussen in {p.naam}:</p>
-        <div class="chips">
-          {matrixVoorPlaats.map((d) => <a class="chip" href={`/werkgebied/${p.slug}/${d.slug}/`}>{klusNaam(d)} in {p.naam}</a>)}
-        </div>
-      </div>
-    </section>
-  )}
 
   <section class="section section--soft">
     <div class="wrap">
