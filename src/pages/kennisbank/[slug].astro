@@ -9,6 +9,8 @@ import { PRIJZEN } from "../../data/prijzen.ts";
 import EchteFotos from "../../components/EchteFotos.astro";
 import { FOTOS } from "../../data/fotos.ts";
 import { PLAATSEN } from "../../data/plaatsen.ts";
+import { MATRIX } from "../../data/matrix.ts";
+import { DIENSTEN } from "../../data/diensten.ts";
 
 export function getStaticPaths() {
   // 18-11-2026 ronde 3: verborgen artikelen zonder eigen correctie gaan over werk dat ik niet doe. Google toont ze nog, dus ze krijgen een eerlijke korte tekst over wat ik wel doe.
@@ -216,6 +218,9 @@ const GOOT_ZIJBLOK = new Set(ONDERWERPEN[1]);
 // 28-11-2026 ronde 1: artikelen die nog in geen enkele linkset stonden en daardoor geen zin naar een pagina per plaats hadden (wat kost plat dak repareren 2098 vertoningen op plek 52, 0 kliks).
 // 01-12-2026 ronde 4: ook vijf stormartikelen over losse pannen en nokvorsten, zodat ze naast stormschade per plaats ook naar dakreparatie per plaats linken (35 tot 47 binnenkomende links). De kaart 'Pan kapot' en de regel in de kop slaan stormartikelen over, dus alleen de zin onderaan komt erbij.
 const REPARATIE_ARTIKELEN = new Set(["wat-kost-een-dakdekker", "vorstschade-dakpannen", "hoe-lang-gaat-een-dak-mee", "poreuze-dakpannen", "welke-dakpan-heb-ik", "dakpan-lijmen-of-kitten", "wat-kost-dakpan-vervangen", "dakpannen-zakken-af", "dakpan-zelf-terugleggen", "wat-kost-nokvorsten-repareren", "sneldekpannen-vervangen", "droge-nok-of-specie", "zonnepanelen-eraf-dak-nakijken", "hoe-oud-is-mijn-dak", "dak-omdekken", "dak-vernieuwen-rijtjeshuis", "dak-monument-repareren", "vuurwerk-schade-dak", "vogels-onder-dakpannen", "marter-onder-dakpannen", "dak-repareren-via-buren", "dakpan-kapot-of-verschoven", "nokvorsten-los", "gevelpannen-los", "dakpannen-vastzetten-tegen-storm", "dakpannen-klapperen-bij-wind"]);
+// 03-12-2026 ronde 2: artikelen over een oud dak vernieuwen krijgen een gewone zin naar dakrenovatie en dakrenovatie in Waalwijk (12 binnenkomende links, 'dakrenovatie waalwijk' 86 vertoningen op plek 36). Alleen als de dienst zichtbaar is en de pagina in MATRIX staat.
+const RENOVATIE_ZIN = new Set(["hoe-lang-gaat-een-dak-mee", "sneldekpannen-vervangen", "hoe-oud-is-mijn-dak", "dak-omdekken", "dak-vernieuwen-rijtjeshuis", "vergunning-dak-vernieuwen"]);
+const toonRenovatieZin = RENOVATIE_ZIN.has(a.slug) && DIENSTEN.some((d) => d.slug === "dakrenovatie" && !d.verborgen) && MATRIX.some((c) => c.plaats === "waalwijk" && c.dienst === "dakrenovatie");
 // 26-11-2026 ronde 2: artikelen over een dakdekker kiezen, je dak laten nakijken en onderhoud krijgen een gewone zin naar dakdekker per plaats (geen enkele klik op 'dakdekker + plaats', les 184).
 // 28-11-2026 ronde 1: artikelen die nog in geen enkele linkset stonden en daardoor geen zin naar een pagina per plaats hadden (wat kost plat dak repareren 2098 vertoningen op plek 52, 0 kliks).
 const DAKDEKKER_KIEZEN = new Set(["hoe-herken-je-een-betrouwbare-dakdekker", "keurmerk-dakdekker", "dakdekker-aan-de-deur", "dakdekker-kleine-klus", "offerte-dakdekker-vergelijken", "welke-vakman-voor-je-dak", "dakdekker-komt-niet-opdagen", "dakdekker-komt-wat-regel-je", "dakinspectie", "wat-kost-een-dakinspectie", "dakonderhoud-per-seizoen", "dak-keuren-bij-huis-kopen", "dak-in-bouwkundig-rapport", "plat-dak-onderhouden", "dak-nakijken-voor-zonnepanelen", "dak-nakijken-voor-zolder-verbouwen", "daktermen-uitgelegd", "dak-nakijken-na-schoorsteenbrand", "vergunning-dak-vernieuwen", "lood-of-loodvervanger", "welk-soort-dak-heb-ik"]);
@@ -601,6 +606,7 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
         {REPARATIE_ARTIKELEN.has(a.slug) && (
           <p>Woon je in de regio Den Bosch? Hoe ik een losse of kapotte pan bij jou in de buurt aanpak, lees je bij dakreparatie in <a href="/werkgebied/den-bosch/dakreparatie/">Den Bosch</a>, <a href="/werkgebied/rosmalen/dakreparatie/">Rosmalen</a>, <a href="/werkgebied/vught/dakreparatie/">Vught</a>, <a href="/werkgebied/vlijmen/dakreparatie/">Vlijmen</a>, <a href="/werkgebied/oss/dakreparatie/">Oss</a>, <a href="/werkgebied/veghel/dakreparatie/">Veghel</a>, <a href="/werkgebied/oisterwijk/dakreparatie/">Oisterwijk</a>, <a href="/werkgebied/boxtel/dakreparatie/">Boxtel</a> en <a href="/werkgebied/waalwijk/dakreparatie/">Waalwijk</a>. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.</p>
         )}
+        {toonRenovatieZin && (<p>Is je dak na al die jaren toe aan meer dan een reparatie? Hoe ik een oud pannendak vernieuw, met nieuwe pannen en, als je dat wilt, nieuwe folie en panlatten eronder, lees je bij <a href="/diensten/dakrenovatie/">dakrenovatie</a>. Woon je in Waalwijk, Sprang-Capelle of Waspik, kijk dan bij <a href="/werkgebied/waalwijk/dakrenovatie/">dakrenovatie in Waalwijk</a>.</p>)}
         {DAKDEKKER_KIEZEN.has(a.slug) && (
           <p>Zoek je zelf een dakdekker in de regio? Hoe ik werk, lees je bij dakdekker in <a href="/werkgebied/den-bosch/">Den Bosch</a>, <a href="/werkgebied/rosmalen/">Rosmalen</a>, <a href="/werkgebied/vught/">Vught</a>, <a href="/werkgebied/oss/">Oss</a>, <a href="/werkgebied/veghel/">Veghel</a> en <a href="/werkgebied/boxtel/">Boxtel</a>. Je belt of appt met mij zelf, en je hoort de prijs voordat ik begin.</p>
         )}
