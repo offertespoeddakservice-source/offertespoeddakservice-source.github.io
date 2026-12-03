@@ -951,6 +951,8 @@ export const ARTIKELEN_EXTRA_5: Artikel[] = [
       ] },
       { kop: `Vastzetten of vervangen?`, tekst: [
         `Niet elk stuk lood hoeft eruit. Staat alleen de bovenrand uit de voeg, dan kan ik hem vaak weer vastzetten. Is het lood gescheurd, vooral in de hoeken, mist er een stuk, of is het zo hard geworden dat het niet meer tegen de stenen aan ligt, dan komt er nieuw. Hoe je vanaf de straat ziet hoe het lood erbij ligt, lees je bij <a href="/kennisbank/lood-op-dak/">lood op je dak</a>.`,
+        // 03-12-2026 ronde 1: link naar de dienstpagina hoger in de tekst (artikel plek 34, dienst plek 68 met 892 vertoningen en 0 kliks).
+        `Wil je het lood laten vastzetten of vervangen? Hoe ik dat doe, met loodvervanger of op wens met echt lood, en hoe je vooraf de prijs hoort, staat bij <a href="/diensten/lood-vervangen/">lood vervangen bij je schoorsteen</a>.`,
       ] },
       { kop: `Stap 1: foto's en kijken`, tekst: [
         `Het begint met een foto van je schoorsteen vanaf de straat, met de zoom van je telefoon, en een foto van de natte plek binnen. Daarop zie ik vaak al aan welke kant het zit. Op het dak kijk ik naar alle vier de kanten: de kant van de nok, waar het water van boven tegen de schoorsteen stroomt, de twee zijkanten en de kant van de goot. Ik kijk ook naar de pannen eromheen, want een gebroken pan naast de schoorsteen geeft binnen hetzelfde beeld als lood dat lekt.`,
