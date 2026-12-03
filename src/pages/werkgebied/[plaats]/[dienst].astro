@@ -640,7 +640,8 @@ if (["daklekkage", "stormschade", "dakreparatie", "dakgoot-vervangen"].includes(
         <>
           <h3 style="margin-top:22px;">Ook in {p.naam}</h3>
           <div class="chips">
-            {zelfdePlaats.map((x) => <a class="chip" href={`/werkgebied/${p.slug}/${x.slug}/`}>{KLUS_NAAM[x.slug] ?? x.titel}</a>)}
+            {/* 03-12-2026 ronde 2: knoptekst met de plaatsnaam, zoals op de plaatspagina's en in het kruimelpad (02-12). Niet in de zes plaatsen van LEK_BEL_NIET, waarvan de lekkagetitels nu gemeten worden. */}
+            {zelfdePlaats.map((x) => <a class="chip" href={`/werkgebied/${p.slug}/${x.slug}/`}>{KLUS_NAAM[x.slug] ?? x.titel}{LEK_BEL_NIET.includes(p.slug) ? "" : ` in ${p.naam}`}</a>)}
           </div>
         </>
       )}
