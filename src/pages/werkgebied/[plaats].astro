@@ -332,12 +332,12 @@ const schema = [
   <section class="section section--soft">
     <div class="wrap">
       <h2>Wat ik in {p.naam} doe</h2>
+      {/* 04-12-2026 ronde 1: zonder de korte dienstzin in de kaarten. Die zinnen stonden letterlijk gelijk op alle 20 plaatspagina's; toen er op 18 tot 24-11 gelijke zinnen op elke plaatspagina bij kwamen, zakte 'dakdekker vught' van 29 naar 64. Links, koppen en prijzen blijven; op de homepage en /diensten/ blijft de zin staan. */}
       <div class="grid grid-3" style="margin-top:18px;">
         {DIENSTEN.filter((d) => !d.verborgen).map((d) => (
           <a class="card" href={MATRIX.some((c) => c.plaats === p.slug && c.dienst === d.slug) ? `/werkgebied/${p.slug}/${d.slug}/` : `/diensten/${d.slug}/`}>
             <DienstIcon slug={d.slug} />
             <h3>{d.titel}</h3>
-            <p>{d.kort}</p>
             {d.vanafPrijs && <span class="price">{d.vanafPrijs}</span>}
           </a>
         ))}
