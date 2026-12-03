@@ -423,7 +423,36 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lekkage-na-dakwerk-buren": { metaTitle: "Lekt het sinds dakwerk bij de buren? | Spoed Dak Service" },
   "gedeelde-dakgoot-lekt": { metaTitle: "Dakgoot met de buren lekt: wie repareert? | Spoed Dak Service" },
   "stormschade-eerste-hulp": { metaTitle: "Stormschade aan je dak: wat nu eerst? | Spoed Dak Service" },
-  "dakgoot-hangt-door": { metaTitle: "Dakgoot hangt door, water blijft staan? | Spoed Dak Service" },
+  // 03-12-2026 ronde 4: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts. De titel van 24-11 blijft.
+  "dakgoot-hangt-door": {
+    metaTitle: "Dakgoot hangt door, water blijft staan? | Spoed Dak Service",
+    secties: [
+      { kop: `Zo zie je dat je goot doorhangt`, tekst: [
+        `Kijk vanaf de overkant van de straat langs de goot. Zie je een knik of een bolling naar beneden, of hangt een stuk lager dan de rest, dan hangt hij door. Na een bui zie je het soms ook aan een plas die in het midden van de goot blijft staan, terwijl de rest al leeg is.`,
+        `Andere tekenen: water dat bij een bui op één vaste plek over de voorkant van de goot loopt, ver van de regenpijp. Een groene of donkere streep op de gevel onder die plek. En in de winter ijspegels op steeds dezelfde plek.`,
+      ] },
+      { kop: `Waar het door komt`, tekst: [
+        `Een goot hangt aan beugels. Is er een beugel verbogen, doorgeroest of losgeschoten, dan zakt de goot daar. Bij oudere huizen zitten de beugels soms in het hout van de gootlijst of het boeiboord, en is dat hout zacht geworden, dan houden de schroeven niet meer.`,
+        `Gewicht doet de rest. Een goot vol nat blad en slib is zwaar, en in de winter komen daar ijs en sneeuw bij. Ook een ladder die tegen de goot is gezet, kan een beugel verbuigen. En kunststof goten zetten uit als het warm is en krimpen bij vorst. Na een paar jaar kan een stuk dan uit zijn beugel schuiven.`,
+      ] },
+      { kop: `Waarom je het niet laat zitten`, tekst: [
+        `Water dat in een goot blijft staan, is niet zo onschuldig als het lijkt. Een zinken goot wordt op die plek eerder dun, en een naad of hoek in de buurt gaat eerder lekken. Bevriest het water, dan zet het ijs uit en kan het een naad openduwen. En loopt de goot steeds op dezelfde plek over, dan wordt de gevel daar nat. Hoe je ziet of een goot al echt lek is, lees je in <a href="/kennisbank/dakgoot-lekt/">dakgoot lekt</a>.`,
+      ] },
+      { kop: `Wat je zelf kunt doen`, tekst: [
+        `Maak tijdens of vlak na een bui een foto van de goot vanaf de straat, zodat je ziet waar het water blijft staan. Haal de goot leeg als je er veilig bij kunt, want een volle goot hangt nog verder door. Hoe je dat veilig doet, lees je in <a href="/kennisbank/dakgoot-zelf-schoonmaken/">dakgoot zelf schoonmaken</a>.`,
+        `Trek niet aan een goot die los hangt en zet er geen ladder tegen. Hangt hij na een storm half los, ga er dan ook niet onder staan, want een zinken goot is zwaar.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst waarom de goot zakt: een losse of verbogen beugel, te weinig beugels of hout dat zacht is geworden. Daarna hang ik de goot weer op afschot naar de regenpijp, en waar nodig zet ik nieuwe beugels. Is de goot zelf geknikt of op meer plekken dun, dan vervang ik dat stuk. Is het hout van de gootlijst of het boeiboord rot, dan zeg ik dat eerlijk, want dat moet eerst hersteld worden voordat er een goot aan kan. Zie <a href="/diensten/dakgoot-vervangen/">dakgoot repareren of vervangen</a>.`,
+      ] },
+      { kop: `Bij jou in de buurt`, tekst: [
+        `Een goot die doorhangt zie je bij elk soort huis: bij een rijtjeshuis met een kunststof goot net zo goed als bij een ouder huis met een zinken goot aan houten klossen. Hoe ik een goot bij jou in de buurt weer op afschot hang of een stuk vervang, lees je bij dakgoot repareren in <a href="/werkgebied/den-bosch/dakgoot-vervangen/">Den Bosch</a>, <a href="/werkgebied/rosmalen/dakgoot-vervangen/">Rosmalen</a> en <a href="/werkgebied/vught/dakgoot-vervangen/">Vught</a>. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Dat hangt af van hoe lang de goot is, hoeveel beugels er nodig zijn en of er een stuk goot of hout vervangen moet worden. Een goot opnieuw ophangen is meestal minder werk dan een nieuwe goot. Je hoort vooraf de vaste prijs, voordat ik begin. Richtprijzen staan op de <a href="/prijzen/">prijzenpagina</a>.`,
+      ] },
+    ],
+  },
   "dakgoot-schoonmaken-huurder-of-verhuurder": { metaTitle: "Dakgoot schoonmaken: huurder of verhuurder? | Spoed Dak Service" },
   "afzuigkap-lekt-bij-regen": { metaTitle: "Afzuigkap lekt bij regen: dak of condens? | Spoed Dak Service" },
   "schoorsteen-lekt-open-haard": { metaTitle: "Schoorsteen lekt bij regen in je open haard? | Spoed Dak Service", dienst: { label: "Bekijk: lek bij je schoorsteen laten dichtmaken", href: "/diensten/lood-vervangen/" } },
