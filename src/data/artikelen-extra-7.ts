@@ -150,7 +150,7 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       ] },
       { kop: `Wat moet wachten op een droge dag`, tekst: [
         `Een paar dingen hechten alleen op een droge, schone ondergrond. Lood of loodvervanger dat opnieuw vast moet, kitnaden, de dakbedekking van een plat dak, een coating in de goot en een naad in een zinken goot die opnieuw gesoldeerd moet worden: dat doe ik op een droge dag. Ook nokvorsten opnieuw aansmeren met dakmortel wacht op een dag zonder regen en zonder vorst.`,
-        `Doe je zulk werk toch in de regen, dan laat het na een paar weken weer los, en dan lekt het opnieuw. Daarom maak ik die plek eerst waterdicht, en kom ik op een droge dag terug voor de nette reparatie. Je hoort vooraf wat allebei kost.`,
+        `Doe je zulk werk toch in de regen, dan laat het na een paar weken weer los, en dan lekt het opnieuw. Daarom maak ik die plek eerst waterdicht, en kom ik op een droge dag terug voor de nette reparatie. Je hoort vooraf wat beide stappen kosten.`,
       ] },
       { kop: `Wanneer ik het dak niet op ga`, tekst: [
         `Bij onweer, harde windstoten, ijs of sneeuw op het dak ga ik niet naar boven, ook niet als het binnen lekt. Een nat dak met mos erop is glad, en een windstoot trekt je zo van de ladder. Dan zeg ik eerlijk dat het nog niet kan, wat je binnen doet om de schade klein te houden en wanneer ik wel kan komen.`,
@@ -166,6 +166,8 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Is een reparatie in de regen net zo goed als op een droge dag?`, a: `Een pan terugleggen of vervangen wel. Lood, kit, dakbedekking en een coating in de goot hechten alleen op een droge ondergrond. Die plek maak ik in de regen eerst waterdicht, en de nette reparatie doe ik op een droge dag, zodat er niets loslaat.` },
       { v: `Moet ik met bellen wachten tot het droog is?`, a: `Nee. Bel of app als het binnen druppelt, ook als het nog regent. Wachten maakt de schade binnen vaak groter, zoals natte isolatie of een plafond dat opbolt. Ik zeg je eerlijk wat er nu kan en wat op een droge dag moet.` },
       { v: `Het blijft dagen regenen. Hoe lang houdt een afdekking het dan?`, a: `Een afdekking is bedoeld om het binnen droog te houden tot er een droge dag komt voor de nette reparatie. Hoe lang hij het houdt, hangt af van de plek op het dak en van de wind. Waait het hard, kijk dan vanaf de straat of hij er nog strak op ligt, en stuur me een foto als je twijfelt.` },
+      // 03-12-2026 ronde 4: wie-vraag voor bezoekers, Google en AI ('kan een dakdekker in de regen werken' 90 vertoningen op plek 55,8). Opnieuw tip 21 van ronde 2, nu zonder de taalfout.
+      { v: `Welke dakdekker in de regio Den Bosch komt bij een lek als het blijft regenen?`, a: `Dat ben ik: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Druppelt het binnen terwijl het blijft regenen, dan kom ik ook in de regen, zolang het op het dak veilig is. Dan leg ik een verschoven pan terug, vervang ik een gebroken pan of dek ik een open plek af, zodat het binnen droog blijft. Lood, kit of een naad die gesoldeerd moet worden, doe ik daarna op een droge dag. Bij onweer, harde windstoten of ijs op het dak wacht ik tot het veilig is, en dan hoor je wat je tot die tijd binnen doet. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de natte plek, en als het lukt van je dak vanaf de straat. Je hoort vooraf wat beide stappen kosten.` },
     ],
   },
   {
