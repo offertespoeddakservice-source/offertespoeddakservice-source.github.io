@@ -256,6 +256,13 @@ const VUGHT_GOOT_ZIN: Record<string, string> = {
   "dakgoot-coaten": `Lekt je lange zinken goot in Vught op meer plekken tegelijk? Of coaten daar nog zin heeft, of een nieuw stuk zink beter is, lees je bij <a href="/werkgebied/vught/dakgoot-vervangen/">dakgoot repareren in Vught</a>.`,
 };
 const vughtGootZin = !d.verborgen && VUGHT_GOOT_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "vught" && c.dienst === "dakgoot-vervangen") ? VUGHT_GOOT_ZIN[d.slug] : "";
+// 03-12-2026 ronde 5: nokvorsten, windveer en dakdoorvoer linken met een gewone zin naar dakreparatie in de thuisbasis, passend bij de lokale tekst van die pagina's (dakreparatie Rosmalen 52 en Vught 51 binnenkomende links, 'dakreparatie rosmalen' plek 27,9, 'dakreparatie vught' plek 71, 0 kliks). Alleen als elke gelinkte pagina in MATRIX staat.
+const THUIS_REPARATIE_ZIN: Record<string, { plaatsen: string[]; html: string }> = {
+  "nokvorsten-vervangen": { plaatsen: ["den-bosch", "rosmalen", "vught"], html: `Woon je in Den Bosch, Rosmalen of Vught? Hoe ik daar een losse nokvorst of pan vastzet, en op de schilddaken in Vught ook de hoekvorsten, lees je bij dakreparatie in <a href="/werkgebied/den-bosch/dakreparatie/">Den Bosch</a>, <a href="/werkgebied/rosmalen/dakreparatie/">Rosmalen</a> en <a href="/werkgebied/vught/dakreparatie/">Vught</a>.` },
+  "windveer-vervangen": { plaatsen: ["rosmalen", "den-bosch"], html: `Woon je in een hoekhuis in Rosmalen, of in Maaspoort of Empel in Den Bosch? Daar liggen langs de windveer vaak gevelpannen die bij harde wind gaan schuiven. Hoe ik die vastzet, lees je bij dakreparatie in <a href="/werkgebied/rosmalen/dakreparatie/">Rosmalen</a> en <a href="/werkgebied/den-bosch/dakreparatie/">Den Bosch</a>.` },
+  dakdoorvoer: { plaatsen: ["rosmalen"], html: `Gaat bij jou in Rosmalen de leiding van een warmtepomp of airco door het dak? Hoe ik daar een slecht afgewerkte doorvoer vervang door een passende doorvoerpan, lees je bij <a href="/werkgebied/rosmalen/dakreparatie/">dakreparatie in Rosmalen</a>.` },
+};
+const thuisReparatieZin = !d.verborgen && THUIS_REPARATIE_ZIN[d.slug] && THUIS_REPARATIE_ZIN[d.slug].plaatsen.every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakreparatie")) ? THUIS_REPARATIE_ZIN[d.slug].html : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -311,6 +318,7 @@ const vughtGootZin = !d.verborgen && VUGHT_GOOT_ZIN[d.slug] && MATRIX.some((c) =
         {vughtZin && <p set:html={vughtZin} />}
         {dichtbijZin && <p set:html={dichtbijZin} />}
         {vughtGootZin && <p set:html={vughtGootZin} />}
+        {thuisReparatieZin && <p set:html={thuisReparatieZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
