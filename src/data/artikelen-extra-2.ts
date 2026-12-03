@@ -825,6 +825,10 @@ export const FAQ_ERBIJ_2: Record<string, Artikel["faq"]> = {
   "groene-strepen-gevel-onder-dakgoot": [
     { v: `Wie kan ik in de regio Den Bosch bellen als er groene strepen onder mijn dakgoot op de gevel komen?`, a: `Mij: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Groene of donkere strepen onder de goot betekenen meestal dat er al een tijd water langs de gevel loopt. Dan lekt de goot bij een naad of een hoek, loopt hij over omdat hij vol zit, of komt het water achter de goot langs. Ik kijk welke van de drie het is. Een volle goot maak ik leeg, een lekke zinken naad soldeer ik en een goot die te laag of scheef hangt, zet ik weer goed. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de gevel met de goot erboven. Je hoort vooraf wat het kost.` },
   ],
+  // 03-12-2026 ronde 1: wie-vraag bij vergaarbak lekt (een tik op Bellen of WhatsApp, plek 8,1, maar 10 binnenkomende links).
+  "vergaarbak-lekt": [
+    { v: `Wie maakt in de regio Den Bosch een overlopende of lekkende vergaarbak weer in orde?`, a: `Dat doe ik zelf: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik haal het blad, mos en zand uit de bak en uit de opening naar de regenpijp, en kijk meteen of de goot erboven ook vol zit. Een lekke naad in een zinken bak soldeer ik opnieuw, en een bak die op is vervang ik, vaak samen met het stuk regenpijp eronder. Is de pijp uit de bak gezakt, dan zet ik hem weer vast met beugels. Ik werk in Den Bosch, Rosmalen, Vught en de plaatsen eromheen. Je belt of appt met mij, dag en nacht, op 06 10 18 53 57. Stuur een foto of een kort filmpje van de bak tijdens een bui via WhatsApp, dan hoor je vooraf wat het kost.` },
+  ],
 };
 
 // Artikelen en korte antwoorden uit artikelen-extra-3.ts (sinds 12-11-2026) erachter, zodat ze via artikelen-extra.ts in ARTIKELEN en KORT_ANTWOORD komen.
