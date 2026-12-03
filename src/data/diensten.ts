@@ -475,6 +475,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Goten reinigen", href: "/diensten/goten-reinigen/" },
       { label: "Dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
       { label: "Bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      // 03-12-2026 ronde 3: link naar de uitleg over een regenpijp die door de vorst is gescheurd (22 binnenkomende links, plek 16,5), voor de winter.
+      { label: "Regenpijp gescheurd door vorst", href: "/kennisbank/regenpijp-kapot-door-vorst/" },
     ],
     h1: "Dakgoot repareren of vervangen: bij lekkende naden, roest of een goot die blijft overlopen",
     // 29-11-2026 ronde 4: kaarttekst eerst over repareren, zoals mensen zoeken ('dakgoot reparatie den bosch' 399, 'dakgoot repareren' 330 vertoningen).
@@ -1248,6 +1250,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
       { label: "Lood vervangen", href: "/diensten/lood-vervangen/" },
       { label: "Vogelwering", href: "/diensten/vogelwering/" },
+      // 03-12-2026 ronde 3: link naar de winteruitleg (10 binnenkomende links), die sinds vannacht ook terugwijst naar deze dienst.
+      { label: "Je dak winterklaar maken", href: "/kennisbank/dak-winterklaar-maken/" },
     ],
     intro: "Een dak gaat langer mee als je het een beetje bijhoudt. Het meeste gaat mis op een paar vaste plekken: een goot vol blad, een nokvorst die los gaat liggen, een pan die is gaan schuiven en lood dat loslaat bij de schoorsteen of het dakraam. Bij onderhoud maak ik je dakgoten en de uitloop naar de regenpijp leeg, en kijk ik meteen naar de nok, de pannen en het lood. Zit er iets los, dan hoor je eerst wat het kost om het vast te zetten, en dan beslis jij. Het beste moment is laat in het najaar, als het blad gevallen is en voordat de winterstormen komen.",
     punten: [
