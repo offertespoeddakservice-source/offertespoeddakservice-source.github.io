@@ -848,6 +848,13 @@ export const FAQ_ERBIJ_2: Record<string, Artikel["faq"]> = {
   "dak-lekt-na-dagen-regen": [
     { v: `Wie zoekt in de regio Den Bosch uit waarom mijn dak pas na dagen regen lekt?`, a: `Dat doe ik: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Lekt het pas na een paar dagen regen, dan zoek ik op de plekken waar het water langzaam doorheen trekt of pas na een tijd overloopt: oude pannen, het lood rond de schoorsteen, een goot of kilgoot die volloopt, of een plas op het platte dak. Zit het in de stenen van de schoorsteen zelf, dan zeg ik dat eerlijk, want aan het metselwerk werk ik niet. Het helpt als je tijdens zo'n natte periode met een zaklamp op zolder kijkt waar het begint, en daar een foto van maakt. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Je hoort vooraf wat het kost.` },
   ],
+  // 03-12-2026 ronde 5: wie-vraag voor Google en AI bij de uitleg over een goot die op één vaste plek lekt.
+  "dakgoot-lekt-in-de-hoek": [
+    { v: `Wie repareert in de regio Den Bosch een dakgoot die in de hoek lekt?`, a: `Dat doe ik: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Bij een zinken goot soldeer ik de naad in de hoek opnieuw, bij een kunststof goot vervang ik het hoekstuk, en is de hoek gezakt, dan hang ik de goot weer op afschot, zodat er geen water meer blijft staan. Meestal hoeft alleen de hoek gemaakt te worden en niet de hele goot. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de hoek, het liefst tijdens of vlak na een bui, dan hoor je vooraf wat het kost.` },
+  ],
+  "dakgoot-lekt-aan-het-eind": [
+    { v: `Wie maakt in de regio Den Bosch een dakgoot dicht die aan het eind lekt?`, a: `Dat doe ik: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Lekt je goot aan het uiteinde, bij de zijgevel, dan zit het meestal in het eindstuk: de lijm of het rubber van een kunststof kapje is op, of de soldeernaad van een zinken goot is gescheurd. Bij een kunststof goot zet ik een nieuw eindstuk op, bij zink soldeer ik de naad opnieuw. Loopt het water in de goot juist naar het eind, dan hang ik hem ook weer op afschot naar de regenpijp. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van het eind van de goot vanaf de straat, dan hoor je vooraf wat het kost.` },
+  ],
 };
 
 // Artikelen en korte antwoorden uit artikelen-extra-3.ts (sinds 12-11-2026) erachter, zodat ze via artikelen-extra.ts in ARTIKELEN en KORT_ANTWOORD komen.
