@@ -833,6 +833,10 @@ export const FAQ_ERBIJ_2: Record<string, Artikel["faq"]> = {
   "vergaarbak-lekt": [
     { v: `Wie maakt in de regio Den Bosch een overlopende of lekkende vergaarbak weer in orde?`, a: `Dat doe ik zelf: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik haal het blad, mos en zand uit de bak en uit de opening naar de regenpijp, en kijk meteen of de goot erboven ook vol zit. Een lekke naad in een zinken bak soldeer ik opnieuw, en een bak die op is vervang ik, vaak samen met het stuk regenpijp eronder. Is de pijp uit de bak gezakt, dan zet ik hem weer vast met beugels. Ik werk in Den Bosch, Rosmalen, Vught en de plaatsen eromheen. Je belt of appt met mij, dag en nacht, op 06 10 18 53 57. Stuur een foto of een kort filmpje van de bak tijdens een bui via WhatsApp, dan hoor je vooraf wat het kost.` },
   ],
+  // 03-12-2026 ronde 3: wie-vraag voor bezoekers, Google en AI, in het winterseizoen. Hier en niet in de eigen faq-lijst, omdat artikelen-extra.ts te groot is voor de controle; [slug].astro zet hem achter 'Wanneer laat ik mijn goot het beste leegmaken?'.
+  "dakgoot-schoonmaken-in-de-winter": [
+    { v: `Wie maakt in de regio Den Bosch in de winter mijn dakgoot leeg?`, a: `Dat doe ik: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ook in december en januari maak ik goten leeg, op een droge dag zonder ijs in de goot of sneeuw op het dak. Ik haal het blad eruit, maak de uitloop naar de regenpijp vrij en kijk meteen of de vorst al een naad of hoek heeft opengedrukt. Is dat zo, dan hoor je eerst wat de reparatie kost, en dan beslis jij. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van je goot vanaf de straat, dan hoor je vooraf wat het kost.` },
+  ],
 };
 
 // Artikelen en korte antwoorden uit artikelen-extra-3.ts (sinds 12-11-2026) erachter, zodat ze via artikelen-extra.ts in ARTIKELEN en KORT_ANTWOORD komen.
