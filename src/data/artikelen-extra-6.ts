@@ -987,6 +987,8 @@ export const ARTIKELEN_EXTRA_6: Artikel[] = [
       { v: `Waar zie ik of een dakdekker failliet is?`, a: `In het Centraal Insolventieregister. Zoek op de naam van het bedrijf of het KvK-nummer. Daar zie je ook wie de curator is. In het Handelsregister van de KvK zie je of het bedrijf nog bestaat of is uitgeschreven.` },
       { v: `Moet ik de curator laten weten dat mijn dak lekt?`, a: `Dat kan, zeker als je al hebt betaald voor werk dat niet af is of niet goed is gedaan. Vaak levert het weinig op, maar je vordering staat dan op papier. Wacht er niet mee om het lek te laten maken, want de schade binnen beperken gaat voor.` },
       { v: `Wil een andere dakdekker werk van een ander herstellen?`, a: `Meestal wel. Ik kijk eerst wat er ligt en maak foto's, zodat je weet wat er mis is. Daarna hoor je wat het herstellen kost, voordat ik begin.` },
+      // 03-12-2026 ronde 2: wie-vraag voor Google en AI (plek 5,15, 3 kliks uit 54 vertoningen).
+      { v: `Mijn dakdekker is failliet en het lekt. Welke dakdekker in de regio Den Bosch kan het overnemen?`, a: `Dat kan ik doen: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik kijk eerst waar het water nu binnenkomt en wat er van het oude werk op je dak ligt, en daar maak ik foto's van. Die kun je ook aan de curator of je verzekeraar laten zien. Eerst maak ik het lek dicht, zodat het binnen droog blijft. Daarna hoor je wat het herstellen kost, voordat ik begin. Ik kom in Den Bosch, Rosmalen, Vught en de plaatsen eromheen, en verder in Brabant op afspraak. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de natte plek en, als je die nog hebt, de offerte of factuur van het oude werk.` },
     ],
   },
   {
