@@ -268,7 +268,8 @@ export const ARTIKELEN_EXTRA_6: Artikel[] = [
         `Ik maak de goten en de uitloop naar de regenpijp leeg en kijk meteen naar de nok, de pannen en het lood rond de schoorsteen en het dakraam. Zit er iets los, dan hoor je eerst wat het kost om het vast te zetten, en dan beslis jij. Wil je een verslag met foto's van je hele dak, dan is de <a href="/dak-apk/">Dak-APK</a> handiger. Stuur een foto van je dak vanaf de straat via WhatsApp, dan hoor je vooraf wat het kost.`,
       ] },
     ],
-    dienst: { label: `Bekijk: dakgoot schoonmaken`, href: `/diensten/goten-reinigen/` },
+    // 03-12-2026 ronde 4: knop naar de dienst dakonderhoud, die precies doet wat 'Wat ik in één bezoek kan doen' beschrijft (dakonderhoud 100 vertoningen op plek 73,5, 0 kliks). Opnieuw tip 37 van ronde 3, die alleen botste met een afgekeurde tip.
+    dienst: { label: `Bekijk: dakonderhoud voor de winter, goten en dak in één keer`, href: `/diensten/dakonderhoud/` },
     faq: [
       { v: `Is het in december te laat om mijn dak winterklaar te maken?`, a: `Nee. Zolang het droog is en er geen ijs op de pannen of in de goot ligt, kunnen de goot leegmaken en een losse pan vastzetten gewoon. Alleen werk met dakmortel of lijm wacht op een dag zonder vorst. Ligt er sneeuw of ijs op het dak, dan wacht ik tot het veilig is.` },
       { v: `Moet mijn dak elk jaar voor de winter nagekeken worden?`, a: `De goot laten leegmaken na de bladval is elk jaar verstandig, zeker onder bomen. Je dak zelf kun je vaak vanaf de straat en op zolder nakijken. Is je dak ouder, lag er vorige winter iets los of is er een storm geweest, laat het dan wel nakijken voordat het gaat vriezen.` },
