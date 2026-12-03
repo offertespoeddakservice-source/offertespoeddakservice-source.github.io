@@ -766,6 +766,8 @@ export const ARTIKELEN_EXTRA_5: Artikel[] = [
       { v: `Kan de reparatie wachten tot ik terug ben?`, a: `Dat hangt ervan af. Druppelt het binnen of ligt er een open plek in het dak, dan liever niet, want bij elke bui trekt er meer water in het plafond en de isolatie. Ligt er alleen een pan een beetje scheef en blijft het binnen droog, dan kan het vaak wel wachten. Laat de buren een foto sturen, dan zeg ik eerlijk wat ik zie.` },
       { v: `De buren willen zelf een zeil over het dak leggen. Is dat slim?`, a: `Liever niet. Een nat dak is glad, en een zeil trekt bij wind hard aan alles wat het vasthoudt, ook aan wie op de ladder staat. Vraag ze het water binnen op te vangen en foto's te maken. Het afdekken van buiten laat je aan mij over.` },
       { v: `Kan ik vanaf mijn vakantieadres alles regelen?`, a: `Meestal wel. Stuur de foto's die de buren maken via WhatsApp door, met je adres en wie er een sleutel heeft. Dan zeg ik wat ik zie, spreken we de prijs af en laat ik weten wanneer ik kom. Moet ik binnen of op zolder kijken, dan stemmen we af wie de deur open doet.` },
+      // 03-12-2026 ronde 3: wie-vraag voor bezoekers, Google en AI, voor de feestdagen.
+      { v: `Wie kan ik in de regio Den Bosch bellen als mijn dak lekt terwijl ik op vakantie ben?`, a: `Mij: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Je belt of appt met mij zelf, dag en nacht, op 06 10 18 53 57, ook vanaf je vakantieadres. Laat de buren of je oppas een foto van de natte plek en van het dak vanaf de straat sturen, en zet je adres erbij en wie er een sleutel heeft. Dan zeg ik wat ik zie, spreken we de prijs vooraf af en laat ik weten wanneer ik kan komen. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio.` },
     ],
   },
   {
