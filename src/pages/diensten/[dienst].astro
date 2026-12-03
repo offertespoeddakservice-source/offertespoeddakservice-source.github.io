@@ -250,6 +250,12 @@ const DICHTBIJ_ZIN: Record<string, { plaatsen: string[]; html: string }> = {
   dakreparatie: { plaatsen: ["oss", "boxtel", "veghel"], html: `Woon je in Oss, Boxtel of Veghel? Hoe ik daar een losse of kapotte pan vastzet of vervang, lees je bij dakreparatie in <a href="/werkgebied/oss/dakreparatie/">Oss</a>, <a href="/werkgebied/boxtel/dakreparatie/">Boxtel</a> en <a href="/werkgebied/veghel/dakreparatie/">Veghel</a>.` },
 };
 const dichtbijZin = !d.verborgen && DICHTBIJ_ZIN[d.slug] && DICHTBIJ_ZIN[d.slug].plaatsen.every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === d.slug)) ? DICHTBIJ_ZIN[d.slug].html : "";
+// 03-12-2026 ronde 5: bakgoot repareren en dakgoot coaten linken ook naar dakgoot repareren in Vught, waar de lokale tekst over zinken bakgoten bij de villa's gaat (gootpagina Vught 1337 vertoningen op plek 56, 0 kliks, 71 binnenkomende links). Alleen als die pagina in MATRIX staat.
+const VUGHT_GOOT_ZIN: Record<string, string> = {
+  "bakgoot-repareren": `Lekt je bakgoot in Vught, onder de hoge eiken en dennen van de villawijken? Daar blijft blad lang in de goot liggen, en op die plek wordt het zink het eerst dun. Wat ik daar doe, lees je bij <a href="/werkgebied/vught/dakgoot-vervangen/">dakgoot repareren in Vught</a>.`,
+  "dakgoot-coaten": `Lekt je lange zinken goot in Vught op meer plekken tegelijk? Of coaten daar nog zin heeft, of een nieuw stuk zink beter is, lees je bij <a href="/werkgebied/vught/dakgoot-vervangen/">dakgoot repareren in Vught</a>.`,
+};
+const vughtGootZin = !d.verborgen && VUGHT_GOOT_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "vught" && c.dienst === "dakgoot-vervangen") ? VUGHT_GOOT_ZIN[d.slug] : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -304,6 +310,7 @@ const dichtbijZin = !d.verborgen && DICHTBIJ_ZIN[d.slug] && DICHTBIJ_ZIN[d.slug]
         {rosmalenZin && <p set:html={rosmalenZin} />}
         {vughtZin && <p set:html={vughtZin} />}
         {dichtbijZin && <p set:html={dichtbijZin} />}
+        {vughtGootZin && <p set:html={vughtGootZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
