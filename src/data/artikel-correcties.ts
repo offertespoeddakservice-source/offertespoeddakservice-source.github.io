@@ -54,7 +54,9 @@ const GOLFPLATEN_DIENST = DIENSTEN.some((d) => d.slug === "golfplaten-vervangen"
 const DAKONDERHOUD_DIENST = DIENSTEN.some((d) => d.slug === "dakonderhoud" && !d.verborgen);
 
 export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" | "faq" | "dienst" | "metaTitle" | "metaDescription">>> = {
-  "kerstverlichting-dakgoot": { metaTitle: "Kerstverlichting aan je dakgoot zonder schade ophangen | Spoed Dak Service" },
+  // 03-12-2026 ronde 3: knop in de woorden van de lezer onder kerstverlichting (26 bezoeken, 0 tikken) en warmtepomp of airco (10 kliks op plek 6, 0 tikken). Opnieuw de knoppen van tip 22 uit ronde 2, die alleen om een titel werd afgekeurd. Het label begint met 'Bekijk:'. Titels en tekst blijven.
+  "kerstverlichting-dakgoot": { metaTitle: "Kerstverlichting aan je dakgoot zonder schade ophangen | Spoed Dak Service", dienst: { label: "Bekijk: je dakgoot eerst laten leegmaken", href: "/diensten/goten-reinigen/" } },
+  "lekkage-warmtepomp-of-airco": { dienst: { label: "Bekijk: lek bij je warmtepomp op het platte dak laten dichtmaken", href: "/diensten/platte-daken/" } },
   "ijspegels-aan-dakgoot": { metaTitle: "IJspegels aan je dakgoot: volle goot of lek? | Spoed Dak Service" },
   "lekkage-badkamer-plafond": { metaTitle: "Lekkage badkamerplafond: dak of condens? | Spoed Dak Service" },
   "vorstschade-dakpannen": { metaTitle: "Vorstschade dakpannen: schilfers in je goot? | Spoed Dak Service" },
