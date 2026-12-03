@@ -841,6 +841,13 @@ export const FAQ_ERBIJ_2: Record<string, Artikel["faq"]> = {
   "dakgoot-schoonmaken-in-de-winter": [
     { v: `Wie maakt in de regio Den Bosch in de winter mijn dakgoot leeg?`, a: `Dat doe ik: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ook in december en januari maak ik goten leeg, op een droge dag zonder ijs in de goot of sneeuw op het dak. Ik haal het blad eruit, maak de uitloop naar de regenpijp vrij en kijk meteen of de vorst al een naad of hoek heeft opengedrukt. Is dat zo, dan hoor je eerst wat de reparatie kost, en dan beslis jij. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van je goot vanaf de straat, dan hoor je vooraf wat het kost.` },
   ],
+  // 03-12-2026 ronde 5: wie-vraag voor Google en AI (schimmel op zolder plek 12 met 4 kliks; dak lekt na dagen regen 3 kliks met maar 7 binnenkomende links).
+  "schimmel-op-zolder": [
+    { v: `Wie kijkt in de regio Den Bosch of de schimmel op mijn zolder van een daklek komt?`, a: `Dat doe ik: Rens, eigenaar van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik kijk op zolder waar de schimmel zit en of die plek na een bui nat wordt, en op het dak of daar een pan, de nok, het lood of een pijp door het dak lekt. Komt het van een lek, dan maak ik dat dicht. Is het condens, dan zeg ik dat eerlijk, want dan ligt de oplossing binnen, bij ventilatie en vocht, en niet op het dak. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de schimmel op zolder en van je dak vanaf de straat, dan hoor je vooraf wat het kost.` },
+  ],
+  "dak-lekt-na-dagen-regen": [
+    { v: `Wie zoekt in de regio Den Bosch uit waarom mijn dak pas na dagen regen lekt?`, a: `Dat doe ik: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Lekt het pas na een paar dagen regen, dan zoek ik op de plekken waar het water langzaam doorheen trekt of pas na een tijd overloopt: oude pannen, het lood rond de schoorsteen, een goot of kilgoot die volloopt, of een plas op het platte dak. Zit het in de stenen van de schoorsteen zelf, dan zeg ik dat eerlijk, want aan het metselwerk werk ik niet. Het helpt als je tijdens zo'n natte periode met een zaklamp op zolder kijkt waar het begint, en daar een foto van maakt. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Je hoort vooraf wat het kost.` },
+  ],
 };
 
 // Artikelen en korte antwoorden uit artikelen-extra-3.ts (sinds 12-11-2026) erachter, zodat ze via artikelen-extra.ts in ARTIKELEN en KORT_ANTWOORD komen.
