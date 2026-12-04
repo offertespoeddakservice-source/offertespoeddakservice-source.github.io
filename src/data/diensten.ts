@@ -408,6 +408,8 @@ export const DIENSTEN: Dienst[] = [
   {
     slug: "stormschade",
     titel: "Stormschade",
+    // 04-12-2026 ronde 2: echte foto's van Rens die bij storm passen. Zonder dit veld koos de pagina ook de foto van het dak opmeten (9edf07). De foto's komen uit de goedgekeurde lijst FOTOS (fotos.ts): verschoven dakpan, kapotte pan bij de nok, nok met ondervorst.
+    fotos: ["31e323", "f9152c", "a56a3a"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     vanafPrijs: "spoed, prijs vooraf",
     h1: "Stormschade aan je dak? Bel direct, ik beperk eerst de schade",
     kort: "Weggewaaide pannen, losse delen of lekkage na storm? Snel actie.",
