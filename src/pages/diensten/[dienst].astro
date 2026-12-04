@@ -254,6 +254,9 @@ const dichtbijZin = !d.verborgen && DICHTBIJ_ZIN[d.slug] && DICHTBIJ_ZIN[d.slug]
 const VUGHT_GOOT_ZIN: Record<string, string> = {
   "bakgoot-repareren": `Lekt je bakgoot in Vught, onder de hoge eiken en dennen van de villawijken? Daar blijft blad lang in de goot liggen, en op die plek wordt het zink het eerst dun. Wat ik daar doe, lees je bij <a href="/werkgebied/vught/dakgoot-vervangen/">dakgoot repareren in Vught</a>.`,
   "dakgoot-coaten": `Lekt je lange zinken goot in Vught op meer plekken tegelijk? Of coaten daar nog zin heeft, of een nieuw stuk zink beter is, lees je bij <a href="/werkgebied/vught/dakgoot-vervangen/">dakgoot repareren in Vught</a>.`,
+  // 04-12-2026 ronde 2: ook dakgoot solderen en regenpijp vervangen naar dakgoot repareren in Vught (1351 vertoningen, 0 klikken; 'dakgoot reparatie vught' plek 27,2). Alleen als die pagina in MATRIX staat (de bestaande controle).
+  "dakgoot-solderen": `Druppelt de zinken goot van je huis in Vught of Helvoirt bij een naad of een hoek? Wat ik daar doe als solderen niet meer genoeg is, lees je bij <a href="/werkgebied/vught/dakgoot-vervangen/">dakgoot repareren in Vught</a>.`,
+  "regenpijp-vervangen": `Lekt of scheurt bij jou in Vught de regenpijp onder de goot? Of alleen de pijp nieuw moet of ook de goot erboven, lees je bij <a href="/werkgebied/vught/dakgoot-vervangen/">dakgoot repareren in Vught</a>.`,
 };
 const vughtGootZin = !d.verborgen && VUGHT_GOOT_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "vught" && c.dienst === "dakgoot-vervangen") ? VUGHT_GOOT_ZIN[d.slug] : "";
 // 03-12-2026 ronde 5: nokvorsten, windveer en dakdoorvoer linken met een gewone zin naar dakreparatie in de thuisbasis, passend bij de lokale tekst van die pagina's (dakreparatie Rosmalen 52 en Vught 51 binnenkomende links, 'dakreparatie rosmalen' plek 27,9, 'dakreparatie vught' plek 71, 0 kliks). Alleen als elke gelinkte pagina in MATRIX staat.
