@@ -58,12 +58,13 @@ const businessSchema: Record<string, unknown> = {
   slogan: SITE.slogan,
   hasMap: SITE.reviewLink.replace(/\/review$/, ""),
   sameAs: [SITE.werkspotUrl, SITE.reviewLink.replace(/\/review$/, "")],
+  // 04-12-2026 ronde 2: per dienst ook de korte omschrijving (kort), dezelfde zin die op de homepage en /diensten/ staat, zodat een AI per klus kan overnemen wat Rens doet. Verborgen diensten blijven eruit.
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Dakwerk",
     itemListElement: DIENSTEN.filter((d) => !d.verborgen).map((d) => ({
       "@type": "Offer",
-      itemOffered: { "@type": "Service", name: d.titel, url: `${SITE.url}/diensten/${d.slug}/` },
+      itemOffered: { "@type": "Service", name: d.titel, description: d.kort, url: `${SITE.url}/diensten/${d.slug}/` },
     })),
   },
   priceRange: "€€",
