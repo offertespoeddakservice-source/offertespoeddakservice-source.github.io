@@ -233,7 +233,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakpannen-klapperen-bij-wind": { metaTitle: "Getik of geklapper op je dak bij wind: wat zit los? | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie", href: "/diensten/dakreparatie/" } },
   "isolatie-nat-na-lekkage": { metaTitle: "Natte isolatie na een daklek: wat nu? | Spoed Dak Service", metaDescription: "Isolatie nat door een daklek? Een klein stuk droogt vaak weer, maar is het ingezakt of ruikt het muf, dan moet het eruit. Eerst moet het lek dicht." },
   "plat-dak-vervangen-of-repareren": { metaTitle: "Dakbedekking vervangen of nog repareren? | Spoed Dak Service" },
-  "veranda-of-overkapping-lekt": { metaTitle: "Veranda of overkapping lekt? Zo vind je het lek | Spoed Dak Service" },
+  // 04-12-2026 ronde 2: knop naar golfplaten en dakplaten vervangen in plaats van platte daken (plek 6,4, 6 klikken, 0 tikken). De wie-vraag van dit artikel zegt al dat Rens een gebarsten plaat vervangt.
+  "veranda-of-overkapping-lekt": { metaTitle: "Veranda of overkapping lekt? Zo vind je het lek | Spoed Dak Service", dienst: { label: "Bekijk: lichtplaten of dakplaten van je overkapping vervangen", href: "/diensten/golfplaten-vervangen/" } },
   // 30-11-2026 ronde 5: knop in de woorden van wie een lek heeft, net als bij de dakdoorvoer op 26-11 (29 bezoeken, 20 kliks op plek 4,4, 0 tikken). Het label begint met 'Bekijk:', zodat [slug].astro de naam in de gegevens voor Google goed maakt. De titel blijft.
   "water-uit-lamp-plafond": { metaTitle: "Water uit lamp of spotje? Doe eerst dit | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "nat-achter-knieschot": { dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
