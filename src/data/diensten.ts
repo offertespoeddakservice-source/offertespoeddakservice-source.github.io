@@ -149,8 +149,9 @@ export const DIENSTEN: Dienst[] = [
     kort: "Lek opsporen zonder onnodig sloopwerk en snel dichten, ook bij spoed.",
     // 30-11-2026 ronde 1: titel op 'daklekkage repareren' (236 vertoningen op plek 51), zodat /spoed/ de enige titel op 'daklekkage spoed' is (les 190).
     metaTitle: "Daklekkage repareren: lek opsporen en dichten | Spoed Dak Service",
+    // 04-12-2026 ronde 2: omschrijving zonder 'regio Den Bosch', zodat daklekkage in Den Bosch op die plaats kan ranken ('daklekkage den bosch' 410 vertoningen op plek 55,8, de pagina in Den Bosch op plek 72). Titel, kop en vragen blijven.
     metaDescription:
-      "Daklekkage? Ik spoor het lek op zonder onnodig sloopwerk en dicht het, bij spoed vaak nog dezelfde dag in de regio Den Bosch. Bel of WhatsApp me.",
+      "Lekt je dak? Ik zoek waar het water binnenkomt, zonder onnodig sloopwerk, en maak het lek dicht. Dag en nacht bereikbaar: bel of app me met een foto.",
     icoon: "💧",
     intro:
       "Een lek wacht niet. Bel of app me met een foto, dan hoor je wanneer ik kan komen. Ik spoor de oorzaak op (de natte plek zit zelden recht onder het echte lek) en dicht het vakkundig. Eerst de schade beperken, dan de oorzaak aanpakken, en je hoort eerlijk of het een reparatie is of dat er meer nodig is.",
