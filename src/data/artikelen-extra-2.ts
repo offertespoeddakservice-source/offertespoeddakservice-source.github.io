@@ -884,6 +884,13 @@ export const FAQ_ERBIJ_2: Record<string, Artikel["faq"]> = {
   "daklek-hoe-lang-wachten": [
     { v: `Wie kan ik in de regio Den Bosch bellen om te horen of mijn lek kan wachten?`, a: `Mij: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Stuur een foto van de natte plek binnen en van je dak vanaf de straat via WhatsApp, of bel. Dan zeg ik eerlijk of het spoed is of een paar dagen kan wachten. Druppelt het binnen, ligt er een pan of nokvorst op straat of zit er een open plek in je dak, dan is het spoed, en dan zorg ik eerst dat het droog blijft. Een oude, droge kring op het plafond kan meestal wachten tot een droge dag. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Je hoort vooraf wat het kost.` },
   ],
+  // 05-12-2026 ronde 1: wie-vraag voor Google en AI (erker 7,7% klikt op plek 5, plafond bolt op 2 kliks op plek 11,1).
+  "erker-lekt": [
+    { v: `Wie maakt in de regio Den Bosch een erker dicht die lekt?`, a: `Dat doe ik: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Bij een erker of luifel zit een lek meestal in de strook waar het dakje tegen de gevel komt, in het dakje zelf, in het kleine gootje aan de voorkant, of in de kit aan de zijkanten. Ik kijk waar het water echt binnenkomt, zet een losse strook weer vast of vervang hem, meestal met loodvervanger en op wens met echt lood, herstel een losse plek in het dakje en maak een vol gootje leeg. Komt het water via het kozijn of is het condens, dan zeg ik dat eerlijk. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de erker vanaf de straat en van de natte plek binnen, dan hoor je vooraf wat het kost.` },
+  ],
+  "plafond-bolt-op-door-lekkage": [
+    { v: `Wie kan ik in de regio Den Bosch bellen als mijn plafond opbolt door een lek?`, a: `Mij: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ga niet onder de bolling staan, haal spullen weg en zet de groep in de meterkast uit als er een lamp of rookmelder in of vlak bij zit. Bel me dan, dag en nacht, op 06 10 18 53 57. Komt het water van het dak, dan zoek ik op het dak waar het binnenkomt en zorg ik eerst dat het droog blijft. Het plafond zelf herstel ik niet: dat doet daarna een stukadoor of klusbedrijf, als alles goed droog is. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Stuur een foto van het plafond en van je dak vanaf de straat, dan hoor je vooraf wat het kost.` },
+  ],
 };
 
 // Artikelen en korte antwoorden uit artikelen-extra-3.ts (sinds 12-11-2026) erachter, zodat ze via artikelen-extra.ts in ARTIKELEN en KORT_ANTWOORD komen.
