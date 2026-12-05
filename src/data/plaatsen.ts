@@ -108,6 +108,9 @@ export const PLAATSEN: Plaats[] = [
       "Dorpse bebouwing met veel vrijstaande en twee-onder-een-kap woningen, vaak oudere daken waar lood bij de schoorsteen aandacht vraagt.",
     wijken: ["Kerkwijk", "Beekveld", "Middelrode"],
     reistijd: "15 min vanaf Den Bosch",
+    // 05-12-2026 ronde 4: eigen tweede alinea, want Berlicum was de enige plaatspagina zonder extra (1506 woorden, de dunste). Alleen feiten die al op de site staan of algemeen bekend zijn, geen ervaring per wijk.
+    extra:
+      "Berlicum en Middelrode horen bij de gemeente Sint-Michielsgestel en liggen aan de oostkant van 's-Hertogenbosch. Naast de oude kern staan veel vrijstaande huizen en twee-onder-een-kappers met een pannendak, vaak met een garage of berging naast het huis. Bij een twee-onder-een-kap staat de schoorsteen soms op de muur tussen de twee huizen, en dan loopt het lood van beide daken in elkaar over. Lekt het naast zo'n schoorsteen, dan kijk ik aan beide kanten waar het water binnenkomt. Een vrijstaand huis heeft vaak een lange goot, soms om de hoek heen, en heeft die maar één uitloop naar de regenpijp, dan loopt hij bij een flinke bui daar het eerst over. Een foto van je dak vanaf de straat, via WhatsApp, laat me vaak al zien waar ik moet beginnen.",
     omschrijving: "Dakdekker in Berlicum en Middelrode: lood bij de schoorsteen, lange goten en losse pannen na storm. Vaste prijs vooraf. Bel of app Rens.",
     faq: [
       { v: "Kom je ook in Middelrode?", a: "Ja. Middelrode ligt vlak bij Berlicum, en allebei horen ze bij de gemeente Sint-Michielsgestel. Het is zo'n kwartier rijden vanaf Den Bosch, dus ik kom er voor dezelfde klussen als in Berlicum zelf." },
