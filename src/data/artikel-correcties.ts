@@ -196,7 +196,12 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       ] },
     ],
   },
-  "dak-lekt-bij-hevige-regen": { metaDescription: "Lekt je dak alleen bij hevige regen of een stortbui? Meestal kan het water dan niet snel genoeg weg bij de goot, een kilgoot, de afvoer van een plat dak of een dakraam." },
+  // 05-12-2026 ronde 5: knop onder schimmel op zolder, lek na dagen regen, water in de meterkast, lek bij hevige regen en dakdekker of loodgieter in de woorden van wie een lek heeft (samen ruim 1000 vertoningen en 12 kliks, 0 tikken). Het label begint met Bekijk:. Titels en tekst blijven.
+  "dak-lekt-bij-hevige-regen": { metaDescription: "Lekt je dak alleen bij hevige regen of een stortbui? Meestal kan het water dan niet snel genoeg weg bij de goot, een kilgoot, de afvoer van een plat dak of een dakraam.", dienst: { label: "Bekijk: lek bij hevige regen laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  "schimmel-op-zolder": { dienst: { label: "Bekijk: lek op zolder laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  "dak-lekt-na-dagen-regen": { dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  "lekkage-meterkast-bij-regen": { dienst: { label: "Bekijk: lek boven je meterkast laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  "lekkage-dakdekker-of-loodgieter": { dienst: { label: "Bekijk: lek in je dak laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "bakgoot-lekt": { dienst: { label: "Bekijk: bakgoot repareren", href: "/diensten/bakgoot-repareren/" } },
   "dak-lekt-bij-harde-wind": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" } },
   // 02-12-2026 ronde 5: secties via de correctie, met 'Bij jou in de buurt' zonder ervaring per wijk die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts, en de prijs komt via inclBtw uit prijzen.ts.
