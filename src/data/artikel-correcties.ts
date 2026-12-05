@@ -231,7 +231,9 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
   },
   "dakpannen-klapperen-bij-wind": { metaTitle: "Getik of geklapper op je dak bij wind: wat zit los? | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie", href: "/diensten/dakreparatie/" } },
-  "isolatie-nat-na-lekkage": { metaTitle: "Natte isolatie na een daklek: wat nu? | Spoed Dak Service", metaDescription: "Isolatie nat door een daklek? Een klein stuk droogt vaak weer, maar is het ingezakt of ruikt het muf, dan moet het eruit. Eerst moet het lek dicht." },
+  "isolatie-nat-na-lekkage": { metaTitle: "Natte isolatie na een daklek: wat nu? | Spoed Dak Service", metaDescription: "Isolatie nat door een daklek? Een klein stuk droogt vaak weer, maar is het ingezakt of ruikt het muf, dan moet het eruit. Eerst moet het lek dicht.", dienst: { label: "Bekijk: eerst het lek laten dichtmaken", href: "/diensten/daklekkage/" } },
+  // 05-12-2026 ronde 4: knop onder natte isolatie (plek 6,6, 7 kliks, 10 bezoeken, 0 tikken) en vochtplek in het plafond (4 kliks, 0 tikken) in de woorden van wie een lek heeft, net als bij lamp, knieschot en kachelpijp. Het label begint met 'Bekijk:'. Titel en tekst blijven.
+  "vochtplek-plafond": { dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "plat-dak-vervangen-of-repareren": { metaTitle: "Dakbedekking vervangen of nog repareren? | Spoed Dak Service" },
   // 04-12-2026 ronde 2: knop naar golfplaten en dakplaten vervangen in plaats van platte daken (plek 6,4, 6 klikken, 0 tikken). De wie-vraag van dit artikel zegt al dat Rens een gebarsten plaat vervangt.
   "veranda-of-overkapping-lekt": { metaTitle: "Veranda of overkapping lekt? Zo vind je het lek | Spoed Dak Service", dienst: { label: "Bekijk: lichtplaten of dakplaten van je overkapping vervangen", href: "/diensten/golfplaten-vervangen/" } },
