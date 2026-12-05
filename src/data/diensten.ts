@@ -711,8 +711,9 @@ export const DIENSTEN: Dienst[] = [
     kort: "Gebroken, verschoven of versleten pannen vervangen of opnieuw recht leggen.",
     // 02-12-2026 ronde 2: 'repareren' vooraan, zoals er gezocht wordt ('dakpannen repareren' 141 vertoningen op plek 69,7, 0 kliks). Titel nooit eerder aangepast. h1, omschrijving en vragen blijven.
     metaTitle: "Dakpannen repareren of vervangen | Spoed Dak Service",
+    // 06-12-2026 ronde 1: omschrijving zonder 'regio Den Bosch' (die plaats is voor de pagina's per klus in Den Bosch) en zonder belofte.
     metaDescription:
-      "Gebroken of verschoven dakpannen vervangen en recht leggen in de regio Den Bosch. Voorkomt lekkage en tocht. Vaste prijs vooraf. Bel of WhatsApp Rens.",
+      "Dakpan gebroken, verschoven of scheef? Ik leg hem recht of vervang hem door een pan die past. Stuur een foto, dan hoor je vooraf wat het kost.",
     icoon: "🧱",
     intro:
       "Losse of kapotte pannen zijn de meest voorkomende oorzaak van lekkage. Ik vervang gebroken pannen, leg verschoven pannen recht en zorg dat alles weer waterdicht ligt, voordat het een groot probleem wordt.",
@@ -1023,8 +1024,9 @@ export const DIENSTEN: Dienst[] = [
     h1: "Windveer vervangen of vastzetten: de plank langs de zijkant van je dak",
     kort: "Losse of rotte windveer langs de zijkant van je dak vastzetten of vervangen, en de pannen erboven weer goed gelegd.",
     metaTitle: "Windveer vervangen of vastzetten | Spoed Dak Service",
+    // 06-12-2026 ronde 1: omschrijving zonder 'regio Den Bosch' (die plaats is voor de pagina's per klus in Den Bosch) en zonder belofte.
     metaDescription:
-      "Windveer los na een storm of rot? Ik zet hem weer vast of vervang hem en leg de pannen langs de rand weer goed. Regio Den Bosch. Stuur een foto voor de prijs.",
+      "Windveer los na een storm of rot? Ik zet hem weer vast of vervang hem en leg de pannen langs de rand weer goed. Stuur een foto voor de prijs.",
     icoon: "🧰",
     geenAfbeelding: true,
     fotos: ["049fd9"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
@@ -1062,8 +1064,9 @@ export const DIENSTEN: Dienst[] = [
     h1: "Oude antenne of schotel van je dak halen, en het dak weer dicht",
     kort: "Een oude antenne of schotel van je dak gehaald, met mast, beugel en kabel, en het dak op die plek weer dicht.",
     metaTitle: "Antenne of schotel van het dak halen | Spoed Dak Service",
+    // 06-12-2026 ronde 1: omschrijving zonder 'regio Den Bosch' (die plaats is voor de pagina's per klus in Den Bosch) en zonder belofte.
     metaDescription:
-      "Oude antenne of schotel op je dak? Ik haal mast, beugel en kabel weg en maak het dak daarna weer dicht. Regio Den Bosch. Stuur een foto voor de prijs.",
+      "Oude antenne of schotel op je dak? Ik haal mast, beugel en kabel weg en maak het dak daarna weer dicht. Stuur een foto voor de prijs.",
     icoon: "🧰",
     geenAfbeelding: true,
     zieOok: [
