@@ -1256,7 +1256,8 @@ export const DIENSTEN: Dienst[] = [
     titel: "Dakonderhoud",
     h1: "Dakonderhoud: je goten leeg en je dak nagelopen, in één keer",
     kort: "Goten en uitloop leeg, en meteen een blik op de nok, de pannen en het lood. Zit er iets los, dan hoor je eerst wat het kost.",
-    metaTitle: "Dakonderhoud: goten, nok, pannen en lood | Spoed Dak Service",
+    // 05-12-2026 ronde 3: titel met 'dakgoot' ('dakgoot onderhoud' 262 vertoningen op plek 61,8, 'dak onderhoud' 266 op plek 55,7, 0 kliks). Titel sinds 21-11.
+    metaTitle: "Dakonderhoud: dakgoot, nok en pannen | Spoed Dak Service",
     metaDescription: "Je dak laten onderhouden? Ik maak de goten en de uitloop leeg en kijk meteen naar de nok, de pannen en het lood. Zit er iets los, dan hoor je eerst wat het kost.",
     icoon: "🔧",
     vanafPrijs: "stuur een foto",
