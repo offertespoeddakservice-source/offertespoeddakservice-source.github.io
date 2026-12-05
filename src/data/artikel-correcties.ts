@@ -413,6 +413,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
   },
   "hoe-lang-gaat-een-dakgoot-mee": { metaTitle: "Hoe lang gaat een zinken of kunststof dakgoot mee? | Spoed Dak Service" },
+  // 05-12-2026 ronde 2: titel zonder 'dakgoot vernieuwen', zodat de gootpagina's per plaats die woorden voor zich hebben (uitleg 1899 vertoningen op plek 78, 0 kliks). 'Nieuwe goot' en 'zo gaat dat' staan al in de kop en de inleiding. Kop, omschrijving en tekst blijven.
+  "dakgoot-vernieuwen": { metaTitle: "Nieuwe dakgoot nodig? Zo gaat dat | Spoed Dak Service" },
   "dakgoot-zelf-schoonmaken": { metaTitle: "Dakgoot zelf schoonmaken, ook zonder ladder? | Spoed Dak Service" },
   "bladvanger-dakgoot": { metaTitle: "Dakgoot gaas of bladvanger: helpt het? | Spoed Dak Service" },
   "dakgoot-zink-of-kunststof": { metaTitle: "Zink of kunststof dakgoot: wat is beter? | Spoed Dak Service" },
