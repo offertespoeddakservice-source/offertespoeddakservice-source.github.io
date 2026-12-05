@@ -121,6 +121,8 @@ export const GET: APIRoute = () => {
     "",
     "## Zo werkt het",
     "- Stuur een foto via WhatsApp of bel. Je hoort de prijs voordat het werk begint.",
+    // 05-12-2026 ronde 2: de gratis prijsindicatie (quiz), die nog nergens in llms.txt stond. Geen bedrag en geen belofte over hoe snel.
+    `- Liever eerst een prijsindicatie? Beantwoord een paar korte vragen over je klus op ${u}/quiz/, dan komt de indicatie via WhatsApp. De vaste prijs hoor je voordat het werk begint.`,
     `- Bij lekkage of stormschade: kijk eerst op ${u}/spoed/ wat je zelf meteen kunt doen.`,
     "",
     "## Voor wie",
@@ -316,7 +318,8 @@ export const GET: APIRoute = () => {
     "## Werkgebied",
     `Vanuit ${SITE.basisplaats} in de regio Den Bosch en verder in Brabant, en in Gelderland rond Wijchen en Nijmegen. Klussen verder weg, zoals in Breda, Eindhoven en Helmond, worden vooraf ingepland.`,
     // 26-11-2026 ronde 1: per plaats de reistijd die ook op de plaatspagina staat, en bij plaatsen verder weg dat klussen vooraf worden ingepland. Geen spoedbelofte.
-    ...PLAATSEN.map((p) => `- [Dakdekker in ${p.naam}](${u}/werkgebied/${p.slug}/)${p.reistijd ? `: ${p.reistijd}` : ""}${p.verweg ? `${p.reistijd ? ", " : ": "}klussen worden vooraf ingepland` : ""}`),
+    // 05-12-2026 ronde 2: ook plaatsen met '±' in de reistijd (Breda, Eindhoven, Helmond) krijgen 'klussen worden vooraf ingepland', gelijk aan de plaatspagina's.
+    ...PLAATSEN.map((p) => `- [Dakdekker in ${p.naam}](${u}/werkgebied/${p.slug}/)${p.reistijd ? `: ${p.reistijd}` : ""}${(p.verweg || p.reistijd?.startsWith("±")) ? `${p.reistijd ? ", " : ": "}klussen worden vooraf ingepland` : ""}`),
     "",
     "## Ook in de dorpen eromheen",
     "Deze dorpen hebben geen eigen pagina. Ze staan op de pagina van de plaats ernaast.",
