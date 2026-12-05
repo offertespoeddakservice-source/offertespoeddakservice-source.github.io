@@ -350,7 +350,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "wat-kost-plat-dak-repareren": { metaTitle: "Lekkend plat dak repareren: wat kost het? | Spoed Dak Service" },
   "wat-kost-nokvorsten-repareren": { metaTitle: "Nok of nokvorsten repareren: wat kost het? | Spoed Dak Service" },
   "daktermen-uitgelegd": { metaTitle: "Daktermen: nokvorst, kil, windveer en meer | Spoed Dak Service" },
-  "daklekkage-verzekering": { metaTitle: "Daklekkage en je verzekering: wat wordt vergoed? | Spoed Dak Service" },
+  // 05-12-2026 ronde 4: knop onder daklekkage en je verzekering (881 vertoningen, 1 klik) en lekkage bij zonnepanelen (429 vertoningen, 4 kliks) in de woorden van de lezer, met de klus waar het om gaat. Titels en tekst blijven.
+  "daklekkage-verzekering": { metaTitle: "Daklekkage en je verzekering: wat wordt vergoed? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten dichtmaken, met foto's voor je verzekeraar", href: "/diensten/daklekkage/" } },
   // 30-11-2026 ronde 4: secties via de correctie (artikelen.ts is te groot), met de link naar de dienst kilgoot repareren en 'Bij jou in de buurt' zonder ervaring die niet uit het klantenboek komt.
   "kilgoot-lekt": {
     secties: [
@@ -387,6 +388,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   // 02-12-2026 ronde 5: secties via de correctie, met 'Bij jou in de buurt' zonder ervaring per wijk die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts, en de prijs komt via inclBtw uit prijzen.ts.
   "lekkage-bij-zonnepanelen": {
     metaTitle: "Lekkage door of onder zonnepanelen? | Spoed Dak Service",
+    dienst: { label: "Bekijk: lek bij je zonnepanelen laten zoeken en dichtmaken", href: "/diensten/daklekkage/" },
     secties: [
       { kop: "Waar het meestal zit", tekst: [
         "Panelen worden vastgezet met dakhaken die onder de pannen door aan het dak worden geschroefd. Ligt zo'n haak net te hoog, dan ligt de pan erboven niet meer goed in de sluiting. Of de pan is gescheurd toen er ruimte voor de haak werd gemaakt. Daar loopt bij een flinke bui water onderdoor.",
