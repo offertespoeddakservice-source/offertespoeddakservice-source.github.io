@@ -53,7 +53,7 @@ import { DIENSTEN } from "./diensten";
 const GOLFPLATEN_DIENST = DIENSTEN.some((d) => d.slug === "golfplaten-vervangen" && !d.verborgen);
 const DAKONDERHOUD_DIENST = DIENSTEN.some((d) => d.slug === "dakonderhoud" && !d.verborgen);
 
-export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" | "faq" | "dienst" | "metaTitle" | "metaDescription">>> = {
+export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" | "faq" | "dienst" | "metaTitle" | "metaDescription" | "h1">>> = {
   // 03-12-2026 ronde 3: knop in de woorden van de lezer onder kerstverlichting (26 bezoeken, 0 tikken) en warmtepomp of airco (10 kliks op plek 6, 0 tikken). Opnieuw de knoppen van tip 22 uit ronde 2, die alleen om een titel werd afgekeurd. Het label begint met 'Bekijk:'. Titels en tekst blijven.
   "kerstverlichting-dakgoot": { metaTitle: "Kerstverlichting aan je dakgoot zonder schade ophangen | Spoed Dak Service", dienst: { label: "Bekijk: je dakgoot eerst laten leegmaken", href: "/diensten/goten-reinigen/" } },
   "lekkage-warmtepomp-of-airco": { dienst: { label: "Bekijk: lek bij je warmtepomp op het platte dak laten dichtmaken", href: "/diensten/platte-daken/" } },
@@ -417,7 +417,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakgoot-vernieuwen": { metaTitle: "Nieuwe dakgoot nodig? Zo gaat dat | Spoed Dak Service" },
   "dakgoot-zelf-schoonmaken": { metaTitle: "Dakgoot zelf schoonmaken, ook zonder ladder? | Spoed Dak Service" },
   "bladvanger-dakgoot": { metaTitle: "Dakgoot gaas of bladvanger: helpt het? | Spoed Dak Service" },
-  "dakgoot-zink-of-kunststof": { metaTitle: "Zink of kunststof dakgoot: wat is beter? | Spoed Dak Service" },
+  // 05-12-2026 ronde 3: kop zonder 'Dakgoot vervangen:' vooraan, zodat de pagina's per plaats over dakgoot repareren of vervangen die woorden voor zich hebben ('dakgoot vervangen den bosch' plek 44,5, 'dakgoot vervangen vught' plek 23,6). De titel voor Google blijft.
+  "dakgoot-zink-of-kunststof": { metaTitle: "Zink of kunststof dakgoot: wat is beter? | Spoed Dak Service", h1: "Zink of kunststof dakgoot: wat past bij jouw huis?" },
   "wat-kost-een-dakdekker": { metaTitle: "Dakreparatie kosten: prijs per klus | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie, je hoort de prijs vooraf", href: "/diensten/dakreparatie/" } },
   "lekkende-dakgoot-tijdelijk-oplossen": { metaTitle: "Lekkende dakgoot: tijdelijke oplossing | Spoed Dak Service" },
   "lekkende-dakgoot-verzekering": { metaTitle: "Natte muur door lekkende dakgoot: verzekerd? | Spoed Dak Service" },
