@@ -417,6 +417,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakgoot-vernieuwen": { metaTitle: "Nieuwe dakgoot nodig? Zo gaat dat | Spoed Dak Service" },
   "dakgoot-zelf-schoonmaken": { metaTitle: "Dakgoot zelf schoonmaken, ook zonder ladder? | Spoed Dak Service" },
   "bladvanger-dakgoot": { metaTitle: "Dakgoot gaas of bladvanger: helpt het? | Spoed Dak Service" },
+  // 05-12-2026 ronde 3: titel voor Google zonder 'Lood schoorsteen vervangen' vooraan, zodat de dienstpagina lood vervangen (1046 vertoningen op plek 67,8, 0 kliks) die woorden voor zich heeft. De uitleg staat op plek 39,6. 'Nieuw lood' en 'stap voor stap' staan op de pagina. Kop, omschrijving, tekst en de vaste zinnen blijven.
+  "lood-schoorsteen-vervangen": { metaTitle: "Nieuw lood rond je schoorsteen: stap voor stap | Spoed Dak Service" },
   // 05-12-2026 ronde 3: kop zonder 'Dakgoot vervangen:' vooraan, zodat de pagina's per plaats over dakgoot repareren of vervangen die woorden voor zich hebben ('dakgoot vervangen den bosch' plek 44,5, 'dakgoot vervangen vught' plek 23,6). De titel voor Google blijft.
   "dakgoot-zink-of-kunststof": { metaTitle: "Zink of kunststof dakgoot: wat is beter? | Spoed Dak Service", h1: "Zink of kunststof dakgoot: wat past bij jouw huis?" },
   "wat-kost-een-dakdekker": { metaTitle: "Dakreparatie kosten: prijs per klus | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie, je hoort de prijs vooraf", href: "/diensten/dakreparatie/" } },
