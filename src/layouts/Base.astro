@@ -265,9 +265,14 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
       <div class="wrap">
         <p class="eyebrow" style="color:#ffb486;">Direct geholpen</p>
         <h2>Dak nakijken of een lek verhelpen?</h2>
-        <p class="lead" style="margin: 0 auto 24px; color:#c2d2e3;">
-          Je krijgt mij, Rens, meteen aan de lijn. Twijfel je of je dak nog goed is? Vraag de <strong>Dak-APK</strong> aan: binnen een dagdeel een compleet keuringsrapport met foto's, voor {apkPrijs}.
-        </p>
+        {/* 05-12-2026 ronde 3: op de spoed- en lekpagina's (belSticky) eerst een foto sturen of bellen bij een lek, daarna pas de Dak-APK. De lekkage-uitleg met de meeste bezoekers kreeg nog geen tik op Bellen of WhatsApp. Kop, knoppen en de andere alinea's blijven. */}
+        {belSticky ? (
+          <p class="lead" style="margin: 0 auto 24px; color:#c2d2e3;">Je krijgt mij, Rens, meteen aan de lijn, dag en nacht. Lekt het of ligt er iets los? Stuur een foto van de natte plek of van je dak via WhatsApp, of bel: dan zeg ik eerlijk wat ik zie, en je hoort vooraf wat het kost. Wil je je hele dak laten nakijken, met een rapport met foto's, dan kan dat met de <strong>Dak-APK</strong> (voor {apkPrijs}).</p>
+        ) : (
+          <p class="lead" style="margin: 0 auto 24px; color:#c2d2e3;">
+            Je krijgt mij, Rens, meteen aan de lijn. Twijfel je of je dak nog goed is? Vraag de <strong>Dak-APK</strong> aan: binnen een dagdeel een compleet keuringsrapport met foto's, voor {apkPrijs}.
+          </p>
+        )}
         {huidigPad !== "/spoed/" && (
           <p class="lead" style="margin: 0 auto 24px; color:#c2d2e3;"><strong>Lekt het nu?</strong> Op de <a href="/spoed/" style="color:#ffb486;">spoedpagina</a> lees je wat je meteen zelf kunt doen.</p>
         )}
