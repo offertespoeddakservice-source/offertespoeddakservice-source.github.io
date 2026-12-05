@@ -134,6 +134,8 @@ const BOUWJAAR_LINKS = [
 // Namen voor de pagina's per plaats en klus, zoals mensen zoeken (dakgoot repareren, niet alleen vervangen). Ook gebruikt in de gegevens voor Google en AI.
 const KLUS_NAAM: Record<string, string> = { daklekkage: "Daklekkage", "dakgoot-vervangen": "Dakgoot repareren of vervangen", "goten-reinigen": "Dakgoot schoonmaken", stormschade: "Stormschade", dakreparatie: "Dakreparatie", dakrenovatie: "Dakrenovatie" };
 const klusNaam = (d: { slug: string; titel: string }) => KLUS_NAAM[d.slug] ?? d.titel;
+// 05-12-2026 ronde 4: per klus een korte omschrijving voor de gegevens voor Google en AI (hasOfferCatalog), in dezelfde woorden als de eerste zin bovenaan de pagina's per plaats en klus. Niets zichtbaars verandert.
+const KLUS_OMSCHRIJVING: Record<string, string> = { daklekkage: "Daklekkage opsporen en repareren", "dakgoot-vervangen": "Een lekkende of doorhangende dakgoot repareren of vervangen", "goten-reinigen": "Dakgoten schoonmaken en de uitloop naar de regenpijp vrijmaken", stormschade: "Stormschade aan je dak eerst afdekken en daarna herstellen", dakreparatie: "Losse of kapotte dakpannen en nokvorsten vastzetten of vervangen", dakrenovatie: "Een versleten pannendak vernieuwen" };
 // Gemeente en provincie per plaats, voor de gegevens voor Google en AI (zodat 'Heusden' of 'Den Bosch' niet verward wordt). Plaats zonder gemeente in deze lijst: dan alleen de provincie.
 const GEMEENTE: Record<string, string> = { rosmalen: "'s-Hertogenbosch", "den-bosch": "'s-Hertogenbosch", vught: "Vught", vlijmen: "Heusden", drunen: "Heusden", heusden: "Heusden", berlicum: "Sint-Michielsgestel", "sint-michielsgestel": "Sint-Michielsgestel", schijndel: "Meierijstad", veghel: "Meierijstad", boxtel: "Boxtel", oss: "Oss", oisterwijk: "Oisterwijk", wijchen: "Wijchen", waalwijk: "Waalwijk", uden: "Maashorst", tilburg: "Tilburg", breda: "Breda", helmond: "Helmond", eindhoven: "Eindhoven" };
 // 22-11-2026 ronde 2: dorpen die zichtbaar op deze plaatspagina staan, ook in de gegevens voor Google en AI (areaServed). Alleen namen die echt in de tekst van de pagina voorkomen.
@@ -175,7 +177,7 @@ const schema = [
     provider: { "@type": "RoofingContractor", "@id": `${SITE.url}/#bedrijf`, name: SITE.bedrijfsnaam, telephone: `+${SITE.telefoonE164}` },
     areaServed: dorpenOpPagina.length > 0 ? [areaServed, ...dorpenOpPagina.map((naam) => ({ "@type": "Place", name: naam }))] : areaServed,
     url: `${SITE.url}/werkgebied/${p.slug}/`,
-    ...(matrixVoorPlaats.length > 0 ? { hasOfferCatalog: { "@type": "OfferCatalog", name: `Dakwerk in ${p.naam}`, itemListElement: matrixVoorPlaats.map((d) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: `${klusNaam(d!)} in ${p.naam}`, url: `${SITE.url}/werkgebied/${p.slug}/${d!.slug}/` } })) } } : {}),
+    ...(matrixVoorPlaats.length > 0 ? { hasOfferCatalog: { "@type": "OfferCatalog", name: `Dakwerk in ${p.naam}`, itemListElement: matrixVoorPlaats.map((d) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: `${klusNaam(d!)} in ${p.naam}`, description: `${KLUS_OMSCHRIJVING[d!.slug] ?? klusNaam(d!)} ${p.slug === "den-bosch" ? "in de hele stad en de dorpen eromheen" : `in ${p.naam} en omgeving`}, door Spoed Dak Service uit 's-Hertogenbosch.`, url:`${SITE.url}/werkgebied/${p.slug}/${d!.slug}/` } })) } } : {}),
   },
   {
     "@context": "https://schema.org",
