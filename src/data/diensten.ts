@@ -237,8 +237,9 @@ export const DIENSTEN: Dienst[] = [
     kort: "Gebroken pannen, lood bij schoorsteen of dakraam, losse nokvorsten.",
     // 27-11-2026 ronde 3: titel zonder 'regio Den Bosch', zodat /werkgebied/den-bosch/dakreparatie/ op 'dakreparatie den bosch' kan ranken (156 vertoningen op plek 82). Bij daklekkage ging 'daklekkage den bosch' na zo'n titel (16-11) van plek 86 naar 57. 'Spoed dakreparatie' blijft vooraan.
     metaTitle: "Spoed dakreparatie: pannen, nok en lood | Spoed Dak Service",
+    // 05-12-2026 ronde 3: omschrijving zonder 'regio Den Bosch', zodat /werkgebied/den-bosch/dakreparatie/ op 'dakreparatie den bosch' kan ranken (plek 79), net als de titel sinds 27-11. 'Dakreparatie met spoed' vooraan ('dakreparatie spoed' plek 17,3).
     metaDescription:
-      "Spoed dakreparatie in de regio Den Bosch: losse of kapotte pannen, lood dat loslaat of een scheve nokvorst. Vaak dezelfde dag. Stuur een foto, je hoort de prijs vooraf.",
+      "Dakreparatie met spoed: een losse of kapotte pan, lood dat loslaat of een scheve nokvorst. Eerst maak ik het dicht, daarna herstel ik het netjes. Stuur een foto, je hoort vooraf de prijs.",
     icoon: "🧰",
     intro:
       "Veel daklekkages beginnen klein: een gebroken pan, loslatend lood bij de schoorsteen of een losgewaaide nokvorst. Ik herstel het voordat het een groot probleem wordt, met materiaal dat bij je dak past. Is het spoed, omdat het binnen druppelt of er na een storm iets open ligt? Bel of app me dan meteen. Stuur er een foto bij die je vanaf de straat maakt, dan zie ik vaak al wat er los zit en wat ik mee moet nemen.",
