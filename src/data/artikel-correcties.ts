@@ -338,7 +338,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
     metaTitle: "Dakgoot lekt: oorzaak vinden en wat nu? | Spoed Dak Service",
   },
-  "druppelen-horen-plafond": { metaTitle: "Druppelen in plafond, maar geen vlek? | Spoed Dak Service" },
+  // 05-12-2026 ronde 3: titel met 'horen' en 'bij regen', zoals in de kop en de omschrijving (plek 6,0, 441 vertoningen, 1,6% klikt; andere lekkage-uitleg in de top 6 haalt 4 tot 7%). Titel sinds 19-11.
+  "druppelen-horen-plafond": { metaTitle: "Druppelen horen in je plafond bij regen? | Spoed Dak Service" },
   "lichtkoepel-lekt": { metaTitle: "Lichtkoepel lekt: rand of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkend plat dak repareren", href: "/diensten/platte-daken/" } },
   "wat-kost-dakgoot-schoonmaken": { metaTitle: `Dakgoot schoonmaken kosten: ${prijsVan("goot_reinigen")} voor één goot` },
   "wat-kost-een-dakinspectie": { metaTitle: `Dakinspectie kosten: Dak-APK voor ${prijsVan("apk")} | Spoed Dak Service` },
