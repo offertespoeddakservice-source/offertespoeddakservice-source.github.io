@@ -105,10 +105,12 @@ const kruimelNaam = (seg: string) => {
 };
 const crumbs =path !== "/" ? path.split("/").filter(Boolean) : [];
 // 02-12-2026 ronde 2: op de pagina's per plaats en klus (/werkgebied/<plaats>/<klus>/) heet de plaats in het kruimelpad 'Dakdekker in <plaats>' en de laatste stap '<klus> in <plaats>', zichtbaar en in BreadcrumbList. Op alle andere pagina's blijft het kruimelpad gelijk.
-const isKlusPad = crumbs.length === 3 && crumbs[0] === "werkgebied";
+// 05-12-2026 ronde 4: ook op de plaatspagina's zelf (/werkgebied/<plaats>/) heet de laatste stap in het kruimelpad 'Dakdekker in <plaats>', zichtbaar en in BreadcrumbList, gelijk aan de pagina's per plaats en klus sinds 02-12. Op /werkgebied/ zelf en op alle andere pagina's blijft het kruimelpad gelijk.
+const isKlusPad =crumbs.length === 3 && crumbs[0] === "werkgebied";
 const kruimelLabel = (seg: string, i: number) => {
   if (isKlusPad && i === 1) return `Dakdekker in ${kruimelNaam(seg)}`;
   if (isKlusPad && i === 2) return `${kruimelNaam(seg)} in ${kruimelNaam(crumbs[1])}`;
+  if (crumbs.length === 2 && crumbs[0] === "werkgebied" && i === 1) return `Dakdekker in ${kruimelNaam(seg)}`;
   return kruimelNaam(seg);
 };
 const breadcrumbSchema = crumbs.length
