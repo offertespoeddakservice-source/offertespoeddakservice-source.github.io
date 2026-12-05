@@ -167,6 +167,9 @@ const KNOP_NAAM: Record<string, string> = { "goten-reinigen": "Dakgoot schoonmak
 const SPOED_DIENSTEN = ["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren", "windveer-vervangen", "golfplaten-vervangen"];
 // 01-12-2026 ronde 5: bovenaan de 24/7-regel en de belknop ook bij dakgoot repareren of vervangen (506 vertoningen op plek 64,7, 0 kliks), net als de gootpagina's per plaats. SPOED_DIENSTEN zelf (regel Spoed in In het kort) blijft gelijk.
 const BEL_BOVENAAN = [...SPOED_DIENSTEN, "dakgoot-vervangen"];
+// 05-12-2026 ronde 2: de knop 'Gratis prijsindicatie' bovenaan opent de quiz meteen bij de klus van deze pagina (?klus=, sleutels uit src/data/quiz.ts), zodat de stap 'Waar gaat het om?' wegvalt. Tekst, plek en stijl van de knop blijven gelijk. Diensten zonder passende sleutel houden /quiz/.
+const QUIZ_KLUS: Record<string, string> = { "goten-reinigen": "goot_reinigen", "dakgoot-vervangen": "goot", "dakgoot-solderen": "goot_lek", "dakgoot-coaten": "goot_lek", "bakgoot-repareren": "goot_lek", daklekkage: "daklekkage", "dakpannen-vervangen": "dakpannen", "nokvorsten-vervangen": "nokvorsten", "regenpijp-vervangen": "regenpijp", "lood-vervangen": "lood", "platte-daken": "platdak" };
+const quizHref = QUIZ_KLUS[d.slug] ? `/quiz/?klus=${QUIZ_KLUS[d.slug]}` : "/quiz/";
 // 20-11-2026 ronde 4: bij de goot- en plat-dakdiensten een gewone zin naar de uitleg om je goot of dakbedekking te herkennen, alleen als dat artikel bestaat.
 const HERKEN_GOOT = ["dakgoot-vervangen", "dakgoot-solderen", "dakgoot-coaten", "bakgoot-repareren", "regenpijp-vervangen", "goten-reinigen"];
 const HERKEN_PLAT = ["platte-daken", "dakbeschot-vervangen"];
@@ -298,7 +301,7 @@ const thuisReparatieZin = !d.verborgen && THUIS_REPARATIE_ZIN[d.slug] && THUIS_R
         <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Dag en nacht bereikbaar (24/7):</strong> bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>. Woon je verder weg, dan hoor je eerlijk wanneer ik kan komen.</p>
       )}
       <div class="btn-row" style="margin-top:22px;">
-        {!d.verborgen && <a class="btn btn--primary" href="/quiz/">Gratis prijsindicatie, vaak binnen 10 minuten</a>}
+        {!d.verborgen && <a class="btn btn--primary" href={quizHref}>Gratis prijsindicatie, vaak binnen 10 minuten</a>}
         <a class="btn btn--wa" href={waHref(`Hallo, ik heb een vraag over ${d.titel.toLowerCase()}. Ik stuur een foto mee.`)}>Stuur een foto via WhatsApp</a>
         {/* 21-11-2026 ronde 2: bij de spoed-diensten ook bovenaan een belknop, naast de quiz en WhatsApp. */}
         {(d.verborgen || BEL_BOVENAAN.includes(d.slug)) && <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>}
