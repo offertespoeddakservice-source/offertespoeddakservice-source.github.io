@@ -443,6 +443,11 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   "zonneboiler-lekt": ["653b84"],
   "dak-lekt-leegstaand-huis": ["f9152c"],
   "dakdekker-komt-niet-opdagen": ["9edf07"],
+  // 05-12-2026 ronde 2: echte foto's bij vier uitlegpagina's zonder foto, alleen waar het bijschrift past: ce4ab5 (zinken afdekking langs de dakrand, blad houdt vocht vast) bij zinken dak lekt, 973b86 (goot van binnen gecoat, het water loopt niet meer langs de muur) bij een natte muur door een lekkende dakgoot, a1519b (zinken goot langs de pannen) bij welke dakgoot heb ik, f9152c (kapotte pan bij de nok, een klein gat laat regen onder de pannen lopen) bij daklekkage en je verzekering.
+  "zinken-dak-lekt": ["ce4ab5"],
+  "lekkende-dakgoot-verzekering": ["973b86"],
+  "welke-dakgoot-heb-ik": ["a1519b"],
+  "daklekkage-verzekering": ["f9152c"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
