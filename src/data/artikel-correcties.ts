@@ -125,7 +125,9 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakraam-lekt": { dienst: { label: "Bekijk: lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" }, metaTitle: "Dakraam lekt bij regen? Zo vind je het lek | Spoed Dak Service" },
   "dakinspectie": { metaTitle: "Dakinspectie: wat een dakdekker nakijkt | Spoed Dak Service" },
   // 28-11-2026 ronde 3: titel met 'dakpan ligt scheef' vooraan (153 vertoningen op plek 12,8, 0 kliks; pagina 1,4% klikratio).
-  "dakpan-kapot-of-verschoven": { metaTitle: "Dakpan ligt scheef of is kapot: wat nu? | Spoed Dak Service" },
+  // 05-12-2026 ronde 5: knop in de woorden van de lezer onder dakpan kapot of verschoven (17 bezoeken, 0 tikken), lekkage bij de nok (4 kliks) en afzuigkap lekt bij regen (11 kliks). Label begint met Bekijk:. Titels en tekst blijven.
+  "dakpan-kapot-of-verschoven": { metaTitle: "Dakpan ligt scheef of is kapot: wat nu? | Spoed Dak Service", dienst: { label: "Bekijk: scheve of kapotte dakpan laten rechtleggen of vervangen", href: "/diensten/dakpannen-vervangen/" } },
+  "lekkage-bij-de-nok": { dienst: { label: "Bekijk: lek bij de nok laten dichtmaken", href: "/diensten/nokvorsten-vervangen/" } },
   "lood-op-dak": { dienst: { label: "Bekijk: lood vastzetten of vervangen", href: "/diensten/lood-vervangen/" }, metaTitle: "Lood rond schoorsteen of dakraam lekt? | Spoed Dak Service" },
   "lekkage-gedeelde-schoorsteen": { dienst: { label: "Bekijk: lood vervangen bij de schoorsteen", href: "/diensten/lood-vervangen/" }, metaTitle: "Gedeelde schoorsteen lekt: wie betaalt? | Spoed Dak Service" },
   "condens-of-lekkage-op-zolder": { metaTitle: "Condens op zolder of een daklek? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
@@ -470,7 +472,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
   },
   "dakgoot-schoonmaken-huurder-of-verhuurder": { metaTitle: "Dakgoot schoonmaken: huurder of verhuurder? | Spoed Dak Service" },
-  "afzuigkap-lekt-bij-regen": { metaTitle: "Afzuigkap lekt bij regen: dak of condens? | Spoed Dak Service" },
+  "afzuigkap-lekt-bij-regen": { metaTitle: "Afzuigkap lekt bij regen: dak of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkende doorvoer van je afzuigkap laten dichten", href: "/diensten/dakdoorvoer/" } },
   "schoorsteen-lekt-open-haard": { metaTitle: "Schoorsteen lekt bij regen in je open haard? | Spoed Dak Service", dienst: { label: "Bekijk: lek bij je schoorsteen laten dichtmaken", href: "/diensten/lood-vervangen/" } },
   // 30-11-2026 ronde 4: secties van golfplaten lekken met een zin naar de dienst golfplaten en dakplaten vervangen (artikel 780 vertoningen, 16 kliks; dienst 26 vertoningen).
   ...(GOLFPLATEN_DIENST ? { "golfplaten-lekken": {
