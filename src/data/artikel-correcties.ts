@@ -59,7 +59,10 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lekkage-warmtepomp-of-airco": { dienst: { label: "Bekijk: lek bij je warmtepomp op het platte dak laten dichtmaken", href: "/diensten/platte-daken/" } },
   "ijspegels-aan-dakgoot": { metaTitle: "IJspegels aan je dakgoot: volle goot of lek? | Spoed Dak Service" },
   "lekkage-badkamer-plafond": { metaTitle: "Lekkage badkamerplafond: dak of condens? | Spoed Dak Service" },
-  "vorstschade-dakpannen": { metaTitle: "Vorstschade dakpannen: schilfers in je goot? | Spoed Dak Service" },
+  // 05-12-2026 ronde 5: knop in de woorden van de lezer onder drie pannenartikelen met kliks maar 0 tikken (vorstschade 3, poreuze pannen 5, welke dakpan 4). Label begint met Bekijk:. Titels en tekst blijven.
+  "vorstschade-dakpannen": { metaTitle: "Vorstschade dakpannen: schilfers in je goot? | Spoed Dak Service", dienst: { label: "Bekijk: gescheurde of afgeschilferde pannen laten vervangen", href: "/diensten/dakpannen-vervangen/" } },
+  "poreuze-dakpannen": { dienst: { label: "Bekijk: poreuze pannen laten vervangen", href: "/diensten/dakpannen-vervangen/" } },
+  "welke-dakpan-heb-ik": { dienst: { label: "Bekijk: een passende pan laten zoeken en vervangen", href: "/diensten/dakpannen-vervangen/" } },
   "water-achter-dakgoot": { dienst: { label: "Bekijk: lekkende dakgoot laten repareren", href: "/diensten/dakgoot-vervangen/" } },
   "mos-op-dak-verwijderen": {
     secties: [
