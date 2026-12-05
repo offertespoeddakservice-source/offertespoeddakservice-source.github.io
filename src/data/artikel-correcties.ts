@@ -132,6 +132,11 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lekkage-gedeelde-schoorsteen": { dienst: { label: "Bekijk: lood vervangen bij de schoorsteen", href: "/diensten/lood-vervangen/" }, metaTitle: "Gedeelde schoorsteen lekt: wie betaalt? | Spoed Dak Service" },
   "condens-of-lekkage-op-zolder": { metaTitle: "Condens op zolder of een daklek? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lekkage-bij-kachelpijp": { dienst: { label: "Bekijk: lekkende doorvoer van je kachelpijp laten dichten", href: "/diensten/dakdoorvoer/" } },
+  // 05-12-2026 ronde 5: knop in de woorden van de lezer onder vier gootartikelen met kliks maar 0 tikken (losgeraakt 4 kliks, bij de regenpijp 4, kunststof 2, regenpijp kapot door vorst 1). Label begint met Bekijk:. Titels en tekst blijven.
+  "dakgoot-losgeraakt": { dienst: { label: "Bekijk: losse dakgoot weer laten ophangen of repareren", href: "/diensten/dakgoot-vervangen/" } },
+  "dakgoot-lekt-bij-regenpijp": { dienst: { label: "Bekijk: lekkende uitloop naar de regenpijp laten repareren", href: "/diensten/dakgoot-vervangen/" } },
+  "kunststof-dakgoot-lekt": { dienst: { label: "Bekijk: lekkende kunststof dakgoot laten repareren", href: "/diensten/dakgoot-vervangen/" } },
+  "regenpijp-kapot-door-vorst": { dienst: { label: "Bekijk: gescheurde regenpijp laten vervangen", href: "/diensten/regenpijp-vervangen/" } },
   // 02-12-2026 ronde 5: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt, en met links naar dakdekker in Den Bosch, Rosmalen en Vught. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
   "lekkage-bij-aanbouw": {
     dienst: { label: "Bekijk: lekkend dak van je aanbouw laten repareren", href: "/diensten/platte-daken/" },
