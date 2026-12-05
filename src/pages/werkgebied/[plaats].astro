@@ -150,9 +150,10 @@ const areaServed = {
     : { "@type": "State", name: provincie },
 };
 
+// 05-12-2026 ronde 4: bij Den Bosch niet meer 'een paar minuten vanaf mijn thuisbasis' in de vraag en de alinea, want Den Bosch is de thuisbasis zelf (opmerking van de tweede controle op 02-12). Eyebrow, In het kort en plaatsen.ts blijven gelijk.
 const faq = [
   // 29-11-2026 ronde 4: bij plaatsen verder weg (verweg of '±') zonder 'maar' voor de reistijd, gelijk aan de rest van die pagina's.
-  { v: `Werk je in heel ${p.naam}?`, a: `Ja, ik werk in heel ${p.naam}${p.wijken.length ? `, onder andere ${p.wijken.slice(0, 3).join(", ")}` : ""} en de directe omgeving. ${p.reistijd ? ((p.verweg || p.reistijd.startsWith("±")) ? `Het is ${p.reistijd}.` : `Het is maar ${p.reistijd}.`) : ""}` },
+  { v: `Werk je in heel ${p.naam}?`, a: `Ja, ik werk in heel ${p.naam}${p.wijken.length ? `, onder andere ${p.wijken.slice(0, 3).join(", ")}` : ""} en de directe omgeving. ${p.slug === "den-bosch" ? "Den Bosch is mijn thuisbasis." : p.reistijd ? ((p.verweg || p.reistijd.startsWith("±")) ? `Het is ${p.reistijd}.` : `Het is maar ${p.reistijd}.`) : ""}` },
   { v: `Kun je snel langskomen in ${p.naam}?`, a: p.verweg ? `${p.naam} ligt aan de rand van mijn werkgebied (${p.reistijd}). Geplande klussen doe ik hier graag. Bij spoed of lekkage kun je het beste even bellen of WhatsAppen, dan hoor je eerlijk of ik op tijd kan komen.` : p.slug === "den-bosch" ? `Bij spoed of lekkage vaak nog dezelfde dag. Den Bosch is mijn eigen stad, dus de rit is meestal kort. Bel of app me met een foto, dan hoor je meteen wanneer ik kan komen.` : p.reistijd?.startsWith("±") ? `Bij lekkage kom ik ook naar ${p.naam}. Het is ${p.reistijd}, dus bel of app me met een foto van de natte plek. Dan hoor je meteen eerlijk wanneer ik kan komen. Andere klussen plan ik vooraf met je in.` : `Bij spoed of lekkage vaak nog dezelfde dag, want ${p.naam} ligt in mijn vaste werkgebied rond Den Bosch.` },
   { v: `Wat kost een dakdekker in ${p.naam}?`, a: `Een dakgoot reinigen ${gotenPrijs} (één goot), een dakpan vervangen ${kleinPrijs}, een daklekkage repareren ${lekPrijs}. Alle bedragen zijn inclusief btw. Stuur gerust een foto: een prijs aanvragen is gratis en je hoort vooraf de vaste prijs.` },
   ...(p.faq ?? []),
@@ -253,7 +254,7 @@ const schema = [
       ) : (
       <p>
         Volle goten, een lek na de regen of losse pannen na een storm:
-        ik help je er snel en netjes vanaf. {p.reistijd ? `${p.naam} is ${p.reistijd}, ` : ""}
+        ik help je er snel en netjes vanaf. {p.slug === "den-bosch" ? "Den Bosch is mijn thuisbasis, " : p.reistijd ? `${p.naam} is ${p.reistijd}, ` : ""}
         dus ik ben vaak snel ter plaatse.
       </p>
       )}
