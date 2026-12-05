@@ -273,6 +273,12 @@ const THUIS_REPARATIE_ZIN: Record<string, { plaatsen: string[]; html: string }> 
   vogelwering: { plaatsen: ["veghel", "oss"], html: `Duwen vogels bij jou in Veghel of Oss de onderste pannen omhoog? Hoe ik die pannen terugleg en er vogelwering onder zet, lees je bij dakreparatie in <a href="/werkgebied/veghel/dakreparatie/">Veghel</a> en <a href="/werkgebied/oss/dakreparatie/">Oss</a>.` },
 };
 const thuisReparatieZin = !d.verborgen && THUIS_REPARATIE_ZIN[d.slug] && THUIS_REPARATIE_ZIN[d.slug].plaatsen.every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakreparatie")) ? THUIS_REPARATIE_ZIN[d.slug].html : "";
+// 05-12-2026 ronde 5: kilgoot repareren en lekkend dakraam linken met een gewone zin naar daklekkage in Den Bosch (daklekkage den bosch 431 vertoningen op plek 55,7), alleen als die pagina in MATRIX staat. Geen tekst uit de hook van die pagina.
+const DEN_BOSCH_LEK_ZIN: Record<string, string> = {
+  "kilgoot-repareren": 'Woon je in Den Bosch en wordt het nat in de hoek waar twee daken samenkomen, of bij een oud pand in de binnenstad tussen de daken van de buren? Hoe ik in de stad zoek waar het water echt binnenkomt, lees je bij <a href="/werkgebied/den-bosch/daklekkage/">daklekkage in Den Bosch</a>.',
+  "dakraam-lekkage": 'Woon je in Den Bosch en druppelt het onder of naast je dakraam? Hoe ik in de stad eerst zoek waar het water binnenkomt, voordat ik iets openmaak, lees je bij <a href="/werkgebied/den-bosch/daklekkage/">daklekkage in Den Bosch</a>.',
+};
+const denBoschLekZin = !d.verborgen && DEN_BOSCH_LEK_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "den-bosch" && c.dienst === "daklekkage") ? DEN_BOSCH_LEK_ZIN[d.slug] : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -329,6 +335,7 @@ const thuisReparatieZin = !d.verborgen && THUIS_REPARATIE_ZIN[d.slug] && THUIS_R
         {dichtbijZin && <p set:html={dichtbijZin} />}
         {vughtGootZin && <p set:html={vughtGootZin} />}
         {thuisReparatieZin && <p set:html={thuisReparatieZin} />}
+        {denBoschLekZin && <p set:html={denBoschLekZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
