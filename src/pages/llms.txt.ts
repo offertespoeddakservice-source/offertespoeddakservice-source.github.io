@@ -103,6 +103,14 @@ const LOOD_SCHOORSTEEN = [
   { slug: "vochtplek-schoorsteen-binnen", tekst: "Een vochtplek op de schoorsteen binnen die alleen na regen nat wordt, komt meestal van buiten: los of gescheurd lood, of regen in een open kanaal. Is de plek geel of bruin en ook bij droog weer nat, vooral als er gestookt wordt, laat dan eerst het kanaal nakijken door een schoorsteenveger." },
 ];
 const LOOD_SCHOORSTEEN_ZICHTBAAR = LOOD_SCHOORSTEEN.filter((r) => ARTIKELEN.some((a) => a.slug === r.slug && !a.verborgen));
+// 06-12-2026 ronde 1: daklekkage in de plaatsen verder weg, voor het blok Lekkage verder weg. Een plaats zonder lekkagepagina in MATRIX (of met een verborgen dienst) valt weg, net als bij LOKAAL.
+const VERDER_WEG = [
+  { plaats: "tilburg", tekst: "Daklekkage in Tilburg, Udenhout en Berkel-Enschot: in de Reeshof kijkt de eigenaar eerst naar de kraag rond een ontluchtingspijp, het gootstuk onder een dakraam en de rand van de platte berging, en in het Goirke, Korvel en de Hasselt ook naar een zinken bakgoot achter een houten lijst." },
+  { plaats: "eindhoven", tekst: "Daklekkage in Eindhoven: in Philipsdorp en andere wijken van rond 1910 tot 1930 eerst het lood rond de schoorsteen en de naden van de zinken goot, bij de rijtjes in Woensel de nok en de kraag rond de ontluchting, en in Meerhoven een pan bij de beugels van de zonnepanelen." },
+  { plaats: "breda", tekst: "Daklekkage in Breda, Prinsenbeek en Teteringen: in Ginneken en Boeimeer de zinken goot in de dakrand, in de Haagse Beemden het gootstuk onder een dakraam, en bij vrijstaande huizen de strook lood of zink waar een aanbouw tegen het huis zit." },
+  { plaats: "helmond", tekst: "Daklekkage in Helmond: in Dierdonk, Brouwhuis en Rijpelberg de kraag rond een pijp door het pannendak, rond het centrum het lood rond de schoorsteen en de goot, en in Brandevoort de kilgoten tussen de daken." },
+];
+const VERDER_WEG_ZICHTBAAR = VERDER_WEG.filter((r) => LOKAAL.some((l) => l.pad === `/werkgebied/${r.plaats}/daklekkage/`));
 
 export const GET: APIRoute = () => {
   const u = SITE.url;
@@ -254,6 +262,8 @@ export const GET: APIRoute = () => {
     "## Klussen in Wijchen",
     `- Daklekkage in Wijchen, Niftrik en Batenburg: in de wijken uit de jaren '70 en '80 kijkt de eigenaar eerst naar het gootstuk onder een dakraam en naar de strook lood of zink waar het platte dak van de berging tegen de achtergevel komt. Uitleg: ${u}/werkgebied/wijchen/daklekkage/`,
     "",
+    // 06-12-2026 ronde 1: daklekkage in Tilburg, Eindhoven, Breda en Helmond, de laatste plaatsen met een eigen pagina zonder blok ('daklekkage eindhoven' 403 vertoningen op plek 52,8, tilburg 178 op 44, breda 174 op 51, helmond 198 op 60, alle 0 kliks). Alleen wat al in de hook en de vragen van die pagina's in matrix.ts staat, geen prijzen of beloftes.
+    ...(VERDER_WEG_ZICHTBAAR.length > 0 ? ["## Lekkage verder weg: Tilburg, Eindhoven, Breda en Helmond (op afspraak)", ...VERDER_WEG_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/werkgebied/${r.plaats}/daklekkage/`), "- Tilburg ligt zo'n half uur rijden van 's-Hertogenbosch, Eindhoven, Breda en Helmond zo'n 40 minuten. Een klus daar wordt vooraf ingepland.", ""] : []),
     "## Lekt het nu?",
     "- Spoed is het als het binnen druppelt, als er een pan of nokvorst op straat ligt of als er een open plek in het dak zit. Een oude, droge kring op het plafond, of een scheve pan terwijl het binnen droog blijft, kan meestal een paar dagen wachten.",
     "- Wat je zelf meteen doet: een emmer onder de druppel, spullen opzij, de groep in de meterkast uit als het bij een lamp of stopcontact lekt, en niet zelf het dak op.",
@@ -288,6 +298,7 @@ export const GET: APIRoute = () => {
     ...(ARTIKELEN.some((a) => a.slug === "dakgoot-schoonmaken-in-de-winter" && !a.verborgen) ? [`- Een volle dakgoot kan ook in de winter leeg, op een droge dag zonder ijs in de goot. Uitleg: ${u}/kennisbank/dakgoot-schoonmaken-in-de-winter/`] : []),
     ...(ARTIKELEN.some((a) => a.slug === "dak-winterklaar-maken" && !a.verborgen) ? [`- Dak winterklaar: kijk vanaf de straat of pannen en nokvorsten recht liggen, of het lood rond de schoorsteen strak zit en of de goot recht hangt, en laat een volle goot of losse pan maken voordat het gaat vriezen en stormen. Uitleg: ${u}/kennisbank/dak-winterklaar-maken/`] : []),
     ...(ARTIKELEN.some((a) => a.slug === "vochtplek-hoek-plafond-buitenmuur" && !a.verborgen) ? [`- Een grijze of zwarte plek in de hoek van het plafond bij de buitenmuur, vooral op koude dagen, is vaak condens in een koude hoek en geen daklek. Wordt hij natter na regen, dan kan het de goot of de dakrand zijn. Uitleg: ${u}/kennisbank/vochtplek-hoek-plafond-buitenmuur/`] : []),
+    ...(ARTIKELEN.some((a) => a.slug === "vuurwerk-schade-dak" && !a.verborgen) ? [`- Na oud en nieuw: rookt of brandt er iets op het dak of in de goot, bel dan 112. Een vuurpijl of karton in de goot kan de uitloop dichtzetten, en een gebroken pan of een brandplek in de dakbedekking kan bij de volgende bui gaan lekken. Ga niet zelf het dak op en maak vanaf de straat een foto. Uitleg: ${u}/kennisbank/vuurwerk-schade-dak/`] : []),
     ...(ARTIKELEN.some((a) => ["dak-lekt-bij-sneeuw-of-vorst", "ijspegels-aan-dakgoot", "dakgoot-schoonmaken-in-de-winter", "dak-winterklaar-maken", "vochtplek-hoek-plafond-buitenmuur"].includes(a.slug) && !a.verborgen) ? [""] : []),
     ...((ARTIKELEN.some((a) => a.slug === "daklekkage-vve" && !a.verborgen) || ARTIKELEN.some((a) => a.slug === "dakdekker-komt-niet-opdagen" && !a.verborgen)) ? ["## Bijzondere situaties"] : []),
     ...(ARTIKELEN.some((a) => a.slug === "daklekkage-vve" && !a.verborgen) ? [`- Appartement of VvE: meld een lek meteen bij het bestuur of de beheerder van de VvE, en bij huur ook bij de verhuurder. Het dak is in de regel van alle eigenaren samen. Druppelt het binnen en is niemand te bereiken, dan mag de schade in de regel eerst beperkt worden. Uitleg: ${u}/kennisbank/daklekkage-vve/`] : []),
