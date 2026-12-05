@@ -1173,8 +1173,9 @@ export const DIENSTEN: Dienst[] = [
     h1: "Vogelwering onder je pannen en zonnepanelen",
     kort: "Nette vogelwering tegen schade aan panlatten, isolatie en kabels.",
     metaTitle: "Vogelwering dak & zonnepanelen Den Bosch | Spoed Dak Service",
+    // 05-12-2026 ronde 3: omschrijving gelijk aan de inleiding van 29-11 (standaard kunststof, het liefst buiten het broedseizoen), zonder de stellige zin 'Voorkomt schade'. 'Regio Den Bosch' blijft (reden van afkeuren op 02-12).
     metaDescription:
-      "Vogelwering plaatsen onder dakpannen en zonnepanelen in de regio Den Bosch. Voorkomt schade aan panlatten, isolatie en bekabeling. Vaste prijs vooraf.",
+      "Kunststof vogelwering onder je dakpannen of rond je zonnepanelen, in de regio Den Bosch. Het liefst in de herfst of winter, buiten het broedseizoen. Stuur een foto, je hoort vooraf de prijs.",
     icoon: "🐦",
     // 29-11-2026 ronde 4: inleiding met de standaard kunststof vogelwering en het seizoen, zoals de vragen eronder al zeggen.
     // 01-12-2026 ronde 2: blok Hoort hier ook bij (vogelwering had er nog geen).
