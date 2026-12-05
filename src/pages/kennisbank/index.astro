@@ -40,6 +40,9 @@ const winter = WINTER.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a)
 // 23-11-2026 ronde 1: regel Rond de feestdagen, met lichtjes aan de goot, vuurwerk en lekkage terwijl je weg bent. Een artikel dat verborgen is of niet bestaat, valt vanzelf weg.
 const FEESTDAGEN = ["kerstverlichting-dakgoot", "vuurwerk-schade-dak", "lekkage-tijdens-vakantie"];
 const feestdagen = FEESTDAGEN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
+// 05-12-2026 ronde 2: regel 'Wat kost het?', met de uitleg over prijzen en de gratis prijsindicatie (/quiz/). Een artikel dat verborgen is of niet bestaat, valt vanzelf weg.
+const PRIJS = ["wat-kost-daklekkage-repareren", "wat-kost-dakgoot-schoonmaken", "wat-kost-dakgoot-repareren", "wat-kost-plat-dak-repareren", "wat-kost-nokvorsten-repareren", "wat-kost-dakpan-vervangen", "wat-kost-een-dakdekker", "wat-kost-een-dakinspectie"];
+const prijs = PRIJS.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
 // Stookseizoen en schoorsteen: een gewone regel met de uitleg over de schoorsteen, het lood eromheen en de kachelpijp (17-11-2026). Een artikel dat verborgen is of niet bestaat, valt vanzelf weg.
 // 01-12-2026 ronde 4: gashaard-lekt-bij-regen direct na de kachelpijp, alleen als het artikel bestaat.
 const STOOK = ["lekkage-bij-schoorsteen", "schoorsteen-lekt-open-haard", "vochtplek-schoorsteen-binnen", "lekkage-bij-kachelpijp", "gashaard-lekt-bij-regen", "schoorsteen-afdekken", "schoorsteen-vegen-hoe-vaak"];
@@ -131,6 +134,9 @@ const lijstSchema = {
       )}
       {feestdagen.length > 0 && (
         <p style="margin:0 0 28px;"><strong>Rond de feestdagen:</strong> {feestdagen.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
+      )}
+      {prijs.length > 0 && (
+        <p style="margin:0 0 28px;"><strong>Wat kost het?</strong> {prijs.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}. Wil je weten wat het bij jou kost, beantwoord dan een paar korte vragen voor een <a href="/quiz/">gratis prijsindicatie</a>.</p>
       )}
       {stook.length > 0 && (
         <p style="margin:0 0 28px;"><strong>Stookseizoen en schoorsteen:</strong> {stook.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
