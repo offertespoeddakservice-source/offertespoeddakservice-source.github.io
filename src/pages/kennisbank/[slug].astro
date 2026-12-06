@@ -458,6 +458,11 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   "plafond-bolt-op-door-lekkage": ["f9152c"],
   "plafond-naar-beneden-door-lekkage": ["f9152c"],
   "lek-repareren-in-de-regen": ["31e323"],
+  // 06-12-2026 ronde 4: echte foto's bij vier lekkage-artikelen zonder foto, alleen waar het bijschrift past: ae9944 (water blijft in de goot staan, de afvoer zit dicht) bij regenpijp in de muur, 973b86 (goot van binnen gecoat, het water loopt niet meer langs de muur) bij doorslaand vocht, f9152c (kapotte pan bij de nok, een klein gat laat regen onder de pannen lopen) bij water in de meterkast en een aardlekschakelaar die afslaat.
+  "regenpijp-in-de-muur-lekt": ["ae9944"],
+  "doorslaand-vocht-of-daklek": ["973b86"],
+  "lekkage-meterkast-bij-regen": ["f9152c"],
+  "aardlekschakelaar-slaat-af-bij-regen": ["f9152c"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
