@@ -279,6 +279,8 @@ const DEN_BOSCH_LEK_ZIN: Record<string, string> = {
   "dakraam-lekkage": 'Woon je in Den Bosch en druppelt het onder of naast je dakraam? Hoe ik in de stad eerst zoek waar het water binnenkomt, voordat ik iets openmaak, lees je bij <a href="/werkgebied/den-bosch/daklekkage/">daklekkage in Den Bosch</a>.',
 };
 const denBoschLekZin = !d.verborgen && DEN_BOSCH_LEK_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "den-bosch" && c.dienst === "daklekkage") ? DEN_BOSCH_LEK_ZIN[d.slug] : "";
+// 06-12-2026 ronde 5: lekkend dakraam linkt ook naar daklekkage in Veghel, Oss en Uden, waar de pagina per plaats het dakraam al noemt ('daklekkage uden' plek 20, 'daklekkage veghel' plek 38,9; 0 kliks). Alleen als elke pagina in MATRIX staat.
+const dakraamLekZin = !d.verborgen && d.slug === "dakraam-lekkage" && ["veghel", "oss", "uden"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "daklekkage")) ? `Druppelt het bij jou in Veghel, Oss of Uden onder of naast een dakraam? Hoe ik daar eerst zoek waar het water echt binnenkomt, lees je bij daklekkage in <a href="/werkgebied/veghel/daklekkage/">Veghel</a>, <a href="/werkgebied/oss/daklekkage/">Oss</a> en <a href="/werkgebied/uden/daklekkage/">Uden</a>.` : "";
 // 06-12-2026 ronde 5: dakgoot repareren of vervangen linkt ook naar de gootpagina's die het dichtst bij de top staan en nog niet in een zin op deze pagina staan (Oisterwijk plek 8,3, Veghel 9,5, Boxtel 22,3, Waalwijk 45,6; alle 0 kliks). Alleen als elke pagina in MATRIX staat.
 const gootTopZin = !d.verborgen && d.slug === "dakgoot-vervangen" && ["oisterwijk", "veghel", "boxtel", "waalwijk"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakgoot-vervangen")) ? `Woon je in Oisterwijk, Veghel, Boxtel of Waalwijk? Ook daar heeft dakgoot repareren een eigen pagina, over de goten aan de huizen in die plaats: <a href="/werkgebied/oisterwijk/dakgoot-vervangen/">Oisterwijk</a>, <a href="/werkgebied/veghel/dakgoot-vervangen/">Veghel</a>, <a href="/werkgebied/boxtel/dakgoot-vervangen/">Boxtel</a> en <a href="/werkgebied/waalwijk/dakgoot-vervangen/">Waalwijk</a>.` : "";
 // 06-12-2026 ronde 5: dakgoot schoonmaken linkt ook naar de pagina's per plaats die nog niet in een zin op deze pagina staan ('dakgoot schoonmaken veghel' plek 28,8, waalwijk 32, oss 32,2, boxtel 38,4; Waalwijk 2 kliks). Alleen als elke pagina in MATRIX staat.
@@ -340,6 +342,7 @@ const gotenTopZin = !d.verborgen && d.slug === "goten-reinigen" && ["veghel", "w
         {vughtGootZin && <p set:html={vughtGootZin} />}
         {thuisReparatieZin && <p set:html={thuisReparatieZin} />}
         {denBoschLekZin && <p set:html={denBoschLekZin} />}
+        {dakraamLekZin && <p set:html={dakraamLekZin} />}
         {gootTopZin && <p set:html={gootTopZin} />}
         {gotenTopZin && <p set:html={gotenTopZin} />}
         {leesArtikelen.length > 0 ? (
