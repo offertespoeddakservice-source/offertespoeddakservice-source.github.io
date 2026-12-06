@@ -18,6 +18,8 @@ const golfplatenDienst = DIENSTEN.some((d) => d.slug === "golfplaten-vervangen" 
 const faq = [
   { v: `Zijn dit echte foto's van je eigen werk?`, a: `Ja. Ik maak ze zelf, op het dak of vanaf de ladder, bij klussen in de regio Den Bosch. Het zijn geen stockfoto's en geen plaatjes uit een folder. Bij de foto's staat geen adres of straat, zodat je niet kunt zien bij wie ik was.` },
   { v: `Maak je ook foto's van de klus bij mij?`, a: `Ja. Ik maak foto's van wat ik aantref en van wat ik heb gedaan, met een korte omschrijving. Die kun je meesturen naar je verzekeraar, of laten zien aan je buren of je VvE.` },
+  // 06-12-2026 ronde 3: vraag voor wie na de foto's zelf een foto wil sturen (4 van de 5 tikken deze week waren WhatsApp).
+  { v: `Kan ik je ook een foto van mijn eigen dak sturen?`, a: `Ja, graag. Ga er niet voor op het dak of de ladder. Maak vanaf de overkant van de straat een foto van je dak, met de zoom van je telefoon, en als het binnen lekt ook een foto van de natte plek. Stuur die via WhatsApp naar ${SITE.telefoonWeergave}, ook 's avonds of in het weekend. Dan zeg ik eerlijk wat ik zie en of er iets moet gebeuren. Moet er iets gemaakt worden, dan hoor je vooraf wat het kost.` },
 ];
 const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
 // 01-12-2026 ronde 2: de echte foto's op deze pagina ook in de gegevens voor Google en AI, met Rens als maker. Alleen de foto's die hier al staan, met hun eigen bijschrift uit fotos.ts. Geen plaats of adres.
