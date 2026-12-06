@@ -765,14 +765,15 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
         <div class="card">
           {LEK_ARTIKELEN.has(a.slug) ? (
             <>
+              {/* 07-12-2026 ronde 1: zin voor lezers van verder weg in de zijkaarten (dakdoorvoer 48, golfplaten 33, lamp 31 en kachelpijp 29 bezoeken in 28 dagen, 0 tikken). Zelfde woorden als de vraag 'Werk je ook bij mij in de buurt?' op de homepage. Geen reiskosten of toeslag. */}
               <h3>Lekt het nu?</h3>
-              <p>Stuur me een foto van de natte plek of bel me. In de regio Den Bosch kan ik bij spoed vaak nog dezelfde dag komen. Wat je zelf meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.</p>
+              <p>Stuur me een foto van de natte plek of bel me. In de regio Den Bosch kan ik bij spoed vaak nog dezelfde dag komen. Wat je zelf meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>. Woon je verder weg dan de regio Den Bosch? Stuur dan ook gerust een foto. Dan zeg ik eerlijk of ik kan komen, en een klus verder weg plan ik vooraf met je in.</p>
               {toonFotoUitleg && <p>Welke foto's mij het meest helpen en hoe je ze veilig vanaf de grond maakt, lees je bij <a href="/kennisbank/foto-van-je-dak-maken/">foto's van je dak maken</a>.</p>}
             </>
           ) : GOOT_ZIJBLOK.has(a.slug) ? (
             <>
               <h3>Probleem met je goot?</h3>
-              <p>Stuur me een foto van je goot vanaf de straat via WhatsApp, of bel me. Dan zeg ik eerlijk of leegmaken genoeg is, of dat er een naad, een hoek of de uitloop gerepareerd moet worden. Je hoort vooraf wat het kost.</p>
+              <p>Stuur me een foto van je goot vanaf de straat via WhatsApp, of bel me. Dan zeg ik eerlijk of leegmaken genoeg is, of dat er een naad, een hoek of de uitloop gerepareerd moet worden. Je hoort vooraf wat het kost. Woon je verder weg dan de regio Den Bosch? Stuur dan ook gerust een foto. Dan zeg ik eerlijk of ik kan komen, en een klus verder weg plan ik vooraf met je in.</p>
               {/* 01-12-2026 ronde 4: een gewone zin naar de pagina's per plaats in de thuisbasis die de uitleg nog niet heeft (dakgoot schoonmaken per plaats 39 tot 43 binnenkomende links, dakgoot repareren per plaats 57 tot 63). Bij de uitleg over goten schoonmaken naar dakgoot repareren, bij de rest naar dakgoot schoonmaken. */}
               {GOOT_SCHOON_ARTIKELEN.has(a.slug) ? (
                 <p>Lekt je goot ook ergens? Hoe ik dat in de buurt repareer, lees je bij dakgoot repareren in <a href="/werkgebied/den-bosch/dakgoot-vervangen/">Den Bosch</a>, <a href="/werkgebied/rosmalen/dakgoot-vervangen/">Rosmalen</a> en <a href="/werkgebied/vught/dakgoot-vervangen/">Vught</a>.</p>
