@@ -289,6 +289,8 @@ const gotenTopZin = !d.verborgen && d.slug === "goten-reinigen" && ["veghel", "w
 const nokPlaatsZin = !d.verborgen && d.slug === "nokvorsten-vervangen" && ["vlijmen", "oss", "waalwijk"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakreparatie")) ? `Woon je in Vlijmen, Oss of Waalwijk? Hoe ik daar een losse nokvorst of pan weer vastzet, ook op een droge nok met klemmen, lees je bij dakreparatie in <a href="/werkgebied/vlijmen/dakreparatie/">Vlijmen</a>, <a href="/werkgebied/oss/dakreparatie/">Oss</a> en <a href="/werkgebied/waalwijk/dakreparatie/">Waalwijk</a>.` : "";
 // 06-12-2026 ronde 5: kilgoot repareren linkt ook naar daklekkage in Helmond, waar de pagina de kilgoten in Brandevoort al noemt (384 vertoningen op plek 63,3, 0 kliks). Geen spoedbelofte. Alleen als die pagina in MATRIX staat.
 const kilHelmondZin = !d.verborgen && d.slug === "kilgoot-repareren" && MATRIX.some((c) => c.plaats === "helmond" && c.dienst === "daklekkage") ? `Woon je in Brandevoort in Helmond, waar veel huizen hoeken en kilgoten tussen de daken hebben? Wat ik daar bij een lek nakijk, lees je bij <a href="/werkgebied/helmond/daklekkage/">daklekkage in Helmond</a>. Helmond ligt voor mij verder weg, dus zo'n klus plan ik vooraf met je in.` : "";
+// 06-12-2026 ronde 5: regenpijp vervangen linkt ook naar daklekkage in Oss, waar de omschrijving een regenpijp in de muur noemt (daklekkage oss plek 15,2 volgens les 217, 0 kliks). Alleen als die pagina in MATRIX staat.
+const regenpijpOssZin = !d.verborgen && d.slug === "regenpijp-vervangen" && MATRIX.some((c) => c.plaats === "oss" && c.dienst === "daklekkage") ? `Zit bij jou in Oss de regenpijp binnen in de muur? Dan zie je een lekkende uitloop vaak alleen binnen, als een natte plek bovenin de muur. Waar ik in Oss bij een lek als eerste kijk, lees je bij <a href="/werkgebied/oss/daklekkage/">daklekkage in Oss</a>.` : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -351,6 +353,7 @@ const kilHelmondZin = !d.verborgen && d.slug === "kilgoot-repareren" && MATRIX.s
         {gotenTopZin && <p set:html={gotenTopZin} />}
         {nokPlaatsZin && <p set:html={nokPlaatsZin} />}
         {kilHelmondZin && <p set:html={kilHelmondZin} />}
+        {regenpijpOssZin && <p set:html={regenpijpOssZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
