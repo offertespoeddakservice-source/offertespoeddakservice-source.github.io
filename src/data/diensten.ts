@@ -802,7 +802,8 @@ export const DIENSTEN: Dienst[] = [
     h1: "Lood vervangen bij je schoorsteen, muur of dakraam",
     kort: "Los, gescheurd of opgekruld lood vastzetten of vervangen, zodat het water weer over de pannen loopt.",
     // 22-11-2026 ronde 1: titel zoals mensen zoeken ('reparatie lood schoorsteen' 45, 'schoorsteen lood reparatie' 36, 'schoorsteen lood vervangen' 36 vertoningen; pagina 481 vertoningen, 0 kliks).
-    metaTitle: "Lood bij schoorsteen repareren of vervangen | Spoed Dak Service",
+    // 06-12-2026 ronde 2: titel met de klacht vooraan ('lekkage bij schoorsteen' 274 vertoningen op plek 41, 'schoorsteen lekkage repareren' 151 op 44; pagina 1053 vertoningen op plek 67,5, 0 kliks). Titel sinds 22-11 ongewijzigd. Zonder merknaam, zodat hij onder de 60 tekens blijft. Kop, omschrijving en vragen blijven.
+    metaTitle: "Schoorsteen lekt? Lood repareren of vervangen",
     metaDescription:
       "Lekt het bij je schoorsteen, langs een muur of bij een dakraam? Vaak zit het lood los of is het gescheurd. Ik zet het vast of vervang het. Stuur een foto.",
     icoon: "🧰",
