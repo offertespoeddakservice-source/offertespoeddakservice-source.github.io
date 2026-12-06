@@ -7,6 +7,14 @@
 import Base from "../layouts/Base.astro";
 import Quiz from "../components/Quiz.astro";
 import { SITE, telHref, waHref } from "../site.config.ts";
+
+// 06-12-2026 ronde 3: drie vragen onder de quiz, met FAQ-schema. Geen bedragen, geen beloftes.
+const faq = [
+  { v: "Is de prijsindicatie gratis, en zit ik daarna ergens aan vast?", a: "Ja, hij is gratis, en nee, je zit nergens aan vast. Je krijgt een indicatie van wat de klus ongeveer kost. Wil je daarna dat ik kom, dan spreken we samen een moment af. De vaste prijs hoor je voordat ik begin." },
+  { v: "Waarom krijg ik een indicatie en niet meteen de vaste prijs?", a: "Omdat ik je dak dan nog niet zelf heb gezien. Met je antwoorden en een foto kan ik vaak goed inschatten wat er nodig is. Zie ik bij het kijken dat er meer of juist minder nodig is, dan hoor je dat eerst. Pas daarna spreken we de vaste prijs af, en dan beslis jij." },
+  { v: "Wat gebeurt er met wat ik invul?", a: "Ik gebruik het alleen om je vraag op te pakken en je de prijsindicatie te sturen. Meer lees je op de privacypagina." },
+];
+const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
 ---
 
 {/* 04-12-2026 ronde 2: titel noemt ook de dakgoot ('prijsindicatie dakgoot lekkage' 69 vertoningen op plek 65). Omschrijving, quiz en formulier blijven. */}
@@ -14,12 +22,13 @@ import { SITE, telHref, waHref } from "../site.config.ts";
   title={`Gratis prijsindicatie: dak of dakgoot | ${SITE.bedrijfsnaam}`}
   description="Beantwoord een paar korte vragen over je dak, goot of nokvorsten en krijg vaak binnen 10 minuten een gratis prijsindicatie op WhatsApp. Foto erbij mag."
   path="/quiz"
+  schema={faqSchema}
 >
   <section class="hero" style="padding-top:34px; padding-bottom:40px;">
     <div class="wrap">
       <p class="eyebrow" style="color:#ffb486;">Gratis prijsindicatie</p>
       <h1 style="font-size:clamp(1.8rem, 5vw, 3rem);">Wat kost het? Beantwoord een paar korte vragen</h1>
-      <p class="lead" style="margin-bottom:18px;">Vaak staat je prijsindicatie binnen 10 minuten op WhatsApp. Is het wat lastiger, dan kijken we er persoonlijk naar en hoor je binnen 24 uur van ons.</p>
+      <p class="lead" style="margin-bottom:18px;">Vaak staat je prijsindicatie binnen 10 minuten op WhatsApp. Is het wat lastiger, dan kijken we er persoonlijk naar en hoor je binnen 24 uur van mij.</p>
       <Quiz />
       <p style="margin:16px 0 0; color:#c2d2e3; font-size:.98rem;">Liever zelf een foto sturen of bellen? <a href={waHref("Hallo, ik wil graag weten wat het kost. Ik stuur een foto mee.")} style="color:#ffb486; font-weight:700;">Stuur een foto via WhatsApp</a> of bel <a href={telHref} style="color:#ffb486; font-weight:700;">{SITE.telefoonWeergave}</a>.</p>
       <div class="hero-checks" style="margin-top:18px;">
@@ -35,6 +44,22 @@ import { SITE, telHref, waHref } from "../site.config.ts";
       <h2>Waarvoor kun je een prijsindicatie vragen?</h2>
       <p>Bijvoorbeeld voor een dakpan die scheef ligt, los zit of kapot is, nokvorsten die los liggen, lood rond je schoorsteen of dakraam dat loslaat, een lek in je dak, een dakgoot die vol zit en leeg moet, of een regenpijp die gescheurd is of los hangt. Kies in de quiz wat het meest op jouw situatie lijkt. Met een foto erbij kan ik vaak beter inschatten wat er nodig is.</p>
       <p><strong>Druppelt het nu binnen?</strong> Wacht dan niet op een prijsindicatie, maar bel of app me meteen op <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht. Wat je alvast kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.</p>
+    </div>
+  </section>
+  {/* 06-12-2026 ronde 3: drie vragen over de prijsindicatie, met FAQ-schema (faqSchema hierboven). In het schema blijft 'privacypagina' platte tekst. */}
+  <section class="section">
+    <div class="wrap prose">
+      <h2>Vragen over de prijsindicatie</h2>
+      <div class="faq" style="margin-top:16px;">
+        {faq.map((f, i) => (
+          <details>
+            <summary>{f.v}</summary>
+            {i === 2
+              ? <p>Ik gebruik het alleen om je vraag op te pakken en je de prijsindicatie te sturen. Meer lees je op de <a href="/privacy/">privacypagina</a>.</p>
+              : <p>{f.a}</p>}
+          </details>
+        ))}
+      </div>
     </div>
   </section>
 </Base>
