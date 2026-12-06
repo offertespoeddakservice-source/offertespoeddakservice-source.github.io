@@ -295,6 +295,8 @@ const regenpijpOssZin = !d.verborgen && d.slug === "regenpijp-vervangen" && MATR
 const bakgootHeusdenZin = !d.verborgen && d.slug === "bakgoot-repareren" && PLAATSEN.some((p) => p.slug === "heusden") ? `Woon je in de vesting Heusden? Daar ligt de goot bij veel oude huizen als een zinken bak achter een houten lijst in de rand van het dak. Wat ik doe als die lekt, en waar je in een beschermd stadsgezicht op let, lees je bij <a href="/werkgebied/heusden/">dakdekker in Heusden</a>.` : "";
 // 06-12-2026 ronde 5: golfplaten vervangen linkt naar stormschade in Veghel, waar een vraag over golfplaten van een schuur of stal in Eerde of Zijtaart staat (175 vertoningen op plek 28,2, 0 kliks). Alleen als die pagina in MATRIX staat.
 const golfplatenVeghelZin = !d.verborgen && d.slug === "golfplaten-vervangen" && MATRIX.some((c) => c.plaats === "veghel" && c.dienst === "stormschade") ? `Zijn er na een storm in Veghel, Eerde of Zijtaart golfplaten van je schuur of stal gewaaid? Wat ik daar dan het eerst doe, lees je bij <a href="/werkgebied/veghel/stormschade/">stormschade in Veghel</a>.` : "";
+// 06-12-2026 ronde 5: de dienstpagina dakgoot van binnen coaten linkt ook naar dakgoot repareren in Boxtel ('dagoot coaten boxtel' 135 vertoningen op plek 26,3, 0 kliks; de gootpagina van Boxtel heeft al een vraag over de goot van binnen coaten). Alleen als die pagina in MATRIX staat.
+const gootBoxtelZin = !d.verborgen && d.slug === "dakgoot-coaten" && MATRIX.some((c) => c.plaats === "boxtel" && c.dienst === "dakgoot-vervangen") ? `Woon je in Boxtel, Liempde of Esch? Of je goot daar van binnen gecoat kan worden, of dat solderen of een nieuw stuk goot beter past, lees je bij <a href="/werkgebied/boxtel/dakgoot-vervangen/">dakgoot repareren in Boxtel</a>.` : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -360,6 +362,7 @@ const golfplatenVeghelZin = !d.verborgen && d.slug === "golfplaten-vervangen" &&
         {regenpijpOssZin && <p set:html={regenpijpOssZin} />}
         {bakgootHeusdenZin && <p set:html={bakgootHeusdenZin} />}
         {golfplatenVeghelZin && <p set:html={golfplatenVeghelZin} />}
+        {gootBoxtelZin && <p set:html={gootBoxtelZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
