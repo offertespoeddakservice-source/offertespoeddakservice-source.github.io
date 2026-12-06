@@ -34,6 +34,8 @@ const loodGestolenBestaat = ARTIKELEN.some((a) => a.slug === "lood-van-dak-gesto
 const gootGestolenBestaat = ARTIKELEN.some((a) => a.slug === "regenpijp-of-dakgoot-gestolen" && !a.verborgen);
 // 05-12-2026 ronde 4: seizoensregel voor wie lichtjes aan de goot hangt, alleen als het artikel bestaat. Na januari mag de regel weer weg.
 const kerstBestaat = ARTIKELEN.some((a) => a.slug === "kerstverlichting-dakgoot" && !a.verborgen);
+// 07-12-2026 ronde 1: regel voor een goot die doorhangt of waar water in blijft staan ('water dat in de dakgoot blijft staan' 117 vertoningen op plek 57,9).
+const hangtDoorBestaat = ARTIKELEN.some((a) => a.slug === "dakgoot-hangt-door" && !a.verborgen);
 // 20-11-2026 ronde 4: regel om je dak, goot, pannen of dakbedekking te herkennen. Alleen links naar artikelen die bestaan.
 const herken = [
   { slug: "welk-soort-dak-heb-ik", anker: "welk soort dak" },
@@ -129,6 +131,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEn
         <li><strong>Loopt je goot bij een bui over de rand?</strong> Meestal zit hij vol of is de uitloop verstopt. Dan is <a href="/diensten/goten-reinigen/">dakgoot schoonmaken</a> vaak genoeg.</li>
         {kerstBestaat && <li><strong>Wil je in december lichtjes aan je goot hangen?</strong> Laat hem dan eerst leegmaken, zodat er geen nat blad onder de snoeren blijft liggen: zie <a href="/diensten/goten-reinigen/">dakgoot schoonmaken</a>. Hoe je de lichtjes ophangt zonder te boren of pannen op te tillen, lees je in <a href="/kennisbank/kerstverlichting-dakgoot/">kerstverlichting aan je dakgoot</a>.</li>}
         <li><strong>Druppelt je goot steeds op dezelfde plek, ook als hij leeg is?</strong> Dan lekt hij bij een naad, een hoek of de uitloop: zie <a href="/diensten/dakgoot-vervangen/">dakgoot repareren of vervangen</a>.</li>
+        <li><strong>Hangt je goot ergens door, of blijft er na een bui water in staan?</strong> Dan is meestal een beugel gezakt of zit de uitloop dicht. Ik hang de goot weer op afschot naar de regenpijp: zie <a href="/diensten/dakgoot-vervangen/">dakgoot repareren of vervangen</a>{hangtDoorBestaat && <>, en lees <a href="/kennisbank/dakgoot-hangt-door/">dakgoot hangt door</a></>}.</li>
         <li><strong>Hangt er geen goot aan de voorkant van je dak, maar ligt hij in de dakrand, in het dak of tussen twee daken?</strong> Dan is het een bakgoot, een verholen goot of een zakgoot. Lekt die, dan komt het water meestal binnen: zie <a href="/diensten/bakgoot-repareren/">bakgoot repareren</a>{(verholenBestaat || zakgootBestaat) && <>, en lees {verholenBestaat && <a href="/kennisbank/verholen-goot-lekt/">verholen goot lekt</a>}{verholenBestaat && zakgootBestaat && " of "}{zakgootBestaat && <a href="/kennisbank/zakgoot-lekt/">zakgoot lekt</a>}</>}.</li>
         {/* 03-12-2026 ronde 2: regels voor de kilgoot (dienst 472 vertoningen op plek 55, 0 kliks) en een losse windveer na een storm. */}
         <li><strong>Lekt het in de hoek van je zolder, onder de plek waar twee dakvlakken samenkomen?</strong> Dan zit het vaak in de kilgoot: die ligt vol blad, of het lood of zink erin is gescheurd. Zie <a href="/diensten/kilgoot-repareren/">kilgoot repareren</a>, en hoe je het herkent in <a href="/kennisbank/kilgoot-lekt/">kilgoot lekt</a>.</li>
