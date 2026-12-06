@@ -63,7 +63,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "vorstschade-dakpannen": { metaTitle: "Vorstschade dakpannen: schilfers in je goot? | Spoed Dak Service", dienst: { label: "Bekijk: gescheurde of afgeschilferde pannen laten vervangen", href: "/diensten/dakpannen-vervangen/" } },
   "poreuze-dakpannen": { dienst: { label: "Bekijk: poreuze pannen laten vervangen", href: "/diensten/dakpannen-vervangen/" } },
   "welke-dakpan-heb-ik": { dienst: { label: "Bekijk: een passende pan laten zoeken en vervangen", href: "/diensten/dakpannen-vervangen/" } },
-  "water-achter-dakgoot": { dienst: { label: "Bekijk: lekkende dakgoot laten repareren", href: "/diensten/dakgoot-vervangen/" } },
+  // 06-12-2026 ronde 4: titel als vraag in de woorden van de lezer, zoals de kop (1016 vertoningen op plek 19,6, 1,28% klikt, een tik op Bellen of WhatsApp; titel nooit aangepast). Knop, kop, omschrijving en tekst blijven.
+  "water-achter-dakgoot": { metaTitle: "Loopt water achter je dakgoot langs de muur? | Spoed Dak Service", dienst: { label: "Bekijk: lekkende dakgoot laten repareren", href: "/diensten/dakgoot-vervangen/" } },
   "mos-op-dak-verwijderen": {
     secties: [
       { kop: "Is mos echt schadelijk?", tekst: [
