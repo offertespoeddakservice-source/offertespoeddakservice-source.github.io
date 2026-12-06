@@ -69,8 +69,9 @@ export const PLAATSEN: Plaats[] = [
   {
     slug: "vlijmen",
     naam: "Vlijmen",
+    // 06-12-2026 ronde 2, Vlijmen: de zin over goten en stormpannen vanaf de Maaskant is eruit (geen klantenboek). Wat blijft: ligging en bouwjaren tot Geerpark. Titel daklekkage blijft staan.
     lokaal:
-      "Veel naoorlogse en jaren-'70 woningen; populaire klussen zijn goten reinigen en losse pannen na een storm vanaf de Maaskant.",
+      "Vlijmen ligt tussen 's-Hertogenbosch en Drunen. De meeste huizen zijn gebouwd in de jaren na de oorlog en in de jaren '70, en Geerpark is de nieuwste wijk.",
     wijken: ["Vliedberg", "Het Vromart", "Centrum"],
     reistijd: "15 min vanaf Den Bosch",
     omschrijving: "Dakdekker in Vlijmen, Nieuwkuijk en Haarsteeg: lekkage bij een lichtkoepel, een volle goot of losse pannen na storm. Vaste prijs vooraf. Bel of app Rens.",
@@ -171,8 +172,9 @@ export const PLAATSEN: Plaats[] = [
   {
     slug: "boxtel",
     naam: "Boxtel",
+    // 06-12-2026 ronde 2, Boxtel: 'populaire klussen' (lekkage opsporen, goten) weg, niet uit het klantenboek. Nu alleen de huizen in het centrum, de wijken eromheen en Liempde en Esch, zoals Oss/Waalwijk/Veghel op 30-11.
     lokaal:
-      "Oudere centrumwoningen en naoorlogse wijken; populaire klussen zijn daklekkage opsporen en goten reinigen onder bomenrijke straten.",
+      "In en rond het centrum van Boxtel staan oudere huizen, met daaromheen naoorlogse wijken vol rijtjes en twee-onder-een-kappers. Veel straten liggen onder hoge bomen, en in Liempde en Esch staan meer vrijstaande huizen en boerderijen.",
     wijken: ["Selissen", "Munsel", "Lennisheuvel"],
     reistijd: "25 min vanaf Den Bosch",
     omschrijving: "Dakdekker in Boxtel, Liempde en Esch: een lek opsporen, goten onder de bomen leegmaken en losse pannen terugleggen. Vaste prijs vooraf. Bel of app Rens.",
