@@ -112,8 +112,9 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       { kop: `Zo zie je dat vegen nodig is`, tekst: [
         `Rook die bij het aansteken de kamer in slaat, een kachel die slecht trekt, een sterke roetlucht als je niet stookt, of zwarte schilfers onder in de haard. Merk je zoiets, wacht dan niet tot volgend jaar.`,
       ] },
+      // 06-12-2026 ronde 3: zonder 'een kap of afdekplaat plaatsen', want Rens heeft dat nog niet bevestigd (vraag 27-11 open).
       { kop: `Wie veegt je schoorsteen?`, tekst: [
-        `Schoorsteen vegen doe ik zelf niet. Laat het doen door een erkende schoorsteenveger. Wat ik wel doe aan je schoorsteen: het lood en de aansluiting op het dak nakijken, vastzetten of vervangen, en een kap of afdekplaat plaatsen als er regen in het kanaal valt. Zie <a href="/diensten/lood-vervangen/">lood vervangen</a> en <a href="/kennisbank/schoorsteen-afdekken/">schoorsteen afdekken</a>.`,
+        `Schoorsteen vegen doe ik zelf niet. Laat het doen door een erkende schoorsteenveger. Wat ik wel doe aan je schoorsteen: het lood en de pannen rond de schoorsteen nakijken, en vastzetten of vervangen als het daar lekt. Zie <a href="/diensten/lood-vervangen/">lood vervangen</a> en <a href="/kennisbank/schoorsteen-afdekken/">schoorsteen afdekken</a>.`,
       ] },
     ],
     faq: [
