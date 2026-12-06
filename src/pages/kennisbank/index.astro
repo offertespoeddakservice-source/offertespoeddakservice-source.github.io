@@ -93,13 +93,37 @@ const lijstSchema = {
     itemListElement: groepen.flatMap((g) => g.artikelen).map((a, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}/kennisbank/${a.slug}/`, name: a.titel })),
   },
 };
+// 06-12-2026 ronde 1: drie vragen met FAQ-schema op /kennisbank/ (1557 binnenkomende links, nog geen FAQ-schema), voor AI.
+// a is platte tekst voor het schema, html dezelfde tekst met gewone links voor op de pagina.
+const faq = [
+  {
+    v: "Wie schrijft deze uitleg?",
+    a: "Ik, Rens, dakdekker uit 's-Hertogenbosch en eigenaar van Spoed Dak Service. Ik schrijf in gewone woorden op waar een dak meestal lekt, wat je zelf veilig kunt doen en hoe ik een klus aanpak. Meer over mij lees je op de pagina over Rens.",
+    html: `Ik, Rens, dakdekker uit 's-Hertogenbosch en eigenaar van Spoed Dak Service. Ik schrijf in gewone woorden op waar een dak meestal lekt, wat je zelf veilig kunt doen en hoe ik een klus aanpak. Meer over mij lees je op de <a href="/over/">pagina over Rens</a>.`,
+  },
+  {
+    v: "Mijn dak lekt nu. Wat doe ik voordat de dakdekker er is?",
+    a: "Zet een emmer onder de druppel, haal spullen weg en zet in de meterkast de groep uit als het bij een lamp of stopcontact nat wordt. Ga niet zelf het dak op, zeker niet bij regen of wind. Maak een foto van de natte plek en van je dak vanaf de straat. Op de spoedpagina staat wat je verder meteen kunt doen.",
+    html: `Zet een emmer onder de druppel, haal spullen weg en zet in de meterkast de groep uit als het bij een lamp of stopcontact nat wordt. Ga niet zelf het dak op, zeker niet bij regen of wind. Maak een foto van de natte plek en van je dak vanaf de straat. Op de <a href="/spoed/">spoedpagina</a> staat wat je verder meteen kunt doen.`,
+  },
+  {
+    v: "Mijn vraag staat er niet bij. Kan ik je iets vragen?",
+    a: "Ja. Stuur een foto van je dak of van de natte plek via WhatsApp, of bel me, dag en nacht. Dan kijk ik mee en zeg ik eerlijk wat ik zie. Moet er iets gebeuren, dan hoor je vooraf wat het kost.",
+    html: `Ja. Stuur een foto van je dak of van de natte plek via <a href="${waHref()}">WhatsApp</a>, of <a href="${telHref}">bel me</a>, dag en nacht. Dan kijk ik mee en zeg ik eerlijk wat ik zie. Moet er iets gebeuren, dan hoor je vooraf wat het kost.`,
+  },
+];
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
 ---
 
 <Base
   title={`Daktips: lekkage, goten en storm | ${SITE.bedrijfsnaam}`}
   description="Eerlijke daktips van dakdekker Rens: daklekkage opsporen, een vochtplek in je plafond, een lekkende dakgoot, stormschade en wat het kost."
   path="/kennisbank"
-  schema={lijstSchema}
+  schema={[lijstSchema, faqSchema]}
 >
   <section class="hero">
     <div class="wrap">
@@ -195,6 +219,10 @@ const lijstSchema = {
         <li><strong>Prijs:</strong> je hoort de vaste prijs voordat ik begin. De richtprijzen staan op de <a href="/prijzen/">prijzen-pagina</a>.</li>
         <li><strong>Verzekerd:</strong> bedrijfsaansprakelijk verzekerd.</li>
       </ul>
+      <h2 id="vragen" style="margin-top:40px;">Vragen over deze uitleg</h2>
+      <div class="faq" style="margin-top:16px;">
+        {faq.map((f) => (<details><summary>{f.v}</summary><p set:html={f.html} /></details>))}
+      </div>
     </div>
   </section>
   {/* 02-12-2026 ronde 5: echte foto's van Rens (uit fotos.ts), met de kop binnen de component en zonder plaatsnaam. Zonder foto's toont de component niets (opnieuw tip 30 van ronde 2). */}
