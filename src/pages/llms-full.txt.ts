@@ -15,7 +15,8 @@ const ANTWOORDEN = ARTIKELEN.filter((a) => !a.verborgen && !NIET.includes(a.slug
 const NIET_DIENST = ["platte-daken", "dakbeschot-vervangen", "dakrenovatie"];
 // 29-11-2026 ronde 2: het telefoonnummer telt ook bij de dienstvragen niet meer mee (de wie-vragen vielen weg), en 'snel' in plaats van 'sne' en het woorddeel voor vuur een letter langer, zodat vragen met sneeuw of Brabant niet meer wegvallen. Beloftes en vuur houdt het filter nog steeds tegen.
 // 06-12-2026 ronde 3: ook vragen met een schoorsteenkap of afdekplaat vallen weg, want Rens heeft het plaatsen of herstellen van een kap nog niet bevestigd. 'kapot', 'kapje' en 'dakkapel' blijven staan.
-const WEG = /\d|toesla|garan|bitum|brand|zelfde da|binnen (een|het u)|snel|mete|direc|vandaa|altij|nooi|kap\b|afdekplaat/i;
+// 06-12-2026 ronde 4: 'meteen' en 'snel' als begin van een woord, zodat vragen met meterkast en sneldekpannen niet meer wegvallen; 'kap' niet als het afzuigkap of twee-onder-een-kap is; en 'afdekking van de kop' erbij (kap-belofte, niet bevestigd door Rens).
+const WEG = /\d|toesla|garan|bitum|brand|zelfde da|binnen (een|het u)|\bsnel(?!dek)|\bmeteen|direc|vandaa|altij|nooi|(?<!zuig|een-)kap\b|afdekplaat|afdekking van de kop/i;
 const zonderNummer = (t: string) => t.split(SITE.telefoonWeergave).join("");
 const magMee = (f: { v: string; a: string }) => !WEG.test(zonderNummer(`${f.v} ${f.a}`));
 const DIENST_VRAGEN = DIENSTEN.filter((d) => !d.verborgen && !NIET_DIENST.includes(d.slug))
