@@ -642,4 +642,67 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       ] },
     ],
   },
+  // 06-12-2026 ronde 4: 'Hoe ik het aanpak' en 'Wat kost het?' zonder belofte over een kap (niet bevestigd, vraag 27-11 open). De andere secties letterlijk uit artikelen-extra.ts.
+  "schoorsteen-na-storm": {
+    secties: [
+      { kop: `Eerst veilig`, tekst: [
+        `Liggen er stenen of stukken voeg op de stoep, of staat de schoorsteen zichtbaar scheef, blijf dan uit de buurt van die kant van het huis en zet de auto ergens anders neer. Dreigt er iets te vallen boven de stoep of de weg, bel dan 112, dan kan de brandweer de plek afzetten. Ga zelf niet het dak op en zet geen ladder tegen de schoorsteen of de goot. Wat je binnen meteen kunt doen als het lekt, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+      { kop: `Zo kijk je vanaf de straat`, tekst: [
+        `Ga aan de overkant van de straat staan, of kijk vanuit een raam boven, en zoom met je telefoon in op de schoorsteen. Let op vier dingen: staat de kap of de afdekplaat bovenop nog recht, ligt het lood aan de voet nog plat over de pannen, zitten er gaten in de voegen of ontbreken er stenen, en liggen de pannen rond de schoorsteen nog op hun plek. Maak er een paar foto's van, ook van wat er op de grond ligt.`,
+      ] },
+      { kop: `Wat je vaak ziet na een storm`, tekst: [
+        `Een kap of afdekplaat die scheef staat of los ligt. Die zit vaak met een paar schroeven of klemmen vast, en na jaren roesten die door. Een losse kap kan bij de volgende storm van het dak waaien, en zonder kap regent het in het kanaal.`,
+        `Lood dat omhoog staat of is losgescheurd. Het lood aan de voet van de schoorsteen zorgt dat het water over de pannen wegloopt. Staat er een strook open, dan waait de regen erachter en zie je binnen een natte plek naast de schoorsteen. Lees ook <a href="/kennisbank/lood-op-dak/">lood op je dak</a>.`,
+        `Losse stenen of voegen bovenin. Het bovenste stuk van een schoorsteen krijgt de meeste regen en wind. Brokkelen de voegen al, dan kan een storm er stukken uit trekken.`,
+        `Een band of beugel van een oude antenne die is losgetrokken. Hangt die nog aan de schoorsteen, dan trekt hij bij elke windstoot aan het metselwerk en het lood. Zie <a href="/diensten/antenne-verwijderen/">antenne of schotel weghalen</a>.`,
+      ] },
+      { kop: `Is het spoed?`, tekst: [
+        `Ja, als er stenen dreigen te vallen, als de schoorsteen zichtbaar scheef staat, of als het binnen naast de schoorsteen druppelt. Bel of app me dan met een foto. Staat alleen de kap een beetje scheef en blijft het binnen droog, dan kan het meestal een paar dagen wachten. Wacht niet tot de volgende storm, want dan wordt het vaak erger.`,
+      ] },
+      { kop: `Stook je op de schoorsteen?`, tekst: [
+        `Laat de kachel of open haard dan uit tot de schoorsteen is nagekeken. Er kunnen stukken steen of een losgeraakte kap in het kanaal zijn gevallen, en dan kan de rook niet goed weg. Laat het kanaal nakijken door een schoorsteenveger voordat je weer stookt. Lekt het bij de afvoer van je cv-ketel, kijk dan bij <a href="/kennisbank/lekkage-bij-dakdoorvoer/">lekkage bij een dakdoorvoer</a>.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst of het veilig is om bij de schoorsteen te werken. Lekt het, dan maak ik de plek eerst dicht. Losgeraakt lood zet ik weer vast of vervang ik, meestal met loodvervanger en met echt lood als je dat liever hebt. Pannen rond de schoorsteen die zijn gaan schuiven, leg ik terug. Staat de kap of afdekplaat scheef, dan zeg ik eerlijk wat ik zie en wie hem het beste weer vast kan zetten. Zijn de stenen of voegen zelf beschadigd, dan zeg ik dat ook eerlijk, want metselwerk doe ik niet. Daarvoor heb je een metselaar nodig. Zie ook <a href="/diensten/lood-vervangen/">lood vervangen</a> en <a href="/diensten/stormschade/">stormschade</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Dat hangt af van wat er stuk is en hoe goed ik bij de schoorsteen kan. Een strook lood vastzetten is iets anders dan nieuw lood rondom. Stuur een foto van de schoorsteen vanaf de straat en, als het lekt, van de natte plek binnen. Dan hoor je vooraf wat het kost. Stormschade valt vaak onder je opstalverzekering, dus maak foto's voordat er iets wordt weggehaald. Lees ook <a href="/kennisbank/daklekkage-verzekering/">daklekkage en je verzekering</a>.`,
+      ] },
+    ],
+  },
+  // 06-12-2026 ronde 4: in 'Wat in de winter meestal gewoon kan' geen kap op de schoorsteen meer (niet bevestigd), wel een oude antenne weghalen (wel bevestigd). De andere secties letterlijk uit artikelen-extra.ts.
+  "dak-repareren-in-de-winter": {
+    secties: [
+      { kop: `Lekt het nu? Eerst dit`, tekst: [
+        `Zet een emmer onder de druppel, leg er een handdoek onder en haal spullen weg die nat kunnen worden. Ga in de winter zeker niet zelf het dak of de ladder op: rijp, ijs of nat blad op de pannen maakt alles spiegelglad. Maak een foto van de natte plek en, vanaf de straat, van je dak. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+      { kop: `Wat in de winter meestal gewoon kan`, tekst: [
+        `Een losse of kapotte pan vervangen of terugleggen. Daar is geen mortel of lijm voor nodig, dus dat kan ook als het koud is, zolang de pannen niet glad zijn van ijs of rijp.`,
+        `Lood rond een schoorsteen of langs een muur vastzetten of vervangen. Lood laat zich ook bij kou goed vormen. Werk ik met loodvervanger, dan kies ik een droge dag, want het moet goed hechten op de ondergrond.`,
+        `Een volle goot leegmaken, zolang het blad er niet in is vastgevroren. Juist voor de winter is dat slim, want water dat in een volle goot blijft staan, kan bevriezen en een naad openduwen.`,
+        `Een oude antenne of schotel van het dak halen en het dak op die plek weer dichtmaken.`,
+      ] },
+      { kop: `Wat beter op het juiste weer wacht`, tekst: [
+        `Een nok opnieuw aansmeren. Nokvorsten liggen vaak in dakmortel, en die moet een paar dagen kunnen uitharden zonder vorst. Vriest het, of komt er nachtvorst aan, dan dek ik een open stuk nok eerst tijdelijk af, zodat het niet binnen regent. Het aansmeren doe ik dan op een dag dat het een tijdje niet vriest. Meer over de nok lees je in <a href="/kennisbank/nokvorsten-los/">losse nokvorsten</a>.`,
+        `Een plat dak repareren. Lijm, tape en dakbedekking hechten alleen op een schone, droge ondergrond. Op een nat dak, of met rijp of sneeuw erop, houdt een reparatie niet. Dan dek ik het lek eerst tijdelijk af en maak ik het goed op een droge dag. Zie ook <a href="/kennisbank/water-blijft-staan-op-plat-dak/">water blijft staan op je platte dak</a>.`,
+        `Kitten of plakken. Kit en tape hechten slecht op een koude, natte ondergrond. Een lek dat in de winter met kit is dichtgesmeerd, gaat vaak binnen een paar weken weer lekken.`,
+      ] },
+      { kop: `Wanneer ik niet het dak op ga`, tekst: [
+        `Bij ijzel, bij sneeuw of ijs op de pannen en bij storm ga ik niet het dak op. Dat is niet veilig, ook niet voor een dakdekker, en een pan die je dan terugduwt, breekt makkelijk. Dan wachten we tot het weer het toelaat. Tot die tijd vang je het water binnen op, en ik zeg je wat je verder kunt doen om de schade klein te houden. Zodra het kan, plannen we het in.`,
+      ] },
+      { kop: `Eerst dicht, daarna netjes`, tekst: [
+        `In de winter werk ik vaak in twee stappen. Eerst zorg ik dat het binnen droog blijft: een pan terugleggen, een open plek afdekken of een volle goot leegmaken. Is er voor de nette reparatie droog weer nodig, of een passende pan die besteld moet worden, dan kom ik daarvoor terug. Hoe je een lek tot die tijd opvangt, lees je in <a href="/kennisbank/daklek-tijdelijk-dichten/">daklek tijdelijk dichten</a>.`,
+      ] },
+      { kop: `Wat je zelf beter niet doet`, tekst: [
+        `Klim in de winter niet op het dak of op een ladder tegen de goot. Hak geen ijs uit de goot en giet er geen heet water in, want verderop bevriest het meteen weer. Schep geen sneeuw van je dak. En smeer een lek niet zelf dicht met kit of tape: dat laat bij vorst los, en voordat het lek goed gemaakt kan worden, moet het er weer af. Lekt het bij sneeuw of dooi, lees dan <a href="/kennisbank/dak-lekt-bij-sneeuw-of-vorst/">dak lekt bij sneeuw of vorst</a>.`,
+      ] },
+      { kop: `Voor de winter laten nakijken`, tekst: [
+        `Wil je het voor zijn, laat dan in de herfst je goten leegmaken en kijken of de nok en het lood rond de schoorsteen nog goed vastzitten. Wat je per seizoen nakijkt, staat in <a href="/kennisbank/dakonderhoud-per-seizoen/">dakonderhoud per seizoen</a>. Wil je een rapport met foto's van je hele dak, dan kan dat met de <a href="/dak-apk/">Dak-APK</a> voor ${prijsVan("apk")}.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Een paar losse of kapotte pannen vervangen kost ${inclBtw("dakpan")}. Een lek opsporen en dichtmaken kost ${inclBtw("daklekkage")}. Moet ik eerst tijdelijk afdekken en later terugkomen voor de nette reparatie, dan hoor je dat vooraf, met de prijs erbij. Richtprijzen staan op de <a href="/prijzen/">prijzenpagina</a>.`,
+      ] },
+    ],
+  },
 };
