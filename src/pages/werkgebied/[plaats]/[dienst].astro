@@ -88,11 +88,13 @@ if (d.slug === "dakgoot-vervangen" && p.slug === "vught") {
 // Dakgoot repareren in Veghel: gemaakt op 26-10, dus vanaf 09-11 mag de titel ('dakgoot reparatie veghel' plek 12,6, 'dakgoot lekkage veghel' plek 13,7).
 if (d.slug === "dakgoot-vervangen" && p.slug === "veghel") {
   metaTitelPerDienst["dakgoot-vervangen"] = "Dakgoot repareren of vervangen in Veghel";
-  omschrijvingPerDienst["dakgoot-vervangen"] = "Lekt je dakgoot in Veghel of een van de kerkdorpen? Ik repareer een lekkende naad, hoek of uitloop, of vervang de goot als hij op is. Stuur een foto voor de prijs.";
+  // 06-12-2026 ronde 5: omschrijving met 'dakgoot lekkage' (pagina plek 9,5, 65 vertoningen, 0 kliks; 'dakgoot lekkage veghel' 260 vertoningen). Titel en kop blijven.
+  omschrijvingPerDienst["dakgoot-vervangen"] = "Dakgoot lekkage in Veghel of Erp? Een zinken naad soldeer ik, een kunststof hoekstuk vervang ik, en een goot die op is vervang ik. App een foto.";
 }
 // Dakgoot repareren in Oisterwijk, Boxtel en Sint-Michielsgestel: gemaakt op 29-10, dus vanaf 12-11 mag de titel. Oss: vanaf 13-11 ('dakgoot reparatie oss' plek 55,6). Elk een eigen omschrijving, zonder 'vaste prijs vooraf'. Waalwijk en Uden sinds 14-11-2026. Rosmalen sinds 17-11-2026 (158 vertoningen op plek 41, 0 kliks).
 const GOOT_OMSCHRIJVING_NIEUW: Record<string, string> = {
-  oisterwijk: "Lekt je dakgoot in Oisterwijk of Moergestel, of zit hij vol naalden en blad? Ik soldeer een lekke naad, zet een losse hoek vast of vervang de goot. Stuur een foto.",
+  // 06-12-2026 ronde 5: omschrijving met 'vernieuwen' zoals de titel (pagina plek 8,3, 107 vertoningen, 0 kliks; 'dakgoot vernieuwen oisterwijk' plek 23,8).
+  oisterwijk: "Dakgoot repareren of vernieuwen in Oisterwijk, Moergestel of Haaren? Ik soldeer een lekke naad, coat zink van binnen of hang een nieuwe goot. Stuur een foto.",
   boxtel: "Druppelt je dakgoot in Boxtel of Liempde bij een hoek of de regenpijp? Ik repareer de naad of uitloop, of vervang de goot als hij op is. App een foto voor de prijs.",
   "sint-michielsgestel": "Lekkende dakgoot in Sint-Michielsgestel, Gemonde of Den Dungen? Ik zoek waar hij lekt en repareer de naad of het hoekstuk, of vervang de goot. Stuur een foto voor de prijs.",
   oss: "Lekt je dakgoot in Oss of Berghem, of hangt hij door? Een zinken naad soldeer ik, kunststof zet ik weer vast, en een goot die op is vervang ik. App een foto.",
