@@ -3,7 +3,7 @@ import Base from "../../layouts/Base.astro";
 import { SITE, telHref, waHref } from "../../site.config.ts";
 import { ARTIKELEN } from "../../data/artikelen.ts";
 import { FAQ_ERBIJ, KORT_ANTWOORD } from "../../data/artikelen-extra.ts";
-import { FAQ_ERBIJ_2 } from "../../data/artikelen-extra-2.ts";
+import { FAQ_ERBIJ_2, FAQ_ERBIJ_WEG } from "../../data/artikelen-extra-2.ts";
 import { ARTIKEL_CORRECTIES } from "../../data/artikel-correcties.ts";
 import { PRIJZEN } from "../../data/prijzen.ts";
 import EchteFotos from "../../components/EchteFotos.astro";
@@ -24,7 +24,8 @@ export function getStaticPaths() {
     faq: [],
     dienst: { label: "Bekijk: wat ik wel doe", href: "/diensten/" },
   };
-  return ARTIKELEN.map((a) => { const c = { ...a, ...(ARTIKEL_CORRECTIES[a.slug] ?? {}), ...(a.verborgen && !ARTIKEL_CORRECTIES[a.slug] ? NIET_MIJN_WERK : {}) }; return { params: { slug: a.slug }, props: { a: { ...c, faq: [...c.faq, ...(a.verborgen && !ARTIKEL_CORRECTIES[a.slug] ? [] : [...(FAQ_ERBIJ[a.slug] ?? []), ...(FAQ_ERBIJ_2[a.slug] ?? [])])] } } }; });
+  // 06-12-2026 ronde 4: vragen in FAQ_ERBIJ_WEG vallen weg (kap-belofte), de eerlijke versie komt uit FAQ_ERBIJ_2.
+  return ARTIKELEN.map((a) => { const c = { ...a, ...(ARTIKEL_CORRECTIES[a.slug] ?? {}), ...(a.verborgen && !ARTIKEL_CORRECTIES[a.slug] ? NIET_MIJN_WERK : {}) }; return { params: { slug: a.slug }, props: { a: { ...c, faq: [...c.faq, ...(a.verborgen && !ARTIKEL_CORRECTIES[a.slug] ? [] : [...(FAQ_ERBIJ[a.slug] ?? []).filter((f) => !FAQ_ERBIJ_WEG.has(f.v)),...(FAQ_ERBIJ_2[a.slug] ?? [])])] } } }; });
 }
 const { a } = Astro.props;
 const apkPrijs = PRIJZEN.find((r) => r.dienst.startsWith("Dak-APK"))?.prijs ?? "";
