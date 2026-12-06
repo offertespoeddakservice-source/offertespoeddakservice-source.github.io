@@ -41,6 +41,11 @@ const H1_PER_PLAATS: Record<string, string> = {
   wijchen: "Dakreparatie en dakgoten in Wijchen",
   // 06-12-2026 ronde 1: Den Bosch een eigen kop, zodat hij niet met dezelfde woorden begint als de kop van de homepage ('Dakdekker in Den Bosch: ...'; 'dakdekker den bosch' niet tussen de zoekwoorden, plaatspagina plek 71). Titel en omschrijving blijven.
   "den-bosch": "Dakdekker in 's-Hertogenbosch: van de binnenstad tot Empel, Engelen en Nuland",
+  // 06-12-2026 ronde 4: kop gelijk aan de titel voor Google bij vier plaatsen met de meeste vertoningen op 'dakdekker + plaats' (veghel 269 op plek 69, vught 244 op plek 54,8, oss 126 op plek 85; Rosmalen plaatspagina plek 68). De dorpen staan zichtbaar op de pagina.
+  vught: "Dakdekker in Vught, Helvoirt en Cromvoirt",
+  rosmalen: "Dakdekker in Rosmalen en De Groote Wielen",
+  veghel: "Dakdekker in Veghel, Erp en Zijtaart",
+  oss: "Dakdekker in Oss, Berghem en Geffen",
 };
 const metaTitel = `${METATITEL_PER_PLAATS[p.slug] ?? `Dakdekker ${p.naam}: lekkage en dakwerk`} | ${SITE.bedrijfsnaam}`;
 const apkPrijs = PRIJZEN.find((r) => r.sleutel === "apk")?.prijs ?? "";
