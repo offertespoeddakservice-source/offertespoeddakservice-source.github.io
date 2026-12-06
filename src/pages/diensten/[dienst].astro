@@ -291,6 +291,8 @@ const nokPlaatsZin = !d.verborgen && d.slug === "nokvorsten-vervangen" && ["vlij
 const kilHelmondZin = !d.verborgen && d.slug === "kilgoot-repareren" && MATRIX.some((c) => c.plaats === "helmond" && c.dienst === "daklekkage") ? `Woon je in Brandevoort in Helmond, waar veel huizen hoeken en kilgoten tussen de daken hebben? Wat ik daar bij een lek nakijk, lees je bij <a href="/werkgebied/helmond/daklekkage/">daklekkage in Helmond</a>. Helmond ligt voor mij verder weg, dus zo'n klus plan ik vooraf met je in.` : "";
 // 06-12-2026 ronde 5: regenpijp vervangen linkt ook naar daklekkage in Oss, waar de omschrijving een regenpijp in de muur noemt (daklekkage oss plek 15,2 volgens les 217, 0 kliks). Alleen als die pagina in MATRIX staat.
 const regenpijpOssZin = !d.verborgen && d.slug === "regenpijp-vervangen" && MATRIX.some((c) => c.plaats === "oss" && c.dienst === "daklekkage") ? `Zit bij jou in Oss de regenpijp binnen in de muur? Dan zie je een lekkende uitloop vaak alleen binnen, als een natte plek bovenin de muur. Waar ik in Oss bij een lek als eerste kijk, lees je bij <a href="/werkgebied/oss/daklekkage/">daklekkage in Oss</a>.` : "";
+// 06-12-2026 ronde 5: bakgoot repareren linkt ook naar de plaatspagina Heusden, waar een vraag de goot achter een houten lijst in de vesting al uitlegt (bakgootpagina 918 vertoningen op plek 79,2, 0 kliks). Alleen als Heusden in PLAATSEN staat.
+const bakgootHeusdenZin = !d.verborgen && d.slug === "bakgoot-repareren" && PLAATSEN.some((p) => p.slug === "heusden") ? `Woon je in de vesting Heusden? Daar ligt de goot bij veel oude huizen als een zinken bak achter een houten lijst in de rand van het dak. Wat ik doe als die lekt, en waar je in een beschermd stadsgezicht op let, lees je bij <a href="/werkgebied/heusden/">dakdekker in Heusden</a>.` : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -354,6 +356,7 @@ const regenpijpOssZin = !d.verborgen && d.slug === "regenpijp-vervangen" && MATR
         {nokPlaatsZin && <p set:html={nokPlaatsZin} />}
         {kilHelmondZin && <p set:html={kilHelmondZin} />}
         {regenpijpOssZin && <p set:html={regenpijpOssZin} />}
+        {bakgootHeusdenZin && <p set:html={bakgootHeusdenZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
