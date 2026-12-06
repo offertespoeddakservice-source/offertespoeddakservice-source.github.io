@@ -142,6 +142,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Lekkage langs een pijp door het dak (dakdoorvoer)", href: "/diensten/dakdoorvoer/" },
       { label: "Kilgoot repareren", href: "/diensten/kilgoot-repareren/" },
       { label: "Bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      // 06-12-2026 ronde 3: link naar de spoedpagina (spoedwoorden op plek 48 tot 81, 0 kliks).
+      { label: "Spoed bij een lek: wat je nu zelf doet", href: "/spoed/" },
     ],
     // 26-11-2026 ronde 4: kop zonder 'Den Bosch', net als de titel sinds 16-11, zodat de pagina daklekkage in Den Bosch op die plaats kan ranken ('daklekkage den bosch' plek 57, 0 kliks).
     h1: "Daklekkage met spoed verhelpen: lek opsporen en dichten, vaak dezelfde dag langs",
@@ -232,6 +234,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Dakdoorvoer plaatsen", href: "/diensten/dakdoorvoer/" },
       { label: "Windveer vervangen of vastzetten", href: "/diensten/windveer-vervangen/" },
       { label: "Lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
+      // 06-12-2026 ronde 3: link naar de spoedpagina (spoedwoorden op plek 48 tot 81, 0 kliks).
+      { label: "Spoed bij een lek of losse pan: wat je nu zelf doet", href: "/spoed/" },
     ],
     h1: "Spoed dakreparatie: pannen, lood en nokvorsten hersteld",
     kort: "Gebroken pannen, lood bij schoorsteen of dakraam, losse nokvorsten.",
@@ -427,6 +431,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Dakpannen vervangen of repareren", href: "/diensten/dakpannen-vervangen/" },
       { label: "Dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
       { label: "Oude antenne of schotel weghalen", href: "/diensten/antenne-verwijderen/" },
+      // 06-12-2026 ronde 3: link naar de spoedpagina (spoedwoorden op plek 48 tot 81, 0 kliks).
+      { label: "Spoed na een storm: wat je nu zelf doet", href: "/spoed/" },
     ],
     intro:
       "Na een storm telt elk uur. Losse of weggewaaide pannen en open plekken laten regen binnen. Ik beperk eerst de schade (afdekken/dichten) en herstel daarna netjes, en maak duidelijke foto's die je kunt gebruiken voor je verzekering.",
