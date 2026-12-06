@@ -577,7 +577,8 @@ export const DIENSTEN: Dienst[] = [
     vanafPrijs: "stuur een foto",
     h1: "Zinken dakgoot solderen: een lekkende naad, hoek of uitloop weer dicht",
     kort: "Lekt je zinken goot of bakgoot bij een naad, een hoek of de uitloop? Vaak is opnieuw solderen genoeg en hoeft de goot er niet uit.",
-    metaTitle: "Zinken dakgoot solderen bij lekkage | Spoed Dak Service",
+    // 06-12-2026 ronde 1: titel met 'naad' ('zinken dakgoot lekt op naad' 178 vertoningen op plek 75,4; pagina 509 vertoningen op plek 48), en anders dan de uitleg 'Zinken dakgoot lekt'.
+    metaTitle: "Lekke naad in zinken dakgoot solderen | Spoed Dak Service",
     metaDescription:
       "Lekt je zinken dakgoot of bakgoot bij een naad, een hoek of de uitloop? Vaak is opnieuw solderen genoeg en hoeft de goot er niet uit. Stuur een foto voor de prijs.",
     icoon: "🛠",
