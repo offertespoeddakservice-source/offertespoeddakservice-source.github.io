@@ -285,6 +285,8 @@ const dakraamLekZin = !d.verborgen && d.slug === "dakraam-lekkage" && ["veghel",
 const gootTopZin = !d.verborgen && d.slug === "dakgoot-vervangen" && ["oisterwijk", "veghel", "boxtel", "waalwijk"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakgoot-vervangen")) ? `Woon je in Oisterwijk, Veghel, Boxtel of Waalwijk? Ook daar heeft dakgoot repareren een eigen pagina, over de goten aan de huizen in die plaats: <a href="/werkgebied/oisterwijk/dakgoot-vervangen/">Oisterwijk</a>, <a href="/werkgebied/veghel/dakgoot-vervangen/">Veghel</a>, <a href="/werkgebied/boxtel/dakgoot-vervangen/">Boxtel</a> en <a href="/werkgebied/waalwijk/dakgoot-vervangen/">Waalwijk</a>.` : "";
 // 06-12-2026 ronde 5: dakgoot schoonmaken linkt ook naar de pagina's per plaats die nog niet in een zin op deze pagina staan ('dakgoot schoonmaken veghel' plek 28,8, waalwijk 32, oss 32,2, boxtel 38,4; Waalwijk 2 kliks). Alleen als elke pagina in MATRIX staat.
 const gotenTopZin = !d.verborgen && d.slug === "goten-reinigen" && ["veghel", "waalwijk", "oss", "boxtel"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "goten-reinigen")) ? `Woon je in Veghel, Waalwijk, Oss of Boxtel? Wat daar in de goot terechtkomt en hoe ik hem leegmaak, lees je bij dakgoot schoonmaken in <a href="/werkgebied/veghel/goten-reinigen/">Veghel</a>, <a href="/werkgebied/waalwijk/goten-reinigen/">Waalwijk</a>, <a href="/werkgebied/oss/goten-reinigen/">Oss</a> en <a href="/werkgebied/boxtel/goten-reinigen/">Boxtel</a>.` : "";
+// 06-12-2026 ronde 5: nokvorsten linkt ook naar dakreparatie in Vlijmen, Oss en Waalwijk, die de nok in hun titel hebben (Vlijmen plek 58, Waalwijk plek 51; 0 kliks). Alleen als elke pagina in MATRIX staat.
+const nokPlaatsZin = !d.verborgen && d.slug === "nokvorsten-vervangen" && ["vlijmen", "oss", "waalwijk"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakreparatie")) ? `Woon je in Vlijmen, Oss of Waalwijk? Hoe ik daar een losse nokvorst of pan weer vastzet, ook op een droge nok met klemmen, lees je bij dakreparatie in <a href="/werkgebied/vlijmen/dakreparatie/">Vlijmen</a>, <a href="/werkgebied/oss/dakreparatie/">Oss</a> en <a href="/werkgebied/waalwijk/dakreparatie/">Waalwijk</a>.` : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -345,6 +347,7 @@ const gotenTopZin = !d.verborgen && d.slug === "goten-reinigen" && ["veghel", "w
         {dakraamLekZin && <p set:html={dakraamLekZin} />}
         {gootTopZin && <p set:html={gootTopZin} />}
         {gotenTopZin && <p set:html={gotenTopZin} />}
+        {nokPlaatsZin && <p set:html={nokPlaatsZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
