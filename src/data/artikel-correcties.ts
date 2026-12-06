@@ -129,6 +129,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakinspectie": { metaTitle: "Dakinspectie: wat een dakdekker nakijkt | Spoed Dak Service" },
   // 06-12-2026 ronde 2: titel voor Google die met de vraag van het artikel begint en niet met het zoekwoord 'noodreparatie dak' (264 vertoningen op plek 76). Dat woord hoort bij de dienstpagina stormschade (afkeuring 05-12). Artikel 304 vertoningen op plek 48,7, 0 kliks, titel nooit aangepast. Zonder merknaam, onder de 60 tekens. Kop, omschrijving, tekst en knop blijven.
   "noodreparatie-dak": { metaTitle: "Hoe lang houdt een noodreparatie aan je dak?" },
+  // 06-12-2026 ronde 2: titel over de kosten, zonder 'Dakgoot repareren' vooraan, zodat de dienstpagina en dakgoot repareren in Den Bosch dat zoekwoord voor zich hebben (artikel 723 vertoningen op plek 78,4, 0 kliks, titel nooit aangepast). Kop, omschrijving en tekst blijven.
+  "wat-kost-dakgoot-repareren": { metaTitle: "Wat kost een lekkende goot laten maken? | Spoed Dak Service" },
   // 28-11-2026 ronde 3: titel met 'dakpan ligt scheef' vooraan (153 vertoningen op plek 12,8, 0 kliks; pagina 1,4% klikratio).
   // 05-12-2026 ronde 5: knop in de woorden van de lezer onder dakpan kapot of verschoven (17 bezoeken, 0 tikken), lekkage bij de nok (4 kliks) en afzuigkap lekt bij regen (11 kliks). Label begint met Bekijk:. Titels en tekst blijven.
   "dakpan-kapot-of-verschoven": { metaTitle: "Dakpan ligt scheef of is kapot: wat nu? | Spoed Dak Service", dienst: { label: "Bekijk: scheve of kapotte dakpan laten rechtleggen of vervangen", href: "/diensten/dakpannen-vervangen/" } },
