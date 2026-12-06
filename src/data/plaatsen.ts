@@ -334,7 +334,8 @@ export const PLAATSEN: Plaats[] = [
     lokaal:
       "Den Bosch is mijn thuisbasis. In de binnenstad staan monumenten en oude panden dicht op elkaar, met steile pannendaken, zinken goten en lood dat er vaak al tientallen jaren ligt. In de Muntel en het Zand staan veel huizen van voor de oorlog, in Boschveld en de Kruiskamp naoorlogse rijtjes, en Maaspoort en Empel zijn grotendeels vanaf de jaren '80 gebouwd.",
     wijken: ["Muntel", "Boschveld", "De Slagen", "Maaspoort", "Zuid", "Empel", "Engelen"],
-    reistijd: "een paar minuten vanaf mijn thuisbasis",
+    // 06-12-2026 ronde 3: Den Bosch is de thuisbasis zelf, niet 'een paar minuten' ervandaan. Dit veld staat bovenaan de plaatspagina, in 'In het kort', op de pagina's per klus (Afstand), op /werkgebied/ en in llms.txt.
+    reistijd: "thuisbasis van Spoed Dak Service",
     omschrijving: "Dakdekker in Den Bosch, Empel, Engelen en Nuland: lekkage opsporen, oude goten en lood, losse pannen na storm. Vaste prijs vooraf. Bel of app Rens.",
     extra:
       "Bij Den Bosch horen ook Engelen en Bokhoven, de oude dorpjes aan de Maas, en sinds 2015 ook Nuland en Vinkel. In Engelen en Bokhoven staan veel lage dijkhuizen en oude boerderijen. De goot hangt daar laag en vaak onder de bomen langs de dijk, dus die zit in de herfst snel vol. In Nuland en Vinkel staan veel gezinswoningen en twee-onder-een-kappers, en op steeds meer daken liggen zonnepanelen. Lekt het bij jou sinds de panelen erop liggen, dan kijk ik eerst bij de plek waar de kabel door het dak naar binnen gaat.",
