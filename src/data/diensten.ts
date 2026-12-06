@@ -1105,28 +1105,29 @@ export const DIENSTEN: Dienst[] = [
     ],
   },
   {
+    // 06-12-2026 ronde 3: kop, korte tekst, inleiding, punt en vraag zonder kap of afdekplaat, want Rens heeft dat nog niet bevestigd (vraag 27-11 open).
     slug: "schoorsteen-vegen",
     verborgen: true,
     titel: "Schoorsteen vegen",
-    h1: "Schoorsteen vegen doe ik niet, wel het lood en de kap op je schoorsteen",
-    kort: "Vegen laat je doen door een erkende schoorsteenveger. Lekt het bij je schoorsteen, dan kijk ik naar het lood en de kap.",
+    h1: "Schoorsteen vegen doe ik niet, wel het lood en de pannen rond je schoorsteen",
+    kort: "Vegen laat je doen door een erkende schoorsteenveger. Lekt het bij je schoorsteen, dan kijk ik naar het lood en de pannen eromheen.",
     metaTitle: "Schoorsteen vegen doe ik niet | Spoed Dak Service",
     // 06-12-2026 ronde 1: zonder 'een kap', want Rens heeft het plaatsen van een kap nog niet bevestigd (vraag 27-11 open); de pagina wordt nog getoond (179 vertoningen, 1 klik).
     metaDescription:
       "Schoorsteen vegen doe ik zelf niet, dat doet een erkende schoorsteenveger. Lekt het naast je schoorsteen, dan kijk ik naar het lood en de pannen eromheen en maak ik dat weer dicht.",
     icoon: "🧹",
     intro:
-      "Schoorsteen vegen doe ik zelf niet. Daarvoor bel je een erkende schoorsteenveger, het liefst voor het stookseizoen. Wat ik wel doe aan je schoorsteen: lood dat los zit of lekt vastzetten of vervangen, en een kap of afdekplaat plaatsen als er regen in het kanaal valt.",
+      "Schoorsteen vegen doe ik zelf niet. Daarvoor bel je een erkende schoorsteenveger, het liefst voor het stookseizoen. Wat ik wel doe aan je schoorsteen: lood dat los zit of lekt vastzetten of vervangen, en pannen rond de schoorsteen die los liggen of kapot zijn rechtleggen of vervangen.",
     punten: [
       "Lood rond de schoorsteen vastzetten of vervangen",
       "Lekkage naast de schoorsteen opsporen en dichtmaken",
-      "Een kap of afdekplaat op een kanaal waar regen in valt",
+      "Losse of kapotte pannen rond de schoorsteen rechtleggen of vervangen",
       "Voor het vegen zelf: een erkende schoorsteenveger",
     ],
     faq: [
-      { v: "Kom jij mijn schoorsteen vegen?", a: "Nee, dat doe ik niet. Laat het vegen doen door een erkende schoorsteenveger, het liefst voor het stookseizoen. Lekt het bij je schoorsteen, of valt er regen in het kanaal, dan kom ik wel. Stuur me een foto van de schoorsteen vanaf de straat via WhatsApp." },
+      { v: "Kom jij mijn schoorsteen vegen?", a: "Nee, dat doe ik niet. Laat het vegen doen door een erkende schoorsteenveger, het liefst voor het stookseizoen. Lekt het naast je schoorsteen, dan kom ik wel. Stuur me een foto van de schoorsteen vanaf de straat via WhatsApp." },
       { v: "Het lekt naast mijn schoorsteen. Kun je daarnaar kijken?", a: "Ja. Bij een schoorsteen begint een lek meestal bij het lood of de aansluiting op het dak. Dat zet ik weer vast of vervang ik, meestal met loodvervanger en op wens met echt lood. Je hoort vooraf wat het kost." },
-      { v: "Er komt water in mijn haard als het regent. Wat kan ik doen?", a: "Vaak valt de regen dan bovenin het open kanaal naar beneden. Een kap of afdekplaat houdt de regen eruit, terwijl er aan de zijkant nog lucht door kan. Die kan ik erop zetten. Stook je nog, laat het kanaal dan ook nakijken door je schoorsteenveger." },
+      { v: "Er komt water in mijn haard als het regent. Wat kan ik doen?", a: "Kijk eerst waar het water binnenkomt. Wordt het nat langs de buitenkant van de schoorsteen, op zolder of naast de haard, dan zit het vaak in het lood of de pannen rond de schoorsteen, en daar kom ik voor. Valt de regen bovenin het open kanaal naar beneden, vraag dan je schoorsteenveger om advies over het kanaal. Meer lees je in de uitleg over water in je open haard in de kennisbank." },
     ],
   },
   {
