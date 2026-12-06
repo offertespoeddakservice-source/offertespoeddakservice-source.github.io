@@ -48,6 +48,8 @@ const PER_PLEK = [
   { slug: "schoorsteen-lekt-open-haard", tekst: "Water in de open haard of kachel bij regen komt meestal door de schoorsteen zelf: een open kanaal zonder kap, een kapotte afdekplaat of stenen die water doorlaten. Is het naast de schoorsteen nat, dan zit het vaker in het lood rond de voet." },
   { slug: "afzuigkap-lekt-bij-regen", tekst: "Komt er bij regen water uit de afzuigkap, ook als er niet gekookt wordt, dan loopt het meestal langs de pijp door het dak naar binnen, of valt de regen in de pijp omdat het kapje mist." },
   { slug: "water-achter-dakgoot", tekst: "Loopt het water achter de dakgoot langs de muur terwijl de voorkant droog blijft, dan hangt de goot meestal te laag of scheef, of komt het water van onder de pannen niet in de goot." },
+  // 07-12-2026 ronde 1: vochtplek in de hoek bij de buitenmuur, een van de pagina's waarvandaan iemand belde of appte, uit het korte antwoord van het artikel. Geen prijzen, geen beloftes.
+  { slug: "vochtplek-hoek-plafond-buitenmuur", tekst: "Een vochtplek in de hoek van het plafond bij de buitenmuur die natter wordt na regen, komt vaak van een dakgoot die overloopt of lekt, de dakrand of de onderste rij pannen. Wordt de plek vooral in de winter groter, ook na droge dagen, dan is het eerder condens in een koude hoek." },
 ];
 const PER_PLEK_ZICHTBAAR = PER_PLEK.filter((r) => ARTIKELEN.some((a) => a.slug === r.slug && !a.verborgen));
 // 23-11-2026 ronde 5: blok Losse pannen, nok en de rand van je dak, uit de korte antwoorden van de pannenartikelen. Een artikel dat niet bestaat of verborgen is, valt weg. Geen prijzen, geen beloftes.
@@ -58,6 +60,8 @@ const PANNEN = [
   { slug: "dakpannen-klapperen-bij-wind", tekst: "Getik of geklapper op zolder bij wind komt meestal van iets dat los zit: een pan die niet meer in de sluiting ligt, een nokvorst op oude specie, een strook lood, een oude antenne of een losse windveer." },
   { slug: "dakpan-lijmen-of-kitten", tekst: "Een gebarsten dakpan lijmen of kitten houdt zelden lang, want een pan zet bij warmte en kou uit en krimpt weer. Als noodoplossing kan het even helpen. Een nieuwe pan die past bij de pannen eromheen lost het op." },
   { slug: "poreuze-dakpannen", tekst: "Blijven pannen na een bui lang donker, groeit er veel mos op of liggen er na vorst schilfers in de goot, dan nemen ze water op. Een paar slechte pannen worden los vervangen. Zijn het er veel op één dakvlak, dan is dat dakvlak vernieuwen vaak slimmer." },
+  // 07-12-2026 ronde 1: ventilatiepan lekt, werk dat Rens doet (dienstpagina dakpannen vervangen), uit het korte antwoord van het artikel. Geen prijzen, geen beloftes.
+  { slug: "ventilatiepan-lekt", tekst: "Een ventilatiepan heeft een rooster, sleuven of een klein kapje, zodat er lucht onder de pannen kan. Is hij gebroken, is het kapje weg of ligt hij niet goed in de pannen ernaast, dan kan de regen naar binnen komen. Een paar druppels na een sneeuwstorm of op koude, droge dagen zijn vaak stuifsneeuw of condens. Een kapotte ventilatiepan wordt vervangen door een die bij het dak past, en niet dichtgemaakt." },
 ];
 const PANNEN_ZICHTBAAR = PANNEN.filter((r) => ARTIKELEN.some((a) => a.slug === r.slug && !a.verborgen));
 // 24-11-2026 ronde 1: blok Na een storm, uit de korte antwoorden van de stormartikelen. Een artikel dat niet bestaat of verborgen is, valt weg. Geen prijzen, geen beloftes.
@@ -83,6 +87,8 @@ const GOTEN = [
   { slug: "kunststof-dakgoot-lekt", tekst: "Een kunststof goot lekt meestal bij een verbinding waarvan het rubber is uitgedroogd of die bij vorst een stukje uit elkaar is geschoven, bij een gelijmde naad of een hoekstuk dat is losgetrokken, of bij het eindstuk. Vaak is één verbindingsstuk of hoekstuk vervangen genoeg." },
   { slug: "zinken-dakgoot-lekt", tekst: "Een zinken dakgoot lekt meestal bij een naad, een hoek of op een plek waar het zink dun is geworden. Een losse naad kan opnieuw gesoldeerd worden, en een goot die nog stevig is maar op meer plekken lekt, kan van binnen gecoat worden. Is het zink over een groot stuk op, dan is vervangen slimmer." },
   { slug: "lekt-sinds-nieuwe-dakgoot", tekst: "Wordt het nat sinds je dakgoot is vervangen, dan hangt de nieuwe goot vaak net lager of verder van de pannen, zodat het water erachter valt, of loopt hij niet goed af naar de regenpijp. Meld het eerst bij wie de goot heeft opgehangen." },
+  // 07-12-2026 ronde 1: vergaarbak lekt, een van de pagina's waarvandaan iemand belde of appte, uit het korte antwoord van het artikel. Geen prijzen, geen beloftes.
+  { slug: "vergaarbak-lekt", tekst: "Een vergaarbak is de bak bovenaan de regenpijp waar de goot in uitkomt. Loopt hij over, dan zit de opening naar de pijp meestal dicht met blad, mos of zand. Druppelt het onder de bak terwijl hij niet overloopt, dan lekt een naad of de bodem." },
 ];
 const GOTEN_ZICHTBAAR = GOTEN.filter((r) => ARTIKELEN.some((a) => a.slug === r.slug && !a.verborgen));
 // 28-11-2026 ronde 1: blok Dakgoten schoonmaken, uit de gootartikelen voor het seizoen. Een artikel dat niet bestaat of verborgen is, valt weg. Geen prijzen, geen beloftes.
