@@ -614,7 +614,11 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
       {(LEK_ARTIKELEN.has(a.slug) || STORM_ARTIKELEN.has(a.slug)) && (
         <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Lekt het nu, of is er iets kapot na de storm?</strong> Dag en nacht bereikbaar (24/7): bel of app <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>. Je krijgt mij zelf aan de lijn, Rens, dakdekker uit 's-Hertogenbosch.</p>
       )}
-      {!LEK_ARTIKELEN.has(a.slug) && !STORM_ARTIKELEN.has(a.slug) && GOOT_ZIJBLOK.has(a.slug) && (
+      {/* 06-12-2026 ronde 1: eigen regel bovenaan het kerstverlichting-artikel (31 bezoeken, 26 kliks op plek 7, maar 1 tik); de lezer wil lichtjes ophangen, geen lek melden. */}
+      {!LEK_ARTIKELEN.has(a.slug) && !STORM_ARTIKELEN.has(a.slug) && GOOT_ZIJBLOK.has(a.slug) && a.slug === "kerstverlichting-dakgoot" && (
+        <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Wil je je goot eerst laten leegmaken voordat de lichtjes erin gaan?</strong> Stuur een foto van je goot vanaf de straat via <a href={waHref("Hallo, ik wil mijn dakgoot laten leegmaken voor de kerstverlichting. Ik stuur je een foto.")} style="color:inherit; text-decoration:underline;">WhatsApp</a> of bel <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>. Dan hoor je vooraf wat het kost.</p>
+      )}
+      {!LEK_ARTIKELEN.has(a.slug) && !STORM_ARTIKELEN.has(a.slug) && GOOT_ZIJBLOK.has(a.slug) && a.slug !== "kerstverlichting-dakgoot" && (
         <p style="margin:12px 0 0; color:#fff; font-size:1.05rem;"><strong>Lekt je goot of loopt hij over?</strong> Stuur een foto via <a href={waHref("Hallo, ik heb een vraag over mijn dakgoot. Ik stuur je een foto.")} style="color:inherit; text-decoration:underline;">WhatsApp</a> of bel <a href={telHref} style="color:inherit; text-decoration:underline;">{SITE.telefoonWeergave}</a>, dag en nacht. Dan hoor je vooraf wat het kost.</p>
       )}
       {/* 01-12-2026 ronde 3: ook de uitleg over pannen en dakreparatie krijgt bovenaan een regel om te bellen of te appen, zoals de lekkage-, storm- en gootartikelen. Niet bij wat-kost-een-dakdekker, die vannacht al een andere knop kreeg. */}
