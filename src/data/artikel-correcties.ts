@@ -483,7 +483,17 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   },
   "dakgoot-schoonmaken-huurder-of-verhuurder": { metaTitle: "Dakgoot schoonmaken: huurder of verhuurder? | Spoed Dak Service" },
   "afzuigkap-lekt-bij-regen": { metaTitle: "Afzuigkap lekt bij regen: dak of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkende doorvoer van je afzuigkap laten dichten", href: "/diensten/dakdoorvoer/" } },
-  "schoorsteen-lekt-open-haard": { metaTitle: "Schoorsteen lekt bij regen in je open haard? | Spoed Dak Service", dienst: { label: "Bekijk: lek bij je schoorsteen laten dichtmaken", href: "/diensten/lood-vervangen/" } },
+  "schoorsteen-lekt-open-haard": { metaTitle: "Schoorsteen lekt bij regen in je open haard? | Spoed Dak Service", dienst: { label: "Bekijk: lek bij je schoorsteen laten dichtmaken", href: "/diensten/lood-vervangen/" },
+    // 06-12-2026 ronde 2: de vragen van het artikel via de correctie (artikelen.ts is te groot). Vraag vijf zonder 'Ja, dat doe ik' bij een kap, want Rens heeft dat nog niet bevestigd (vraag van 27-11). De andere vijf vragen staan er letterlijk zoals in artikelen.ts.
+    faq: [
+      { v: "Is een beetje water in de open haard normaal?", a: "Bij een open kanaal zonder kap kan er bij harde regen met wind wat water naar beneden komen. Druppelt het bij elke bui, staan er plasjes in de haard of komen er bruine vlekken op de schoorsteen, dan is er meer aan de hand en laat je het beter nakijken." },
+      { v: "Waar komen bruine vlekken op mijn schoorsteenborst vandaan?", a: "Meestal van water dat door de kop of de stenen naar binnen trekt en onderweg roet en teer meeneemt. Zolang er nog water bij komt, komen de vlekken na het schilderen terug." },
+      { v: "Ik deel de schoorsteen met de buren, wat nu?", a: "Dan kan het lek ook aan hun kant van het dak zitten. Overleg even met je buren en laat de hele schoorsteen in één keer bekijken. Dat scheelt dubbel werk." },
+      { v: "Kun je snel komen als het in de haard druppelt?", a: "Stuur me via WhatsApp een foto van de natte plek binnen en, als het lukt, van de schoorsteen buiten. Dan zie ik vaak al waar ik moet zoeken en hoor je wanneer ik kan komen." },
+      { v: "Moet er een kap op mijn schoorsteen?", a: "Dat hangt af van waar het water binnenkomt. Valt er regen in een kanaal dat bovenin open staat, dan houdt een kap of afdekplaat dat tegen, terwijl er nog lucht door kan. Stook je nog op de haard of kachel, dan moet het kanaal open blijven. Komt het water niet van boven maar via het lood of de stenen naar binnen, dan helpt een kap niet. Stuur me een foto van de schoorsteen vanaf de straat en van de natte plek in de haard, dan zeg ik eerlijk wat ik zie. Het lood en de pannen rond de schoorsteen herstel ik zelf. Laat het kanaal ook nakijken door een schoorsteenveger." },
+      { v: "Kan ik de haard of kachel gewoon gebruiken als er bij regen water in komt?", a: "Liever niet, tot het is nagekeken. Water in het kanaal kan betekenen dat de kop van de schoorsteen of de binnenkant van het kanaal beschadigd is, en dat zie je van onderen niet. Laat eerst uitzoeken waar het water vandaan komt. Wil je daarna weer stoken, laat de schoorsteen dan ook vegen, zodat het kanaal weer schoon en vrij is. Stuur me gerust eerst een foto van de natte plek via WhatsApp." },
+    ],
+  },
   // 30-11-2026 ronde 4: secties van golfplaten lekken met een zin naar de dienst golfplaten en dakplaten vervangen (artikel 780 vertoningen, 16 kliks; dienst 26 vertoningen).
   ...(GOLFPLATEN_DIENST ? { "golfplaten-lekken": {
     secties: [
