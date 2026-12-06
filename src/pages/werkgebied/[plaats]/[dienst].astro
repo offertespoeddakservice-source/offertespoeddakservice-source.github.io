@@ -618,7 +618,8 @@ if (["daklekkage", "stormschade", "dakreparatie", "dakgoot-vervangen"].includes(
     </div>
   </section>
 
-  <EchteFotos dienst={d.slug} />
+  {/* 07-12-2026 ronde 1: de echte foto's die bij de dienst in diensten.ts staan, net als op de dienstpagina (diensten/[dienst].astro regel 427). Dakrenovatie in Waalwijk toonde geen foto, de stormpagina's per plaats algemene pannenfoto's. Daklekkage niet: die heeft al het schoorsteenblok erboven. */}
+  {d.fotos && d.slug !== "daklekkage" ? <EchteFotos dienst={d.slug} bestanden={d.fotos} /> : <EchteFotos dienst={d.slug} />}
 
   <section class="section section--soft">
     <div class="wrap">
