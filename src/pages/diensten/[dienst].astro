@@ -281,6 +281,8 @@ const DEN_BOSCH_LEK_ZIN: Record<string, string> = {
 const denBoschLekZin = !d.verborgen && DEN_BOSCH_LEK_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "den-bosch" && c.dienst === "daklekkage") ? DEN_BOSCH_LEK_ZIN[d.slug] : "";
 // 06-12-2026 ronde 5: dakgoot repareren of vervangen linkt ook naar de gootpagina's die het dichtst bij de top staan en nog niet in een zin op deze pagina staan (Oisterwijk plek 8,3, Veghel 9,5, Boxtel 22,3, Waalwijk 45,6; alle 0 kliks). Alleen als elke pagina in MATRIX staat.
 const gootTopZin = !d.verborgen && d.slug === "dakgoot-vervangen" && ["oisterwijk", "veghel", "boxtel", "waalwijk"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakgoot-vervangen")) ? `Woon je in Oisterwijk, Veghel, Boxtel of Waalwijk? Ook daar heeft dakgoot repareren een eigen pagina, over de goten aan de huizen in die plaats: <a href="/werkgebied/oisterwijk/dakgoot-vervangen/">Oisterwijk</a>, <a href="/werkgebied/veghel/dakgoot-vervangen/">Veghel</a>, <a href="/werkgebied/boxtel/dakgoot-vervangen/">Boxtel</a> en <a href="/werkgebied/waalwijk/dakgoot-vervangen/">Waalwijk</a>.` : "";
+// 06-12-2026 ronde 5: dakgoot schoonmaken linkt ook naar de pagina's per plaats die nog niet in een zin op deze pagina staan ('dakgoot schoonmaken veghel' plek 28,8, waalwijk 32, oss 32,2, boxtel 38,4; Waalwijk 2 kliks). Alleen als elke pagina in MATRIX staat.
+const gotenTopZin = !d.verborgen && d.slug === "goten-reinigen" && ["veghel", "waalwijk", "oss", "boxtel"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "goten-reinigen")) ? `Woon je in Veghel, Waalwijk, Oss of Boxtel? Wat daar in de goot terechtkomt en hoe ik hem leegmaak, lees je bij dakgoot schoonmaken in <a href="/werkgebied/veghel/goten-reinigen/">Veghel</a>, <a href="/werkgebied/waalwijk/goten-reinigen/">Waalwijk</a>, <a href="/werkgebied/oss/goten-reinigen/">Oss</a> en <a href="/werkgebied/boxtel/goten-reinigen/">Boxtel</a>.` : "";
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -339,6 +341,7 @@ const gootTopZin = !d.verborgen && d.slug === "dakgoot-vervangen" && ["oisterwij
         {thuisReparatieZin && <p set:html={thuisReparatieZin} />}
         {denBoschLekZin && <p set:html={denBoschLekZin} />}
         {gootTopZin && <p set:html={gootTopZin} />}
+        {gotenTopZin && <p set:html={gotenTopZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
