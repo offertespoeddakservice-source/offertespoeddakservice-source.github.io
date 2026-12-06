@@ -1104,8 +1104,9 @@ export const DIENSTEN: Dienst[] = [
     h1: "Schoorsteen vegen doe ik niet, wel het lood en de kap op je schoorsteen",
     kort: "Vegen laat je doen door een erkende schoorsteenveger. Lekt het bij je schoorsteen, dan kijk ik naar het lood en de kap.",
     metaTitle: "Schoorsteen vegen doe ik niet | Spoed Dak Service",
+    // 06-12-2026 ronde 1: zonder 'een kap', want Rens heeft het plaatsen van een kap nog niet bevestigd (vraag 27-11 open); de pagina wordt nog getoond (179 vertoningen, 1 klik).
     metaDescription:
-      "Schoorsteen vegen doe ik zelf niet, dat doet een erkende schoorsteenveger. Lekt het bij je schoorsteen of valt er regen in het kanaal, dan help ik met het lood en een kap.",
+      "Schoorsteen vegen doe ik zelf niet, dat doet een erkende schoorsteenveger. Lekt het naast je schoorsteen, dan kijk ik naar het lood en de pannen eromheen en maak ik dat weer dicht.",
     icoon: "🧹",
     intro:
       "Schoorsteen vegen doe ik zelf niet. Daarvoor bel je een erkende schoorsteenveger, het liefst voor het stookseizoen. Wat ik wel doe aan je schoorsteen: lood dat los zit of lekt vastzetten of vervangen, en een kap of afdekplaat plaatsen als er regen in het kanaal valt.",
