@@ -122,9 +122,44 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       { v: `Wanneer kan ik het beste laten vegen?`, a: `Vóór het stookseizoen, dus eind zomer of begin herfst. Dan begin je de winter veilig en met goede trek.` },
       { v: `Is schoorsteen vegen verplicht?`, a: `Voor een gewoon woonhuis staat het niet in de wet. Wel vragen veel verzekeraars in hun voorwaarden om een jaarlijkse veegbeurt als je hout stookt. Gaat het mis en is er niet geveegd, dan kan dat gevolgen hebben voor je uitkering. Kijk het even na in je polis.` },
       { v: `Moet de schoorsteen ook geveegd worden als ik weinig stook?`, a: `Stook je maar een paar keer per jaar, dan kan het vaak minder vaak. Heb je lang niet gestookt of zaten er vogels op de schoorsteen, laat dan voordat je weer begint toch even kijken of het kanaal vrij is.` },
-      { v: `Mijn schoorsteen wordt niet meer gebruikt. Wat moet ik doen?`, a: `Elk jaar vegen hoeft dan niet meer, want er komt geen nieuw roet bij. Laat hem wel één keer vegen als je stopt met stoken. Blijft het kanaal daarna open, dan valt er regen in, en dat water trekt met het roet in de muur. Binnen zie je dat als bruine vlekken. Een kap of afdekplaat houdt de regen tegen en laat het kanaal toch ademen. Die kan ik er voor je op zetten. Je hoort vooraf wat het kost.` },
+      // 06-12-2026 ronde 4: zonder 'Die kan ik er voor je op zetten' (kap niet bevestigd).
+      { v: `Mijn schoorsteen wordt niet meer gebruikt. Wat moet ik doen?`, a: `Elk jaar vegen hoeft dan niet meer, want er komt geen nieuw roet bij. Laat hem wel één keer vegen als je stopt met stoken. Blijft het kanaal daarna open, dan valt er regen in, en dat water trekt met het roet in de muur. Binnen zie je dat als bruine vlekken. Een kap of afdekplaat houdt de regen tegen en laat het kanaal toch ademen. Meer daarover lees je in de uitleg over je schoorsteen afdekken. Stuur me gerust een foto van je schoorsteen vanaf de straat, dan kijk ik ook naar het lood eromheen.` },
     ],
     dienst: { label: `Bekijk: lood vervangen bij de schoorsteen`, href: `/diensten/lood-vervangen/` },
+  },
+  // 06-12-2026 ronde 4: 'Hoe ik het aanpak' zonder de belofte dat ik een kap of afdekplaat plaats (niet bevestigd, vraag 27-11 open); de knop naar lood vervangen. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
+  "schoorsteen-afdekken": {
+    secties: [
+      { kop: `Zo zie je dat er regen in het kanaal komt`, tekst: [
+        `Een vochtige of bruine plek op de schoorsteenborst of op de muur waar het kanaal achter zit, vaak een paar dagen na een flinke bui. Een muffe of roetige lucht in de kamer als het nat weer is. Zwarte strepen of korreltjes onderin de oude haard. En op zolder een donkere, natte plek op de stenen van het kanaal.`,
+        `Zit de natte plek naast de schoorsteen, op het plafond of op zolder rond het kanaal, dan kan het ook het lood of een pan eromheen zijn. Lees dan <a href="/kennisbank/lekkage-bij-schoorsteen/">lekkage bij de schoorsteen</a>. Komt het water in een haard die je nog wel gebruikt, kijk dan bij <a href="/kennisbank/schoorsteen-lekt-open-haard/">water in je open haard</a>.`,
+      ] },
+      { kop: `Kap of afdekplaat?`, tekst: [
+        `Een kap staat een stukje boven het kanaal. De regen valt erop en niet erin, en er kan toch lucht in en uit. Een afdekplaat ligt plat bovenop de schoorsteen, met aan de zijkant een opening waardoor het kanaal kan blijven ademen. Zit er gaas of een rooster in, dan houden ze ook vogels zoals kauwen uit het kanaal.`,
+        `Welke het beste past, hangt af van de schoorsteen: hoe breed de kop is, of er één of meer kanalen in zitten en hoe hij eruitziet vanaf de straat. Dat kijk ik ter plekke.`,
+      ] },
+      { kop: `Laat het kanaal wel ademen`, tekst: [
+        `Een oud kanaal helemaal luchtdicht dichtmaken is geen goed idee. In de stenen zit vaak nog wat vocht, en als dat nergens heen kan, slaat het neer in het kanaal en zie je binnen alsnog een vochtplek. Een goede kap of plaat houdt daarom de regen tegen, maar laat wel lucht door.`,
+        `Binnen helpt een klein ventilatierooster onderin het kanaal, op de plek waar vroeger de kachel zat. Dan kan er een beetje lucht door het kanaal stromen en droogt het beter op.`,
+      ] },
+      { kop: `Kijk eerst of er echt niets meer op zit`, tekst: [
+        `Soms loopt de afvoer van een cv-ketel, een geiser of een gaskachel nog door een oud kanaal, vaak met een buis erin. Zo'n kanaal mag niet worden afgedekt, want dan kunnen de rookgassen niet meer weg. Weet je niet zeker wat er op je schoorsteen is aangesloten, laat dat dan eerst nakijken door je installateur.`,
+        `Stook je nog op een kachel of open haard? Dan moet het kanaal open blijven. Ook dan kan er een kap op die past bij een schoorsteen die nog in gebruik is. Laat hem dan wel elk stookseizoen vegen door een schoorsteenveger.`,
+      ] },
+      { kop: `Een schoorsteen die je deelt met de buren`, tekst: [
+        `Staat de schoorsteen op de muur tussen jou en de buren, dan zitten er vaak twee kanalen in. Gebruiken zij hun kanaal nog wel, dan kan er op jouw kanaal een plaat of kap terwijl het hunne open blijft. Spreek dat wel eerst samen af. Meer daarover lees je in <a href="/kennisbank/lekkage-gedeelde-schoorsteen/">lekkage bij een gedeelde schoorsteen</a>.`,
+      ] },
+      { kop: `Laat hem eerst nog één keer vegen`, tekst: [
+        `Zit er nog oud roet in het kanaal, laat het dan vegen voordat het wordt afgedekt. Oud roet trekt vocht aan en geeft bruine vlekken en een vieze lucht in huis. Dat doet een schoorsteenveger, daarna kan de kap erop.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst van buiten naar de schoorsteen: de kop, de voegen bovenop, het lood eromheen en hoeveel kanalen erin zitten. Lekt het naast de schoorsteen, dan zit het vaak in het lood aan de voet of in een pan die is gaan schuiven, en dat maak ik in orde. Of er een kap of afdekplaat op het kanaal moet, en wie die het beste kan plaatsen, zeg ik eerlijk als ik je schoorsteen heb gezien. Zitten de stenen of voegen van de schoorsteen zelf slecht, dan zeg ik dat ook eerlijk, want daarvoor heb je een metselaar nodig. Zie ook <a href="/diensten/dakreparatie/">dakreparatie</a> en <a href="/diensten/lood-vervangen/">lood vervangen</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Dat hangt af van de schoorsteen en wat erop moet. Je hoort vooraf de vaste prijs, voordat ik begin. Richtprijzen staan op de <a href="/prijzen/">prijzenpagina</a>.`,
+      ] },
+    ],
+    dienst: { label: "Bekijk: lood rond je schoorsteen laten nakijken", href: "/diensten/lood-vervangen/" },
   },
   "dakraam-lekt": { dienst: { label: "Bekijk: lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" }, metaTitle: "Dakraam lekt bij regen? Zo vind je het lek | Spoed Dak Service" },
   "dakinspectie": { metaTitle: "Dakinspectie: wat een dakdekker nakijkt | Spoed Dak Service" },
