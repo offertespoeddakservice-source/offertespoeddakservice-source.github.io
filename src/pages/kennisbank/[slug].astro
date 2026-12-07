@@ -465,6 +465,10 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   "doorslaand-vocht-of-daklek": ["973b86"],
   "lekkage-meterkast-bij-regen": ["f9152c"],
   "aardlekschakelaar-slaat-af-bij-regen": ["f9152c"],
+  // 07-12-2026 ronde 1: echte foto's bij drie artikelen zonder foto, alleen waar het bijschrift past: f9152c (kapotte pan bij de nok) bij een dakpan in de tuin, a56a3a (nok met ondervorst, het dak kan ademen) bij ventilatiepan lekt, 742508 (schoorsteen met lood rondom) bij bliksem op je dak.
+  "dakpan-in-tuin-gevonden": ["f9152c"],
+  "ventilatiepan-lekt": ["a56a3a"],
+  "blikseminslag-dak": ["742508"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
