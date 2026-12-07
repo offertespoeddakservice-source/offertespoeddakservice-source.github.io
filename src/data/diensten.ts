@@ -588,6 +588,8 @@ export const DIENSTEN: Dienst[] = [
     metaDescription:
       "Lekt je zinken dakgoot of bakgoot bij een naad, een hoek of de uitloop? Vaak is opnieuw solderen genoeg en hoeft de goot er niet uit. Stuur een foto voor de prijs.",
     icoon: "🛠",
+    // 07-12-2026 ronde 1: echte foto's van Rens, alleen waar het bijschrift bij zink past: ae9944 (zinken goot met staand water, waar het zink dun wordt) en ce4ab5 (zinken afdekking langs de dakrand, voor de zinken dakjes). De pagina toonde nog geen eigen foto.
+    fotos: ["ae9944", "ce4ab5"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     geenAfbeelding: true,
     zieOok: [
       { label: "Dakgoot van binnen coaten", href: "/diensten/dakgoot-coaten/" },
