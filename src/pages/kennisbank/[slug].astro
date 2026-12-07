@@ -471,6 +471,11 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   "dakpan-in-tuin-gevonden": ["f9152c"],
   "ventilatiepan-lekt": ["a56a3a"],
   "blikseminslag-dak": ["742508"],
+  // 07-12-2026 ronde 2: echte foto's bij vier uitlegpagina's zonder foto, alleen waar het bijschrift past: 31e323 (verschoven pan, links onder een dakraam) bij dakraam lekt sinds rolluik, f9152c (kapotte pan bij de nok) bij vuurwerkschade, 9edf07 (dak opmeten, vaste prijs vooraf) bij dakdekker aan de deur, 68c227 (plat dak, bitumen nakijken) bij dakleer repareren. Opnieuw tip 68 van 06-12, zonder de lichtbuis.
+  "dakraam-lekt-sinds-rolluik": ["31e323"],
+  "vuurwerk-schade-dak": ["f9152c"],
+  "dakdekker-aan-de-deur": ["9edf07"],
+  "dakleer-repareren": ["68c227"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
