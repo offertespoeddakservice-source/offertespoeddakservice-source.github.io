@@ -134,6 +134,8 @@ export const ARTIKELEN_EXTRA_4: Artikel[] = [
       { v: `Is een glazenwasser goedkoper dan een dakdekker voor de goot?`, a: `Dat verschilt per bedrijf en per huis. Vraag bij allebei vooraf wat het kost voor jouw goten en wat erbij hoort, zoals de uitloop vrijmaken en de troep meenemen. Vergelijk dan dezelfde klus.` },
       { v: `Mijn glazenwasser zag iets kapot aan mijn goot of dak. Kun jij ernaar kijken?`, a: `Ja. Vraag of hij er een foto van heeft gemaakt, of maak er zelf een vanaf de straat, en stuur die via WhatsApp. Dan zeg ik eerlijk wat ik zie en hoor je vooraf wat het kost.` },
       { v: `Kun je het leegmaken van de goot combineren met ander werk aan het dak?`, a: `Ja. Ligt er een pan scheef of zit de nok los, dan kan dat meestal in dezelfde keer, als ik het passende materiaal bij me heb. Je hoort eerst wat het kost, en jij beslist.` },
+      // 07-12-2026 ronde 5: vraag over een goot boven een serre, veranda of plat dak (artikel 114 vertoningen op plek 43, 0 kliks). Geen bedrag, geen belofte.
+      { v: `Mijn goot hangt boven een serre, een veranda of het platte dak van de aanbouw. Kan de glazenwasser daar wel bij?`, a: `Vaak lastig. Op een serre of een veranda met glas of kunststof platen zet je geen ladder en loop je niet, en met een stok vanaf de grond kom je er meestal niet goed bij. Op het platte dak van een aanbouw kan het soms wel, maar dan moet je weten waar de lichtkoepel zit en of de dakbedekking het lopen aankan. Stuur me vooraf een foto van die kant van je huis, dan zeg ik eerlijk of en hoe ik er veilig bij kan. Ligt er onder de goot een serre of veranda, dan kijk ik in dezelfde keer of het daar langs de gevel droog blijft. Je hoort vooraf wat het kost.` },
     ],
   },
   {
