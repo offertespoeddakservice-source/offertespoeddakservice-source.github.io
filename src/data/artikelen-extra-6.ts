@@ -611,7 +611,8 @@ export const ARTIKELEN_EXTRA_6: Artikel[] = [
     datum: `2026-11-21`,
     titel: `Sneldekpannen vervangen of repareren?`,
     h1: `Sneldekpannen op je dak: een pan vervangen, repareren of het hele dakvlak?`,
-    metaTitle: `Sneldekpannen vervangen of repareren? | Spoed Dak Service`,
+    // 07-12-2026 ronde 3: titel in de woorden van wie de klus wil laten doen ('sneldekpannen laten vervangen' 108 vertoningen op plek 39,5, samen vijf varianten met 448 vertoningen en 0 kliks; titel sinds 21-11 niet aangepast). Kop, omschrijving en tekst blijven.
+    metaTitle: `Sneldekpannen laten vervangen of repareren | Spoed Dak Service`,
     metaDescription: `Grote, vlakke pannen op een huis uit de jaren 60 of 70? Zo herken je sneldekpannen, waar ze lekken en wanneer één pan vervangen nog genoeg is.`,
     intro: `Op veel huizen die na de oorlog zijn gebouwd, liggen sneldekpannen: grote, vrij vlakke pannen, vaak van beton. Is er een kapot of lekt het, dan wil je weten of er nog een pan te krijgen is die past, en of het bij één pan blijft. Hieronder lees je hoe je sneldekpannen herkent, waar zo'n dak meestal lekt, en wanneer het slimmer is om een dakvlak in één keer te vernieuwen.`,
     secties: [
