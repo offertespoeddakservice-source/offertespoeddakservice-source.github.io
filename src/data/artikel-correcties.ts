@@ -492,6 +492,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lekkage-na-dakwerk-buren": { metaTitle: "Lekt het sinds dakwerk bij de buren? | Spoed Dak Service" },
   "gedeelde-dakgoot-lekt": { metaTitle: "Dakgoot met de buren lekt: wie repareert? | Spoed Dak Service" },
   "stormschade-eerste-hulp": { metaTitle: "Stormschade aan je dak: wat nu eerst? | Spoed Dak Service" },
+  // 07-12-2026 ronde 4: titel voor Google zonder 'opsporen', zodat de dienstpagina daklekkage ('Daklekkage repareren: lek opsporen en dichten', 248 vertoningen op plek 64) dat woord voor zich heeft ('daklekkage opsporen' 139 vertoningen op plek 81; uitleg 239 op plek 68, beide 0 kliks). Kop, omschrijving en tekst blijven.
+  "daklekkage-opsporen": { metaTitle: "Waar zit het daklek? Zo vind je de oorzaak | Spoed Dak Service" },
   // 03-12-2026 ronde 4: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts. De titel van 24-11 blijft.
   "dakgoot-hangt-door": {
     metaTitle: "Dakgoot hangt door, water blijft staan? | Spoed Dak Service",
