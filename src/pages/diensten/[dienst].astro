@@ -8,6 +8,7 @@ import { ARTIKELEN } from "../../data/artikelen.ts";
 import { PRIJZEN } from "../../data/prijzen.ts";
 import DienstIcon from "../../components/DienstIcon.astro";
 import EchteFotos from "../../components/EchteFotos.astro";
+import { FOTOS } from "../../data/fotos.ts";
 
 export function getStaticPaths() {
   return DIENSTEN.map((d) => ({ params: { dienst: d.slug }, props: { d } }));
@@ -43,6 +44,9 @@ serviceSchema.availableChannel = {
   availableLanguage: { "@type": "Language", name: "Nederlands", alternateName: "nl" },
   servicePhone: { "@type": "ContactPoint", telephone: `+${SITE.telefoonE164}`, contactType: "customer service", availableLanguage: ["nl"], hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" } },
 };
+// 07-12-2026 ronde 2: de echte foto's die onderaan deze dienstpagina staan (veld fotos in diensten.ts), ook in de gegevens voor Google en AI, met Rens als maker, net als op /mijn-werk/ sinds 01-12. Alleen foto's uit fotos.ts. Niet bij dakgoot-solderen, dat in ronde 1 van vannacht zijn foto's kreeg.
+const dienstFotos = !d.verborgen && d.slug !== "dakgoot-solderen" && d.fotos ? d.fotos.map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f) : [];
+if (dienstFotos.length) serviceSchema.image = dienstFotos.map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` } }));
 const faqSchema = d.faq.length
   ? {
       "@context": "https://schema.org",
