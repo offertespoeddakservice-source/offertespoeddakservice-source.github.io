@@ -777,6 +777,8 @@ export const DIENSTEN: Dienst[] = [
     zieOok: [
       { label: "Dakpannen vervangen", href: "/diensten/dakpannen-vervangen/" },
       { label: "Dakreparatie", href: "/diensten/dakreparatie/" },
+      // 07-12-2026 ronde 2: link naar de spoedpagina (of stormschade) bij een dienst waar het vaak om een lek of stormschade gaat, net als daklekkage, stormschade en dakreparatie sinds 06-12.
+      { label: "Stormschade aan je dak", href: "/diensten/stormschade/" },
     ],
     intro:
       "De nok is het hoogste stuk van je dak, en daar trekt de wind het hardst aan. Is de specie onder de vorsten oud, dan brokkelt hij af en gaan de vorsten los liggen. Dan komt er regen onder de nok. Ik zet ze weer vast met dakmortel, of ik vervang de nok als dat beter is. Je hoort vooraf wat het wordt.",
@@ -825,6 +827,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
       { label: "Dakreparatie", href: "/diensten/dakreparatie/" },
       { label: "Lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
+      // 07-12-2026 ronde 2: link naar de spoedpagina (of stormschade) bij een dienst waar het vaak om een lek of stormschade gaat, net als daklekkage, stormschade en dakreparatie sinds 06-12.
+      { label: "Spoed bij een lek: wat je nu zelf doet", href: "/spoed/" },
     ],
     intro:
       "Waar je dak tegen iets aan komt, een schoorsteen, een muur of een dakraam, ligt lood. Dat lood zorgt dat het water over de pannen wegloopt. Na jaren gaat het scheuren, krult het omhoog of komt het los. Dan loopt het water erachter en zie je binnen een natte plek. Ik zet het lood weer vast of vervang het.",
@@ -873,6 +877,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Dakraam lekt: zo herken je het", href: "/kennisbank/dakraam-lekt/" },
       { label: "Lood vervangen", href: "/diensten/lood-vervangen/" },
       { label: "Daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      // 07-12-2026 ronde 2: link naar de spoedpagina (of stormschade) bij een dienst waar het vaak om een lek of stormschade gaat, net als daklekkage, stormschade en dakreparatie sinds 06-12.
+      { label: "Spoed bij een lek: wat je nu zelf doet", href: "/spoed/" },
     ],
     intro:
       "Lekt het bij je dakraam, dan zit het water zelden in het raam zelf. Meestal komt het binnen in de aansluiting tussen het raam en je dak: het gootstuk onder het raam, de stroken langs de zijkanten, het stuk boven het raam of een pan ernaast die niet meer goed aansluit. Ik zoek waar het water binnenkomt en maak die aansluiting weer dicht, zodat het raam er meestal gewoon in kan blijven.",
@@ -915,6 +921,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Kilgoot lekt: zo herken je het", href: "/kennisbank/kilgoot-lekt/" },
       { label: "Lood vervangen", href: "/diensten/lood-vervangen/" },
       { label: "Spoed dakreparatie", href: "/diensten/dakreparatie/" },
+      // 07-12-2026 ronde 2: link naar de spoedpagina (of stormschade) bij een dienst waar het vaak om een lek of stormschade gaat, net als daklekkage, stormschade en dakreparatie sinds 06-12.
+      { label: "Spoed bij een lek: wat je nu zelf doet", href: "/spoed/" },
     ],
     intro:
       "Een kilgoot, of kortweg de kil, ligt in de hoek waar twee schuine dakvlakken samenkomen, bijvoorbeeld bij een L-vormig huis, een aanbouw met een schuin dak of een schuur die tegen je huis staat. Al het water van die twee dakvlakken loopt erdoorheen. Daarom gaat een kil sneller lekken dan de rest van het dak als er blad in ligt of als het lood of zink na veel jaren op is. Ik maak de kil leeg, zoek waar het water onder de pannen door loopt en herstel die plek. Is de kil over een groot stuk op, dan vervang ik dat stuk en leg ik de pannen erlangs weer goed.",
@@ -1004,6 +1012,8 @@ export const DIENSTEN: Dienst[] = [
     zieOok: [
       { label: "Lood vervangen", href: "/diensten/lood-vervangen/" },
       { label: "Daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      // 07-12-2026 ronde 2: link naar de spoedpagina (of stormschade) bij een dienst waar het vaak om een lek of stormschade gaat, net als daklekkage, stormschade en dakreparatie sinds 06-12.
+      { label: "Spoed bij een lek: wat je nu zelf doet", href: "/spoed/" },
     ],
     intro:
       "Voor ventilatie, een afzuigkap, een WTW-unit of een rookgasafvoer moet er een pijp door het dak. Ik plaats een doorvoerpan tussen je pannen, zodat de pijp er netjes doorheen kan en het regenwater er gewoon omheen loopt. Lekt een bestaande doorvoer, dan kijk ik of de kraag of de pan vervangen moet worden.",
@@ -1088,6 +1098,8 @@ export const DIENSTEN: Dienst[] = [
     zieOok: [
       { label: "Lood vervangen", href: "/diensten/lood-vervangen/" },
       { label: "Spoed dakreparatie", href: "/diensten/dakreparatie/" },
+      // 07-12-2026 ronde 2: link naar de spoedpagina (of stormschade) bij een dienst waar het vaak om een lek of stormschade gaat, net als daklekkage, stormschade en dakreparatie sinds 06-12.
+      { label: "Stormschade aan je dak", href: "/diensten/stormschade/" },
     ],
     intro:
       "Op veel daken staat nog een antenne die al jaren niets meer doet, of een schotel die niet meer wordt gebruikt. Bij elke storm gaat zo'n mast heen en weer. Dat schuurt aan de pannen en het lood, en een mast die omwaait, komt vaak op de nok of de pannen terecht. Ik haal de mast, de beugel en de kabel weg en maak het dak op die plek weer dicht, zodat er geen gat of losse pan achterblijft.",
