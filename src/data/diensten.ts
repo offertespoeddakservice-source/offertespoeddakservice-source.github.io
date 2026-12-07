@@ -713,6 +713,10 @@ export const DIENSTEN: Dienst[] = [
     vanafPrijs: PAN_PRIJS,
     zieOok: [
       { label: "Nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      // 07-12-2026 ronde 1: had maar één link; een losse pan is vaak spoed of stormschade, en gevelpannen hangen samen met de windveer.
+      { label: "Spoed dakreparatie: pannen, nok en lood", href: "/diensten/dakreparatie/" },
+      { label: "Stormschade aan je dak", href: "/diensten/stormschade/" },
+      { label: "Windveer vervangen of vastzetten", href: "/diensten/windveer-vervangen/" },
     ],
     h1: "Dakpannen vervangen of recht leggen: voorkom lekkage",
     kort: "Gebroken, verschoven of versleten pannen vervangen of opnieuw recht leggen.",
