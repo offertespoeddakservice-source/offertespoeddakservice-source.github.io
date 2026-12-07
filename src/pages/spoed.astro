@@ -300,7 +300,8 @@ const stappenSchema = {
         <li><strong>Wie:</strong> Spoed Dak Service, het bedrijf van {SITE.eigenaar}, dakdekker uit 's-Hertogenbosch (Den Bosch). Je belt of appt met {SITE.eigenaar} zelf, niet met een callcenter.</li>
         <li><strong>Wanneer is het spoed:</strong> als het binnen druppelt, als er een pan of nokvorst op straat ligt of als er een open plek in je dak zit.</li>
         <li><strong>Bereikbaar:</strong> dag en nacht (24/7), ook in het weekend. Bellen of WhatsApp op <a href={telHref}>{SITE.telefoonWeergave}</a>.</li>
-        <li><strong>Waar:</strong> vanuit Den Bosch in de regio Den Bosch en verder in Brabant. In de regio kan ik bij spoed vaak nog dezelfde dag komen. Een klus verder weg plan ik vooraf met je in.</li>
+        {/* 07-12-2026 ronde 5: Waar gelijk aan de homepage, /over/, /werkgebied/ en /kennisbank/, met Gelderland rond Wijchen en Nijmegen. */}
+        <li><strong>Waar:</strong> vanuit Den Bosch in de regio Den Bosch, verder in Brabant en in Gelderland rond Wijchen en Nijmegen. In de regio kan ik bij spoed vaak nog dezelfde dag komen. Een klus verder weg plan ik vooraf met je in.</li>
         {/* 03-12-2026 ronde 1: het woord noodreparatie in 'In het kort' ('noodreparatie dak' 228 vertoningen op plek 76). */}
         <li><strong>Eerst droog:</strong> ik zorg eerst dat het binnen droog blijft met een noodreparatie: afdekken, een pan terugleggen of de goot leegmaken. Daarna volgt de nette reparatie, op een droge dag.{bestaat("noodreparatie-dak") && <> Hoe zo'n noodreparatie werkt en hoe lang die houdt, lees je bij <a href="/kennisbank/noodreparatie-dak/">noodreparatie aan je dak</a>.</>}</li>
         <li><strong>Prijs:</strong> je hoort de vaste prijs voordat ik begin, ook 's nachts.</li>
