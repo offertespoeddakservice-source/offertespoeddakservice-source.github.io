@@ -272,6 +272,14 @@ export const GET: APIRoute = () => {
     "",
     // 06-12-2026 ronde 1: daklekkage in Tilburg, Eindhoven, Breda en Helmond, de laatste plaatsen met een eigen pagina zonder blok ('daklekkage eindhoven' 403 vertoningen op plek 52,8, tilburg 178 op 44, breda 174 op 51, helmond 198 op 60, alle 0 kliks). Alleen wat al in de hook en de vragen van die pagina's in matrix.ts staat, geen prijzen of beloftes.
     ...(VERDER_WEG_ZICHTBAAR.length > 0 ? ["## Lekkage verder weg: Tilburg, Eindhoven, Breda en Helmond (op afspraak)", ...VERDER_WEG_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/werkgebied/${r.plaats}/daklekkage/`), "- Tilburg ligt zo'n half uur rijden van 's-Hertogenbosch, Eindhoven, Breda en Helmond zo'n 40 minuten. Een klus daar wordt vooraf ingepland.", ""] : []),
+    // 07-12-2026 ronde 5: klussen naast lekkage in de grote steden, alleen wat de vragen op die plaatspagina's bevestigen (plaatspagina Eindhoven 2152 vertoningen op plek 56,5; 'dakreparatie eindhoven' 236 op plek 50). Geen prijzen, geen beloftes.
+    "## Dakgoten en dakpannen verder weg: Eindhoven, Breda, Helmond en Tilburg (op afspraak)",
+    `- Eindhoven: een lekkende dakgoot repareren of vervangen, dakgoten leegmaken, en losse dakpannen en nokvorsten vastzetten of vervangen. Uitleg: ${u}/werkgebied/eindhoven/`,
+    `- Breda: een lekkende of kapotte dakgoot repareren, dakgoten leegmaken, en losse dakpannen en nokvorsten vastzetten of vervangen. Uitleg: ${u}/werkgebied/breda/`,
+    `- Helmond: een lekkende dakgoot repareren, dakgoten leegmaken, en losse dakpannen en nokvorsten vastzetten of vervangen. Uitleg: ${u}/werkgebied/helmond/`,
+    `- Tilburg: een lekkende dakgoot of een losse dakpan. Uitleg: ${u}/werkgebied/tilburg/`,
+    "- Zulke klussen in deze steden worden vooraf ingepland.",
+    "",
     "## Lekt het nu?",
     "- Spoed is het als het binnen druppelt, als er een pan of nokvorst op straat ligt of als er een open plek in het dak zit. Een oude, droge kring op het plafond, of een scheve pan terwijl het binnen droog blijft, kan meestal een paar dagen wachten.",
     "- Wat je zelf meteen doet: een emmer onder de druppel, spullen opzij, de groep in de meterkast uit als het bij een lamp of stopcontact lekt, en niet zelf het dak op.",
