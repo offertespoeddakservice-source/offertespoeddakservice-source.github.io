@@ -259,7 +259,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   // 02-12-2026 ronde 5: secties via de correctie, met 'Bij jou in de buurt' zonder ervaring per wijk die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts, en de prijs komt via inclBtw uit prijzen.ts.
   "dakpannen-vastzetten-tegen-storm": {
     dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" },
-    metaTitle: "Dakpannen vastzetten met stormhaken? | Spoed Dak Service",
+    // 07-12-2026 ronde 5: titel met de situatie vooraan ('dakpannen los door storm' 80 vertoningen op plek 49,6; artikel 452 vertoningen op plek 22,5, 1,1% klikt; titel sinds 16-11 ongewijzigd). Knop, tekst en vragen blijven.
+    metaTitle: "Dakpannen los door storm? Vastzetten met stormhaken | Spoed Dak Service",
     secties: [
       { kop: "Zo ligt een dakpan op je dak", tekst: [
         "Een dakpan hangt met twee nokjes aan de achterkant over een houten lat, de panlat. Aan de zijkant haken de pannen in elkaar, en de pan erboven ligt er een stukje overheen. Bij gewone regen en wind is dat genoeg. Maar bij een harde windstoot trekt de wind aan de pannen, en een pan die nergens aan vastzit, kan dan omhoog wippen of wegwaaien.",
