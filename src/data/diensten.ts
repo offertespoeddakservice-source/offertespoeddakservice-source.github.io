@@ -48,6 +48,8 @@ export const DIENSTEN: Dienst[] = [
       `Volle of verstopte dakgoot? Ik maak hem leeg, maak de uitloop naar de regenpijp vrij en neem de troep mee. Eén goot: ${inclBtw("goot_reinigen")}. Stuur een foto of app Rens.`,
     icoon: "🪣",
     vanafPrijs: GOTEN_PRIJS,
+    // 07-12-2026 ronde 2: vaste echte foto's (uit fotos.ts) in plaats van de standaardkeuze op soort 'goot', die eerst twee vogelweringfoto's toonde: ae9944 (water blijft in de goot staan, de afvoer zit dicht) en 973b86 (goot van binnen gecoat). Ook op de 14 pagina's dakgoot schoonmaken per plaats.
+    fotos: ["ae9944", "973b86"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
       { label: "Zinken dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
@@ -484,6 +486,8 @@ export const DIENSTEN: Dienst[] = [
     slug: "dakgoot-vervangen",
     titel: "Dakgoot repareren of vervangen",
     vanafPrijs: "stuur een foto",
+    // 07-12-2026 ronde 2: vaste echte foto's (uit fotos.ts) in plaats van de standaardkeuze op soort 'goot', die eerst twee vogelweringfoto's toonde: 973b86 (goot van binnen gecoat), ae9944 (water blijft in de goot staan, goot niet op afschot) en 6d4a97 (regenpijp onder de bestrating aansluiten). Ook op de 10 pagina's dakgoot repareren of vervangen per plaats.
+    fotos: ["973b86", "ae9944", "6d4a97"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     zieOok: [
       { label: "Regenpijp vervangen", href: "/diensten/regenpijp-vervangen/" },
       { label: "Goten reinigen", href: "/diensten/goten-reinigen/" },
