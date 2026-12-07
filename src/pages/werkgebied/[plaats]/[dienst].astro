@@ -214,7 +214,8 @@ if (d.slug === "daklekkage" && LEK_TITEL_STAD[p.slug]) {
   metaTitelPerDienst.daklekkage = LEK_TITEL_STAD[p.slug];
 }
 // 01-12-2026 ronde 5: bij daklekkage per plaats ook het nummer in de alinea 'Komt er nu water binnen?', net als bij stormschade sinds 30-11. Niet bij Den Bosch en Rosmalen (titels van 30-11) en niet bij Vught, Oisterwijk, Vlijmen en Schijndel (meting na het terugzetten van 26-11).
-const LEK_BEL_NIET = ["den-bosch", "rosmalen", "vught", "oisterwijk", "vlijmen", "schijndel"];
+// 08-12-2026 ronde 1: Vught, Oisterwijk, Vlijmen en Schijndel uit deze lijst. De meting na het terugzetten van hun titel op 26-11 is klaar (les 241). Den Bosch en Rosmalen blijven erin tot hun titels van 30-11 te meten zijn (14-12).
+const LEK_BEL_NIET = ["den-bosch", "rosmalen"];
 // Stormschade per plaats: titel met 'stormschade dak' vooraan, zoals mensen zoeken. Niet voor de stormpagina's die na 23-10 zijn gemaakt (Waalwijk 01-11, Veghel 03-11), die meten we eerst. 17-11-2026: de 14 dagen voor Waalwijk (01-11) en Veghel (03-11) zijn om, dus nu alle stormpagina's.
 const nieuweStormPaginas: string[] = [];
 if (d.slug === "stormschade" && !nieuweStormPaginas.includes(p.slug)) {
