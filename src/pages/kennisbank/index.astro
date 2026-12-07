@@ -216,14 +216,17 @@ const faqSchema = {
       {/* 07-12-2026 ronde 3: daklekkage in Vught, Vlijmen, Oisterwijk, Schijndel en Heusden, die hier bewust ontbraken zolang hun titels werden gemeten (les 204, meting klaar volgens les 241). 'daklekkage vught' 427 vertoningen op plek 37, 'daklekkage vlijmen' 200 op 42,7, 'daklekkage oisterwijk' 159 op 34, 'daklekkage schijndel' 111 op 22,5, 'daklekkage heusden' 85 op 31, allemaal 0 kliks. */}
       <p style="margin-top:12px;">Woon je in Vught, Vlijmen, Oisterwijk, Schijndel of Heusden en wordt het binnen nat? Per plaats lees je waar ik bij een lek als eerste ga zoeken, van oud lood op een villa tot de lichtkoepel op een berging: <a href="/werkgebied/vught/daklekkage/">Vught</a>, <a href="/werkgebied/vlijmen/daklekkage/">Vlijmen</a>, <a href="/werkgebied/oisterwijk/daklekkage/">Oisterwijk</a>, <a href="/werkgebied/schijndel/daklekkage/">Schijndel</a> en <a href="/werkgebied/heusden/daklekkage/">Heusden</a>.</p>
       <h2 id="in-het-kort" style="margin-top:40px;">In het kort</h2>
+      {/* 07-12-2026 ronde 4: Waar, Spoed en Reviews gelijk aan de homepage, voor AI. */}
       <ul>
         <li><strong>Wie:</strong> Spoed Dak Service, het bedrijf van {SITE.eigenaar}, dakdekker uit 's-Hertogenbosch. Deze uitleg schrijf ik zelf, en je belt of appt met mij zelf, niet met een callcenter.</li>
         <li><strong>Waarover:</strong> daklekkage en natte plekken binnen, dakgoten, stormschade, platte daken, pannen en nokvorsten, lood rond de schoorsteen, onderhoud en wat dakwerk kost.</li>
         <li><strong>Klussen:</strong> daklekkage, losse dakpannen en nokvorsten, lood rond schoorsteen en dakraam, dakgoten repareren en schoonmaken, platte daken en stormschade.</li>
-        <li><strong>Waar:</strong> vanuit Den Bosch in de regio Den Bosch en verder in Brabant. Een klus verder weg plan ik vooraf met je in. Zie <a href="/werkgebied/">mijn werkgebied</a>.</li>
+        <li><strong>Waar:</strong> vanuit Den Bosch in de regio Den Bosch en verder in Brabant, en in Gelderland rond Wijchen en Nijmegen. Een klus verder weg plan ik vooraf met je in. Zie <a href="/werkgebied/">mijn werkgebied</a>.</li>
         <li><strong>Contact:</strong> bellen of WhatsApp op <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht bereikbaar.</li>
+        <li><strong>Spoed:</strong> druppelt het binnen of ligt er een open plek in je dak, bel of app dan meteen. In de regio Den Bosch kan ik bij spoed vaak nog dezelfde dag komen.</li>
         <li><strong>Prijs:</strong> je hoort de vaste prijs voordat ik begin. De richtprijzen staan op de <a href="/prijzen/">prijzen-pagina</a>.</li>
         <li><strong>Verzekerd:</strong> bedrijfsaansprakelijk verzekerd.</li>
+        <li><strong>Reviews:</strong> <a href={SITE.werkspotUrl} target="_blank" rel="noopener">{SITE.reviews.score.toString().replace(".", ",")} op Werkspot</a>{SITE.reviews.werkspotAantal > 0 ? ` (${SITE.reviews.werkspotAantal} reviews)` : ""}.</li>
       </ul>
       <h2 id="vragen" style="margin-top:40px;">Vragen over deze uitleg</h2>
       <div class="faq" style="margin-top:16px;">
