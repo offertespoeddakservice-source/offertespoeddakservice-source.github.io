@@ -42,6 +42,12 @@ const KENNIS_SLUGS = ["lekkage-bij-dakdoorvoer", "water-achter-dakgoot", "dak-le
 const KENNIS_VRAGEN = KENNIS_SLUGS.map((s) => ARTIKELEN.find((a) => a.slug === s && !a.verborgen)).filter((a) => a)
   .map((a) => ({ a: a!, faq: [...(ARTIKEL_CORRECTIES[a!.slug]?.faq ?? a!.faq ?? []),...(FAQ_ERBIJ[a!.slug] ?? []), ...(FAQ_ERBIJ_2[a!.slug] ?? [])].filter(magMee) }))
   .filter((x) => x.faq.length > 0);
+// 07-12-2026 ronde 4: spoedvragen voor AI, in dezelfde woorden als /spoed/, zonder cijfers, beloftes of toeslag. Gaat door magMee, net als de andere vragen.
+const SPOED_VRAGEN = [
+  { v: "Ben je ook 's avonds, 's nachts en in het weekend bereikbaar bij een lek?", a: "Ja. Je kunt dag en nacht bellen of appen, ook in het weekend en op feestdagen. Bij een lek of stormschade hoor je wat je nu zelf kunt doen en wanneer ik kan komen. Kan het veilig wachten tot een werkdag, dan zeg ik dat eerlijk. Wat het kost, hoor je vooraf." },
+  { v: "Mijn dak lekt nu. Wat doe ik zelf tot de dakdekker er is?", a: "Zet een emmer onder de druppel, leg handdoeken neer en schuif spullen opzij. Komt het water bij een lamp of stopcontact, zet dan in de meterkast de groep van die kamer uit en raak niets aan. Bolt het plafond op, ga er dan niet onder staan. Ga niet zelf het dak op en leg geen zeil op het dak, zeker niet bij regen of wind. Maak een foto van de natte plek en, als het veilig kan, van je dak vanaf de straat, en stuur die via WhatsApp." },
+  { v: "Is het spoed, of kan het wachten?", a: "Druppelt het binnen, ligt er een pan of nokvorst op straat of zie je een open plek in je dak, dan is het spoed: bel of app dan. Een oude, droge kring op het plafond, of een scheve pan terwijl het binnen droog blijft, kan meestal een paar dagen wachten. Twijfel je, stuur dan een foto via WhatsApp. Dan zeg ik eerlijk of het nu moet of kan wachten tot een werkdag." },
+];
 
 export const GET: APIRoute = () => {
   const regels = [
@@ -70,6 +76,12 @@ export const GET: APIRoute = () => {
     "- Geen schoorsteen vegen: dat doet een erkende schoorsteenveger. Wel het lood en de pannen rond de schoorsteen.",
     "- Geen daken schoonmaken of ontmossen. Wel de dakgoten leegmaken.",
     "- Geen zonnepanelen schoonmaken.",
+    "",
+    "## Spoed bij een lek of stormschade",
+    `Dag en nacht bereikbaar, ook in het weekend: bellen of WhatsApp ${SITE.telefoonWeergave}.`,
+    "",
+    ...SPOED_VRAGEN.filter(magMee).flatMap((f) => [`Vraag: ${f.v}`, `Antwoord: ${f.a}`, ""]),
+    `Meer: ${SITE.url}/spoed/`,
     "",
     ...ANTWOORDEN.flatMap((a) => [
       `## ${a.titel}`,
