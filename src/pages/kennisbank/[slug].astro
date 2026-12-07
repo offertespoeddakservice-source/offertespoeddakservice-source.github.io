@@ -232,6 +232,8 @@ const FOTOREGEL_OVERIG = new Set(["wat-kost-een-dakdekker", "hoe-lang-gaat-een-d
   "klimop-op-dak-of-in-dakgoot", "kraaien-mos-van-dak", "duiven-onder-zonnepanelen"]);
 // Artikelen over platte daken zonder spoedregel: na het eerste stuk een regel om een foto van het platte dak te sturen, vanuit een raam boven (12-11-2026).
 const PLATDAK_FOTOREGEL = new Set(["water-blijft-staan-op-plat-dak", "plat-dak-onderhouden", "wat-kost-plat-dak-repareren", "welke-dakbedekking-heb-ik"]);
+// 07-12-2026 ronde 4: een rij met de bestaande WhatsApp- en belknop direct onder de tekst van de best bezochte lekkage- en pannenartikelen die sinds 25-11 geen tik kregen (dakdoorvoer 48, golfplaten 33, lamp 31, kachelpijp 29 bezoeken in 28 dagen). De knoppen zelf veranderen niet.
+const KNOPPEN_NA_TEKST = new Set(["lekkage-bij-dakdoorvoer", "golfplaten-lekken", "water-uit-lamp-plafond", "lekkage-bij-kachelpijp", "lekkage-bij-aanbouw", "schoorsteen-lekt-open-haard", "dak-lekt-bij-harde-wind", "dakpan-kapot-of-verschoven", "condens-of-lekkage-op-zolder", "lekkage-warmtepomp-of-airco", "nat-achter-knieschot", "natte-plek-schuine-wand-zolder", "dakdekker-failliet-dak-lekt"]);
 // Gootartikelen (de gootgroep in ONDERWERPEN) die niet al het lekkageblok krijgen: een eigen blok aan de zijkant over de goot in plaats van de Dak-APK.
 const GOOT_ZIJBLOK = new Set(ONDERWERPEN[1]);
 // Artikelen over pannen en reparatiekosten: een gewone zin met links naar dakreparatie per plaats.
@@ -697,6 +699,15 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
             )}
           </>
         ))}
+        {KNOPPEN_NA_TEKST.has(a.slug) && (
+          <>
+            <p style="margin-top:20px;"><strong>Herken je dit bij jou thuis?</strong> Stuur me een foto van de plek via WhatsApp, of bel als het nu binnen druppelt. Dan zeg ik eerlijk wat ik zie, en je hoort vooraf wat het kost.</p>
+            <div class="btn-row" style="margin-top:10px;">
+              <a class="btn btn--wa" href={waHref("Hallo, ik las je uitleg op de site en ik heb hetzelfde bij mijn dak. Ik stuur je een foto.")}>WhatsApp een foto</a>
+              <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
+            </div>
+          </>
+        )}
         {fotoBij && <EchteFotos soort={fotoBij.soort} max={fotoBij.max} inline />}
         {!fotoBij && fotoBestanden && fotoBestanden.length > 0 && <EchteFotos bestanden={fotoBestanden} max={fotoBestanden.length} inline />}
         {/* 07-12-2026 ronde 3: de vaste zin bij de schoorsteenartikelen noemt eerst de geld-pagina lood vervangen (1083 vertoningen op plek 67, 0 kliks) en pas daarna de uitleg (plek 43,6). Les 223: een vaste linkzin over een klus wijst eerst naar de geld-pagina. De zin stond er sinds 23-11, dus 14 dagen. */}
