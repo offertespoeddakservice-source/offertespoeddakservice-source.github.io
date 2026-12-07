@@ -728,7 +728,8 @@ export const ARTIKELEN_EXTRA_6: Artikel[] = [
     datum: `2026-11-22`,
     titel: `Schoorsteen lekt: betaalt de verzekering?`,
     h1: `Lekkage bij de schoorsteen: betaalt de verzekering de schade en de reparatie?`,
-    metaTitle: `Schoorsteen lekt: betaalt de verzekering? | Spoed Dak Service`,
+    // 07-12-2026 ronde 3: titel met het zoekwoord vooraan ('lekkage schoorsteen verzekering' 122 vertoningen op plek 20, 0 kliks; titel sinds 22-11 niet aangepast). Kop, omschrijving en tekst blijven.
+    metaTitle: `Lekkage schoorsteen: betaalt je verzekering? | Spoed Dak Service`,
     metaDescription: `Lekt het bij je schoorsteen? Bij stormschade betaalt de opstalverzekering vaak de schade binnen, bij oud lood of een open kanaal meestal niet. Zo zit het, en dit leg je vast.`,
     intro: `Lekt het bij de schoorsteen, dan komt al snel de vraag of de verzekering betaalt. Ik ben geen verzekeraar en elke polis is anders, maar bij een schoorsteen hangt het antwoord bijna altijd af van één ding: hoe het water binnenkomt. Hieronder lees je hoe het meestal zit, wat je vastlegt en wat je meteen doet.`,
     secties: [
