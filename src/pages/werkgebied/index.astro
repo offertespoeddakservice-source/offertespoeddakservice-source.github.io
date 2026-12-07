@@ -152,16 +152,18 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
   <section class="section">
     <div class="wrap prose">
       <h2>In het kort</h2>
+      {/* 07-12-2026 ronde 4: Waar en Klussen gelijk aan de homepage en de plaatspagina's, en de regel Reviews erbij, voor AI. */}
       <ul>
         <li><strong>Wie:</strong> Spoed Dak Service, het bedrijf van {SITE.eigenaar}, dakdekker uit 's-Hertogenbosch. Je hebt één vaste man aan de lijn, geen callcenter.</li>
-        <li><strong>Waar:</strong> vanuit 's-Hertogenbosch in Brabant en de steden eromheen. Rosmalen, Vught, Vlijmen en Berlicum liggen op een kwartier of minder, Breda, Eindhoven en Helmond op zo'n 40 minuten rijden.</li>
-        <li><strong>Klussen:</strong> daklekkage, losse dakpannen en nokvorsten, lood, dakgoten repareren en schoonmaken, platte daken en stormschade.</li>
+        <li><strong>Waar:</strong> vanuit 's-Hertogenbosch in Brabant en de steden eromheen, en in Gelderland rond Wijchen en Nijmegen. Rosmalen, Vught, Vlijmen en Berlicum liggen op een kwartier of minder, Breda, Eindhoven en Helmond op zo'n 40 minuten rijden.</li>
+        <li><strong>Klussen:</strong> daklekkage, losse dakpannen en nokvorsten, lood, dakgoten repareren en schoonmaken, platte daken, windveren, stormschade en oude antennes of schotels weghalen.</li>
         <li><strong>Spoed:</strong> bij lekkage in de plaatsen dicht bij Den Bosch vaak nog dezelfde dag. Klussen verder weg plan ik vooraf met je in.</li>
         <li><strong>Contact:</strong> bellen of WhatsApp op <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht bereikbaar.</li>
         <li><strong>Prijs:</strong> je hoort de vaste prijs voordat ik begin.</li>
         {/* 23-11-2026 ronde 5: regel Betalen, gelijk aan de plaatspagina's. */}
         <li><strong>Betalen:</strong> een kleine klus, zoals een paar losse pannen of een goot leegmaken, betaal je als hij klaar is, via iDEAL. Bij groter werk spreken we vooraf af hoe en wanneer je betaalt.</li>
         <li><strong>Verzekerd:</strong> bedrijfsaansprakelijk verzekerd.</li>
+        <li><strong>Reviews:</strong> <a href={SITE.werkspotUrl} target="_blank" rel="noopener">{SITE.reviews.score.toString().replace(".", ",")} op Werkspot</a>{SITE.reviews.werkspotAantal > 0 ? ` (${SITE.reviews.werkspotAantal} reviews)` : ""}.</li>
       </ul>
     </div>
   </section>
