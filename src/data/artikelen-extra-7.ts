@@ -8,6 +8,7 @@
  * 01-12-2026 ronde 4: het lekt bij je gashaard of sfeerhaard als het regent.
  * 01-12-2026 ronde 4: je dakraam lekt sinds er een rolluik of screen op zit.
  * 02-12-2026 ronde 1: je zinken regenpijp of een stuk dakgoot is gestolen.
+ * 08-12-2026 ronde 1: water uit een ventiel of bij de ventilatiebox als het regent.
  */
 import type { Artikel } from "./artikelen";
 
@@ -323,6 +324,42 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Wie hangt in de regio Den Bosch een goot aan een schuur, carport of aanbouw?`, a: `Dat kan ik doen: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ik kijk naar de rand van het dak en het hout, hang de goot op afschot op en zet er een regenpijp onder, die ik aansluit op een regenton of een afvoer in de grond. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van de schuur of aanbouw vanaf de zijkant, dan hoor je vooraf wat het kost.` },
     ],
   },
+  {
+    slug: `ventilatiebox-lekt-bij-regen`,
+    datum: `2026-12-08`,
+    titel: `Water uit je ventilatie als het regent`,
+    h1: `Water uit een ventiel of bij de ventilatiebox als het regent: komt het van het dak?`,
+    metaTitle: `Ventiel of ventilatiebox lekt bij regen? | Spoed Dak Service`,
+    metaDescription: `Druppelt er water uit een ventiel in je plafond of bij de ventilatiebox op zolder als het regent? Vaak zit het in de doorvoer op het dak, soms is het condens in de buis.`,
+    intro: `Het regent, en ineens druppelt er water uit het ventiel in het plafond van je badkamer, of er staat een plasje bij de ventilatiebox op zolder. Dan wil je weten of het van het dak komt of uit de ventilatie zelf. Hieronder lees je hoe je dat ziet, wat je nu doet en wanneer je mij belt of je installateur.`,
+    secties: [
+      { kop: `Druppelt het nu? Eerst dit`, tekst: [
+        `Zet een bak of emmer onder de druppels en leg een handdoek neer. Druppelt het op of vlak bij de ventilatiebox, raak hem dan niet met natte handen aan en zet bij twijfel de groep in de meterkast uit. Ga niet zelf het dak op, zeker niet bij regen of wind. Maak een foto van de natte plek en, als het lukt, van je dak vanaf de straat. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`,
+      ] },
+      { kop: `Hoe je ventilatie door het dak gaat`, tekst: [
+        `Bij mechanische ventilatie zuigt een box op zolder de lucht weg uit je badkamer, keuken en wc, via ventielen in het plafond en buizen naar de box. Vanuit de box gaat één buis door het dak naar buiten. Bij een WTW-unit zijn dat er vaak twee. Op het dak steekt die buis door een doorvoerpan, met een kraag of een kap erop, zodat het regenwater om de buis heen loopt en niet erlangs naar binnen.`,
+      ] },
+      { kop: `Komt het van het dak? Zo zie je het`, tekst: [
+        `Wordt het alleen nat tijdens of vlak na een bui, en vooral als het ook waait, dan komt het meestal van buiten. Vaak is de rubberen kraag rond de buis hard of gescheurd, zit de doorvoerpan los, of ligt een pan ernaast een stukje scheef. Op zolder zie je dan een natte plek op het hout of de folie rond de buis, en water dat langs de buitenkant van de buis naar beneden loopt.`,
+        `Hoe zo'n doorvoer lekt en wat eraan gedaan wordt, lees je ook in <a href="/kennisbank/lekkage-bij-dakdoorvoer/">lekkage bij een dakdoorvoer</a>.`,
+      ] },
+      { kop: `Of is het condens in de buis?`, tekst: [
+        `Druppelt het ook op koude dagen als het droog is geweest, en vooral uit een ventiel in het plafond, dan is het vaak condens. Warme, vochtige lucht uit de badkamer koelt af in een koude buis op zolder, en dat water loopt terug naar het ventiel of de box. Dat los je niet op het dak op: een buis isoleren of anders laten lopen is werk voor je installateur. Twijfel je, maak dan een foto en zeg erbij wat voor weer het was.`,
+      ] },
+      { kop: `Wat je zelf beter niet doet`, tekst: [
+        `Smeer geen kit rond de buis op het dak en plak het ventiel niet dicht. Kit laat na een paar winters los, en zonder ventilatie blijft het vocht in huis hangen. Ga ook niet zelf op het dak de kap of de kraag losmaken.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk op zolder waar het nat begint en daarna op het dak naar de doorvoerpan, de kraag en de pannen rond de buis. Is de kraag hard of gescheurd, of zit de doorvoerpan los, dan vervang ik die, zodat het water weer om de buis heen loopt. Zit het probleem in de buis of de box zelf, of is het condens, dan zeg ik dat eerlijk, want dan is het werk voor je installateur. Hoe ik een doorvoer plaats of herstel, lees je bij <a href="/diensten/dakdoorvoer/">dakdoorvoer plaatsen of herstellen</a>. Wat het kost, hoor je vooraf.`,
+      ] },
+    ],
+    dienst: { label: `Bekijk: dakdoorvoer laten herstellen`, href: `/diensten/dakdoorvoer/` },
+    faq: [
+      { v: `Mag ik de ventilatie uitzetten tot het lek dicht is?`, a: `Druppelt er water op of bij de box, zet hem dan uit tot het droog is en het lek is gemaakt. Laat hem daarna weer aan, want zonder ventilatie blijft het vocht in je badkamer en keuken hangen. Twijfel je over de box zelf, vraag het dan je installateur.` },
+      { v: `Ik heb een WTW-unit. Kan die ook zo lekken?`, a: `Ja. Bij een WTW-unit gaan er vaak twee buizen door het dak, een voor de lucht naar binnen en een naar buiten, elk met een eigen doorvoer. Die kunnen net zo lekken als bij gewone ventilatie, en daar kijk ik naar. Water uit de unit zelf of uit de afvoer van de unit is werk voor je installateur.` },
+      { v: `Er komt een nieuwe ventilatiebox. Wie maakt het gat in het dak?`, a: `Het stuk door het dak doe ik: de doorvoerpan en de aansluiting op de pannen. Je installateur sluit de buis aan op de box. Spreek vooraf af wie wat doet, dan zit de doorvoer meteen goed. Stuur een foto van je dak vanaf de straat, dan hoor je vooraf wat het kost.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -338,4 +375,5 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   "schuur-of-aanbouw-zonder-dakgoot": `Hangt er geen goot aan je schuur, carport of aanbouw, dan valt het water bij elke bui op dezelfde plek. Staat die kant tegen een muur, een schutting of de erfgrens, of valt het op een pad, dan geeft dat na een tijd natte muren, verzakte tegels of rot hout. Vaak kan er een goot met een regenpijp aan, als er langs de rand een stevige plank zit voor de beugels.`,
   // 06-12-2026 ronde 4: vervangt het korte antwoord uit artikelen-extra.ts (via Object.assign), zonder 'de kap herstel ik zelf' (niet bevestigd, vraag 27-11 open).
   "schoorsteen-na-storm": `Na een storm zie je bij een schoorsteen meestal een van drie dingen: een kap of afdekplaat die scheef staat, lood aan de voet dat omhoog staat of is losgescheurd, of stenen en voegen bovenin die zijn losgeraakt. Dreigen er stenen te vallen boven de stoep of de weg, bel dan 112. Het lood rond de voet herstel ik zelf. Voor losse stenen heb je een metselaar nodig, en een scheve kap laat je nakijken voordat je weer stookt.`,
+  "ventilatiebox-lekt-bij-regen": `Druppelt er bij regen water uit een ventiel in je plafond of bij de ventilatiebox op zolder, dan zit het lek meestal op het dak: in de kraag of de doorvoerpan rond de ventilatiebuis. Is het ook nat op koude, droge dagen, dan is het vaker condens in de buis, en dat is werk voor je installateur.`,
 };
