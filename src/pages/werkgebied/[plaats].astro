@@ -370,6 +370,11 @@ const schema = [
         ))}
       </div>
       <p style="margin-top:18px; max-width:760px;">Staat je vraag er niet bij? Stuur me een appje met een foto via <a href={waHref(`Hallo, ik heb een vraag over mijn dak in ${p.naam}.`)}>WhatsApp</a> of bel <a href={telHref}>{SITE.telefoonWeergave}</a>, dan kijk ik met je mee.</p>
+      {/* 07-12-2026 ronde 4: de bestaande WhatsApp- en belknop direct onder de vragen (plaatspagina's 0 tikken sinds 25-11, 0 kliks op 'dakdekker + plaats'). De knoppen zelf veranderen niet. */}
+      <div class="btn-row" style="margin-top:12px;">
+        <a class="btn btn--wa" href={waHref(`Hallo, ik zoek een dakdekker in ${p.naam}. Ik stuur je een foto.`)}>WhatsApp een foto</a>
+        <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
+      </div>
     </div>
   </section>
 
