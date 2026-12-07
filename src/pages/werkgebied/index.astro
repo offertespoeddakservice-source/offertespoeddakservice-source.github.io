@@ -72,6 +72,8 @@ const klussenSchema = {
 const werkgebiedFotos = ["31e323", "742508", "ae9944"]
   .map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
   .filter((b): b is string => !!b);
+// 07-12-2026 ronde 2: de drie echte foto's op dit overzicht (werkgebiedFotos) ook in de gegevens voor Google en AI, met Rens als maker, net als op /mijn-werk/ en de plaatspagina's. De omschrijving in lijstSchema blijft.
+(lijstSchema as Record<string, unknown>).image = werkgebiedFotos.map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f).map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` } }));
 ---
 
 <Base
