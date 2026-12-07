@@ -399,7 +399,10 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     metaTitle: "Dakgoot lekt: oorzaak vinden en wat nu? | Spoed Dak Service",
   },
   // 05-12-2026 ronde 3: titel met 'horen' en 'bij regen', zoals in de kop en de omschrijving (plek 6,0, 441 vertoningen, 1,6% klikt; andere lekkage-uitleg in de top 6 haalt 4 tot 7%). Titel sinds 19-11.
-  "druppelen-horen-plafond": { metaTitle: "Druppelen horen in je plafond bij regen? | Spoed Dak Service" },
+  // 08-12-2026 ronde 1: knop in de woorden van wie een lek heeft bij druppelen horen (plek 6,5, 7 kliks, 0 tikken), plafond bolt op (spoed, dus naar /spoed/) en lekt het nog na de reparatie (6 kliks, 0 tikken). Het label begint met 'Bekijk:'. Titels en tekst blijven.
+  "druppelen-horen-plafond": { metaTitle: "Druppelen horen in je plafond bij regen? | Spoed Dak Service", dienst: { label: "Bekijk: lek boven je plafond laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  "plafond-bolt-op-door-lekkage": { dienst: { label: "Bekijk: wat je nu doet en hoe ik het lek dichtmaak", href: "/spoed/" } },
+  "dak-lekt-na-reparatie": { dienst: { label: "Bekijk: het lek opnieuw laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lichtkoepel-lekt": { metaTitle: "Lichtkoepel lekt: rand of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkend plat dak repareren", href: "/diensten/platte-daken/" } },
   "wat-kost-dakgoot-schoonmaken": { metaTitle: `Dakgoot schoonmaken kosten: ${prijsVan("goot_reinigen")} voor één goot` },
   "wat-kost-een-dakinspectie": { metaTitle: `Dakinspectie kosten: Dak-APK voor ${prijsVan("apk")} | Spoed Dak Service` },
