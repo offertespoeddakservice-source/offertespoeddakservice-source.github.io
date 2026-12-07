@@ -90,6 +90,15 @@ const spoedSchema = {
     servicePhone: { "@type": "ContactPoint", telephone: `+${SITE.telefoonE164}`, contactType: "customer service", availableLanguage: ["nl"], hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" } },
   },
 };
+// 07-12-2026 ronde 4: de vier stappen 'Dit doe je nu eerst' ook als stappenplan in de gegevens voor Google en AI, letterlijk uit `stappen`. Titel, omschrijving en kop blijven.
+const stappenSchema = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "Wat je meteen doet als je dak lekt",
+  description: "De eerste stappen bij een daklekkage of stormschade, voordat de dakdekker er is.",
+  inLanguage: "nl-NL",
+  step: stappen.map((s, i) => ({ "@type": "HowToStep", position: i + 1, name: s.titel, text: s.tekst })),
+};
 // 22-11-2026 ronde 4: titel voor Google met 'daklekkage' vooraan ('daklekkage spoed' 225 vertoningen op plek 82, 'lekkage spoed' 97 op plek 48; pagina 263 vertoningen, 0 kliks). Omschrijving en h1 niet veranderd.
 // 07-12-2026 ronde 1: 'spoed dakdekker' vooraan (229 vertoningen op plek 56, het grootste spoedzoekwoord). Den Bosch blijft erin ('dakdekker spoed den bosch' plek 1). De titel van 22-11 met 'daklekkage' vooraan bracht na twee weken niets ('daklekkage spoed' van plek 82 naar 81,6). Omschrijving en h1 blijven.
 ---
@@ -98,7 +107,7 @@ const spoedSchema = {
   title={`Spoed dakdekker Den Bosch: lekkage, 24/7 | ${SITE.bedrijfsnaam}`}
   description="Acute daklekkage of stormschade? Spoed dakdekker in de regio Den Bosch, vaak dezelfde dag langs, ook 's avonds en in het weekend. Bel 06 10 18 53 57."
   path="/spoed"
-  schema={[faqSchema, spoedSchema]}
+  schema={[faqSchema, spoedSchema, stappenSchema]}
 >
   <section class="hero">
     <div class="wrap">
