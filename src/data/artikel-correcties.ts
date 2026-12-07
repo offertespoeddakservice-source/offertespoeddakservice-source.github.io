@@ -96,7 +96,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   },
   "zinken-dakgoot-lekt": {
     dienst: { label: `Bekijk: dakgoot solderen`, href: `/diensten/dakgoot-solderen/` },
-    metaTitle: "Zinken dakgoot lekt op de naad: solderen of coaten? | Spoed Dak Service",
+    // 07-12-2026 ronde 3: titel gelijk aan de kop, zonder 'op de naad' vooraan, zodat de dienstpagina dakgoot solderen die woorden voor zich heeft ('zinken dakgoot lekt op naad' van plek 52 naar 77 sinds de titel van 22-11; dienstpagina plek 48,5).
+    metaTitle: "Zinken dakgoot lekt: solderen, coaten of vervangen? | Spoed Dak Service",
   },
   "zachte-plek-plat-dak": {
     dienst: { label: `Bekijk: rot dakbeschot vervangen`, href: `/diensten/dakbeschot-vervangen/` },
@@ -404,7 +405,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakterras-lekt": { metaTitle: "Balkon of dakterras lekt naar beneden? | Spoed Dak Service" },
   "dakgoot-loopt-over": { metaTitle: "Water loopt over je dakgoot bij regen? | Spoed Dak Service" },
   "wat-kost-plat-dak-repareren": { metaTitle: "Lekkend plat dak repareren: wat kost het? | Spoed Dak Service" },
-  "wat-kost-nokvorsten-repareren": { metaTitle: "Nok of nokvorsten repareren: wat kost het? | Spoed Dak Service" },
+  // 07-12-2026 ronde 3: de prijsvraag vooraan, gelijk aan de kop, zodat de dienstpagina nokvorsten (29 vertoningen in 28 dagen) 'nokvorsten repareren of vervangen' voor zich heeft. Uitleg 446 vertoningen op plek 73.
+  "wat-kost-nokvorsten-repareren": { metaTitle: "Wat kost het om nokvorsten te repareren? | Spoed Dak Service" },
   "daktermen-uitgelegd": { metaTitle: "Daktermen: nokvorst, kil, windveer en meer | Spoed Dak Service" },
   // 05-12-2026 ronde 4: knop onder daklekkage en je verzekering (881 vertoningen, 1 klik) en lekkage bij zonnepanelen (429 vertoningen, 4 kliks) in de woorden van de lezer, met de klus waar het om gaat. Titels en tekst blijven.
   "daklekkage-verzekering": { metaTitle: "Daklekkage en je verzekering: wat wordt vergoed? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten dichtmaken, met foto's voor je verzekeraar", href: "/diensten/daklekkage/" } },
