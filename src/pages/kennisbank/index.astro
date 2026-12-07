@@ -165,6 +165,10 @@ const faqSchema = {
       {stook.length > 0 && (
         <p style="margin:0 0 28px;"><strong>Stookseizoen en schoorsteen:</strong> {stook.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
       )}
+      {/* 07-12-2026 ronde 3: onder de stookregel een gewone zin naar de geld-pagina lood vervangen (1083 vertoningen op plek 67, 0 kliks; les 223). De stookregel zelf blijft gelijk. */}
+      {stook.length > 0 && (
+        <p style="margin:0 0 28px;">Lekt het naast je schoorsteen en zit het in het lood aan de voet? Dat zet ik weer vast of vervang ik, meestal met loodvervanger: zie <a href="/diensten/lood-vervangen/">lood bij de schoorsteen repareren of vervangen</a>.</p>
+      )}
       {soortHuis.length > 0 && (
         <p style="margin:0 0 28px;"><strong>Soorten huizen:</strong> {soortHuis.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
       )}
