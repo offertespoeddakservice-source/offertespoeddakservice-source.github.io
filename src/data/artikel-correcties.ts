@@ -494,7 +494,10 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "nokvorsten-los": { metaTitle: "Nokvorst los of scheef na een storm? | Spoed Dak Service" },
   "dak-lekt-bij-sneeuw-of-vorst": { metaTitle: "Dak lekt bij sneeuw, vorst of dooi? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lekkage-na-dakwerk-buren": { metaTitle: "Lekt het sinds dakwerk bij de buren? | Spoed Dak Service" },
-  "gedeelde-dakgoot-lekt": { metaTitle: "Dakgoot met de buren lekt: wie repareert? | Spoed Dak Service" },
+  // 08-12-2026 ronde 2: omschrijving korter dan 155 tekens (scan 08-12: 176 tot 180 tekens, Google kapt af). Titels, kop en tekst blijven.
+  "gedeelde-dakgoot-lekt": { metaTitle: "Dakgoot met de buren lekt: wie repareert? | Spoed Dak Service", metaDescription: "Lekt de dakgoot die je deelt met de buren? Vaak zit het in de naad op de grens of bij jullie regenpijp. Zo vind je het en regel je het samen." },
+  "dakgoot-schoonmaken-in-de-winter": { metaDescription: "Zit je goot na de bladval nog vol? Ook in de winter kan hij leeg, op een droge dag zonder ijs. Zo zie je of het nog moet." },
+  "schoorsteen-lekt-verzekering": { metaDescription: "Lekt het bij je schoorsteen? Bij stormschade betaalt de opstalverzekering vaak de schade binnen, bij oud lood meestal niet. Dit leg je vast." },
   "stormschade-eerste-hulp": { metaTitle: "Stormschade aan je dak: wat nu eerst? | Spoed Dak Service" },
   // 07-12-2026 ronde 4: titel voor Google zonder 'opsporen', zodat de dienstpagina daklekkage ('Daklekkage repareren: lek opsporen en dichten', 248 vertoningen op plek 64) dat woord voor zich heeft ('daklekkage opsporen' 139 vertoningen op plek 81; uitleg 239 op plek 68, beide 0 kliks). Kop, omschrijving en tekst blijven.
   "daklekkage-opsporen": { metaTitle: "Waar zit het daklek? Zo vind je de oorzaak | Spoed Dak Service" },
