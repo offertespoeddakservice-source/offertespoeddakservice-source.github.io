@@ -631,6 +631,8 @@ const articleSchema = {
   datePublished: a.datum ?? "2026-06-19",
   dateModified: bijgewerkt ?? "2026-06-20",
 };
+// 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
+const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 const faqSchema = a.faq.length
   ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: a.faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })) }
   : null;
@@ -860,7 +862,7 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
           {a.faq.map((f) => (
             <details>
               <summary>{f.v}</summary>
-              <p>{f.a}</p>
+              <p>{metBelLink(f.a).map((deel, i) => (<>{i > 0 && <a href={telHref}>{SITE.telefoonWeergave}</a>}{deel}</>))}</p>
             </details>
           ))}
         </div>
