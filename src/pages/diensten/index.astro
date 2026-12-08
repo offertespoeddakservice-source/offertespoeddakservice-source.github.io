@@ -73,6 +73,8 @@ const faq = [
   // 24-11-2026 ronde 3: wie-vraag voor Google en AI.
   { v: "Welke dakdekker in de regio Den Bosch kan ik bellen voor lekkage, pannen of een dakgoot?", a: "Spoed Dak Service: dat ben ik, Rens, dakdekker uit 's-Hertogenbosch. Ik kom voor een lek dat gezocht en dichtgemaakt moet worden, voor losse of kapotte dakpannen en nokvorsten, lood rond de schoorsteen en het dakraam, dakgoten die vol zitten, lekken of doorhangen, een losse windveer, een oude antenne en stormschade. Je belt of appt met mij zelf, geen planner. Ik kom in Den Bosch en de plaatsen eromheen, zoals Rosmalen, Vught, Vlijmen, Oss, Boxtel en Veghel, en verder in Brabant. Bellen of appen kan dag en nacht op 06 10 18 53 57. Stuur een foto van je dak of van de natte plek, dan hoor je vooraf wat het kost." },
 ];
+// 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
+const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 // 01-12-2026 ronde 2: echte foto's van Rens, op code uit de bestandsnaam zoals op de plaatspagina's. Het pad komt uit fotos.ts, dus alleen foto's die Rens goedkeurde: kapotte pan bij de nok, schoorsteen met lood, gecoate goot.
 const dienstenFotos = ["f9152c", "173c1a", "973b86"]
   .map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
@@ -186,7 +188,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEn
     </div>
   </section>
 
-  <section class="section section--white"><div class="wrap"><h2>Vragen over mijn werk</h2><div class="faq" style="margin-top:16px; max-width:760px;">{faq.map((f) => (<details><summary>{f.v}</summary><p>{f.a}</p></details>))}</div></div></section>
+  <section class="section section--white"><div class="wrap"><h2>Vragen over mijn werk</h2><div class="faq" style="margin-top:16px; max-width:760px;">{faq.map((f) => (<details><summary>{f.v}</summary><p>{metBelLink(f.a).map((deel, i) => (<>{i > 0 && <a href={telHref}>{SITE.telefoonWeergave}</a>}{deel}</>))}</p></details>))}</div></div></section>
 
   <!-- ANDERE VRAAG? (vangnet voor klussen die er niet bij staan) -->
   <section class="section section--navy" style="text-align:center;">
