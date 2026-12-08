@@ -489,7 +489,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   // 05-12-2026 ronde 3: kop zonder 'Dakgoot vervangen:' vooraan, zodat de pagina's per plaats over dakgoot repareren of vervangen die woorden voor zich hebben ('dakgoot vervangen den bosch' plek 44,5, 'dakgoot vervangen vught' plek 23,6). De titel voor Google blijft.
   "dakgoot-zink-of-kunststof": { metaTitle: "Zink of kunststof dakgoot: wat is beter? | Spoed Dak Service", h1: "Zink of kunststof dakgoot: wat past bij jouw huis?" },
   "wat-kost-een-dakdekker": { metaTitle: "Dakreparatie kosten: prijs per klus | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie, je hoort de prijs vooraf", href: "/diensten/dakreparatie/" } },
-  "lekkende-dakgoot-tijdelijk-oplossen": { metaTitle: "Lekkende dakgoot: tijdelijke oplossing | Spoed Dak Service" },
+  // 08-12-2026 ronde 2: titel met de vraag van de lezer vooraan ('tijdelijke oplossing dakgoot lekkage' 128 vertoningen op plek 52,7), zonder 'Lekkende dakgoot' vooraan. Die woorden zijn voor de dienstpagina 'Lekkende dakgoot repareren of vervangen' ('lekkende dakgoot' 484 vertoningen op plek 59,7). Kop en tekst blijven.
+  "lekkende-dakgoot-tijdelijk-oplossen": { metaTitle: "Tijdelijke oplossing voor een lekkende dakgoot | Spoed Dak Service" },
   "lekkende-dakgoot-verzekering": { metaTitle: "Natte muur door lekkende dakgoot: verzekerd? | Spoed Dak Service" },
   "nokvorsten-los": { metaTitle: "Nokvorst los of scheef na een storm? | Spoed Dak Service" },
   "dak-lekt-bij-sneeuw-of-vorst": { metaTitle: "Dak lekt bij sneeuw, vorst of dooi? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
