@@ -42,6 +42,7 @@ const belSticky = BEL_PADEN.includes(huidigPad) || /^\/werkgebied\/[^/]+\/(dakle
 
 // 21-11-2026 ronde 4: golfplaten vervangen in de voettekst en knowsAbout (les 123). 22-11-2026 ronde 2: dakonderhoud in de voettekst en knowsAbout (les 169). 24-11-2026 ronde 2: aansluiting van dakramen, lichtkoepels, lichtstraten, dakluiken en lichtbuizen in knowsAbout. 06-12-2026 ronde 1: zinken dakjes op een erker, luifel of uitbouw in knowsAbout, gelijk aan de dienstpagina dakgoot solderen. 07-12-2026 ronde 1: ventilatiepannen in knowsAbout, gelijk aan de dienstpagina dakpannen vervangen.
 // 28-11-2026 ronde 1: Den Bosch in areaServed als ''s-Hertogenbosch' met 'Den Bosch' als andere naam, net als op de plaatspagina's en in het adres.
+// 08-12-2026 ronde 1: dorpen en wijken rond Den Bosch die zichtbaar op de plaatspagina's staan ook in areaServed van de bedrijfsgegevens (AI-overzicht bij 'dakdekker nuland' noemt ons niet). Alleen namen die op de site staan.
 const businessSchema: Record<string, unknown> = {
   "@context": "https://schema.org",
   "@type": "RoofingContractor",
@@ -78,7 +79,7 @@ const businessSchema: Record<string, unknown> = {
     opens: "00:00",
     closes: "23:59",
   },
-  areaServed: [{ "@type": "State", name: "Noord-Brabant" }, { "@type": "State", name: "Gelderland" }, ...PLAATSEN.map((p) => (p.slug === "den-bosch" ? { "@type": "City", name: "'s-Hertogenbosch", alternateName: "Den Bosch" } : { "@type": "City", name: p.naam }))],
+  areaServed: [{ "@type": "State", name: "Noord-Brabant" }, { "@type": "State", name: "Gelderland" }, ...PLAATSEN.map((p) => (p.slug === "den-bosch" ? { "@type": "City", name: "'s-Hertogenbosch", alternateName: "Den Bosch" } : { "@type": "City", name: p.naam })), ...["Empel", "Engelen", "Nuland", "Hintham", "De Groote Wielen", "Helvoirt", "Cromvoirt", "Nieuwkuijk", "Haarsteeg"].map((naam) => ({ "@type": "Place", name: naam }))],
   address: { "@type": "PostalAddress", addressLocality: SITE.basisplaats, addressRegion: "Noord-Brabant", addressCountry: "NL" },
   geo: { "@type": "GeoCoordinates", latitude: SITE.geo.lat, longitude: SITE.geo.lon },
   contactPoint: {
