@@ -342,7 +342,8 @@ export const PLAATSEN: Plaats[] = [
     wijken: ["Muntel", "Boschveld", "De Slagen", "Maaspoort", "Zuid", "Empel", "Engelen"],
     // 06-12-2026 ronde 3: Den Bosch is de thuisbasis zelf, niet 'een paar minuten' ervandaan. Dit veld staat bovenaan de plaatspagina, in 'In het kort', op de pagina's per klus (Afstand), op /werkgebied/ en in llms.txt.
     reistijd: "thuisbasis van Spoed Dak Service",
-    omschrijving: "Dakdekker in Den Bosch, Empel, Engelen en Nuland: lekkage opsporen, oude goten en lood, losse pannen na storm. Vaste prijs vooraf. Bel of app Rens.",
+    // 08-12-2026 ronde 4: omschrijving met de officiële naam en dag en nacht bereikbaar, zoals de homepage. Opnieuw tip 58 van 05-12, die alleen werd afgekeurd omdat er een andere tekst werd gebruikt. Titel en kop blijven.
+    omschrijving: "Dakdekker in 's-Hertogenbosch (Den Bosch), Empel, Engelen en Nuland: lekkage, losse pannen, goten en lood. Dag en nacht bellen of appen met Rens.",
     extra:
       "Bij Den Bosch horen ook Engelen en Bokhoven, de oude dorpjes aan de Maas, en sinds 2015 ook Nuland en Vinkel. In Engelen en Bokhoven staan veel lage dijkhuizen en oude boerderijen. De goot hangt daar laag en vaak onder de bomen langs de dijk, dus die zit in de herfst snel vol. In Nuland en Vinkel staan veel gezinswoningen en twee-onder-een-kappers, en op steeds meer daken liggen zonnepanelen. Lekt het bij jou sinds de panelen erop liggen, dan kijk ik eerst bij de plek waar de kabel door het dak naar binnen gaat.",
     faq: [
