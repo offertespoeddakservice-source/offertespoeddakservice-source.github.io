@@ -93,16 +93,17 @@ if (d.slug === "dakgoot-vervangen" && p.slug === "veghel") {
   omschrijvingPerDienst["dakgoot-vervangen"] = "Dakgoot lekkage in Veghel of Erp? Een zinken naad soldeer ik, een kunststof hoekstuk vervang ik, en een goot die op is vervang ik. App een foto.";
 }
 // Dakgoot repareren in Oisterwijk, Boxtel en Sint-Michielsgestel: gemaakt op 29-10, dus vanaf 12-11 mag de titel. Oss: vanaf 13-11 ('dakgoot reparatie oss' plek 55,6). Elk een eigen omschrijving, zonder 'vaste prijs vooraf'. Waalwijk en Uden sinds 14-11-2026. Rosmalen sinds 17-11-2026 (158 vertoningen op plek 41, 0 kliks).
+// 08-12-2026 ronde 2: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 08-12: 170 tot 205 tekens). Bij Rosmalen: met 'vernieuwen' zoals de titel.
 const GOOT_OMSCHRIJVING_NIEUW: Record<string, string> = {
   // 06-12-2026 ronde 5: omschrijving met 'vernieuwen' zoals de titel (pagina plek 8,3, 107 vertoningen, 0 kliks; 'dakgoot vernieuwen oisterwijk' plek 23,8).
   oisterwijk: "Dakgoot repareren of vernieuwen in Oisterwijk, Moergestel of Haaren? Ik soldeer een lekke naad, coat zink van binnen of hang een nieuwe goot. Stuur een foto.",
   boxtel: "Druppelt je dakgoot in Boxtel of Liempde bij een hoek of de regenpijp? Ik repareer de naad of uitloop, of vervang de goot als hij op is. App een foto voor de prijs.",
-  "sint-michielsgestel": "Lekkende dakgoot in Sint-Michielsgestel, Gemonde of Den Dungen? Ik zoek waar hij lekt en repareer de naad of het hoekstuk, of vervang de goot. Stuur een foto voor de prijs.",
+  "sint-michielsgestel": "Lekkende dakgoot in Sint-Michielsgestel, Gemonde of Den Dungen? Ik herstel de naad of het hoekstuk, of vervang de goot. Stuur een foto.",
   oss: "Lekt je dakgoot in Oss of Berghem, of hangt hij door? Een zinken naad soldeer ik, kunststof zet ik weer vast, en een goot die op is vervang ik. App een foto.",
   waalwijk: "Loopt je dakgoot over of lekt hij in Waalwijk, Sprang-Capelle of Waspik? Ik kijk of het een naad, de uitloop of de regenpijp is. Stuur een foto.",
   // 07-12-2026 ronde 2: omschrijving van Uden zonder 'zoals in Bitswijk of Hoenderbos' (niet onderbouwde wijk-ervaring, dezelfde reden als de afgekeurde Uden-vraag van 06-12), in nieuwe woorden. Titel en kop (tip 4) staan elders.
   uden: "Lekt je dakgoot in Uden, Volkel of Odiliapeel bij een naad, een hoek of de uitloop? Vaak is één stuk vervangen of een naad herstellen genoeg. Stuur een foto.",
-  rosmalen: "Lekt je dakgoot in Rosmalen, of zakt hij bij een rotte houten gootklos? Ik herstel de naad, hang de goot weer op afschot of vervang hem. Stuur een foto.",
+  rosmalen: "Dakgoot repareren of vernieuwen in Rosmalen? Ik herstel een lekke naad, hang een zakkende goot weer op of vervang hem. Stuur een foto.",
 };
 if (d.slug === "dakgoot-vervangen" && GOOT_OMSCHRIJVING_NIEUW[p.slug]) {
   metaTitelPerDienst["dakgoot-vervangen"] = `Dakgoot repareren of vervangen in ${p.naam}`;
@@ -158,13 +159,14 @@ if (d.slug === "daklekkage" && p.slug === "veghel") {
   omschrijvingPerDienst.daklekkage = "Daklekkage in Veghel? Ik zoek waar het water binnenkomt, bijvoorbeeld onder een dakraam of bij de schoorsteen, en repareer alleen wat nodig is. Bel of app Rens.";
 }
 // Daklekkage in Tilburg (gemaakt 24-10), Eindhoven en Waalwijk (gemaakt 25-10): de 14 dagen zijn om, dus ook hier het zoekwoord vooraan. Eigen omschrijving zonder 'vaste prijs vooraf'. Breda (gemaakt 27-10) sinds 10-11 ook. Sinds 12-11-2026 ook Vught, Oisterwijk, Boxtel, Vlijmen en Schijndel (plek 6 tot 17, nog 0 kliks): eigen omschrijving, titel ongewijzigd. Sinds 13-11-2026 ook Helmond (eigen omschrijving). Sinds 14-11-2026 ook Rosmalen, Uden, Drunen, Heusden, Berlicum en Sint-Michielsgestel (eigen omschrijving, titel ongewijzigd). Sinds 20-11-2026 ook Den Bosch, Oss en Wijchen (hadden nog de standaardzin).
+// 08-12-2026 ronde 2: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 08-12: 170 tot 205 tekens).
 const LEK_OMSCHRIJVING_NIEUW: Record<string, string> = {
   "den-bosch": "Daklekkage in Den Bosch, Empel of Engelen? In de binnenstad, de Kruiskamp of Maaspoort zoek ik waar het water binnenkomt en maak ik het dicht. App Rens.",
   oss: "Daklekkage in Oss, Berghem of Ussen? Bij het lood rond de schoorsteen, onder een dakraam of bij een regenpijp in de muur zoek ik waar het binnenkomt.",
   wijchen: "Daklekkage in Wijchen, Alverna of Batenburg? Onder een dakraam, bij het platte dak van de aanbouw of de schoorsteen zoek ik waar het binnenkomt. App Rens.",
-  tilburg: "Daklekkage in Tilburg? Ik zoek waar het water binnenkomt, bijvoorbeeld bij een dak uit de jaren '80 of '90 in de Reeshof, en repareer alleen wat nodig is. Bel of app Rens.",
-  eindhoven: "Daklekkage in Eindhoven? Ik zoek waar het water binnenkomt, bijvoorbeeld bij de zonnepanelen of onder de dakrand, en repareer alleen wat nodig is. Stuur een foto of app Rens.",
-  waalwijk: "Daklekkage in Waalwijk, Sprang-Capelle of Waspik? Ik zoek waar het water binnenkomt, bijvoorbeeld bij een oude schoorsteen of een schuur met golfplaten, en repareer alleen wat nodig is. Bel of app Rens.",
+  tilburg: "Daklekkage in Tilburg, Udenhout of Berkel-Enschot? Bij het lood rond de schoorsteen of een verschoven pan zoek ik het lek. Stuur een foto.",
+  eindhoven: "Daklekkage in Eindhoven, Stratum of Woensel? Bij oud lood, de zonnepanelen of de dakrand zoek ik waar het binnenkomt. Stuur een foto.",
+  waalwijk: "Daklekkage in Waalwijk, Sprang-Capelle of Waspik? Bij een oude schoorsteen of de schuur achter het huis zoek ik waar het binnenkomt. App Rens.",
   breda: "Daklekkage in Breda of Prinsenbeek? Ik zoek waar het water binnenkomt, bijvoorbeeld bij een oude pan in Ginneken, en repareer wat nodig is. Stuur een foto.",
   vught: "Daklekkage in Vught, Helvoirt of Cromvoirt? Ik zoek waar het water binnenkomt, bijvoorbeeld bij oud lood of een kilgoot, en repareer wat nodig is. App Rens.",
   oisterwijk: "Daklekkage in Oisterwijk of Moergestel? Ik zoek waar het water binnenkomt, bijvoorbeeld bij de schoorsteen of onder mos, en repareer wat nodig is. App Rens.",
@@ -172,7 +174,7 @@ const LEK_OMSCHRIJVING_NIEUW: Record<string, string> = {
   boxtel: "Lekt je dak in Boxtel, Liempde of Esch? Bel of app Rens, dag en nacht. Ik zoek waar het water binnenkomt, maak het eerst dicht en je hoort vooraf wat het kost.",
   vlijmen: "Lekkage in Vlijmen, Nieuwkuijk of Haarsteeg? Ik zoek waar het water binnenkomt, bijvoorbeeld bij een lichtkoepel of het platte dak van de berging. App Rens.",
   schijndel: "Daklekkage in Schijndel of Wijbosch? Ik zoek waar het water binnenkomt, bijvoorbeeld bij oude pannen of een schuur, en repareer wat nodig is. App Rens.",
-  helmond: "Daklekkage in Helmond, Stiphout of Brandevoort? Ik zoek waar het water binnenkomt, bijvoorbeeld bij het lood rond de schoorsteen of in een kilgoot vol blad. Stuur een foto.",
+  helmond: "Daklekkage in Helmond, Stiphout of Brandevoort? Bij het lood rond de schoorsteen of een kilgoot vol blad zoek ik het lek. Stuur een foto.",
   rosmalen: "Daklekkage in Rosmalen, Hintham of De Groote Wielen? Bij de nok, een dakdoorvoer of het platte dak van de aanbouw zoek ik waar het binnenkomt. App Rens.",
   uden: "Daklekkage in Uden, Volkel of Odiliapeel? Ik zoek waar het water binnenkomt, bijvoorbeeld rond een dakraam of de schoorsteen, en repareer wat nodig is. App Rens.",
   drunen: "Daklekkage in Drunen of Elshout? Bij oud lood rond de schoorsteen of een goot vol zand en blad zoek ik waar het water binnenkomt. Stuur een foto.",
@@ -247,6 +249,7 @@ if (d.slug === "stormschade" && STORM_OMSCHRIJVING[p.slug]) {
   omschrijvingPerDienst.stormschade = STORM_OMSCHRIJVING[p.slug];
 }
 // Dakreparatie in Oss en Waalwijk: gemaakt voor 29-10, titel nooit aangepast ('dakreparatie oss' 82 vertoningen op plek 83, 'dakpannen waalwijk' 44 op plek 71). Titel met dakpannen en nok, eigen omschrijving zonder 'vaste prijs vooraf' (12-11-2026). De andere dakreparatiepagina's meten we eerst. Sinds 14-11-2026 ook Veghel, Vught en Rosmalen (gemaakt voor 1-11, titel nooit aangepast). Sinds 16-11-2026 ook Den Bosch (titel nooit aangepast, 87 vertoningen op plek 42,6). Sinds 17-11-2026 ook Oisterwijk (titel nooit aangepast, 124 vertoningen op plek 45). Sinds 17-11-2026 (ronde 4) ook Boxtel (titel nooit aangepast). Sinds 18-11-2026 (ronde 5) ook Vlijmen (titel nooit aangepast, 102 vertoningen op plek 49).
+// 08-12-2026 ronde 2: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 08-12: 170 tot 205 tekens).
 const REPARATIE_NIEUW: Record<string, { titel: string; omschrijving: string }> = {
   oss: { titel: "Dakreparatie Oss: dakpannen en nok", omschrijving: "Dakreparatie in Oss, Berghem of Geffen? Ik leg losse pannen terug, vervang een kapotte pan of nokvorst en zet waar nodig stormhaken bij. Stuur een foto." },
   waalwijk: { titel: "Dakreparatie Waalwijk: dakpannen en nok", omschrijving: "Dakreparatie in Waalwijk, Sprang-Capelle of Waspik? Ik vervang kapotte of losse pannen, ook oud-Hollandse, en zet de nok weer vast. Stuur een foto." },
@@ -256,7 +259,7 @@ const REPARATIE_NIEUW: Record<string, { titel: string; omschrijving: string }> =
   "den-bosch": { titel: "Dakreparatie Den Bosch: kapotte en losse dakpannen", omschrijving: "Dakreparatie in Den Bosch? Een gebroken pan vervang ik door een passende, ook bij oude gesmoorde pannen, en losse gevelpannen zet ik weer vast. Stuur een foto." },
   oisterwijk: { titel: "Dakreparatie Oisterwijk: pannen onder bomen en klimop", omschrijving: "Dakreparatie in Oisterwijk? Pannen die door takken of klimop uit de sluiting zijn geduwd leg ik terug, en een gebroken pan vervang ik door een die past. Stuur een foto." },
   boxtel: { titel: "Dakreparatie Boxtel: kapotte en verschoven pannen", omschrijving: "Dakreparatie in Boxtel, Liempde of Esch? Ik vervang pannen die door een ladder of een storm zijn gebroken of verschoven, ook op een schuur. Stuur een foto." },
-  vlijmen: { titel: "Dakreparatie Vlijmen: losse pannen en nok", omschrijving: "Dakreparatie in Vlijmen, Nieuwkuijk of Haarsteeg? Een verschoven nokvorst of losse pan zet ik weer vast, ook op een droge nok met klemmen, en een gebroken pan vervang ik. Stuur een foto." },
+  vlijmen: { titel: "Dakreparatie Vlijmen: losse pannen en nok", omschrijving: "Dakreparatie in Vlijmen, Nieuwkuijk of Haarsteeg? Een losse nokvorst of pan zet ik vast, ook op een droge nok, en kapotte pannen vervang ik." },
 };
 if (d.slug === "dakreparatie" && REPARATIE_NIEUW[p.slug]) {
   metaTitelPerDienst.dakreparatie = REPARATIE_NIEUW[p.slug].titel;
