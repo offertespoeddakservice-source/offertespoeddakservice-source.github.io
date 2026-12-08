@@ -7,6 +7,7 @@ import { getDienst } from "../../../data/diensten.ts";
 import { PRIJZEN } from "../../../data/prijzen.ts";
 import EchteFotos from "../../../components/EchteFotos.astro";
 import { ARTIKELEN } from "../../../data/artikelen.ts";
+import { FOTOS } from "../../../data/fotos.ts";
 
 export function getStaticPaths() {
   return MATRIX.map((c) => {
@@ -488,6 +489,9 @@ if (["daklekkage", "stormschade", "dakreparatie", "dakgoot-vervangen"].includes(
   availableLanguage: { "@type": "Language", name: "Nederlands", alternateName: "nl" },
   servicePhone: { "@type": "ContactPoint", telephone: `+${SITE.telefoonE164}`, contactType: "customer service", availableLanguage: ["nl"], hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" } },
 };
+// 08-12-2026 ronde 2: de echte foto's die onderaan deze pagina staan (d.fotos, niet bij daklekkage, net als EchteFotos onderaan), ook in de gegevens voor Google en AI, met Rens als maker, net als op de dienstpagina's en de plaatspagina's sinds 07-12. Alleen foto's uit fotos.ts. Geen plaats of adres bij de foto's.
+const klusFotos = d.slug !== "daklekkage" && d.fotos ? d.fotos.map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f) : [];
+if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` } }));
 ---
 
 <Base
