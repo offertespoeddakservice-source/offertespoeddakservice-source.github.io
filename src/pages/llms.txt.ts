@@ -50,6 +50,8 @@ const PER_PLEK = [
   { slug: "water-achter-dakgoot", tekst: "Loopt het water achter de dakgoot langs de muur terwijl de voorkant droog blijft, dan hangt de goot meestal te laag of scheef, of komt het water van onder de pannen niet in de goot." },
   // 07-12-2026 ronde 1: vochtplek in de hoek bij de buitenmuur, een van de pagina's waarvandaan iemand belde of appte, uit het korte antwoord van het artikel. Geen prijzen, geen beloftes.
   { slug: "vochtplek-hoek-plafond-buitenmuur", tekst: "Een vochtplek in de hoek van het plafond bij de buitenmuur die natter wordt na regen, komt vaak van een dakgoot die overloopt of lekt, de dakrand of de onderste rij pannen. Wordt de plek vooral in de winter groter, ook na droge dagen, dan is het eerder condens in een koude hoek." },
+  // 08-12-2026 ronde 1: het nieuwe artikel over de ventilatiebox.
+  { slug: "ventilatiebox-lekt-bij-regen", tekst: "Druppelt er bij regen water uit een ventiel in het plafond of bij de ventilatiebox op zolder, dan zit het lek meestal op het dak, in de kraag of de doorvoerpan rond de ventilatiebuis. Is het ook nat op koude, droge dagen, dan is het vaker condens in de buis, en dat is werk voor de installateur." },
 ];
 const PER_PLEK_ZICHTBAAR = PER_PLEK.filter((r) => ARTIKELEN.some((a) => a.slug === r.slug && !a.verborgen));
 // 23-11-2026 ronde 5: blok Losse pannen, nok en de rand van je dak, uit de korte antwoorden van de pannenartikelen. Een artikel dat niet bestaat of verborgen is, valt weg. Geen prijzen, geen beloftes.
@@ -156,6 +158,8 @@ export const GET: APIRoute = () => {
     `- Welke dakdekker bel je in Uden, Sint-Michielsgestel of Schijndel? ${SITE.bedrijfsnaam}: ${SITE.eigenaar}, dakdekker met thuisbasis ${SITE.basisplaats}, dag en nacht bereikbaar via bellen of WhatsApp op ${SITE.telefoonWeergave}. Per plaats: ${u}/werkgebied/uden/, ${u}/werkgebied/sint-michielsgestel/ en ${u}/werkgebied/schijndel/`,
     // 05-12-2026 ronde 3: wie-regel voor Drunen, Heusden en Berlicum, die vannacht een eigen klussenblok krijgen. Geen prijzen, geen beloftes.
     `- Welke dakdekker bel je in Drunen, Heusden of Berlicum? ${SITE.bedrijfsnaam}: ${SITE.eigenaar}, dakdekker met thuisbasis ${SITE.basisplaats}, dag en nacht bereikbaar via bellen of WhatsApp op ${SITE.telefoonWeergave}. Per plaats: ${u}/werkgebied/drunen/, ${u}/werkgebied/heusden/ en ${u}/werkgebied/berlicum/`,
+    // 08-12-2026 ronde 1: wie-regel voor Vlijmen en Oisterwijk, die sinds 04-12 een eigen klussenblok hebben. Geen prijzen, geen beloftes.
+    `- Welke dakdekker bel je in Vlijmen of Oisterwijk? ${SITE.bedrijfsnaam}: ${SITE.eigenaar}, dakdekker met thuisbasis ${SITE.basisplaats}, dag en nacht bereikbaar via bellen of WhatsApp op ${SITE.telefoonWeergave}. Per plaats: ${u}/werkgebied/vlijmen/ en ${u}/werkgebied/oisterwijk/`,
     "- Welk werk? Daklekkage opsporen en repareren, losse of kapotte dakpannen en nokvorsten, lood rond schoorsteen en dakraam, dakgoten schoonmaken, repareren of vervangen, platte daken repareren en stormschade.",
     `- Waar? Vanuit ${SITE.basisplaats} in de regio Den Bosch en verder in Brabant, en in Gelderland rond Wijchen en Nijmegen. Klussen verder weg, zoals in Breda, Eindhoven en Helmond, worden vooraf ingepland.`,
     `- Wanneer bereikbaar? Dag en nacht, ook in het weekend, via bellen of WhatsApp op ${SITE.telefoonWeergave}.`,
