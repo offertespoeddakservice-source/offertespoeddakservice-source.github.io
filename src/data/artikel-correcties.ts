@@ -397,7 +397,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
         `Wat het kost, hangt af van wat er lek is: een naad, een hoek, de uitloop of een losse beugel. Stuur een foto van de plek waar het druppelt, dan hoor je vooraf wat het kost. Dat geldt ook als de goot helemaal vervangen moet worden. Zit de goot alleen vol, dan is het gewoon <a href="/diensten/goten-reinigen/">goten reinigen</a>.`,
       ] },
     ],
-    metaTitle: "Dakgoot lekt: oorzaak vinden en wat nu? | Spoed Dak Service",
+    // 09-12-2026 ronde 1: titel voor Google zonder de woorden van de dienstpagina, zodat 'Lekkende dakgoot repareren of vervangen' (plek 72,9) en 'Spoed dakreparatie' (plek 49, op 05-11 nog 19) die woorden voor zich hebben. De uitleg dakgoot lekt staat op plek 42 met 3360 vertoningen en 3 kliks, 'dakreparatie kosten' op plek 82,8. Kop, omschrijving en tekst blijven.
+    metaTitle: "Dakgoot lekt: naad, hoek of regenpijp? | Spoed Dak Service",
   },
   // 05-12-2026 ronde 3: titel met 'horen' en 'bij regen', zoals in de kop en de omschrijving (plek 6,0, 441 vertoningen, 1,6% klikt; andere lekkage-uitleg in de top 6 haalt 4 tot 7%). Titel sinds 19-11.
   // 08-12-2026 ronde 1: knop in de woorden van wie een lek heeft bij druppelen horen (plek 6,5, 7 kliks, 0 tikken), plafond bolt op (spoed, dus naar /spoed/) en lekt het nog na de reparatie (6 kliks, 0 tikken). Het label begint met 'Bekijk:'. Titels en tekst blijven.
@@ -489,7 +490,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lood-schoorsteen-vervangen": { metaTitle: "Nieuw lood rond je schoorsteen: stap voor stap | Spoed Dak Service" },
   // 05-12-2026 ronde 3: kop zonder 'Dakgoot vervangen:' vooraan, zodat de pagina's per plaats over dakgoot repareren of vervangen die woorden voor zich hebben ('dakgoot vervangen den bosch' plek 44,5, 'dakgoot vervangen vught' plek 23,6). De titel voor Google blijft.
   "dakgoot-zink-of-kunststof": { metaTitle: "Zink of kunststof dakgoot: wat is beter? | Spoed Dak Service", h1: "Zink of kunststof dakgoot: wat past bij jouw huis?" },
-  "wat-kost-een-dakdekker": { metaTitle: "Dakreparatie kosten: prijs per klus | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie, je hoort de prijs vooraf", href: "/diensten/dakreparatie/" } },
+  // 09-12-2026 ronde 1: titel voor Google zonder de woorden van de dienstpagina, zodat 'Lekkende dakgoot repareren of vervangen' (plek 72,9) en 'Spoed dakreparatie' (plek 49, op 05-11 nog 19) die woorden voor zich hebben. De uitleg dakgoot lekt staat op plek 42 met 3360 vertoningen en 3 kliks, 'dakreparatie kosten' op plek 82,8. Kop, omschrijving en tekst blijven.
+  "wat-kost-een-dakdekker": { metaTitle: "Wat kost een dakdekker? Prijs per klus | Spoed Dak Service", dienst: { label: "Bekijk: spoed dakreparatie, je hoort de prijs vooraf", href: "/diensten/dakreparatie/" } },
   // 08-12-2026 ronde 2: titel met de vraag van de lezer vooraan ('tijdelijke oplossing dakgoot lekkage' 128 vertoningen op plek 52,7), zonder 'Lekkende dakgoot' vooraan. Die woorden zijn voor de dienstpagina 'Lekkende dakgoot repareren of vervangen' ('lekkende dakgoot' 484 vertoningen op plek 59,7). Kop en tekst blijven.
   "lekkende-dakgoot-tijdelijk-oplossen": { metaTitle: "Tijdelijke oplossing voor een lekkende dakgoot | Spoed Dak Service" },
   "lekkende-dakgoot-verzekering": { metaTitle: "Natte muur door lekkende dakgoot: verzekerd? | Spoed Dak Service" },
