@@ -485,6 +485,9 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   "dakleer-repareren": ["68c227"],
   // 08-12-2026 ronde 1: echte foto van Rens bij het nieuwe artikel over de ventilatiebox, 653b84 (rookgasafvoer door het pannendak, de aansluiting rond de doorvoer).
   "ventilatiebox-lekt-bij-regen": ["653b84"],
+  // 08-12-2026 ronde 4: echte foto's van Rens (alleen uit fotos.ts, door Rens met Ja goedgekeurd) bij twee uitlegpagina's zonder foto, alleen waar het bijschrift past: 31e323 (verschoven pan, van beneden bijna niet te zien) en f9152c (kapotte pan bij de nok, op afstand lijkt het dak in orde) bij foto's van je dak maken, f9152c bij lekkage in een huurhuis.
+  "foto-van-je-dak-maken": ["31e323", "f9152c"],
+  "lekkage-huurhuis": ["f9152c"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
