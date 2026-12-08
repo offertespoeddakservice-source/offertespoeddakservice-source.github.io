@@ -33,6 +33,8 @@ const groepen = GROEPEN.map((g, i) => ({
 // 01-12-2026 ronde 3: bijgewerkt naar de best bezochte uitleg in de eigen teller (28 dagen tot 30-11).
 const VEEL_GELEZEN = ["lekkage-bij-dakdoorvoer", "water-uit-lamp-plafond", "lekkage-bij-kachelpijp", "water-achter-dakgoot", "lekkage-bij-aanbouw", "schoorsteen-lekt-open-haard"];
 const veelGelezen = VEEL_GELEZEN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
+// 08-12-2026 ronde 3: regel 'Nieuw in de kennisbank' met de zes nieuwste zichtbare artikelen op datum, net als onder elk artikel sinds 14-11.
+const nieuwste = zichtbaar.filter((a) => a.datum).sort((a, b) => (b.datum ?? "").localeCompare(a.datum ?? "")).slice(0, 6);
 // Kopen, verkopen of huren: een gewone regel met de uitleg voor wie een huis koopt, verkoopt, huurt of een woning deelt (14-11-2026). Een artikel dat verborgen is of niet bestaat, valt vanzelf weg. 21-11-2026 ronde 4: ook hoe oud is mijn dak.
 const WONEN = ["dak-keuren-bij-huis-kopen", "huis-gekocht-dak-lekt", "dak-lekt-huis-verkopen", "lekkage-huurhuis", "dakgoot-schoonmaken-huurder-of-verhuurder", "dak-lekt-boven-en-benedenwoning", "hoe-oud-is-mijn-dak"];
 const wonen = WONEN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
@@ -59,7 +61,8 @@ const dieren = DIEREN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a)
 const SCHUUR = ["golfplaten-lekken", "welke-golfplaten-heb-ik", "pannendak-schuur-lekt", "garagebox-dak-lekt", "dakleer-repareren", "veranda-of-overkapping-lekt", "serre-lekt", "lekkage-bij-aanbouw"];
 const schuur = SCHUUR.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
 // Je dak en de buren: een gewone regel met de uitleg over werk aan je dak dat met de buren te maken heeft (22-11-2026 ronde 2). Een artikel dat verborgen is of niet bestaat, valt vanzelf weg.
-const BUREN = ["lekkage-muur-buren", "gedeelde-dakgoot-lekt", "lekkage-na-dakwerk-buren", "dak-repareren-via-buren", "dak-vernieuwen-rijtjeshuis", "dakpan-op-auto-buren", "water-van-buren-op-je-dak", "dak-schade-door-bouw-in-de-buurt"];
+// 08-12-2026 ronde 3: dakgoot-vervangen-rijtjeshuis (08-12 ronde 2) ook in de regel over je dak en de buren, alleen als het artikel bestaat.
+const BUREN = ["lekkage-muur-buren", "gedeelde-dakgoot-lekt", "lekkage-na-dakwerk-buren", "dak-repareren-via-buren", "dak-vernieuwen-rijtjeshuis", "dakgoot-vervangen-rijtjeshuis", "dakpan-op-auto-buren", "water-van-buren-op-je-dak", "dak-schade-door-bouw-in-de-buurt"];
 const buren = BUREN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
 // 23-11-2026 ronde 3: Zonnepanelen en je dak, een gewone regel met de uitleg voor voor, onder en na de panelen. Een artikel dat verborgen is of niet bestaat, valt vanzelf weg. 23-11-2026 ronde 4: zonnepanelen eraf alsnog erbij, nu het artikel bestaat.
 const ZONNEPANELEN = ["lekkage-bij-zonnepanelen", "dak-nakijken-voor-zonnepanelen", "zonnepanelen-eraf-dak-nakijken", "duiven-onder-zonnepanelen"];
@@ -69,7 +72,8 @@ const zonnepanelen = ZONNEPANELEN.map((s) => zichtbaar.find((a) => a.slug === s)
 const RAMEN = ["dakraam-lekt", "lekt-sinds-nieuw-dakraam", "dakraam-lekt-sinds-rolluik", "dakkapel-lekt", "lichtkoepel-lekt", "lichtstraat-lekt", "dakluik-lekt", "glazen-dakpan-lekt", "lichtbuis-lekt"];
 const ramen = RAMEN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
 // 01-12-2026 ronde 4: twee nieuwe gewone regels: pijpen en kabels door je dak (de best bezochte groep uitleg) en 'lekt het sinds ...'. Een artikel dat verborgen is of niet bestaat, valt vanzelf weg.
-const PIJPEN = ["lekkage-bij-dakdoorvoer", "lekkage-bij-kachelpijp", "gashaard-lekt-bij-regen", "cv-ketel-lekt-bij-regen", "afzuigkap-lekt-bij-regen", "lekkage-warmtepomp-of-airco", "zonneboiler-lekt", "ventilatiepan-lekt", "lekkage-bij-schotel-of-antenne"];
+// 08-12-2026 ronde 3: ventilatiebox-lekt-bij-regen (08-12 ronde 1) ook in de rij pijpen en kabels, alleen als het artikel bestaat.
+const PIJPEN = ["lekkage-bij-dakdoorvoer", "lekkage-bij-kachelpijp", "gashaard-lekt-bij-regen", "cv-ketel-lekt-bij-regen", "afzuigkap-lekt-bij-regen", "ventilatiebox-lekt-bij-regen", "lekkage-warmtepomp-of-airco", "zonneboiler-lekt", "ventilatiepan-lekt", "lekkage-bij-schotel-of-antenne"];
 const pijpen = PIJPEN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
 const LEKT_SINDS = ["lekt-sinds-nieuw-dakraam", "dakraam-lekt-sinds-rolluik", "lekt-sinds-nieuwe-dakgoot", "lekt-sinds-dakisolatie", "lekt-sinds-iemand-op-dak", "dak-lekt-na-reparatie", "dak-lekt-na-schoonmaken", "lekkage-na-dakwerk-buren", "lekt-tijdens-verbouwing", "lekkage-warmtepomp-of-airco"];
 const lektSinds = LEKT_SINDS.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
@@ -151,6 +155,9 @@ const faqSchema = {
       </div>
       {veelGelezen.length > 0 && (
         <p style="margin:0 0 28px;"><strong>Veel gelezen:</strong> {veelGelezen.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
+      )}
+      {nieuwste.length > 0 && (
+        <p style="margin:0 0 28px;"><strong>Nieuw in de kennisbank:</strong> {nieuwste.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
       )}
       {wonen.length > 0 && (
         <p style="margin:0 0 28px;"><strong>Kopen, verkopen of huren?</strong> {wonen.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
