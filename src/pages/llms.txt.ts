@@ -348,6 +348,8 @@ export const GET: APIRoute = () => {
     "- Bij een dakrenovatie op wens nieuwe folie en nieuwe panlatten onder de pannen.",
     "- Een losse pan of nokvorst repareren als je niet thuis bent, als er van buiten bij te komen is en de prijs vooraf is afgesproken.",
     "- De Dak-APK (dakkeuring met fotorapport), ook bij een huis dat je wilt kopen, met toestemming van de verkoper.",
+    // 08-12-2026 ronde 5: vogelwering standaard van kunststof (vaste regels Rens), gelijk aan de dienstpagina vogelwering. Geen prijs, geen belofte.
+    "- Vogelwering onder de onderste rij pannen en rond zonnepanelen, standaard van kunststof. Bij een vaste nestplek van mussen of gierzwaluwen wordt eerst bij de gemeente nagevraagd wat mag.",
     "",
     "## Soorten dakgoten",
     "- Een hangende goot zit met beugels aan de voorkant van het dak, van zink of kunststof. Lekt hij, dan valt het water buiten langs de gevel.",
