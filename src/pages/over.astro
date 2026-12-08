@@ -21,6 +21,8 @@ const faq = [
   // 28-11-2026 ronde 2: spoedvraag voor Google en AI, in dezelfde woorden als de homepage (de pagina Over Rens had nog geen vraag over spoed).
   { v: "Wat doe je bij spoed, en hoe snel kun je er zijn?", a: "Druppelt het binnen, ligt er na een storm een open plek in je dak of hangt er iets los boven de stoep, dan kun je me dag en nacht bellen of appen, ook in het weekend. Ik zeg je eerst wat je zelf veilig kunt doen, zoals een emmer onder de druppel zetten en de groep in de meterkast uitzetten als het bij een lamp druppelt. In de regio Den Bosch kan ik bij spoed vaak nog dezelfde dag komen. Dan maak ik het eerst dicht, zodat het binnen droog blijft, en volgt de nette reparatie op een droge dag. Woon je verder weg, dan hoor je eerlijk wanneer ik kan komen. Wat het kost, hoor je vooraf. Wat je meteen kunt doen, staat ook op de spoedpagina." },
 ];
+// 08-12-2026 ronde 4: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, net als op de homepage, /spoed/, de dienst-, plaats- en kennisbankpagina's sinds ronde 3. Tekst, nummer en FAQ-schema blijven gelijk. Niet op /mijn-werk/.
+const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 // 23-11-2026 ronde 4: links naar drie weinig gelinkte artikelen over een dakdekker kiezen (8 tot 10 binnenkomende links). Een artikel dat niet bestaat, valt weg.
 const KIEZEN = [
   { slug: "welke-vakman-voor-je-dak", tekst: "welke vakman je voor je dak nodig hebt" },
@@ -145,7 +147,7 @@ const KIEZEN = [
         <p style="margin-top:16px;"><a href={SITE.werkspotUrl} target="_blank" rel="noopener">Lees alle reviews op Werkspot</a></p>
         <h2>Vragen over mij</h2>
         <div class="faq" style="margin-top:16px;">
-          {faq.map((f) => (<details><summary>{f.v}</summary><p>{f.a}</p></details>))}
+          {faq.map((f) => (<details><summary>{f.v}</summary><p>{metBelLink(f.a).map((deel, i) => (<>{i > 0 && <a href={telHref}>{SITE.telefoonWeergave}</a>}{deel}</>))}</p></details>))}
         </div>
         {KIEZEN.length > 0 && (<p style="margin-top:16px;">Ben je nog aan het kiezen? Lees dan ook {KIEZEN.map((k, i) => (<>{i > 0 && (i === KIEZEN.length - 1 ? " en " : ", ")}<a href={`/kennisbank/${k.slug}/`}>{k.tekst}</a></>))}.</p>)}
         <p>
