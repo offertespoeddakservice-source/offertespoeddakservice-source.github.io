@@ -140,6 +140,8 @@ const KIEZEN = [
           <blockquote>„Prima werk geleverd. Was flexibel in het plannen, dacht mee en kwam met oplossingen."</blockquote>
           <figcaption>Roos, Oosterbeek · regenpijp vervangen</figcaption>
         </figure>
+        {/* 08-12-2026 ronde 3: zichtbare link naar het Google-bedrijfsprofiel, dezelfde link als hasMap en sameAs in Base.astro, zodat Google en AI de site en het profiel aan elkaar koppelen. Geen vraag om een review. */}
+        <p style="margin-top:16px;">Mijn bedrijf staat ook op Google Maps, onder dezelfde naam en met hetzelfde nummer: <a href={SITE.reviewLink.replace(/\/review$/, "")} target="_blank" rel="noopener">Spoed Dak Service op Google</a>.</p>
         <p style="margin-top:16px;"><a href={SITE.werkspotUrl} target="_blank" rel="noopener">Lees alle reviews op Werkspot</a></p>
         <h2>Vragen over mij</h2>
         <div class="faq" style="margin-top:16px;">
