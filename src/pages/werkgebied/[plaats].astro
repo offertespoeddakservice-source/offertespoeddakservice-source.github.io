@@ -19,16 +19,15 @@ const path = `/werkgebied/${p.slug}`;
 const titel = `Dakdekker in ${p.naam}`;
 // Titel per plaats waar vooral op een klus wordt gezocht ('dakreparatie eindhoven', 'dakgoot reparatie breda'). Lekkage zit hier niet in, want die plaatsen hebben een eigen lekkagepagina. De andere plaatsen houden de standaard. 19-11-2026 ronde 4: ook Wijchen ('dakreparatie wijchen' 87 vertoningen op plek 92, titel nooit aangepast). 22-11-2026 ronde 1: ook Vught, Oss, Veghel, Schijndel en Waalwijk, met de grootste dorpen van de gemeente erbij ('dakdekker vught' 216, 'dakdekker veghel' 151, 'dakdekker oss' 125, 'dakdekker schijndel' 104 en 'dakdekker waalwijk' 77 vertoningen, samen 2 kliks; titel sinds 21-10 ongewijzigd). 23-11-2026 ronde 2: ook Den Bosch (538 vertoningen op plek 61, 0 kliks, titel bijna gelijk aan de homepage), Rosmalen en Vlijmen, met dorpen of wijken die al op de pagina staan; titel sinds 21-10 ongewijzigd.
 // 08-12-2026 ronde 3: Oss en Veghel terug naar de standaardtitel 'Dakdekker <plaats>: lekkage en dakwerk'. Met de dorpsnamen (22-11) staan ze op plek 51,9 en 54,4, de plaatspagina's met de oude titel op 39 tot 44 (les 247). Vught blijft tot de meting van 26-11 klaar is (10-12), de andere plaatsen blijven als vergelijking. Kop (H1_PER_PLAATS, 06-12) en omschrijving blijven.
+// 09-12-2026 ronde 1: Vught en Rosmalen terug naar de standaardtitel, net als Oss en Veghel op 08-12. Met dorpsnamen zakte 'dakdekker vught' van plek 29 naar 60,1, en de plaatspagina Rosmalen staat op plek 57. Plaatspagina's met de standaardtitel staan op 39 tot 44 (les 247). De meting van 26-11 is klaar (les 241). Kop (H1_PER_PLAATS) en omschrijving blijven. Den Bosch, Schijndel, Waalwijk en Vlijmen houden hun titel als vergelijking.
 const METATITEL_PER_PLAATS: Record<string, string> = {
   eindhoven: "Dakreparatie en dakgoten in Eindhoven",
   helmond: "Dakreparatie en dakgoten in Helmond",
   breda: "Dakreparatie en dakgoten in Breda",
   wijchen: "Dakreparatie en dakgoten in Wijchen",
-  vught: "Dakdekker Vught, Helvoirt en Cromvoirt",
   schijndel: "Dakdekker Schijndel en Sint-Oedenrode",
   waalwijk: "Dakdekker Waalwijk en Sprang-Capelle",
   "den-bosch": "Dakdekker Den Bosch, Nuland en Engelen",
-  rosmalen: "Dakdekker Rosmalen en De Groote Wielen",
   vlijmen: "Dakdekker Vlijmen en Nieuwkuijk",
 };
 // 28-11-2026 ronde 3: kop (h1) gelijk aan de titel voor Google bij Eindhoven, Helmond en Breda ('dakreparatie eindhoven' 317 vertoningen op plek 52, 'dak reparatie eindhoven' 139 op plek 26,9, 'dakreparatie helmond' 161 op plek 59, allemaal 0 kliks). Wijchen niet: die pagina is vannacht al aangepast. De andere plaatsen houden de standaardkop.
