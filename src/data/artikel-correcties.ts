@@ -171,7 +171,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "wat-kost-dakgoot-repareren": { metaTitle: "Wat kost een lekkende goot laten maken? | Spoed Dak Service" },
   // 28-11-2026 ronde 3: titel met 'dakpan ligt scheef' vooraan (153 vertoningen op plek 12,8, 0 kliks; pagina 1,4% klikratio).
   // 05-12-2026 ronde 5: knop in de woorden van de lezer onder dakpan kapot of verschoven (17 bezoeken, 0 tikken), lekkage bij de nok (4 kliks) en afzuigkap lekt bij regen (11 kliks). Label begint met Bekijk:. Titels en tekst blijven.
-  "dakpan-kapot-of-verschoven": { metaTitle: "Dakpan ligt scheef of is kapot: wat nu? | Spoed Dak Service", dienst: { label: "Bekijk: scheve of kapotte dakpan laten rechtleggen of vervangen", href: "/diensten/dakpannen-vervangen/" } },
+  // 08-12-2026 ronde 3: kop met 'scheef', in de woorden van de titel en van de zoeker ('dakpan ligt scheef' 213 vertoningen op plek 19,5, 1 klik). Titel, knop en tekst blijven.
+  "dakpan-kapot-of-verschoven": { metaTitle: "Dakpan ligt scheef of is kapot: wat nu? | Spoed Dak Service", dienst: { label: "Bekijk: scheve of kapotte dakpan laten rechtleggen of vervangen", href: "/diensten/dakpannen-vervangen/" }, h1: "Dakpan ligt scheef, is verschoven of kapot: zo zie je het en dit doe je eraan" },
   "lekkage-bij-de-nok": { dienst: { label: "Bekijk: lek bij de nok laten dichtmaken", href: "/diensten/nokvorsten-vervangen/" } },
   "lood-op-dak": { dienst: { label: "Bekijk: lood vastzetten of vervangen", href: "/diensten/lood-vervangen/" }, metaTitle: "Lood rond schoorsteen of dakraam lekt? | Spoed Dak Service" },
   "lekkage-gedeelde-schoorsteen": { dienst: { label: "Bekijk: lood vervangen bij de schoorsteen", href: "/diensten/lood-vervangen/" }, metaTitle: "Gedeelde schoorsteen lekt: wie betaalt? | Spoed Dak Service" },
