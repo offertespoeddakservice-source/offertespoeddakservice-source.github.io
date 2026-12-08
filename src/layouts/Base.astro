@@ -25,6 +25,10 @@ const apkPrijs = PRIJZEN.find((r) => r.sleutel === "apk")?.prijs ?? "";
 // De quiz (/quiz/): daar geen vaste quiz-knop onderaan (je staat er al), wel meting van bezoek en kliks.
 const opQuiz = huidigPad.startsWith("/quiz/");
 const QUIZ_KNOP = "Gratis prijsindicatie, vaak binnen 10 minuten";
+// 08-12-2026 ronde 5: op de pagina's per plaats en klus (/werkgebied/<plaats>/<klus>/) opent de quizknop meteen bij de klus van die pagina, net als op de dienstpagina's sinds 05-12 (sleutels uit src/data/quiz.ts). Vanaf deze pagina's kwam nog geen tik op bellen of WhatsApp. Tekst, plek en stijl van de knoppen blijven gelijk; op alle andere pagina's blijft het /quiz/.
+const QUIZ_KLUS_PER_PLAATS: Record<string, string> = { daklekkage: "daklekkage", "dakgoot-vervangen": "goot", "goten-reinigen": "goot_reinigen", dakreparatie: "dakpannen" };
+const klusInPad = huidigPad.match(/^\/werkgebied\/[^/]+\/([^/]+)\/$/)?.[1];
+const quizHref = klusInPad && QUIZ_KLUS_PER_PLAATS[klusInPad] ? `/quiz/?klus=${QUIZ_KLUS_PER_PLAATS[klusInPad]}` : "/quiz/";
 // Spoed- en lekkagepagina's (14-11-2026): onderaan op de telefoon Bellen en WhatsApp, net als op /quiz/, in plaats van de quizknop. Wie een lek heeft, wil meestal meteen bellen. 16-11-2026: ook de lekkage-artikelen die in de eigen teller het meest bezocht worden, en de noodreparatie en hagelschade. 17-11-2026: ook alle kennisartikelen met lek in het adres (lekt, lekkage, daklek), zodat elke lekkage-uitleg onderaan op de telefoon Bellen en WhatsApp toont, ook nieuwe artikelen. 18-11-2026 ronde 4: ook de storm- en lekartikelen zonder lek in het adres, zoals een tak op het dak, losse gevelpannen en druppelen horen. 19-11-2026 ronde 2: ook de artikelen over een natte plek, een goot die overloopt of doorhangt en storm zonder lek in het adres, en de pagina's per plaats over dakgoot repareren en dakreparatie. 21-11-2026 ronde 2: ook de dienstpagina's over lood, nokvorsten, dakdoorvoer, bakgoot, kilgoot, dakgoot repareren en platte daken. 22-11-2026 ronde 5: ook bliksem op je dak, schade door bouwwerk in de straat, een pan zelf terugleggen, pannen die zakken en foto's van je dak maken. 23-11-2026 ronde 3: ook de dienstpagina's windveer vervangen en golfplaten vervangen, waar een losgewaaide windveer of plaat na een storm spoed kan zijn. 24-11-2026 ronde 1: ook de uitleg over de schade-expert en lood op je dak lekt.
 // 28-11-2026 ronde 2: ook vijf uitlegpagina's over pannen, zolder en vocht die kliks uit Google krijgen maar nog de quizknop toonden (schimmel 3 kliks, poreuze pannen 5, vorstschade 3, vochtplek in de hoek 2, dak repareren in de winter 2).
 // 29-11-2026 ronde 1: ook de homepage (104 bezoeken in 28 dagen, de best bezochte pagina, 1 tik) en /over/ (9 bezoeken). Wie daar komt, zoekt een dakdekker en wil meestal bellen of appen. De quizknop blijft in de hero en bij de richtprijzen van de homepage staan.
@@ -211,7 +215,7 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
               <a href={item.href} aria-current={huidigPad.startsWith(item.href) ? "page" : undefined}>{item.label}</a>
             ))}
           </div>
-          <a class="btn btn--primary nav-quiz" href="/quiz/">{QUIZ_KNOP}</a>
+          <a class="btn btn--primary nav-quiz" href={quizHref}>{QUIZ_KNOP}</a>
         </nav>
         <details class="m-menu">
           <summary aria-label="Menu openen">
@@ -222,7 +226,7 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
             {/* 01-12-2026 ronde 3: op de spoed- en lekpagina's (belSticky) Bellen en WhatsApp bovenaan in het menu, vóór de quizknop. Op de andere pagina's blijft de volgorde gelijk. De knoppen zelf veranderen niet. */}
             {belSticky && <a class="btn btn--primary" href={telHref} style="margin-top:4px;">Bel {SITE.telefoonWeergave}</a>}
             {belSticky && <a class="btn btn--wa" href={waHref()}>WhatsApp Rens</a>}
-            <a class="btn btn--primary" href="/quiz/" style="margin-top:4px;">{QUIZ_KNOP}</a>
+            <a class="btn btn--primary" href={quizHref} style="margin-top:4px;">{QUIZ_KNOP}</a>
             {navItems.map((item) => <a href={item.href}>{item.label}</a>)}
             {!belSticky && <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>}
             {!belSticky && <a class="btn btn--wa" href={waHref()}>WhatsApp Rens</a>}
@@ -292,7 +296,7 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
           {!opQuiz && !belSticky && <a class="btn btn--primary" href="/quiz/">{QUIZ_KNOP}</a>}
           <a class="btn btn--wa" href={waHref()}>WhatsApp Rens</a>
           <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
-          {!opQuiz && belSticky && <a class="btn btn--primary" href="/quiz/">{QUIZ_KNOP}</a>}
+          {!opQuiz && belSticky && <a class="btn btn--primary" href={quizHref}>{QUIZ_KNOP}</a>}
           <a class="btn btn--ghost" href="/dak-apk/">Bekijk de Dak-APK: {apkPrijs}</a>
         </div>
       </div>
