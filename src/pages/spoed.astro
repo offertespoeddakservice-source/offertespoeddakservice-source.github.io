@@ -66,6 +66,8 @@ const faqSchema = {
   "@type": "FAQPage",
   mainEntity: faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 };
+// 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
+const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 // Spoed als dienst in de gegevens voor Google en AI: wie, wat, waar en dag en nacht bereikbaar. Geen prijs.
 const spoedSchema = {
   "@context": "https://schema.org",
@@ -327,7 +329,7 @@ const stappenSchema = {
         {faq.map((f) => (
           <details>
             <summary>{f.v}</summary>
-            <p>{f.a}</p>
+            <p>{metBelLink(f.a).map((deel, i) => (<>{i > 0 && <a href={telHref}>{SITE.telefoonWeergave}</a>}{deel}</>))}</p>
           </details>
         ))}
       </div>
