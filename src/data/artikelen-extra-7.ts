@@ -9,6 +9,7 @@
  * 01-12-2026 ronde 4: je dakraam lekt sinds er een rolluik of screen op zit.
  * 02-12-2026 ronde 1: je zinken regenpijp of een stuk dakgoot is gestolen.
  * 08-12-2026 ronde 1: water uit een ventiel of bij de ventilatiebox als het regent.
+ * 08-12-2026 ronde 2: een nieuwe dakgoot aan een rijtjeshuis, alleen jouw stuk of samen met de buren.
  */
 import type { Artikel } from "./artikelen";
 
@@ -360,6 +361,48 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Er komt een nieuwe ventilatiebox. Wie maakt het gat in het dak?`, a: `Het stuk door het dak doe ik: de doorvoerpan en de aansluiting op de pannen. Je installateur sluit de buis aan op de box. Spreek vooraf af wie wat doet, dan zit de doorvoer meteen goed. Stuur een foto van je dak vanaf de straat, dan hoor je vooraf wat het kost.` },
     ],
   },
+  // 08-12-2026 ronde 2: nieuw artikel ('dakgoot vervangen rijtjeshuis' 97 vertoningen op plek 47,2, nog geen pagina die erover gaat). Koppelen in tip 15.
+  {
+    slug: `dakgoot-vervangen-rijtjeshuis`,
+    datum: `2026-12-08`,
+    titel: `Nieuwe dakgoot aan je rijtjeshuis?`,
+    h1: `Nieuwe dakgoot aan je rijtjeshuis: alleen jouw stuk, of samen met de buren?`,
+    metaTitle: `Nieuwe dakgoot aan je rijtjeshuis: alleen jouw stuk?`,
+    metaDescription: `Moet de goot van je rijtjeshuis vervangen worden, maar die van de buren niet? Zo sluit een nieuwe goot aan op de grens en dit spreek je vooraf af.`,
+    intro: `Bij een rij huizen loopt de dakgoot vaak in één lijn langs alle voorgevels. Is jouw stuk op, dan wil je weten of je alleen dat stuk kunt laten vervangen en hoe het dan aansluit op de goot van de buren. Hieronder lees je hoe dat gaat, waar je op let en wat je vooraf met de buren regelt.`,
+    secties: [
+      { kop: `Eerst: moet hij echt nieuw?`, tekst: [
+        `Lekt de goot op één naad, een hoek of bij de uitloop, dan is dat vaak te repareren en hoeft hij er niet uit. Hoe je dat ziet, lees je in <a href="/kennisbank/dakgoot-lekt/">dakgoot lekt</a>. Lekt het precies op de grens met de buren, kijk dan eerst bij <a href="/kennisbank/gedeelde-dakgoot-lekt/">dakgoot met de buren lekt</a>. Vervangen is pas slimmer als jouw stuk over een groot deel dun, gescheurd of bros is.`,
+      ] },
+      { kop: `Hoe de goot bij een rij huizen loopt`, tekst: [
+        `Meestal hangt aan elk huis een eigen stuk goot, en op de grens zit een verbinding naar het stuk van de buren. Soms delen twee huizen één regenpijp, en dan loopt het water van het ene stuk door naar het andere. Kijk daarom vanaf de overkant van de straat waar de regenpijpen zitten en waar de naden op de grens liggen. Dat bepaalt hoe de nieuwe goot moet aflopen.`,
+      ] },
+      { kop: `Alleen jouw stuk vervangen`, tekst: [
+        `Dat kan vaak. De oude goot gaat er tot aan de grens af, en de nieuwe goot sluit daar aan op die van de buren, met een verbinding die bij het materiaal past. Belangrijk is dat de nieuwe goot op dezelfde hoogte aansluit en naar de goede kant afloopt. Zit de regenpijp bij de buren, dan moet het water daar nog steeds heen kunnen. Lukt dat niet goed, dan kan er vaak een eigen uitloop met een regenpijp aan jouw kant komen.`,
+      ] },
+      { kop: `Zink naast kunststof`, tekst: [
+        `Hangt er bij de buren zink en kies jij kunststof, of andersom, dan kan dat met een passend overgangsstuk op de grens. Vanaf de straat zie je het verschil wel. Wil je dat de rij er hetzelfde uitziet, kies dan hetzelfde materiaal. Woon je in een monument of een beschermd stadsgezicht, vraag dan eerst bij de gemeente na wat mag. Lees ook <a href="/kennisbank/dakgoot-zink-of-kunststof/">dakgoot van zink of kunststof</a> en <a href="/kennisbank/vergunning-dak-vernieuwen/">vergunning nodig voor je dak</a>.`,
+      ] },
+      { kop: `Samen met de buren: wanneer is dat slim?`, tekst: [
+        `Is de goot van de buren net zo oud als die van jou, dan is het vaak slimmer om de goot in één keer te vernieuwen. Dan zit er op de grens geen overgang tussen oud en nieuw, en loopt de hele lengte in één lijn naar de regenpijp. Spreek vooraf samen af wie wat betaalt. Ieder hoort vooraf wat zijn eigen deel kost.`,
+      ] },
+      { kop: `Wat je vooraf regelt`, tekst: [
+        `Laat je buren weten dat er aan de goot gewerkt wordt, ook als het alleen jouw stuk is, want op de grens werk ik vlak naast hun goot. Maak de plek voor de ladder vrij en zeg of ik via een achterom bij de achtergoot kan. Stuur een foto van de hele rij vanaf de overkant van de straat, met jouw huis en dat van de buren aan beide kanten.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Ik kijk eerst naar jouw stuk goot, de beugels, het hout waar de goot aan hangt en de aansluiting op de grens. Daarna gaat de oude goot eraf, hang ik de nieuwe op afschot naar de regenpijp en maak ik de verbinding met de goot van de buren dicht. Zie <a href="/diensten/dakgoot-vervangen/">dakgoot repareren of vervangen</a>. Woon je in de regio, kijk dan ook bij dakgoot repareren in <a href="/werkgebied/den-bosch/dakgoot-vervangen/">Den Bosch</a>, <a href="/werkgebied/rosmalen/dakgoot-vervangen/">Rosmalen</a> of <a href="/werkgebied/vught/dakgoot-vervangen/">Vught</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Dat hangt af van hoe lang jouw stuk goot is, zink of kunststof, hoeveel hoeken en regenpijpen er zijn en hoe goed ik erbij kan. Een vast bedrag noem ik hier daarom niet. Stuur een foto via WhatsApp, dan hoor je vooraf wat het kost.`,
+      ] },
+    ],
+    dienst: { label: `Bekijk: dakgoot repareren of vervangen`, href: `/diensten/dakgoot-vervangen/` },
+    faq: [
+      { v: `Mijn buren willen hun goot nog niet vervangen. Kan mijn stuk dan toch nieuw?`, a: `Ja. Dan vervang ik alleen jouw stuk en sluit ik het op de grens aan op hun goot. Zie ik daarbij dat hun stuk vlak bij de grens lekt of doorhangt, dan zeg ik dat, zodat jullie weten waar het later aan de beurt is.` },
+      { v: `Wie zorgt voor de verbinding op de grens?`, a: `Dat spreken jullie samen af. Vaak neemt degene die de nieuwe goot laat ophangen de aansluiting op de grens mee, omdat die toch open moet. Zet de afspraak voor de zekerheid even in een appje.` },
+      { v: `We delen één regenpijp met de buren. Moet die ook nieuw?`, a: `Niet altijd. Is de regenpijp nog heel en loopt het water goed weg, dan sluit de nieuwe goot er gewoon op aan. Is hij gescheurd of zit hij los, dan kan hij in dezelfde keer mee. Ook dan hoor je vooraf wat het kost.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -376,4 +419,6 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   // 06-12-2026 ronde 4: vervangt het korte antwoord uit artikelen-extra.ts (via Object.assign), zonder 'de kap herstel ik zelf' (niet bevestigd, vraag 27-11 open).
   "schoorsteen-na-storm": `Na een storm zie je bij een schoorsteen meestal een van drie dingen: een kap of afdekplaat die scheef staat, lood aan de voet dat omhoog staat of is losgescheurd, of stenen en voegen bovenin die zijn losgeraakt. Dreigen er stenen te vallen boven de stoep of de weg, bel dan 112. Het lood rond de voet herstel ik zelf. Voor losse stenen heb je een metselaar nodig, en een scheve kap laat je nakijken voordat je weer stookt.`,
   "ventilatiebox-lekt-bij-regen": `Druppelt er bij regen water uit een ventiel in je plafond of bij de ventilatiebox op zolder, dan zit het lek meestal op het dak: in de kraag of de doorvoerpan rond de ventilatiebuis. Is het ook nat op koude, droge dagen, dan is het vaker condens in de buis, en dat is werk voor je installateur.`,
+  // 08-12-2026 ronde 2: nieuw artikel ('dakgoot vervangen rijtjeshuis' 97 vertoningen op plek 47,2, nog geen pagina die erover gaat). Koppelen in tip 15.
+  "dakgoot-vervangen-rijtjeshuis": `Bij een rijtjeshuis kun je meestal alleen je eigen stuk dakgoot laten vervangen. De nieuwe goot sluit op de grens aan op die van de buren, op dezelfde hoogte en met afschot naar de regenpijp. Is de goot van de buren even oud, dan is het vaak slimmer om de hele lengte in één keer te doen. Spreek vooraf af wie wat betaalt.`,
 };
