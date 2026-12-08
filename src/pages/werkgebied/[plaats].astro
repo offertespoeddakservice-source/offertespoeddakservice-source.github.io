@@ -168,6 +168,8 @@ const faq = [
   { v: `Wat kost een dakdekker in ${p.naam}?`, a: `Een dakgoot reinigen ${gotenPrijs} (één goot), een dakpan vervangen ${kleinPrijs}, een daklekkage repareren ${lekPrijs}. Alle bedragen zijn inclusief btw. Ik werk niet met een uurtarief: je hoort vooraf één vaste prijs voor de hele klus. Stuur gerust een foto, een prijs aanvragen is gratis.` },
   ...(p.faq ?? []),
 ];
+// 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
+const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 // 29-11-2026 ronde 3: echte foto's van Rens op elke plaatspagina, op code uit de bestandsnaam zoals in de kennisbank. Het pad komt uit fotos.ts, dus alleen foto's die Rens goedkeurde: kapotte pan bij de nok, schoorsteen met lood, gecoate goot.
 const plaatsFotos = ["f9152c", "173c1a", "973b86"]
   .map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
@@ -365,7 +367,7 @@ const schema = [
         {faq.map((f) => (
           <details>
             <summary>{f.v}</summary>
-            <p>{f.a}</p>
+            <p>{metBelLink(f.a).map((deel, i) => (<>{i > 0 && <a href={telHref}>{SITE.telefoonWeergave}</a>}{deel}</>))}</p>
           </details>
         ))}
       </div>

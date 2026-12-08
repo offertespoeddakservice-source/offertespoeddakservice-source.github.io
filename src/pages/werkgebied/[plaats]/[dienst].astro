@@ -455,6 +455,8 @@ const faq = [
     a: `Ja, door heel ${p.naam}${p.wijken.length ? `, onder andere ${p.wijken.slice(0, 3).join(", ")}` : ""} en de directe omgeving.`,
   },
 ];
+// 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
+const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 
 // 24-11-2026 ronde 4: dorpen en plaatsen die zichtbaar op deze pagina staan (in de lokale tekst of de vragen) ook in de gegevens voor Google en AI (areaServed), net als op de plaatspagina's sinds 22-11. Alleen namen die als los woord in de tekst van deze pagina staan, en niet de plaats zelf.
 // 28-11-2026 ronde 4: dorpen die al in de vragen staan maar nog niet in deze lijst, en de Bommelerwaard van tip 1. Alleen namen die als los woord op de pagina staan komen in areaServed.
@@ -639,7 +641,7 @@ if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.m
         {faq.map((f) => (
           <details>
             <summary>{f.v}</summary>
-            <p>{f.a}</p>
+            <p>{metBelLink(f.a).map((deel, i) => (<>{i > 0 && <a href={telHref}>{SITE.telefoonWeergave}</a>}{deel}</>))}</p>
           </details>
         ))}
       </div>

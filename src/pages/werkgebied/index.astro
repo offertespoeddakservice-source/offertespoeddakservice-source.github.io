@@ -42,6 +42,8 @@ const faq = [
   // 28-11-2026 ronde 5: Flevoland stond nog nergens op de site ('dakgoot lekkage swifterbant' 105 vertoningen op plek 63,6).
   { v: "Kom je ook in Flevoland, zoals Dronten en Swifterbant?", a: "Op afspraak wel. Dronten, Swifterbant en Biddinghuizen horen bij de gemeente Dronten, in Oostelijk Flevoland. Die dorpen zijn gebouwd nadat de polder droog was gevallen, dus de huizen zijn er vanaf de jaren '60 neergezet, en in het open polderland staan veel boerderijen met grote schuren. Vanuit Den Bosch ben ik er ruim een uur onderweg, dus ik wil vooraf goed zien wat er speelt. Gaat het om een goot die lekt of overloopt, een lek in je dak of pannen die los liggen, stuur dan een foto van je dak vanaf de straat, of van de natte plek als het binnen lekt, via WhatsApp. Dan zeg ik eerlijk wat ik zie en welke dag ik kan komen." },
 ];
+// 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
+const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
 // Gestructureerde gegevens: het werkgebied als verzameling, met alle plaatspagina's (zoals bij /kennisbank/ en /diensten/).
 const lijstSchema = {
@@ -143,7 +145,7 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
         {faq.map((f) => (
           <details>
             <summary>{f.v}</summary>
-            <p>{f.a}</p>
+            <p>{metBelLink(f.a).map((deel, i) => (<>{i > 0 && <a href={telHref}>{SITE.telefoonWeergave}</a>}{deel}</>))}</p>
           </details>
         ))}
       </div>
