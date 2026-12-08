@@ -352,8 +352,9 @@ export const DIENSTEN: Dienst[] = [
     h1: "Rot dakbeschot vervangen onder het platte dak van je schuur, garage of aanbouw",
     kort: "Zacht of rot hout onder de dakbedekking van je schuur, garage of aanbouw vervangen, en het dak weer dicht.",
     metaTitle: "Rot dakbeschot vervangen (plat dak) | Spoed Dak Service",
+    // 08-12-2026 ronde 3: omschrijving korter dan 150 tekens (scan 08-12: 165 tot 168 tekens, Google kapt af).
     metaDescription:
-      "Veert het platte dak van je schuur, garage of aanbouw, of is het hout eronder zacht? Dan vervang ik het rotte dakbeschot en maak ik het dak weer dicht. Stuur een foto.",
+      "Veert het platte dak van je schuur, garage of aanbouw? Dan vervang ik het rotte dakbeschot en maak ik het dak weer dicht. Stuur een foto.",
     icoon: "🪵",
     geenAfbeelding: true,
     // 01-12-2026 ronde 2: ook golfplaten en dakplaten, bij een schuur, garage of aanbouw.
@@ -550,8 +551,9 @@ export const DIENSTEN: Dienst[] = [
     kort: "Een goot die nog stevig hangt maar op een paar plekken lekt of dun wordt, van binnen gecoat, zodat het water weer in de goot blijft.",
     // 05-12-2026 ronde 1: titel zoals mensen zoeken ('dakgoot coaten' 201, 'zinken dakgoot coaten' 111 en 'dakgoot laten coaten' 83 vertoningen; pagina 1403 vertoningen op plek 68,9, 0 kliks; titel nooit aangepast).
     metaTitle: "Dakgoot laten coaten: zinken goot of bakgoot | Spoed Dak Service",
+    // 08-12-2026 ronde 3: omschrijving korter dan 150 tekens (scan 08-12: 165 tot 168 tekens, Google kapt af).
     metaDescription:
-      "Lekt je zinken goot of bakgoot op een paar plekken, of wordt het zink dun? Vaak kan hij van binnen gecoat worden in plaats van vervangen. Stuur een foto voor de prijs.",
+      "Lekt je zinken goot of bakgoot op een paar plekken, of wordt het zink dun? Vaak kan hij van binnen gecoat worden. Stuur een foto voor de prijs.",
     icoon: "🛠",
     geenAfbeelding: true,
     fotos: ["973b86"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
@@ -595,8 +597,9 @@ export const DIENSTEN: Dienst[] = [
     kort: "Lekt je zinken goot of bakgoot bij een naad, een hoek of de uitloop? Vaak is opnieuw solderen genoeg en hoeft de goot er niet uit.",
     // 06-12-2026 ronde 1: titel met 'naad' ('zinken dakgoot lekt op naad' 178 vertoningen op plek 75,4; pagina 509 vertoningen op plek 48), en anders dan de uitleg 'Zinken dakgoot lekt'.
     metaTitle: "Lekke naad in zinken dakgoot solderen | Spoed Dak Service",
+    // 08-12-2026 ronde 3: omschrijving korter dan 150 tekens (scan 08-12: 165 tot 168 tekens, Google kapt af).
     metaDescription:
-      "Lekt je zinken dakgoot of bakgoot bij een naad, een hoek of de uitloop? Vaak is opnieuw solderen genoeg en hoeft de goot er niet uit. Stuur een foto voor de prijs.",
+      "Lekt je zinken dakgoot of bakgoot bij een naad, een hoek of de uitloop? Vaak is opnieuw solderen genoeg. Stuur een foto voor de prijs.",
     icoon: "🛠",
     // 07-12-2026 ronde 1: echte foto's van Rens, alleen waar het bijschrift bij zink past: ae9944 (zinken goot met staand water, waar het zink dun wordt) en ce4ab5 (zinken afdekking langs de dakrand, voor de zinken dakjes). De pagina toonde nog geen eigen foto.
     fotos: ["ae9944", "ce4ab5"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
