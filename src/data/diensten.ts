@@ -383,7 +383,8 @@ export const DIENSTEN: Dienst[] = [
     titel: "Golfplaten en dakplaten vervangen",
     h1: "Golfplaten of dakplaten vervangen op je schuur, carport of aanbouw",
     kort: "Brosse, gescheurde of lekkende golfplaten, lichtplaten en dakplaten eraf, nieuwe platen erop en strak vastgeschroefd.",
-    metaTitle: "Golfplaten en dakplaten vervangen | Spoed Dak Service",
+    // 08-12-2026 ronde 4: titel in de woorden waarop gezocht wordt ('golfplaten dak vervangen' 111 en 'golfplaten dak' 109 vertoningen rond plek 64; dienstpagina maar 32 vertoningen). Titel nooit eerder aangepast. Kop, omschrijving en vragen blijven.
+    metaTitle: "Golfplaten dak vervangen | Spoed Dak Service",
     metaDescription: "Lekkende of brosse golfplaten op je schuur, carport of aanbouw? Ik leg nieuwe platen en schroef ze strak vast. Stuur een foto, je hoort de prijs vooraf.",
     icoon: "🔩",
     vanafPrijs: "stuur een foto",
