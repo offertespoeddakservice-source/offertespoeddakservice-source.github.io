@@ -477,6 +477,8 @@ const schema = [
     provider: { "@type": "RoofingContractor", "@id": `${SITE.url}/#bedrijf`, name: SITE.bedrijfsnaam, telephone: `+${SITE.telefoonE164}` },
     areaServed: dorpenOpPagina.length > 0 ? [stadAreaServed, ...dorpenOpPagina.map((naam) => ({ "@type": "Place", name: naam }))] : stadAreaServed,
     url: `${SITE.url}${path}/`,
+    // 09-12-2026 ronde 3: verwijzing naar dezelfde dienst op de dienstpagina (vast @id sinds tip 7 van deze ronde), zodat Google en AI zien dat deze klus in deze plaats bij die dienst hoort. Geen eigen @id en geen andere naam.
+    ...(!d.verborgen ? { isRelatedTo: { "@id": `${SITE.url}/diensten/${d.slug}/#dienst` } } : {}),
   },
   {
     "@context": "https://schema.org",
