@@ -1225,7 +1225,8 @@ export const DIENSTEN: Dienst[] = [
     vanafPrijs: "vaste prijs vooraf",
     h1: "Vogelwering onder je pannen en zonnepanelen",
     kort: "Nette vogelwering tegen schade aan panlatten, isolatie en kabels.",
-    metaTitle: "Vogelwering dak & zonnepanelen Den Bosch | Spoed Dak Service",
+    // 09-12-2026 ronde 2: titel zonder 'Den Bosch' (die plaats is voor de pagina's over Den Bosch, net als de omschrijvingen op 30-11 en 06-12) en zonder '&'. Titel nooit eerder aangepast. Kop, omschrijving, vragen en tekst blijven.
+    metaTitle: "Vogelwering onder pannen en zonnepanelen | Spoed Dak Service",
     // 05-12-2026 ronde 3: omschrijving gelijk aan de inleiding van 29-11 (standaard kunststof, het liefst buiten het broedseizoen), zonder de stellige zin 'Voorkomt schade'. 'Regio Den Bosch' blijft (reden van afkeuren op 02-12).
     metaDescription:
       "Kunststof vogelwering onder je dakpannen of rond je zonnepanelen, in de regio Den Bosch. Het liefst in de herfst of winter, buiten het broedseizoen. Stuur een foto, je hoort vooraf de prijs.",
