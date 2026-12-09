@@ -462,7 +462,8 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
         </div>
         <p style="margin-top:18px; max-width:760px;">Staat je vraag er niet bij? Stuur me een appje met een foto via <a href={waHref(`Hallo, ik heb een vraag over ${d.titel.toLowerCase()}.`)}>WhatsApp</a> of bel <a href={telHref}>{SITE.telefoonWeergave}</a>, dan kijk ik met je mee.</p>
         {/* 07-12-2026 ronde 4: de bestaande WhatsApp- en belknop direct onder de vragen (dienstpagina's 0 tikken sinds 25-11). Niet bij dakgoot repareren of vervangen, die krijgt in deze ronde een nieuwe vraag. De knoppen zelf veranderen niet. */}
-        {!d.verborgen && d.slug !== "dakgoot-vervangen" && (
+        {/* 09-12-2026 ronde 2: ook bij dakgoot repareren of vervangen. De uitzondering van 07-12 was alleen voor die nacht (les 250). De knoppen zelf veranderen niet. */}
+        {!d.verborgen && (
           <div class="btn-row" style="margin-top:12px;">
             <a class="btn btn--wa" href={waHref(`Hallo, ik heb een vraag over ${d.titel.toLowerCase()}. Ik stuur een foto mee.`)}>WhatsApp een foto</a>
             <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
