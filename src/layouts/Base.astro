@@ -284,8 +284,9 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
             Je krijgt mij, Rens, meteen aan de lijn. Twijfel je of je dak nog goed is? Vraag de <strong>Dak-APK</strong> aan: binnen een dagdeel een compleet keuringsrapport met foto's, voor {apkPrijs}.
           </p>
         )}
+        {/* 09-12-2026 ronde 2: linktekst in de woorden van de eigen doelpagina, zodat /spoed/, de dienst daklekkage en de dienst platte daken niet met hun eigen links concurreren (les 252). */}
         {huidigPad !== "/spoed/" && (
-          <p class="lead" style="margin: 0 auto 24px; color:#c2d2e3;"><strong>Lekt het nu?</strong> Op de <a href="/spoed/" style="color:#ffb486;">spoedpagina</a> lees je wat je meteen zelf kunt doen.</p>
+          <p class="lead" style="margin: 0 auto 24px; color:#c2d2e3;"><strong>Lekt het nu?</strong> Wat je meteen zelf kunt doen, lees je bij <a href="/spoed/" style="color:#ffb486;">spoed bij daklekkage</a>.</p>
         )}
         {/* 24-11-2026 ronde 3: link naar de echte foto's van mijn werk (25 binnenkomende links). */}
         {huidigPad !== "/mijn-werk/" && (
@@ -318,7 +319,8 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
             <ul>
               <li><a href="/spoed/">Spoed / lekkage nu</a></li>
               <li><a href="/diensten/goten-reinigen/">Goten reinigen</a></li>
-              <li><a href="/diensten/daklekkage/">Daklekkage &amp; spoed</a></li>
+              {/* 09-12-2026 ronde 2: linktekst in de woorden van de eigen doelpagina, zodat /spoed/, de dienst daklekkage en de dienst platte daken niet met hun eigen links concurreren (les 252). */}
+              <li><a href="/diensten/daklekkage/">Daklekkage repareren</a></li>
               <li><a href="/diensten/dakreparatie/">Spoed dakreparatie</a></li>
               <li><a href="/diensten/dakpannen-vervangen/">Dakpannen vervangen</a></li>
               <li><a href="/diensten/platte-daken/">Platte daken (EPDM)</a></li>
@@ -392,7 +394,8 @@ const schemas = [businessSchema, websiteSchema, ...(breadcrumbSchema ? [breadcru
               <li><a href="/kennisbank/lekkage-huurhuis/">Lekkage in een huurhuis</a></li>
               <li><a href="/kennisbank/nieuw-dak-lekt/">Nieuw dak lekt al</a></li>
               <li><a href="/kennisbank/huis-gekocht-dak-lekt/">Huis gekocht en het dak lekt</a></li>
-              <li><a href="/kennisbank/plat-dak-vervangen-of-repareren/">Plat dak lekt</a></li>
+              {/* 09-12-2026 ronde 2: linktekst in de woorden van de eigen doelpagina, zodat /spoed/, de dienst daklekkage en de dienst platte daken niet met hun eigen links concurreren (les 252). */}
+              <li><a href="/kennisbank/plat-dak-vervangen-of-repareren/">Dakbedekking vervangen of repareren?</a></li>
               <li><a href="/kennisbank/epdm-dak-lekt/">EPDM-dak lekt</a></li>
               <li><a href="/kennisbank/daktrim-lekt/">Plat dak lekt langs de rand</a></li>
               <li><a href="/kennisbank/dakleer-repareren/">Dakleer repareren</a></li>
