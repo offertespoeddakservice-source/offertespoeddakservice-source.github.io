@@ -58,6 +58,8 @@ const faqSchema = d.faq.length
   : null;
 const schema = faqSchema ? [serviceSchema, faqSchema] : serviceSchema;
 const andere = DIENSTEN.filter((x) => x.slug !== d.slug && !x.verborgen);
+// 09-12-2026 ronde 5: op deze twaalf dienstpagina's (vannacht niet veranderd) tonen de kaarten onder 'Andere diensten' geen korte dienstzin meer. Die zin stond op alle 23 dienstpagina's gelijk; op de plaatspagina's is hij om dezelfde reden op 04-12 weggehaald. De andere dienstpagina's houden hem als vergelijking.
+const ZONDER_KORT = new Set(["daklekkage", "stormschade", "nokvorsten-vervangen", "kilgoot-repareren", "regenpijp-vervangen", "dakdoorvoer", "dakraam-lekkage", "dakgoot-coaten", "dakgoot-solderen", "dakbeschot-vervangen", "dakrenovatie", "goten-reinigen"]);
 // Verborgen diensten hebben geen pagina's per plaats (die worden niet gebouwd), dus ook geen knoppen ernaartoe.
 const matrixVoorDienst = d.verborgen ? [] : MATRIX.filter((c) => c.dienst === d.slug)
   .map((c) => getPlaats(c.plaats))
@@ -510,7 +512,7 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
           <a class="card" href={`/diensten/${x.slug}/`}>
             <DienstIcon slug={x.slug} />
             <h3>{x.titel}</h3>
-            <p>{x.kort}</p>
+            {!ZONDER_KORT.has(d.slug) && <p>{x.kort}</p>}
           </a>
         ))}
       </div>
