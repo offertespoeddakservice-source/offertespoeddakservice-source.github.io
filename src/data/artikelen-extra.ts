@@ -1822,7 +1822,8 @@ export const ARTIKELEN_EXTRA: Artikel[] = [
     titel: `Lekt het sinds de buren hun dak lieten doen?`,
     h1: `Lekt het bij jou sinds er aan het dak van de buren is gewerkt?`,
     metaTitle: `Lekkage na dakwerk bij de buren | Spoed Dak Service`,
-    metaDescription: `Lekt het bij jou sinds de buren een nieuw dak, een nieuwe goot of zonnepanelen kregen? Vaak zit het op de grens of bij een pan waar iemand op stond. Zo pak je het aan.`,
+    // 09-12-2026 ronde 1: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 09-12: 168 tot 170 tekens).
+    metaDescription: `Lekt het sinds de buren een nieuw dak, goot of zonnepanelen kregen? Vaak zit het op de grens of bij een pan waar iemand op stond. Zo pak je het aan.`,
     intro: `De buren hebben hun dak laten vernieuwen, een nieuwe goot gekregen of zonnepanelen laten leggen, en kort daarna lekt het bij jou. Dat is geen toeval: in een rij huizen liggen de daken tegen elkaar aan, en wie bij de buren werkt, komt vaak ook aan de rand van jouw dak. Hieronder lees je waar het dan meestal lekt, hoe je ziet of het met dat werk te maken heeft en hoe je het met de buren regelt.`,
     secties: [
       { kop: `Lekt het nu? Eerst dit`, tekst: [

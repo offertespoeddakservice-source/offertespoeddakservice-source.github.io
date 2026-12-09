@@ -253,7 +253,8 @@ export const ARTIKELEN_EXTRA_2: Artikel[] = [
     titel: `Pannendak van je schuur lekt`,
     h1: `Het pannendak van je schuur, garage of oude stal lekt: waar zit het?`,
     metaTitle: `Pannendak van schuur of garage lekt | Spoed Dak Service`,
-    metaDescription: `Lekt het pannendak van je schuur, garage of oude stal? Vaak ligt er geen folie onder en zit het in een gebroken pan, de nok of een rotte panlat. Zo zie je wat het is.`,
+    // 09-12-2026 ronde 1: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 09-12: 168 tot 170 tekens).
+    metaDescription: `Lekt het pannendak van je schuur, garage of oude stal? Vaak ligt er geen folie onder en zit het in een gebroken pan, de nok of een rotte panlat.`,
     intro: `Veel schuren, garages en oude stallen hebben een schuin dak met pannen, net als een huis. Alleen is zo'n dak vaak eenvoudiger gebouwd: de pannen liggen direct op de latten, zonder folie of planken eronder. Van binnen kijk je zo tegen de onderkant van de pannen aan. Lekt het, dan druppelt het meteen op je fiets, je gereedschap of je voorraad. Hieronder lees je hoe zo'n dak in elkaar zit, waar het meestal lekt en wat eraan te doen is.`,
     secties: [
       { kop: `Lekt het nu? Eerst dit`, tekst: [

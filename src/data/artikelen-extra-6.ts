@@ -697,7 +697,8 @@ export const ARTIKELEN_EXTRA_6: Artikel[] = [
     titel: `Vochtplek in de hoek van je plafond?`,
     h1: `Vochtplek of schimmel in de hoek van je plafond: daklek of koudebrug?`,
     metaTitle: `Vochtplek in de hoek: lek of koudebrug? | Spoed Dak Service`,
-    metaDescription: `Grijze of zwarte plek in de hoek van je plafond, bij de buitenmuur? In de winter is het vaak condens in een koude hoek, soms een lek bij de goot. Zo zie je het verschil.`,
+    // 09-12-2026 ronde 1: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 09-12: 168 tot 170 tekens).
+    metaDescription: `Grijze of zwarte plek in de hoek van je plafond bij de buitenmuur? In de winter vaak condens, soms een lek bij de goot. Zo zie je het verschil.`,
     intro: `In de winter krijg je hem soms ineens: een grijze waas, zwarte puntjes of een vochtige plek in de hoek van het plafond, precies waar het plafond de buitenmuur raakt. Vaak in een slaapkamer boven, of in een kamer waar de was droogt. Dan wil je weten: lekt mijn dak, of is het iets anders? Meestal is het een koude hoek waar vocht uit het huis neerslaat. Soms komt het echt van buiten, van de goot, de dakrand of de onderste rij pannen. Hieronder lees je hoe je het verschil ziet en wat je doet.`,
     secties: [
       { kop: `Twee oorzaken die op elkaar lijken`, tekst: [
