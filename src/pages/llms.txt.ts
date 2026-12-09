@@ -132,6 +132,8 @@ export const GET: APIRoute = () => {
     "- Ook bekend als: Spoed Dak, Spoeddakservice",
     `- E-mail: ${SITE.email}`,
     "- Bereikbaar: dag en nacht (24/7), ook in het weekend, voor bellen en WhatsApp",
+    // 09-12-2026 ronde 1: de feestdagen, in dezelfde woorden als de vraag op /spoed/. Geen bedrag, geen toeslag, geen nieuwe belofte.
+    `- Rond kerst en oud en nieuw: ook dan kun je bij een lek, stormschade of vuurwerkschade bellen of appen. Kan het veilig wachten, dan wordt het na de feestdagen ingepland. Wat je meteen zelf doet: ${u}/spoed/`,
     `- KvK: ${SITE.kvk}`,
     `- Bedrijfsaansprakelijk verzekerd`,
     `- Reviews: ${String(SITE.reviews.score).replace(".", ",")} op Werkspot (${SITE.reviews.werkspotAantal} reviews): ${SITE.werkspotUrl}`,
