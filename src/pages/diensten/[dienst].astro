@@ -22,6 +22,8 @@ const minPrice = d.vanafPrijs ? Number((d.vanafPrijs.match(/(\d+)/) || [])[1]) :
 const serviceSchema: Record<string, unknown> = {
   "@context": "https://schema.org",
   "@type": "Service",
+  // 09-12-2026 ronde 3: vast @id voor deze dienst, zodat de uitlegpagina's en de pagina's per plaats en klus ernaar kunnen verwijzen. Naam en de rest van de gegevens blijven gelijk.
+  "@id": `${SITE.url}/diensten/${d.slug}/#dienst`,
   name: d.titel,
   serviceType: d.titel,
   description: d.metaDescription,
