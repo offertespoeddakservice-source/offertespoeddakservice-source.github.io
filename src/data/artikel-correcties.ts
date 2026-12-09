@@ -58,7 +58,11 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "kerstverlichting-dakgoot": { metaTitle: "Kerstverlichting aan je dakgoot zonder schade ophangen | Spoed Dak Service", dienst: { label: "Bekijk: je dakgoot eerst laten leegmaken", href: "/diensten/goten-reinigen/" } },
   "lekkage-warmtepomp-of-airco": { dienst: { label: "Bekijk: lek bij je warmtepomp op het platte dak laten dichtmaken", href: "/diensten/platte-daken/" } },
   "ijspegels-aan-dakgoot": { metaTitle: "IJspegels aan je dakgoot: volle goot of lek? | Spoed Dak Service" },
-  "lekkage-badkamer-plafond": { metaTitle: "Lekkage badkamerplafond: dak of condens? | Spoed Dak Service" },
+  // 09-12-2026 ronde 2: kortere omschrijving voor Google (scan: 169 tot 172 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "lekkage-badkamer-plafond": { metaTitle: "Lekkage badkamerplafond: dak of condens? | Spoed Dak Service", metaDescription: "Natte plek of druppels op je badkamerplafond? Vaak is het condens of water uit de afzuigpijp, soms het dak of een dakraam. Zo zie je het verschil." },
+  // 09-12-2026 ronde 2: kortere omschrijving voor Google (scan: 169 tot 172 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "lekdetectie-daklek": { metaDescription: "Twijfel je over lekdetectie met een warmtecamera? Bij een daklek vindt een dakdekker de plek meestal op het oog, op zolder en op het dak. Zo zit het." },
+  "dak-lekt-leegstaand-huis": { metaDescription: "Lekt het dak van een huis dat leeg staat, na een verhuizing of bij verkoop? Zo houd je het droog, regel je het op afstand en kijk je naar je verzekering." },
   // 05-12-2026 ronde 5: knop in de woorden van de lezer onder drie pannenartikelen met kliks maar 0 tikken (vorstschade 3, poreuze pannen 5, welke dakpan 4). Label begint met Bekijk:. Titels en tekst blijven.
   "vorstschade-dakpannen": { metaTitle: "Vorstschade dakpannen: schilfers in je goot? | Spoed Dak Service", dienst: { label: "Bekijk: gescheurde of afgeschilferde pannen laten vervangen", href: "/diensten/dakpannen-vervangen/" } },
   "poreuze-dakpannen": { dienst: { label: "Bekijk: poreuze pannen laten vervangen", href: "/diensten/dakpannen-vervangen/" } },
@@ -303,6 +307,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   // 02-12-2026 ronde 2: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
   "lekkage-bij-schoorsteen": {
     metaTitle: "Lekkage bij schoorsteen: waar zit het? | Spoed Dak Service",
+    // 09-12-2026 ronde 2: kortere omschrijving voor Google (scan: 169 tot 172 tekens, Google kapt af). Zonder 'de kop van de schoorsteen', want aan de stenen werkt Rens niet. Titel, kop en tekst blijven.
+    metaDescription: "Lekt het bij je schoorsteen? Meestal zit het in het lood rond de voet of in een pan die is verschoven. Zo herken je het en zo pak ik het aan.",
     secties: [
       { kop: "Lekt het nu? Eerst dit", tekst: [
         'Zet een emmer neer, leg handdoeken en maak een foto van de natte plek. Ga niet zelf het dak op. Stuur de foto via WhatsApp of bel me, of kijk bij <a href="/spoed/">spoed</a> wat je nu zelf kunt doen.',
