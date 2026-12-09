@@ -175,6 +175,7 @@ const plaatsFotos = ["f9152c", "173c1a", "973b86"]
 const zichtbareTekst = [p.lokaal, p.extra ?? '', ...p.wijken, ...faq.map((f) => `${f.v} ${f.a}`)].join(' ');
 const dorpenOpPagina = (DORPEN_PER_PLAATS[p.slug] ?? []).filter((naam) => zichtbareTekst.includes(naam));
 
+// 09-12-2026 ronde 5: elke klus in hasOfferCatalog verwijst met isRelatedTo naar het vaste @id van de dienstpagina (tip 37 en 41 van ronde 3). Geen eigen @id en geen andere naam. matrixVoorPlaats laat verborgen diensten al weg.
 const schema = [
   {
     "@context": "https://schema.org",
@@ -185,7 +186,7 @@ const schema = [
     provider: { "@type": "RoofingContractor", "@id": `${SITE.url}/#bedrijf`, name: SITE.bedrijfsnaam, telephone: `+${SITE.telefoonE164}` },
     areaServed: dorpenOpPagina.length > 0 ? [areaServed, ...dorpenOpPagina.map((naam) => ({ "@type": "Place", name: naam }))] : areaServed,
     url: `${SITE.url}/werkgebied/${p.slug}/`,
-    ...(matrixVoorPlaats.length > 0 ? { hasOfferCatalog: { "@type": "OfferCatalog", name: `Dakwerk in ${p.naam}`, itemListElement: matrixVoorPlaats.map((d) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: `${klusNaam(d!)} in ${p.naam}`, description: `${KLUS_OMSCHRIJVING[d!.slug] ?? klusNaam(d!)} ${p.slug === "den-bosch" ? "in de hele stad en de dorpen eromheen" : `in ${p.naam} en omgeving`}, door Spoed Dak Service uit 's-Hertogenbosch.`, url:`${SITE.url}/werkgebied/${p.slug}/${d!.slug}/` } })) } } : {}),
+    ...(matrixVoorPlaats.length > 0 ? { hasOfferCatalog: { "@type": "OfferCatalog", name: `Dakwerk in ${p.naam}`, itemListElement: matrixVoorPlaats.map((d) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: `${klusNaam(d!)} in ${p.naam}`, description: `${KLUS_OMSCHRIJVING[d!.slug] ?? klusNaam(d!)} ${p.slug === "den-bosch" ? "in de hele stad en de dorpen eromheen" : `in ${p.naam} en omgeving`}, door Spoed Dak Service uit 's-Hertogenbosch.`, url:`${SITE.url}/werkgebied/${p.slug}/${d!.slug}/`, isRelatedTo: { "@id": `${SITE.url}/diensten/${d!.slug}/#dienst` } } })) } } : {}),
   },
   {
     "@context": "https://schema.org",
