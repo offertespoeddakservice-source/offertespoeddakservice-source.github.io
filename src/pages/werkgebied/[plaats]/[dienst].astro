@@ -47,6 +47,8 @@ const REPARATIE_H1: Record<string, string> = {
 const STORM_H1_PLAATSEN = ["oss", "rosmalen", "berlicum", "vlijmen", "drunen", "boxtel", "schijndel", "heusden", "sint-michielsgestel", "oisterwijk", "waalwijk", "veghel", "den-bosch", "vught"];
 // 30-11-2026 ronde 2: kop (h1) van dakrenovatie in Waalwijk gelijk aan de titel voor Google ('dakrenovatie waalwijk' 90 vertoningen op plek 36,2, pagina 207 op plek 49,6, 0 kliks). Kop nooit aangepast. De h2 eronder blijft.
 const RENOVATIE_H1: Record<string, string> = { waalwijk: "Dakrenovatie in Waalwijk: oude betonpannen en nok" };
+// 09-12-2026 ronde 1: kop van dakgoot schoonmaken in Den Bosch met de officiële naam, gelijk aan de titel voor Google sinds 01-12 ('dakgoot schoonmaken den bosch' 533 vertoningen op plek 51, de pagina staat na zes weken nog niet in Search Console). Titel, omschrijving en vragen blijven.
+const GOOT_SCHOON_H1: Record<string, string> = { "den-bosch": "Dakgoot schoonmaken in Den Bosch ('s-Hertogenbosch)" };
 const h1 =d.slug === "daklekkage" && LEK_H1_PLAATSEN.includes(p.slug)
   ? `Daklekkage in ${p.naam}: lek opsporen en repareren`
   : d.slug === "dakgoot-vervangen" && GOOT_H1_PLAATSEN.includes(p.slug)
@@ -57,7 +59,7 @@ const h1 =d.slug === "daklekkage" && LEK_H1_PLAATSEN.includes(p.slug)
         ? `Stormschade aan je dak in ${p.naam}: afdekken en herstellen`
         : d.slug === "dakrenovatie" && RENOVATIE_H1[p.slug]
           ? RENOVATIE_H1[p.slug]
-          : kop;
+          : d.slug === "goten-reinigen" && GOOT_SCHOON_H1[p.slug] ? GOOT_SCHOON_H1[p.slug] : kop;
 // Titel en omschrijving per dienst waar de standaardzin niet goed loopt; de andere diensten houden de standaard.
 const gotenPrijs = PRIJZEN.find((r) => r.sleutel === "goot_reinigen")?.prijs ?? "";
 const metaTitelPerDienst: Record<string, string> = {
