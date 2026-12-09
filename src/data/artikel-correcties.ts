@@ -224,7 +224,9 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
   },
   // 03-12-2026 ronde 4: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt, en met links naar dakreparatie in de thuisbasis. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
+  // 09-12-2026 ronde 4: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 09-12: 163 tot 165 tekens). Titel, kop en tekst blijven.
   "lekkage-muur-buren": {
+    metaDescription: "Nat op zolder langs de muur met de buren? In een rijtjeshuis zit het lek vaak op de grens: bij de pannen, de nok of de goot. Zo zoek je het.",
     secties: [
       { kop: `Zo herken je het`, tekst: [
         `Kijk na een flinke bui op zolder langs de muur met de buren. Zie je een donkere strook op de stenen, een natte plek op de vloer vlak langs die muur of een kring op het plafond van de kamer eronder, dan komt het water vaak van boven die muur. Wordt het alleen nat bij wind uit één richting, dan waait de regen ergens onder een pan of een strook door.`,
@@ -255,12 +257,14 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
   },
   // 05-12-2026 ronde 5: knop onder schimmel op zolder, lek na dagen regen, water in de meterkast, lek bij hevige regen en dakdekker of loodgieter in de woorden van wie een lek heeft (samen ruim 1000 vertoningen en 12 kliks, 0 tikken). Het label begint met Bekijk:. Titels en tekst blijven.
-  "dak-lekt-bij-hevige-regen": { metaDescription: "Lekt je dak alleen bij hevige regen of een stortbui? Meestal kan het water dan niet snel genoeg weg bij de goot, een kilgoot, de afvoer van een plat dak of een dakraam.", dienst: { label: "Bekijk: lek bij hevige regen laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  // 09-12-2026 ronde 4: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 09-12: 163 tot 165 tekens). Titel, kop en tekst blijven.
+  "dak-lekt-bij-hevige-regen": { metaDescription: "Lekt je dak alleen bij hevige regen? Meestal kan het water dan niet weg bij de goot, een kilgoot, de afvoer van een plat dak of een dakraam.", dienst: { label: "Bekijk: lek bij hevige regen laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "schimmel-op-zolder": { dienst: { label: "Bekijk: lek op zolder laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "dak-lekt-na-dagen-regen": { dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lekkage-meterkast-bij-regen": { dienst: { label: "Bekijk: lek boven je meterkast laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lekkage-dakdekker-of-loodgieter": { dienst: { label: "Bekijk: lek in je dak laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
-  "bakgoot-lekt": { dienst: { label: "Bekijk: bakgoot repareren", href: "/diensten/bakgoot-repareren/" } },
+  // 09-12-2026 ronde 4: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 09-12: 163 tot 165 tekens). Titel, kop en tekst blijven.
+  "bakgoot-lekt": { dienst: { label: "Bekijk: bakgoot repareren", href: "/diensten/bakgoot-repareren/" }, metaDescription: "Een bakgoot ligt in de rand van het dak. Lekt hij, dan komt het water vaak binnen, bovenin de buitenmuur. Zo herken je het en dit doe je eraan." },
   "dak-lekt-bij-harde-wind": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" } },
   // 02-12-2026 ronde 5: secties via de correctie, met 'Bij jou in de buurt' zonder ervaring per wijk die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts, en de prijs komt via inclBtw uit prijzen.ts.
   "dakpannen-vastzetten-tegen-storm": {
