@@ -490,6 +490,11 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   // 08-12-2026 ronde 4: echte foto's van Rens (alleen uit fotos.ts, door Rens met Ja goedgekeurd) bij twee uitlegpagina's zonder foto, alleen waar het bijschrift past: 31e323 (verschoven pan, van beneden bijna niet te zien) en f9152c (kapotte pan bij de nok, op afstand lijkt het dak in orde) bij foto's van je dak maken, f9152c bij lekkage in een huurhuis.
   "foto-van-je-dak-maken": ["31e323", "f9152c"],
   "lekkage-huurhuis": ["f9152c"],
+  // 09-12-2026 ronde 3: echte foto's van Rens (uit fotos.ts, door Rens met Ja goedgekeurd) bij vier uitlegpagina's zonder foto, alleen waar het bijschrift past. Dit is de rest van tip 27 van 08-12 ronde 2, die alleen op 'niet uitdrukkelijk goedgekeurd' strandde, plus water dat over de goot spat.
+  "lekkage-tijdens-vakantie": ["31e323"],
+  "daklek-bij-je-ouders": ["f9152c"],
+  "dakgoot-vervangen-rijtjeshuis": ["ae9944"],
+  "water-spat-over-dakgoot": ["ae9944"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
