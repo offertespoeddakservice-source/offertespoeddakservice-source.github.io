@@ -204,7 +204,8 @@ const schema = [
   servicePhone: { "@type": "ContactPoint", telephone: `+${SITE.telefoonE164}`, contactType: "customer service", availableLanguage: ["nl"], hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" } },
 };
 // 07-12-2026 ronde 2: de drie echte foto's die op deze plaatspagina staan (plaatsFotos), ook in de gegevens voor Google en AI, met Rens als maker, net als op /mijn-werk/. Geen plaats of adres bij de foto's.
-(schema[0] as Record<string, unknown>).image = plaatsFotos.map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f).map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` } }));
+// 10-12-2026 ronde 1: creditText en copyrightNotice bij de echte foto's (melding Search Console 09-12 'Metadata van afbeelding'). Geen license, want er is geen licentiepagina.
+(schema[0] as Record<string, unknown>).image = plaatsFotos.map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f).map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` }, creditText: SITE.bedrijfsnaam, copyrightNotice: `© ${SITE.bedrijfsnaam}` }));
 ---
 
 <Base

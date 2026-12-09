@@ -94,7 +94,8 @@ const spoedSchema = {
     availableLanguage: { "@type": "Language", name: "Nederlands", alternateName: "nl" },
     servicePhone: { "@type": "ContactPoint", telephone: `+${SITE.telefoonE164}`, contactType: "customer service", availableLanguage: ["nl"], hoursAvailable: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" } },
   },
-  ...(spoedFotos.length ? { image: spoedFotos.map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` } })) } : {}),
+  // 10-12-2026 ronde 1: creditText en copyrightNotice bij de echte foto's (melding Search Console 09-12 'Metadata van afbeelding'). Geen license, want er is geen licentiepagina.
+  ...(spoedFotos.length ? { image: spoedFotos.map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` }, creditText: SITE.bedrijfsnaam, copyrightNotice: `© ${SITE.bedrijfsnaam}` })) } : {}),
 };
 // 07-12-2026 ronde 4: de vier stappen 'Dit doe je nu eerst' ook als stappenplan in de gegevens voor Google en AI, letterlijk uit `stappen`. Titel, omschrijving en kop blijven.
 const stappenSchema = {

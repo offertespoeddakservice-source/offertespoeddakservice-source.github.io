@@ -656,7 +656,8 @@ const articleSchema = {
   image: `${SITE.url}/og.png`,
   // 09-12-2026 ronde 2: heeft het artikel een vaste lijst in FOTOS_BESTANDEN, dan staan die (al goedgekeurd en al op de pagina) als ImageObject in de gegevens voor Google en AI, met Rens als maker, net als op de dienst- en plaatspagina's. Op 07-12 en 08-12 als gedaan gemeld, maar niet in de code. Zonder vaste lijst blijft de regel erboven gelden.
   ...(fotoBestanden && fotoBestanden.length > 0
-    ? { image: fotoBestanden.map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f).map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` } })) }
+    // 10-12-2026 ronde 1: creditText en copyrightNotice bij de echte foto's (melding Search Console 09-12 'Metadata van afbeelding'). Geen license, want er is geen licentiepagina.
+    ? { image: fotoBestanden.map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f).map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` }, creditText: SITE.bedrijfsnaam, copyrightNotice: `© ${SITE.bedrijfsnaam}` })) }
     : {}),
   datePublished: a.datum ?? "2026-06-19",
   dateModified: bijgewerkt ?? "2026-06-20",

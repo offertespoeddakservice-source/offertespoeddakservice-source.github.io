@@ -48,7 +48,8 @@ serviceSchema.availableChannel = {
 };
 // 07-12-2026 ronde 2: de echte foto's die onderaan deze dienstpagina staan (veld fotos in diensten.ts), ook in de gegevens voor Google en AI, met Rens als maker, net als op /mijn-werk/ sinds 01-12. Alleen foto's uit fotos.ts. Niet bij dakgoot-solderen, dat in ronde 1 van vannacht zijn foto's kreeg.
 const dienstFotos = !d.verborgen && d.slug !== "dakgoot-solderen" && d.fotos ? d.fotos.map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f) : [];
-if (dienstFotos.length) serviceSchema.image = dienstFotos.map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` } }));
+// 10-12-2026 ronde 1: creditText en copyrightNotice bij de echte foto's (melding Search Console 09-12 'Metadata van afbeelding'). Geen license, want er is geen licentiepagina.
+if (dienstFotos.length) serviceSchema.image = dienstFotos.map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` }, creditText: SITE.bedrijfsnaam, copyrightNotice: `© ${SITE.bedrijfsnaam}` }));
 const faqSchema = d.faq.length
   ? {
       "@context": "https://schema.org",
