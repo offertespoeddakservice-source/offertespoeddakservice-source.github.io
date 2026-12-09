@@ -403,6 +403,48 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `We delen één regenpijp met de buren. Moet die ook nieuw?`, a: `Niet altijd. Is de regenpijp nog heel en loopt het water goed weg, dan sluit de nieuwe goot er gewoon op aan. Is hij gescheurd of zit hij los, dan kan hij in dezelfde keer mee. Ook dan hoor je vooraf wat het kost.` },
     ],
   },
+  // 09-12-2026 ronde 3: nieuw artikel, een lekkende dakopbouw ('dakopbouw' stond nog nergens op de site). Lood en loodvervanger bevestigd door Rens (03-11); een opbouw plaatsen, kozijnen en wandbekleding doet hij niet. Koppelen in tip 15.
+  {
+    slug: `dakopbouw-lekt`,
+    datum: `2026-12-09`,
+    titel: `Dakopbouw lekt?`,
+    h1: `Je dakopbouw lekt: bij de aansluiting op de pannen, het platte dak of een kozijn`,
+    metaTitle: `Dakopbouw lekt: waar zit het meestal?`,
+    metaDescription: `Lekt het bij je dakopbouw? Meestal zit het waar de opbouw op het pannendak aansluit, bij de rand van het platte dak of bij een kozijn. Zo vind je het.`,
+    intro: `Een dakopbouw geeft je een extra verdieping bovenop je huis, maar ook een paar nieuwe plekken waar regen naar binnen kan. Lekt het sinds de opbouw erop staat, of pas na een paar jaar, dan zit het meestal op een van drie plekken. Hieronder lees je welke, hoe je ze van binnen en vanaf de straat herkent, en wie je ervoor belt.`,
+    secties: [
+      { kop: `Wat is een dakopbouw?`, tekst: [
+        `Bij een dakopbouw wordt het schuine dak, of een deel ervan, vervangen door een extra verdieping met rechte wanden en meestal een plat dak. Vaak blijft er aan de voor- of achterkant nog een stuk pannendak over, en de opbouw staat daar met zijn wand op of tegen. Juist op die overgangen, waar nieuw tegen oud komt, kan het water een weg naar binnen vinden.`,
+      ] },
+      { kop: `Plek 1: waar de opbouw op de pannen aansluit`, tekst: [
+        `Waar de wand van de opbouw op of tegen het pannendak staat, ligt een strook lood of loodvervanger. Die strook leidt het water dat langs de wand naar beneden loopt over de pannen naar de goot. Is hij te kort, zit de bovenrand niet goed vast tegen de wand of is hij gescheurd, dan loopt het water erachter langs. Binnen zie je dat als een natte plek in de hoek waar de opbouw begint, of op het plafond van de kamer eronder. Lekt het vooral bij regen met wind van die kant, dan is dit de eerste plek om naar te kijken. Lees ook <a href="/kennisbank/lood-op-dak/">lood op je dak lekt</a>.`,
+      ] },
+      { kop: `Plek 2: het platte dak van de opbouw`, tekst: [
+        `Bovenop de opbouw ligt meestal een plat dak. Daar zit een lek vaak bij de afvoer, bij de rand met de daktrim of bij een naad in de dakbedekking. Blijft er na een bui water staan, of zit de afvoer vol blad, dan zoekt het water sneller een weg naar binnen. Je ziet het dan op het plafond van de nieuwe verdieping zelf. Meer hierover lees je bij <a href="/kennisbank/plat-dak-lekt-bij-afvoer/">plat dak lekt bij de afvoer</a> en <a href="/kennisbank/daktrim-lekt/">daktrim lekt</a>.`,
+      ] },
+      { kop: `Plek 3: een kozijn of de bekleding van de wand`, tekst: [
+        `Komt het water binnen rond een raam of deur in de opbouw, of achter de bekleding van de wand, dan komt het vaak niet van het dak. Dan zit het in de aansluiting van het kozijn of in de wand zelf. Kijk of de natte plek precies onder een hoek van het raam zit, en of het vooral nat wordt bij regen die schuin tegen die wand slaat. Dat is werk voor de bouwer van de opbouw of een timmerman, niet voor een dakdekker.`,
+      ] },
+      { kop: `Is de opbouw nog nieuw?`, tekst: [
+        `Is de opbouw pas een paar jaar oud, kijk dan in je contract wat er over lekkage staat, en meld het lek schriftelijk bij de bouwer, met foto's en de datum. Vaak moet de bouwer het dan oplossen. Komt hij niet, of valt het lek buiten wat er in je contract staat, dan kun je een dakdekker laten kijken waar het binnenkomt. Lees ook <a href="/kennisbank/nieuw-dak-lekt/">een nieuw dak dat lekt</a>.`,
+      ] },
+      { kop: `Wat je zelf doet tot er iemand komt`, tekst: [
+        `Zet een emmer of bak onder de druppel en leg handdoeken neer. Druppelt het bij een lamp of stopcontact, zet dan in de meterkast de groep van die kamer uit. Klim niet zelf op het platte dak of op de pannen ernaast. Maak een foto van de natte plek binnen en, vanaf de straat, van de plek waar de opbouw op de pannen staat.`,
+      ] },
+      { kop: `Hoe ik het aanpak`, tekst: [
+        `Een dakopbouw plaats ik zelf niet, maar een lek aan de buitenkant ervan zoek ik wel op. Ik begin bij de aansluiting op de pannen: zit het lood of de loodvervanger strak tegen de wand, en ligt het goed over de pannen? Een losse strook zet ik vast, een strook die op of te kort is vervang ik, meestal met loodvervanger en op wens met echt lood, en de pannen ernaast leg ik weer goed. Daarna kijk ik naar de afvoer en de rand van het platte dak. Zit het lek in een kozijn of in de wand van de opbouw, dan zeg ik dat eerlijk. Zie <a href="/diensten/lood-vervangen/">lood vervangen</a> en <a href="/diensten/daklekkage/">daklekkage repareren</a>.`,
+      ] },
+      { kop: `Wat kost het?`, tekst: [
+        `Dat hangt af van waar het lek zit, hoe lang de aansluiting is en hoe goed ik erbij kan. Een vast bedrag noem ik hier daarom niet. Stuur een foto via WhatsApp, dan hoor je vooraf wat het kost.`,
+      ] },
+    ],
+    dienst: { label: `Bekijk: lood bij een aansluiting laten vastzetten of vervangen`, href: `/diensten/lood-vervangen/` },
+    faq: [
+      { v: `Kan het ook condens zijn in plaats van een lek?`, a: `Ja. In een opbouw wordt het snel warm en vochtig, zeker in een slaapkamer of badkamer. Zitten er op koude ochtenden druppels op het raam, of komt er een vochtplek in een hoek terwijl het al dagen droog is, dan is het eerder condens dan een lek. Wordt het vooral nat tijdens of vlak na regen, dan is een lek waarschijnlijker.` },
+      { v: `Mag ik zelf kit langs de aansluiting smeren?`, a: `Liever niet. Kit op een natte of vuile strook hecht slecht en houdt het water vaak maar kort tegen. Bovendien zie je daarna minder goed waar het lek precies zat. Zet liever een emmer neer en laat de aansluiting nakijken.` },
+      { v: `Moet ik eerst de bouwer bellen, of mag ik jou bellen?`, a: `Is de opbouw nog nieuw en staat er in je contract iets over lekkage, meld het dan eerst bij de bouwer. Komt die niet, of druppelt het 's avonds of in het weekend, dan kun je mij bellen of appen. Ik kijk waar het water binnenkomt en maak foto's die je aan de bouwer kunt laten zien. Je hoort vooraf wat het kost.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -421,4 +463,6 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   "ventilatiebox-lekt-bij-regen": `Druppelt er bij regen water uit een ventiel in je plafond of bij de ventilatiebox op zolder, dan zit het lek meestal op het dak: in de kraag of de doorvoerpan rond de ventilatiebuis. Is het ook nat op koude, droge dagen, dan is het vaker condens in de buis, en dat is werk voor je installateur.`,
   // 08-12-2026 ronde 2: nieuw artikel ('dakgoot vervangen rijtjeshuis' 97 vertoningen op plek 47,2, nog geen pagina die erover gaat). Koppelen in tip 15.
   "dakgoot-vervangen-rijtjeshuis": `Bij een rijtjeshuis kun je meestal alleen je eigen stuk dakgoot laten vervangen. De nieuwe goot sluit op de grens aan op die van de buren, op dezelfde hoogte en met afschot naar de regenpijp. Is de goot van de buren even oud, dan is het vaak slimmer om de hele lengte in één keer te doen. Spreek vooraf af wie wat betaalt.`,
+  // 09-12-2026 ronde 3: nieuw artikel over een lekkende dakopbouw. Koppelen in tip 15.
+  "dakopbouw-lekt": `Lekt je dakopbouw, dan zit het meestal op een van drie plekken: de strook lood of loodvervanger waar de opbouw op de pannen aansluit, de afvoer of rand van het platte dak erbovenop, of een kozijn in de wand. De eerste twee zijn dakwerk. Is de opbouw nog nieuw, meld het lek dan eerst bij de bouwer.`,
 };
