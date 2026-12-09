@@ -249,6 +249,8 @@ export const DIENSTEN: Dienst[] = [
     metaDescription:
       "Dakreparatie met spoed: een losse of kapotte pan, lood dat loslaat of een scheve nokvorst. Eerst maak ik het dicht, daarna herstel ik het netjes. Stuur een foto, je hoort vooraf de prijs.",
     icoon: "🧰",
+    // 09-12-2026 ronde 4: vaste fotolijst, precies de drie foto's die hier nu via de soort pannen staan, zodat ze ook in de gegevens voor Google staan (ook op dakreparatie per plaats). Zichtbaar verandert er niets.
+    fotos: ["31e323", "f9152c", "9edf07"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     intro:
       "Veel daklekkages beginnen klein: een gebroken pan, loslatend lood bij de schoorsteen of een losgewaaide nokvorst. Ik herstel het voordat het een groot probleem wordt, met materiaal dat bij je dak past. Is het spoed, omdat het binnen druppelt of er na een storm iets open ligt? Bel of app me dan meteen. Stuur er een foto bij die je vanaf de straat maakt, dan zie ik vaak al wat er los zit en wat ik mee moet nemen.",
     punten: [
@@ -748,6 +750,8 @@ export const DIENSTEN: Dienst[] = [
     metaDescription:
       "Dakpan gebroken, verschoven of scheef? Ik leg hem recht of vervang hem door een pan die past. Stuur een foto, dan hoor je vooraf wat het kost.",
     icoon: "🧱",
+    // 09-12-2026 ronde 4: vaste fotolijst, precies de drie foto's die hier nu via de soort pannen staan, zodat ze ook in de gegevens voor Google staan. Zichtbaar verandert er niets.
+    fotos: ["31e323", "f9152c", "9edf07"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     intro:
       "Losse of kapotte pannen zijn de meest voorkomende oorzaak van lekkage. Ik vervang gebroken pannen, leg verschoven pannen recht en zorg dat alles weer waterdicht ligt, voordat het een groot probleem wordt.",
     punten: [
@@ -1118,6 +1122,8 @@ export const DIENSTEN: Dienst[] = [
     metaDescription:
       "Oude antenne of schotel op je dak? Ik haal mast, beugel en kabel weg en maak het dak daarna weer dicht. Stuur een foto voor de prijs.",
     icoon: "🧰",
+    // 09-12-2026 ronde 4: echte foto 742508 (schoorsteen met lood rondom), past bij het punt over het lood als er een band om de schoorsteen zat. De pagina toonde nog geen foto.
+    fotos: ["742508"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     geenAfbeelding: true,
     zieOok: [
       { label: "Lood vervangen", href: "/diensten/lood-vervangen/" },
