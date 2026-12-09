@@ -181,6 +181,8 @@ const WAT_PER_DIENST: Record<string, string> = {
 const watZin = WAT_PER_DIENST[d.slug] ?? d.titel.toLowerCase();
 // Knoppen naar de pagina's per plaats: de namen waarop mensen zoeken, net als op de plaatspagina's.
 const KNOP_NAAM: Record<string, string> = { "goten-reinigen": "Dakgoot schoonmaken", "dakgoot-vervangen": "Dakgoot repareren of vervangen", daklekkage: "Daklekkage" };
+// 09-12-2026 ronde 5: het aanbod per plaats ook in de gegevens voor Google en AI, met dezelfde namen en adressen als de knoppen 'Direct naar ... in jouw plaats' onderaan de pagina. Geen eigen @id. Verborgen diensten hebben geen pagina's per plaats (matrixVoorDienst is dan leeg).
+if (!d.verborgen && matrixVoorDienst.length > 0) serviceSchema.hasOfferCatalog = { "@type": "OfferCatalog", name: `${d.titel} per plaats`, itemListElement: matrixVoorDienst.map((p) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: `${KNOP_NAAM[d.slug] ?? d.titel} in ${p!.naam}`, url: `${SITE.url}/werkgebied/${p!.slug}/${d.slug}/` } })) };
 // 18-11-2026 ronde 5: bij de klussen waar het vaak om een lek of schade gaat een regel Spoed in 'In het kort', net als op de plaatspagina's.
 // 29-11-2026 ronde 2: ook windveer vervangen en golfplaten vervangen (een losgewaaide windveer of plaat is na een storm vaak spoed; beide pagina's tonen onderaan al Bellen en WhatsApp). Dezelfde twee staan in de lijst voor hoursAvailable bovenaan.
 const SPOED_DIENSTEN = ["daklekkage", "stormschade", "dakreparatie", "dakraam-lekkage", "lood-vervangen", "nokvorsten-vervangen", "dakdoorvoer", "bakgoot-repareren", "kilgoot-repareren", "windveer-vervangen", "golfplaten-vervangen"];
