@@ -496,6 +496,10 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   "daklek-bij-je-ouders": ["f9152c"],
   "dakgoot-vervangen-rijtjeshuis": ["ae9944"],
   "water-spat-over-dakgoot": ["ae9944"],
+  // 09-12-2026 ronde 4: echte foto's van Rens (uit fotos.ts, door Rens met Ja goedgekeurd) bij drie uitlegpagina's zonder foto, alleen waar het bijschrift past: 5927e8 (lood langs de muur losgescheurd, aansluiting opnieuw gemaakt) bij dakopbouw lekt, 6d4a97 (regenpijp onder de bestrating aansluiten) bij regenpijp of dakgoot gestolen, f9152c (kapotte pan bij de nok, op afstand lijkt het dak in orde) bij de schade-expert.
+  "dakopbouw-lekt": ["5927e8"],
+  "regenpijp-of-dakgoot-gestolen": ["6d4a97"],
+  "schade-expert-dak": ["f9152c"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
