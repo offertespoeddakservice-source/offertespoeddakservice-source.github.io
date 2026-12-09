@@ -355,7 +355,19 @@ export const PLAATSEN: Plaats[] = [
     naam: "Den Bosch",
     lokaal:
       "Den Bosch is mijn thuisbasis. In de binnenstad staan monumenten en oude panden dicht op elkaar, met steile pannendaken, zinken goten en lood dat er vaak al tientallen jaren ligt. In de Muntel en het Zand staan veel huizen van voor de oorlog, in Boschveld en de Kruiskamp naoorlogse rijtjes, en Maaspoort en Empel zijn grotendeels vanaf de jaren '80 gebouwd.",
-    wijken: ["Muntel", "Boschveld", "De Slagen", "Maaspoort", "Zuid", "Empel", "Engelen"],
+    wijken: [
+      "Muntel",
+      "Boschveld",
+      "De Slagen",
+      "Maaspoort",
+      "Zuid",
+      "Empel",
+      "Engelen",
+      // 09-12-2026 ronde 1: drie wijken die al in de tekst en de vragen van Den Bosch staan, achteraan in de lijst, zodat de pagina's per klus niet veranderen.
+      "Kruiskamp",
+      "Graafsewijk",
+      "De Vliert",
+    ],
     // 06-12-2026 ronde 3: Den Bosch is de thuisbasis zelf, niet 'een paar minuten' ervandaan. Dit veld staat bovenaan de plaatspagina, in 'In het kort', op de pagina's per klus (Afstand), op /werkgebied/ en in llms.txt.
     reistijd: "thuisbasis van Spoed Dak Service",
     // 08-12-2026 ronde 4: omschrijving met de officiële naam en dag en nacht bereikbaar, zoals de homepage. Opnieuw tip 58 van 05-12, die alleen werd afgekeurd omdat er een andere tekst werd gebruikt. Titel en kop blijven.
