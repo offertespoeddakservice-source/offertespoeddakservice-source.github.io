@@ -650,6 +650,8 @@ const articleSchema = {
   author: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar, jobTitle: "Dakdekker", url: `${SITE.url}/over/`, worksFor: { "@id": `${SITE.url}/#bedrijf` } },
   publisher: { "@type": "Organization", "@id": `${SITE.url}/#bedrijf`, name: SITE.bedrijfsnaam, logo: { "@type": "ImageObject", url: `${SITE.url}/favicon.svg` } },
   mainEntityOfPage: new URL(path + "/", SITE.url).href,
+  // 09-12-2026 ronde 5: het artikel hoort bij de website met het vaste @id uit Base.astro, zodat artikel, website en bedrijf in de gegevens één geheel zijn.
+  isPartOf: { "@id": `${SITE.url}/#website` },
   ...(aboutDienst ? { about: { "@type": "Service", "@id": `${SITE.url}/diensten/${aboutDienst.slug}/#dienst`, name: aboutDienst.titel, url: `${SITE.url}/diensten/${aboutDienst.slug}/` } } : a.dienst?.href ? { about: { "@type": "Service", name: a.dienst.label.replace(/^Bekijk:\s*/, ""), url: `${SITE.url}${a.dienst.href.endsWith("/") ? a.dienst.href : a.dienst.href + "/"}`, provider: { "@id": `${SITE.url}/#bedrijf` }, areaServed: [{ "@type": "City", name: "'s-Hertogenbosch", alternateName: "Den Bosch" }, { "@type": "State", name: "Noord-Brabant" }] } } : {}),
   image: `${SITE.url}/og.png`,
   // 09-12-2026 ronde 2: heeft het artikel een vaste lijst in FOTOS_BESTANDEN, dan staan die (al goedgekeurd en al op de pagina) als ImageObject in de gegevens voor Google en AI, met Rens als maker, net als op de dienst- en plaatspagina's. Op 07-12 en 08-12 als gedaan gemeld, maar niet in de code. Zonder vaste lijst blijft de regel erboven gelden.
