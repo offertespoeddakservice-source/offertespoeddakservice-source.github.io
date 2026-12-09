@@ -548,7 +548,9 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       ] },
     ],
   },
-  "dakgoot-schoonmaken-huurder-of-verhuurder": { metaTitle: "Dakgoot schoonmaken: huurder of verhuurder? | Spoed Dak Service" },
+  // 09-12-2026 ronde 5: kortere omschrijving (scan: 171 en 172 tekens, Google kapt af). Opnieuw tip 27 van ronde 2, die alleen op 'niet uitdrukkelijk goedgekeurd' strandde. Titel, kop en tekst blijven.
+  "dakgoot-schoonmaken-huurder-of-verhuurder": { metaTitle: "Dakgoot schoonmaken: huurder of verhuurder? | Spoed Dak Service", metaDescription: "Huur je en zit de dakgoot vol? Een lage goot is vaak jouw klus, een goot op hoogte meestal die van de verhuurder. Zo zit het en zo regel je het." },
+  "kraaien-mos-van-dak": { metaDescription: "Plukken mos op je stoep of in de goot, en kraaien of kauwen op je dak? Waarom ze dat doen, wat het voor je dak en goot betekent en wat je doet." },
   "afzuigkap-lekt-bij-regen": { metaTitle: "Afzuigkap lekt bij regen: dak of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkende doorvoer van je afzuigkap laten dichten", href: "/diensten/dakdoorvoer/" } },
   "schoorsteen-lekt-open-haard": { metaTitle: "Schoorsteen lekt bij regen in je open haard? | Spoed Dak Service", dienst: { label: "Bekijk: lek bij je schoorsteen laten dichtmaken", href: "/diensten/lood-vervangen/" },
     // 06-12-2026 ronde 2: de vragen van het artikel via de correctie (artikelen.ts is te groot). Vraag vijf zonder 'Ja, dat doe ik' bij een kap, want Rens heeft dat nog niet bevestigd (vraag van 27-11). De andere vijf vragen staan er letterlijk zoals in artikelen.ts.
