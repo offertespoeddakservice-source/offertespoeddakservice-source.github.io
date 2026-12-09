@@ -634,6 +634,10 @@ const articleSchema = {
   mainEntityOfPage: new URL(path + "/", SITE.url).href,
   ...(a.dienst?.href ? { about: { "@type": "Service", name: a.dienst.label.replace(/^Bekijk:\s*/, ""), url: `${SITE.url}${a.dienst.href.endsWith("/") ? a.dienst.href : a.dienst.href + "/"}`, provider: { "@id": `${SITE.url}/#bedrijf` }, areaServed: [{ "@type": "City", name: "'s-Hertogenbosch", alternateName: "Den Bosch" }, { "@type": "State", name: "Noord-Brabant" }] } } : {}),
   image: `${SITE.url}/og.png`,
+  // 09-12-2026 ronde 2: heeft het artikel een vaste lijst in FOTOS_BESTANDEN, dan staan die (al goedgekeurd en al op de pagina) als ImageObject in de gegevens voor Google en AI, met Rens als maker, net als op de dienst- en plaatspagina's. Op 07-12 en 08-12 als gedaan gemeld, maar niet in de code. Zonder vaste lijst blijft de regel erboven gelden.
+  ...(fotoBestanden && fotoBestanden.length > 0
+    ? { image: fotoBestanden.map((b) => FOTOS.find((f) => f.bestand === b)).filter((f): f is (typeof FOTOS)[number] => !!f).map((f) => ({ "@type": "ImageObject", contentUrl: `${SITE.url}${f.bestand}`, caption: f.bijschrift, description: f.alt, width: f.breedte, height: f.hoogte, creator: { "@type": "Person", "@id": `${SITE.url}/over/#rens`, name: SITE.eigenaar }, copyrightHolder: { "@id": `${SITE.url}/#bedrijf` } })) }
+    : {}),
   datePublished: a.datum ?? "2026-06-19",
   dateModified: bijgewerkt ?? "2026-06-20",
 };
