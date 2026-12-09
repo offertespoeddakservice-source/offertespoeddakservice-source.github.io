@@ -1000,7 +1000,8 @@ export const ARTIKELEN_EXTRA_5: Artikel[] = [
     titel: `Verholen goot lekt?`,
     h1: `Je verholen goot lekt: de goot in je dak die je van de straat bijna niet ziet`,
     metaTitle: `Verholen goot lekt: waar en wat nu? | Spoed Dak Service`,
-    metaDescription: `Een verholen goot ligt in het dak, een stuk boven de rand. Lekt hij, dan komt het water binnen, bovenin de muur of op zolder. Zo herken je hem en zo los je het op.`,
+    // 09-12-2026 ronde 4: omschrijving korter dan 155 tekens (scan 09-12: 163 tot 165 tekens).
+    metaDescription: `Een verholen goot ligt in het dak, boven de rand. Lekt hij, dan komt het water bovenin de muur of op zolder binnen. Zo herken je hem en dit doe je.`,
     intro: `Bij veel oudere huizen hangt de goot niet aan de voorkant van het dak. Hij ligt erin: een zinken goot in het dakvlak, een stukje boven de onderrand, met daaronder vaak nog een rij pannen of een strook zink tot aan de rand. Dat heet een verholen goot. Van de straat zie je hem bijna niet, en lekt hij, dan loopt het water niet langs de gevel naar beneden, maar komt het binnen. Hieronder lees je hoe je hem herkent, waar hij meestal lekt en wat eraan te doen is.`,
     secties: [
       { kop: `Lekt het nu?`, tekst: [

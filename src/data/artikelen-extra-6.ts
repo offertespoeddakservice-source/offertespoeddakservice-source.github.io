@@ -1046,7 +1046,8 @@ export const ARTIKELEN_EXTRA_6: Artikel[] = [
     titel: `Dak omdekken: wat is het?`,
     h1: `Dak omdekken: de pannen eraf, nieuwe latten en folie eronder, en je eigen pannen terug`,
     metaTitle: `Dak omdekken: wanneer is het slim? | Spoed Dak Service`,
-    metaDescription: `Bij omdekken gaan je pannen eraf, komen er nieuwe panlatten en op wens nieuwe folie op en gaan dezelfde pannen terug. Wanneer dat zinvol is en wat je op zolder ziet.`,
+    // 09-12-2026 ronde 4: omschrijving korter dan 155 tekens (scan 09-12: 163 tot 165 tekens).
+    metaDescription: `Omdekken: de pannen eraf, nieuwe panlatten en op wens nieuwe folie, en dezelfde pannen terug. Wanneer dat zinvol is en wat je op zolder ziet.`,
     intro: `Zijn je dakpannen nog goed, maar is het hout of de folie eronder op, dan hoeft er niet meteen een heel nieuw dak op. Dan kun je je dak laten omdekken. Hieronder lees je wat dat is, wanneer het slim is, waaraan je het op zolder ziet en hoe ik het aanpak.`,
     secties: [
       { kop: `Wat is omdekken precies?`, tekst: [
@@ -1129,7 +1130,8 @@ export const ARTIKELEN_EXTRA_6: Artikel[] = [
     titel: `Wat kost een lekkende dakgoot repareren?`,
     h1: `Wat kost het om een lekkende dakgoot te laten repareren? Waar de prijs van afhangt`,
     metaTitle: `Dakgoot repareren: wat kost het? | Spoed Dak Service`,
-    metaDescription: `Wat een lekkende dakgoot repareren kost, hangt af van waar hij lekt, zink of kunststof en hoe hoog hij hangt. Zo zie je wat er nodig is en hoor je vooraf de prijs.`,
+    // 09-12-2026 ronde 4: omschrijving korter dan 155 tekens (scan 09-12: 163 tot 165 tekens).
+    metaDescription: `Wat een lekkende dakgoot repareren kost, hangt af van waar hij lekt, zink of kunststof en de hoogte. Zo zie je wat er nodig is. De prijs hoor je vooraf.`,
     intro: `Lekt je dakgoot, dan wil je eerst weten wat het gaat kosten. Eén vast bedrag voor elke goot bestaat niet, want een losse verbinding in een lage kunststof goot is een heel andere klus dan een zinken bakgoot die op meer plekken lekt. Hieronder lees je wat de prijs bepaalt, welke reparaties er zijn en hoe je snel weet waar je aan toe bent.`,
     secties: [
       { kop: `Eerst: wat is er precies lek?`, tekst: [

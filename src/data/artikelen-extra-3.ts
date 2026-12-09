@@ -488,7 +488,8 @@ export const ARTIKELEN_EXTRA_3: Artikel[] = [
     titel: `Zakken je dakpannen naar beneden?`,
     h1: `Dakpannen zakken af of schuiven naar beneden: hoe komt dat en wat doe je?`,
     metaTitle: `Dakpannen zakken af of schuiven? | Spoed Dak Service`,
-    metaDescription: `Ligt er een pan lager dan de rest, zie je een kier bij de pan erboven of ligt er een pan in de goot? Vaak is een nokje afgebroken of een panlat rot. Zo zie je het.`,
+    // 09-12-2026 ronde 4: omschrijving korter dan 155 tekens (scan 09-12: 163 tot 165 tekens).
+    metaDescription: `Ligt er een pan lager dan de rest, of een pan in de goot? Vaak is een nokje afgebroken of een panlat rot. Zo zie je het en dit doe je eraan.`,
     intro: `Van een afstand zie je het soms ineens: een pan die een stukje lager ligt dan de rest van de rij, met een donkere kier erboven. Of er ligt na een rustige nacht zonder wind een hele pan in de goot. Een pan hangt aan een houten lat, en als dat ophangen niet meer goed werkt, gaat hij langzaam naar beneden. Hieronder lees je hoe dat komt, hoe je het vanaf de straat herkent en wat eraan te doen is.`,
     secties: [
       { kop: `Zo hangt een pan op je dak`, tekst: [
