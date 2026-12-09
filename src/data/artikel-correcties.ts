@@ -45,6 +45,7 @@
 // 01-12-2026 ronde 5: knop onder water achter de dakgoot (19 bezoeken, 14 kliks), water in de open haard (18 bezoeken, 11 kliks) en dak lekt bij sneeuw of vorst (9 bezoeken, 8 kliks) in de woorden van wie een lek heeft, net als bij lamp, knieschot, schuine wand, kachelpijp en aanbouw. Alle drie 0 tikken op Bellen of WhatsApp. Titels blijven.
 // 02-12-2026 ronde 1: titel voor Google van vorstschade aan dakpannen met wat je in de goot ziet (189 vertoningen op plek 9,4, 1,6% klikt, titel nooit aangepast). Kop, omschrijving en tekst blijven.
 // 02-12-2026 ronde 3: titel voor Google van vijf uitlegpagina's op plek 5 tot 12 met 0 kliks (tak of boom 81 vertoningen op plek 6,4, schotel of antenne 63 op 11, klapperen 43 op 8,3, vuurwerk 42 op 5,6, lood of loodvervanger 53 op 11,6), met de situatie die mensen herkennen. Titels nooit aangepast. Kop, omschrijving en tekst blijven.
+// 09-12-2026 ronde 2: titel voor Google van wat kost daklekkage repareren zonder 'daklekkage repareren', zodat de dienstpagina daklekkage die woorden voor zich heeft. De prijs komt uit prijzen.ts.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import { getArtikel, type Artikel } from "./artikelen";
 import { prijsVan, inclBtw } from "./prijzen";
@@ -414,6 +415,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lichtkoepel-lekt": { metaTitle: "Lichtkoepel lekt: rand of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkend plat dak repareren", href: "/diensten/platte-daken/" } },
   "wat-kost-dakgoot-schoonmaken": { metaTitle: `Dakgoot schoonmaken kosten: ${prijsVan("goot_reinigen")} voor één goot` },
   "wat-kost-een-dakinspectie": { metaTitle: `Dakinspectie kosten: Dak-APK voor ${prijsVan("apk")} | Spoed Dak Service` },
+  // 09-12-2026 ronde 2: titel voor Google van wat kost daklekkage repareren zonder de woorden 'daklekkage repareren', die de dienstpagina daklekkage in haar titel heeft (uitleg 1593 vertoningen op plek 71, 0 kliks; 'daklekkage repareren' 303 op plek 52). Kop, omschrijving, knop en tekst blijven.
+  "wat-kost-daklekkage-repareren": { metaTitle: `Kosten daklek laten maken: ${prijsVan("daklekkage")} | Spoed Dak Service` },
   "dakterras-lekt": { metaTitle: "Balkon of dakterras lekt naar beneden? | Spoed Dak Service" },
   "dakgoot-loopt-over": { metaTitle: "Water loopt over je dakgoot bij regen? | Spoed Dak Service" },
   "wat-kost-plat-dak-repareren": { metaTitle: "Lekkend plat dak repareren: wat kost het? | Spoed Dak Service" },
