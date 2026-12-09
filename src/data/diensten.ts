@@ -316,7 +316,8 @@ export const DIENSTEN: Dienst[] = [
     metaDescription:
       "Lekkage in een plat dak? EPDM- en bitumendaken repareren of vervangen in de regio Den Bosch. Eerlijke prijs, 1 jaar garantie op reparatie en 2 jaar op vervangen.",
     icoon: "🏠",
-    zieOok: [ { label: "Rot dakbeschot vervangen", href: "/diensten/dakbeschot-vervangen/" }, { label: "Golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" }, { label: "Dakonderhoud", href: "/diensten/dakonderhoud/" } ],
+    // 09-12-2026 ronde 2: link naar daklekkage en de spoedpagina (zoals bij de andere spoeddiensten op 06 en 07-12; 'lekkage plat dak' 524 vertoningen op plek 64,7).
+    zieOok: [ { label: "Rot dakbeschot vervangen", href: "/diensten/dakbeschot-vervangen/" }, { label: "Golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" }, { label: "Dakonderhoud", href: "/diensten/dakonderhoud/" }, { label: "Daklekkage opsporen en repareren", href: "/diensten/daklekkage/" }, { label: "Spoed bij een lek: wat je nu zelf doet", href: "/spoed/" } ],
     intro:
       "Platte daken lekken het vaakst bij naden en aansluitingen, en het water loopt vaak verderop naar binnen dan waar het lek zit. Ik spoor het op en herstel met EPDM of bitumen, of vervang de hele bedekking als dat verstandiger is.",
     punten: [
@@ -391,10 +392,13 @@ export const DIENSTEN: Dienst[] = [
     geenAfbeelding: true,
     // 01-12-2026 ronde 2: echte foto's van Rens bij dienstpagina's die nog geen eigen foto toonden (EchteFotos kent voor deze diensten geen soort). Alleen foto's waarvan het bijschrift bij de klus past.
     fotos: ["1be656"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
+    // 09-12-2026 ronde 2: link naar stormschade en de spoedpagina (zoals bij de andere spoeddiensten op 06 en 07-12; een plaat na een storm is vaak spoed).
     zieOok: [
       { label: "Platte daken repareren", href: "/diensten/platte-daken/" },
       { label: "Rot dakbeschot vervangen", href: "/diensten/dakbeschot-vervangen/" },
       { label: "Regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { label: "Stormschade aan je dak", href: "/diensten/stormschade/" },
+      { label: "Spoed na een storm: wat je nu zelf doet", href: "/spoed/" },
     ],
     intro: "Op een schuur, carport, berging of aanbouw liggen vaak golfplaten of dakplaten in plaats van pannen. Na veel jaren zon en vorst worden ze bros, scheuren ze rond de schroeven of sluiten de overlappen niet meer goed. Dan druppelt het op je spullen, je fiets of je auto. Ik haal de oude platen eraf, kijk of de balken eronder nog stevig zijn en schroef nieuwe platen erop, met genoeg overlap en nieuwe schroeven met ringen. Zijn je oude platen grijs en van voor 1994, laat ze dan eerst onderzoeken op asbest, want daarin boor of zaag ik niet.",
     punten: [
@@ -1070,9 +1074,11 @@ export const DIENSTEN: Dienst[] = [
     icoon: "🧰",
     geenAfbeelding: true,
     fotos: ["049fd9"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
+    // 09-12-2026 ronde 2: link naar de spoedpagina (zoals bij de andere spoeddiensten op 06 en 07-12; spoedwoorden op plek 48 tot 81, 0 kliks).
     zieOok: [
       { label: "Stormschade", href: "/diensten/stormschade/" },
       { label: "Dakpannen vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { label: "Spoed na een storm: wat je nu zelf doet", href: "/spoed/" },
     ],
     intro:
       "Langs de schuine zijkant van je dak, bij de kopgevel, zit een lange plank: de windveer. Hij sluit de rand van het dak af, zodat de wind er niet onder kan, en houdt de pannen aan de zijkant op hun plek. Na een storm hangt hij soms los, en na jaren regen kan het hout gaan rotten, vaak eerst onderaan, vlak boven de goot. Een goede windveer zet ik weer stevig vast. Is hij rot of gebroken, dan vervang ik hem, en daarna leg ik de pannen langs de rand weer goed.",
