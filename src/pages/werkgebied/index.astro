@@ -151,6 +151,11 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
           </details>
         ))}
       </div>
+      {/* 09-12-2026 ronde 5: de bestaande WhatsApp- en belknop direct onder de vragen, net als op de plaatspagina's en dienstpagina's sinds 07-12 (/werkgebied/ 1024 vertoningen op plek 37, 0 tikken). De knoppen zelf veranderen niet. */}
+      <div class="btn-row" style="margin-top:12px;">
+        <a class="btn btn--wa" href={waHref("Hallo, ik zoek een dakdekker bij mij in de buurt. Ik stuur je een foto.")}>WhatsApp een foto</a>
+        <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
+      </div>
     </div>
   </section>
   <section class="section">
