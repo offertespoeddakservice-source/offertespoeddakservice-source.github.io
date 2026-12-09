@@ -136,13 +136,15 @@ const stappenSchema = {
         <a class="btn btn--wa" href={waHref("Hallo, ik heb NU een lekkage/schade aan mijn dak. Ik stuur zo een foto mee.")}>WhatsApp een foto</a>
         <a class="btn btn--primary" href={telHref}>Bel direct {SITE.telefoonWeergave}</a>
       </div>
+      {/* 09-12-2026 ronde 3: regel 'Spring naar' met ankers naar de drie blokken. Dit is de goede helft van tip 19 van ronde 2, die alleen om de linkzin werd afgekeurd. /spoed/ heeft 672 vertoningen en 0 kliks; Google kan zulke ankers als extra links onder het resultaat tonen. */}
+      <p style="margin:14px 0 0; color:#c2d2e3; font-size:.95rem;">Spring naar: <a href="#nu-eerst" style="color:inherit; text-decoration:underline;">wat je nu eerst doet</a> · <a href="#spoedklussen" style="color:inherit; text-decoration:underline;">spoedklussen</a> · <a href="#spoedvragen" style="color:inherit; text-decoration:underline;">veelgestelde spoedvragen</a></p>
     </div>
   </section>
 
   <section class="section section--white">
     <div class="wrap">
       <p class="eyebrow">Terwijl je wacht</p>
-      <h2>Dit doe je nu eerst</h2>
+      <h2 id="nu-eerst">Dit doe je nu eerst</h2>
       <div class="stappen">
         {stappen.map((s) => (
           <div class="stap"><div class="n">{s.n}</div><h3>{s.titel}</h3><p>{s.tekst}</p></div>
@@ -242,7 +244,7 @@ const stappenSchema = {
   <section class="section">
     <div class="wrap">
       <p class="eyebrow">Waar ik direct bij help</p>
-      <h2>Spoedklussen</h2>
+      <h2 id="spoedklussen">Spoedklussen</h2>
       <div class="grid grid-2" style="margin-top:22px;">
         <a class="card" href="/diensten/daklekkage/">
           <h3>Daklekkage</h3>
@@ -328,7 +330,7 @@ const stappenSchema = {
 
   <section class="section section--soft">
     <div class="wrap">
-      <h2>Veelgestelde spoedvragen</h2>
+      <h2 id="spoedvragen">Veelgestelde spoedvragen</h2>
       <div class="faq" style="margin-top:16px; max-width:760px;">
         {faq.map((f) => (
           <details>
