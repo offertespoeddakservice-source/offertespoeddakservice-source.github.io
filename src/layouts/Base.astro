@@ -69,12 +69,14 @@ const businessSchema: Record<string, unknown> = {
   hasMap: SITE.reviewLink.replace(/\/review$/, ""),
   sameAs: [SITE.werkspotUrl, SITE.reviewLink.replace(/\/review$/, "")],
   // 04-12-2026 ronde 2: per dienst ook de korte omschrijving (kort), dezelfde zin die op de homepage en /diensten/ staat, zodat een AI per klus kan overnemen wat Rens doet. Verborgen diensten blijven eruit.
+  // 09-12-2026 ronde 5: elke dienst verwijst met het vaste @id naar zijn dienstpagina (tip 37 van ronde 3), met dezelfde naam (d.titel) en url als daar. De korte zin (kort) staat nu bij het aanbod (Offer) en niet bij de dienst, zodat hetzelfde @id nergens een andere omschrijving heeft.
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Dakwerk",
     itemListElement: DIENSTEN.filter((d) => !d.verborgen).map((d) => ({
       "@type": "Offer",
-      itemOffered: { "@type": "Service", name: d.titel, description: d.kort, url: `${SITE.url}/diensten/${d.slug}/` },
+      description: d.kort,
+      itemOffered: { "@type": "Service", "@id": `${SITE.url}/diensten/${d.slug}/#dienst`, name: d.titel, url: `${SITE.url}/diensten/${d.slug}/` },
     })),
   },
   priceRange: "€€",
