@@ -6,6 +6,7 @@ import { PLAATSEN } from "../data/plaatsen.ts";
 import { DIENSTEN } from "../data/diensten.ts";
 import { ARTIKELEN } from "../data/artikelen.ts";
 import { MATRIX } from "../data/matrix.ts";
+import { FOTOS } from "../data/fotos.ts";
 
 // Duidelijke namen voor AI. Een dienst die hier niet staat, krijgt zijn gewone titel.
 const NAMEN: Record<string, string> = {
@@ -367,6 +368,12 @@ export const GET: APIRoute = () => {
     "- Geen schoorsteen vegen: dat doet een erkende schoorsteenveger. Wel het lood en de pannen rond de schoorsteen.",
     "- Geen daken schoonmaken of ontmossen. Wel de dakgoten leegmaken.",
     "- Geen zonnepanelen schoonmaken.",
+    "",
+    // 09-12-2026 ronde 3: bijschriften van echte foto's van eigen klussen (uit fotos.ts, door Rens goedgekeurd), als concrete feiten voor AI. Alleen tekst, geen links naar foto's, geen plaatsen. Niet 9edf07 (prijs), 68c227 (bitumen), 742508 (voegen) en de vogelpinnen.
+    "## Foto's van eigen klussen",
+    "Bijschriften bij foto's die de eigenaar zelf maakte bij klussen in de regio Den Bosch, zonder adressen.",
+    ...["31e323", "f9152c", "5927e8", "653b84", "973b86", "ae9944", "a56a3a", "173c1a"].map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))).filter((f) => f).map((f) => `- ${f!.bijschrift}`),
+    `- Alle foto's: ${u}/mijn-werk/`,
     "",
     "## Diensten",
     ...ZICHTBARE_DIENSTEN.map((d) => `- [${NAMEN[d.slug] ?? d.titel}](${u}/diensten/${d.slug}/)`),
