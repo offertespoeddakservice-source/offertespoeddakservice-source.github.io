@@ -792,7 +792,8 @@ export const DIENSTEN: Dienst[] = [
     slug: "nokvorsten-vervangen",
     titel: "Nokvorsten repareren of vervangen",
     vanafPrijs: `repareren ${prijsVan("nok_repareren")}`,
-    h1: "Nokvorsten repareren of vervangen: weer een dichte nok",
+    // 10-12-2026 ronde 3: kop gelijk aan de titel voor Google sinds 28-11 ('nokvorsten vervangen' 115 vertoningen op plek 88,5, 'daknok reparatie' 82 op plek 86,9, 0 kliks).
+    h1: "Nokvorsten vervangen of daknok repareren: weer een dichte nok",
     kort: "Losse of kapotte nokvorsten opnieuw aansmeren met dakmortel, of de hele nok vernieuwen.",
     // 28-11-2026 ronde 4: 'daknok' erbij, zoals er gezocht wordt ('nokvorsten vervangen' plek 76, 'daknok reparatie' plek 82,7, 0 kliks). Titel nooit eerder aangepast. h1, omschrijving en vragen blijven zoals ze zijn.
     metaTitle: "Nokvorsten vervangen of daknok repareren | Spoed Dak Service",
