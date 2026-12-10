@@ -322,6 +322,10 @@ const bakgootHeusdenZin = !d.verborgen && d.slug === "bakgoot-repareren" && PLAA
 const golfplatenVeghelZin = !d.verborgen && d.slug === "golfplaten-vervangen" && MATRIX.some((c) => c.plaats === "veghel" && c.dienst === "stormschade") ? `Zijn er na een storm in Veghel, Eerde of Zijtaart golfplaten van je schuur of stal gewaaid? Wat ik daar dan het eerst doe, lees je bij <a href="/werkgebied/veghel/stormschade/">stormschade in Veghel</a>.` : "";
 // 06-12-2026 ronde 5: de dienstpagina dakgoot van binnen coaten linkt ook naar dakgoot repareren in Boxtel ('dagoot coaten boxtel' 135 vertoningen op plek 26,3, 0 kliks; de gootpagina van Boxtel heeft al een vraag over de goot van binnen coaten). Alleen als die pagina in MATRIX staat.
 const gootBoxtelZin = !d.verborgen && d.slug === "dakgoot-coaten" && MATRIX.some((c) => c.plaats === "boxtel" && c.dienst === "dakgoot-vervangen") ? `Woon je in Boxtel, Liempde of Esch? Of je goot daar van binnen gecoat kan worden, of dat solderen of een nieuw stuk goot beter past, lees je bij <a href="/werkgebied/boxtel/dakgoot-vervangen/">dakgoot repareren in Boxtel</a>.` : "";
+// 10-12-2026 ronde 5: kilgoot repareren linkt ook naar daklekkage in Vught, waar de lokale tekst en een vraag de kilgoten vol blad bij de villa's onder de eiken en beuken noemen ('daklekkage vught' 463 vertoningen op plek 39,7, 0 kliks). Alleen als die pagina in MATRIX staat.
+const kilVughtZin = !d.verborgen && d.slug === "kilgoot-repareren" && MATRIX.some((c) => c.plaats === "vught" && c.dienst === "daklekkage") ? `Woon je in een villa in Vught onder hoge eiken en beuken? Daar blijft in de herfst blad in de kil hangen, en het lood of zink in een oude kil is na tientallen jaren vaak stug geworden. Wat ik daar bij een lek als eerste nakijk, lees je bij <a href="/werkgebied/vught/daklekkage/">daklekkage in Vught</a>.` : "";
+// 10-12-2026 ronde 5: bakgoot repareren linkt ook naar daklekkage in Breda, Tilburg en Helmond, waar de pagina per plaats al een vraag heeft over de zinken goot in de dakrand bij de oudere huizen (Breda 343 vertoningen op plek 65,7, Tilburg 611 op plek 54,9, Helmond 410 op plek 56,9, 0 kliks). Geen spoedbelofte. Alleen als elke pagina in MATRIX staat.
+const bakgootStadZin = !d.verborgen && d.slug === "bakgoot-repareren" && ["breda", "tilburg", "helmond"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "daklekkage")) ? `Woon je verder weg, in een huis van rond 1930 in Ginneken of Boeimeer in Breda, in een oud arbeidershuis in het Goirke of de Hasselt in Tilburg, of in de oude straten rond het centrum van Helmond? Bij een deel van die huizen ligt de goot als zinken bak in de rand van het dak, en lekt hij, dan wordt het binnen nat bovenin de muur. Wat ik daar doe, lees je bij daklekkage in <a href="/werkgebied/breda/daklekkage/">Breda</a>, <a href="/werkgebied/tilburg/daklekkage/">Tilburg</a> en <a href="/werkgebied/helmond/daklekkage/">Helmond</a>. Zo'n klus plan ik vooraf met je in.` : "";
 // 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
 const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 ---
@@ -386,8 +390,10 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
         {gotenTopZin && <p set:html={gotenTopZin} />}
         {nokPlaatsZin && <p set:html={nokPlaatsZin} />}
         {kilHelmondZin && <p set:html={kilHelmondZin} />}
+        {kilVughtZin && <p set:html={kilVughtZin} />}
         {regenpijpOssZin && <p set:html={regenpijpOssZin} />}
         {bakgootHeusdenZin && <p set:html={bakgootHeusdenZin} />}
+        {bakgootStadZin && <p set:html={bakgootStadZin} />}
         {golfplatenVeghelZin && <p set:html={golfplatenVeghelZin} />}
         {gootBoxtelZin && <p set:html={gootBoxtelZin} />}
         {leesArtikelen.length > 0 ? (
