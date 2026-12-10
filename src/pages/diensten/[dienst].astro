@@ -264,6 +264,8 @@ const VUGHT_ZIN: Record<string, string> = {
   "dakgoot-vervangen": `Heb je in Vught een oudere villa met een zinken goot of een bakgoot achter een houten lijst? Hoe ik die soldeer, van binnen coat of vervang, staat bij <a href="/werkgebied/vught/dakgoot-vervangen/">dakgoot repareren in Vught</a>.`,
   "goten-reinigen": `Woon je in Vught of Helvoirt onder dennen of eiken? Dennennaalden glijden door een bladvanger heen en zetten de uitloop naar de regenpijp dicht. Hoe ik ze eruit haal, staat bij <a href="/werkgebied/vught/goten-reinigen/">dakgoot schoonmaken in Vught</a>.`,
   stormschade: `Is er bij jou in Vught na een storm een tak op het dak gevallen, of hangt de goot uit de beugels? Wat ik dan eerst doe, staat bij <a href="/werkgebied/vught/stormschade/">stormschade in Vught</a>.`,
+  // 10-12-2026 ronde 4: ook daklekkage, die hier bewust ontbrak zolang de titel van daklekkage in Vught werd gemeten (meting klaar, les 241). 'daklekkage vught' 463 vertoningen op plek 39,7, 0 kliks.
+  daklekkage: `Woon je in Vught, Helvoirt of Cromvoirt? Bij de villa's daar zit een lek vaak in oud lood of in een kilgoot vol blad van de eiken en beuken. Hoe ik dat zoek en dichtmaak, staat bij <a href="/werkgebied/vught/daklekkage/">daklekkage in Vught</a>.`,
 };
 const vughtZin = !d.verborgen && VUGHT_ZIN[d.slug] && MATRIX.some((c) => c.plaats === "vught" && c.dienst === d.slug) ? VUGHT_ZIN[d.slug] : "";
 // 02-12-2026 ronde 1: één gewone zin naar de pagina's per plaats die het dichtst bij de eerste pagina van Google staan ('daklekkage boxtel' plek 9,7, 'daklekkage oss' 15,2, 'daklekkage wijchen' 17,6, 'daklekkage uden' 18,2, 'dakgoot schoonmaken sint michielsgestel' 18,1, 'dakgoot schoonmaken oisterwijk' 18,5, 'dakgoot lekkage oss' 19,2; alle 0 kliks).
