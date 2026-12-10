@@ -181,6 +181,10 @@ export const GET: APIRoute = () => {
     `- Dakgoot schoonmaken in 's-Hertogenbosch: de goot en de uitloop naar de regenpijp leegmaken, ook een bakgoot achter een houten lijst of een goot tussen twee panden in de binnenstad. Uitleg: ${u}/werkgebied/den-bosch/goten-reinigen/`,
     `- Losse of kapotte dakpannen en nokvorsten in 's-Hertogenbosch: ${u}/werkgebied/den-bosch/dakreparatie/`,
     `- Stormschade in 's-Hertogenbosch: eerst afdekken, daarna netjes herstellen. Uitleg: ${u}/werkgebied/den-bosch/stormschade/`,
+    // 10-12-2026 ronde 1: drie regels uit de nieuwe vragen van vannacht op de pagina's in Den Bosch. Geen prijzen, geen beloftes.
+    `- Bij een lek in 's-Hertogenbosch: eerst foto's maken van de natte plek en het dak, dan de verzekeraar bellen voordat er binnen iets wordt hersteld. Het lek zelf mag in de regel eerst dicht. Bij een appartement ook de VvE inlichten. Uitleg: ${u}/werkgebied/den-bosch/daklekkage/`,
+    `- Een hele dakgoot vernieuwen in 's-Hertogenbosch, als hij op steeds meer plekken lekt of het zink dun is: zink of kunststof, en in de binnenstad eerst bij de gemeente navragen. Uitleg: ${u}/werkgebied/den-bosch/dakgoot-vervangen/`,
+    `- Losgewaaide dakbedekking op een berging of aanbouw in Maaspoort of Empel: niet zelf op het dak, het open stuk wordt eerst afgedekt en daarna hersteld. Uitleg: ${u}/werkgebied/den-bosch/stormschade/`,
     "",
     // 01-12-2026 ronde 5: klussen in Rosmalen en Vught, waar het AI-overzicht bij 'dakdekker rosmalen' en 'dakdekker vught' andere bedrijven noemt. Alleen wat al op die pagina's staat, geen prijzen of beloftes.
     "## Klussen in Rosmalen",
