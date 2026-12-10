@@ -46,6 +46,7 @@
 // 02-12-2026 ronde 1: titel voor Google van vorstschade aan dakpannen met wat je in de goot ziet (189 vertoningen op plek 9,4, 1,6% klikt, titel nooit aangepast). Kop, omschrijving en tekst blijven.
 // 02-12-2026 ronde 3: titel voor Google van vijf uitlegpagina's op plek 5 tot 12 met 0 kliks (tak of boom 81 vertoningen op plek 6,4, schotel of antenne 63 op 11, klapperen 43 op 8,3, vuurwerk 42 op 5,6, lood of loodvervanger 53 op 11,6), met de situatie die mensen herkennen. Titels nooit aangepast. Kop, omschrijving en tekst blijven.
 // 09-12-2026 ronde 2: titel voor Google van wat kost daklekkage repareren zonder 'daklekkage repareren', zodat de dienstpagina daklekkage die woorden voor zich heeft. De prijs komt uit prijzen.ts.
+// 10-12-2026 ronde 2: kortere omschrijving voor negen uitlegpagina's (live-controle 10-12: 161 tot 165 tekens, Google kapt af). Zelfde inhoud, titels, koppen en tekst blijven.
 // Kennisbank [slug].astro legt hem over het artikel heen: alleen de velden die hier staan, veranderen (ook de titel voor Google).
 import { getArtikel, type Artikel } from "./artikelen";
 import { prijsVan, inclBtw } from "./prijzen";
@@ -57,7 +58,7 @@ const DAKONDERHOUD_DIENST = DIENSTEN.some((d) => d.slug === "dakonderhoud" && !d
 export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" | "faq" | "dienst" | "metaTitle" | "metaDescription" | "h1">>> = {
   // 03-12-2026 ronde 3: knop in de woorden van de lezer onder kerstverlichting (26 bezoeken, 0 tikken) en warmtepomp of airco (10 kliks op plek 6, 0 tikken). Opnieuw de knoppen van tip 22 uit ronde 2, die alleen om een titel werd afgekeurd. Het label begint met 'Bekijk:'. Titels en tekst blijven.
   "kerstverlichting-dakgoot": { metaTitle: "Kerstverlichting aan je dakgoot zonder schade ophangen | Spoed Dak Service", dienst: { label: "Bekijk: je dakgoot eerst laten leegmaken", href: "/diensten/goten-reinigen/" } },
-  "lekkage-warmtepomp-of-airco": { dienst: { label: "Bekijk: lek bij je warmtepomp op het platte dak laten dichtmaken", href: "/diensten/platte-daken/" } },
+  "lekkage-warmtepomp-of-airco": { dienst: { label: "Bekijk: lek bij je warmtepomp op het platte dak laten dichtmaken", href: "/diensten/platte-daken/" }, metaDescription: "Lekt het sinds de warmtepomp of airco er is? Vaak zit het bij de leidingen door het dak, de poten op de dakbedekking of het condenswater." },
   "ijspegels-aan-dakgoot": { metaTitle: "IJspegels aan je dakgoot: volle goot of lek? | Spoed Dak Service" },
   // 09-12-2026 ronde 2: kortere omschrijving voor Google (scan: 169 tot 172 tekens, Google kapt af). Titel, kop en tekst blijven.
   "lekkage-badkamer-plafond": { metaTitle: "Lekkage badkamerplafond: dak of condens? | Spoed Dak Service", metaDescription: "Natte plek of druppels op je badkamerplafond? Vaak is het condens of water uit de afzuigpijp, soms het dak of een dakraam. Zo zie je het verschil." },
@@ -103,6 +104,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     dienst: { label: `Bekijk: dakgoot solderen`, href: `/diensten/dakgoot-solderen/` },
     // 07-12-2026 ronde 3: titel gelijk aan de kop, zonder 'op de naad' vooraan, zodat de dienstpagina dakgoot solderen die woorden voor zich heeft ('zinken dakgoot lekt op naad' van plek 52 naar 77 sinds de titel van 22-11; dienstpagina plek 48,5).
     metaTitle: "Zinken dakgoot lekt: solderen, coaten of vervangen? | Spoed Dak Service",
+    metaDescription: "Lekt je zinken dakgoot bij een naad of een dunne plek? Lees wanneer solderen genoeg is, wanneer van binnen coaten helpt en wanneer vervangen beter is.",
   },
   "zachte-plek-plat-dak": {
     dienst: { label: `Bekijk: rot dakbeschot vervangen`, href: `/diensten/dakbeschot-vervangen/` },
@@ -182,11 +184,11 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lood-op-dak": { dienst: { label: "Bekijk: lood vastzetten of vervangen", href: "/diensten/lood-vervangen/" }, metaTitle: "Lood rond schoorsteen of dakraam lekt? | Spoed Dak Service" },
   "lekkage-gedeelde-schoorsteen": { dienst: { label: "Bekijk: lood vervangen bij de schoorsteen", href: "/diensten/lood-vervangen/" }, metaTitle: "Gedeelde schoorsteen lekt: wie betaalt? | Spoed Dak Service" },
   "condens-of-lekkage-op-zolder": { metaTitle: "Condens op zolder of een daklek? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
-  "lekkage-bij-kachelpijp": { dienst: { label: "Bekijk: lekkende doorvoer van je kachelpijp laten dichten", href: "/diensten/dakdoorvoer/" } },
+  "lekkage-bij-kachelpijp": { dienst: { label: "Bekijk: lekkende doorvoer van je kachelpijp laten dichten", href: "/diensten/dakdoorvoer/" }, metaDescription: "Druppelt het langs de pijp van je houtkachel? Vaak zit het in de kraag of de slab op het dak, soms is het condens in de pijp. Zo zie je het verschil." },
   // 05-12-2026 ronde 5: knop in de woorden van de lezer onder vier gootartikelen met kliks maar 0 tikken (losgeraakt 4 kliks, bij de regenpijp 4, kunststof 2, regenpijp kapot door vorst 1). Label begint met Bekijk:. Titels en tekst blijven.
   "dakgoot-losgeraakt": { dienst: { label: "Bekijk: losse dakgoot weer laten ophangen of repareren", href: "/diensten/dakgoot-vervangen/" } },
   "dakgoot-lekt-bij-regenpijp": { dienst: { label: "Bekijk: lekkende uitloop naar de regenpijp laten repareren", href: "/diensten/dakgoot-vervangen/" } },
-  "kunststof-dakgoot-lekt": { dienst: { label: "Bekijk: lekkende kunststof dakgoot laten repareren", href: "/diensten/dakgoot-vervangen/" } },
+  "kunststof-dakgoot-lekt": { dienst: { label: "Bekijk: lekkende kunststof dakgoot laten repareren", href: "/diensten/dakgoot-vervangen/" }, metaDescription: "Lekt je kunststof of pvc dakgoot? Vaak zit het bij een verbinding, een hoek of het eindstuk, of hangt de goot door. Zo zie je wat eraan te doen is." },
   "regenpijp-kapot-door-vorst": { dienst: { label: "Bekijk: gescheurde regenpijp laten vervangen", href: "/diensten/regenpijp-vervangen/" } },
   // 02-12-2026 ronde 5: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt, en met links naar dakdekker in Den Bosch, Rosmalen en Vught. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
   "lekkage-bij-aanbouw": {
@@ -553,6 +555,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "kraaien-mos-van-dak": { metaDescription: "Plukken mos op je stoep of in de goot, en kraaien of kauwen op je dak? Waarom ze dat doen, wat het voor je dak en goot betekent en wat je doet." },
   "afzuigkap-lekt-bij-regen": { metaTitle: "Afzuigkap lekt bij regen: dak of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkende doorvoer van je afzuigkap laten dichten", href: "/diensten/dakdoorvoer/" } },
   "schoorsteen-lekt-open-haard": { metaTitle: "Schoorsteen lekt bij regen in je open haard? | Spoed Dak Service", dienst: { label: "Bekijk: lek bij je schoorsteen laten dichtmaken", href: "/diensten/lood-vervangen/" },
+    metaDescription: "Water in je open haard of kachel als het regent? Zo zie je of het via de kop, het kanaal of het lood rond je schoorsteen komt, en wat je nu doet.",
     // 06-12-2026 ronde 2: de vragen van het artikel via de correctie (artikelen.ts is te groot). Vraag vijf zonder 'Ja, dat doe ik' bij een kap, want Rens heeft dat nog niet bevestigd (vraag van 27-11). De andere vijf vragen staan er letterlijk zoals in artikelen.ts.
     faq: [
       { v: "Is een beetje water in de open haard normaal?", a: "Bij een open kanaal zonder kap kan er bij harde regen met wind wat water naar beneden komen. Druppelt het bij elke bui, staan er plasjes in de haard of komen er bruine vlekken op de schoorsteen, dan is er meer aan de hand en laat je het beter nakijken." },
@@ -596,6 +599,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       ] },
     ],
     dienst: { label: "Bekijk: golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" },
+    metaDescription: "Lekt het dak van je schuur of garage met golfplaten? Vaak zit het bij een schroef, een overlap of de muur. Zo vind je het, en let op bij oude platen.",
   }, "welke-golfplaten-heb-ik": { dienst: { label: "Bekijk: golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" } } } : {}),
   // 02-12-2026 ronde 5: secties van dakonderhoud per seizoen via de correctie, met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
   ...(DAKONDERHOUD_DIENST ? { "dakonderhoud-per-seizoen": { secties: (getArtikel("dakonderhoud-per-seizoen")?.secties ?? []).map((s) => s.kop === "Bij jou in de buurt" ? { kop: s.kop, tekst: [
@@ -603,7 +607,9 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       ] } : s), dienst: { label: "Bekijk: dakonderhoud", href: "/diensten/dakonderhoud/" }, metaTitle: "Je dak per seizoen nakijken: wat en hoe vaak? | Spoed Dak Service" } } : {}),
   "tak-of-boom-op-dak": { metaTitle: "Boom of tak op je dak na storm: wie haalt hem weg? | Spoed Dak Service" },
   "lekkage-bij-schotel-of-antenne": { metaTitle: "Lekt het bij je schotel of antenne? Zo vind je het | Spoed Dak Service" },
-  "vuurwerk-schade-dak": { metaTitle: "Vuurwerkpijl in je goot of een kapotte dakpan? | Spoed Dak Service" },
+  "vuurwerk-schade-dak": { metaTitle: "Vuurwerkpijl in je goot of een kapotte dakpan? | Spoed Dak Service", metaDescription: "Na oud en nieuw een vuurpijl in je goot, een kapotte pan of een brandplek op je platte dak? Zo kijk je veilig en regel je het met je verzekering." },
+  "dak-fluit-bij-harde-wind": { metaDescription: "Gefluit of gegier op zolder bij storm? Vaak is het een kier bij de nok, een pan, een pijp of de schoorsteen. Zo vind je hem en zie je of het erg is." },
+  "water-spat-over-dakgoot": { metaDescription: "Klettert de regen bij een bui over je goot heen, terwijl die bijna leeg is? Dan mist het water de goot. Zo zie je waarom en hoe hij weer goed hangt." },
   "lood-of-loodvervanger": { metaTitle: "Lood of loodvervanger bij je schoorsteen: wat kies je? | Spoed Dak Service" },
   // 02-12-2026 ronde 5: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
   "daktrim-lekt": {
