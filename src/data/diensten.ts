@@ -148,7 +148,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Spoed bij een lek: wat je nu zelf doet", href: "/spoed/" },
     ],
     // 26-11-2026 ronde 4: kop zonder 'Den Bosch', net als de titel sinds 16-11, zodat de pagina daklekkage in Den Bosch op die plaats kan ranken ('daklekkage den bosch' plek 57, 0 kliks).
-    h1: "Daklekkage met spoed verhelpen: lek opsporen en dichten, vaak dezelfde dag langs",
+    // 10-12-2026 ronde 3: kop gelijk aan de titel voor Google sinds 30-11 ('daklekkage repareren' 303 vertoningen op plek 52; pagina plek 65,5, 0 kliks), zonder 'spoed', zodat alleen /spoed/ op 'daklekkage spoed' mikt (les 190).
+    h1: "Daklekkage repareren: lek opsporen en dichten",
     // 29-11-2026 ronde 4: 'zonder onnodig sloopwerk', zoals in de rest van de site (geen absolute belofte).
     kort: "Lek opsporen zonder onnodig sloopwerk en snel dichten, ook bij spoed.",
     // 30-11-2026 ronde 1: titel op 'daklekkage repareren' (236 vertoningen op plek 51), zodat /spoed/ de enige titel op 'daklekkage spoed' is (les 190).
