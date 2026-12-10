@@ -723,9 +723,11 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
         {a.slug === "dak-keuren-bij-huis-kopen" && ARTIKELEN.some((x) => x.slug === "dak-in-bouwkundig-rapport" && !x.verborgen) && (
           <p>Staat er in het rapport van de bouwkundige keuring al iets over het dak? Wat zulke punten betekenen en wat je meteen laat maken, lees je in <a href="/kennisbank/dak-in-bouwkundig-rapport/">je bouwkundig rapport noemt gebreken aan het dak</a>.</p>
         )}
+        {/* 10-12-2026 ronde 3: korte inhoudsopgave met de koppen die al op de pagina staan, alleen bij artikelen met 4 of meer tussenkoppen. Op de telefoon staan 'Hoe ik het aanpak', 'Wat kost het?' en de vragen met het nummer anders ver onderaan. Geen nieuwe tekst. */}
+        {a.secties.length >= 4 && (<p class="notice" style="margin-top:0;"><strong>Op deze pagina:</strong> {a.secties.map((s, i) => (<>{i > 0 && " · "}<a href={`#deel-${i + 1}`}>{s.kop}</a></>))}{a.faq.length > 0 && <> · <a href="#vragen">Veelgestelde vragen</a></>}</p>)}
         {a.secties.map((s, i) => (
           <>
-            <h2>{s.kop}</h2>
+            <h2 id={`deel-${i + 1}`}>{s.kop}</h2>
             {s.tekst.map((p) => <p set:html={p} />)}
             {i === 0 && toonSpoedregel && (
               <p><strong>Lekt het nu?</strong> Ga niet zelf het dak op. Wat je meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>. Of stuur me een foto van de natte plek via <a href={waHref("Hallo, mijn dak lekt. Ik stuur je een foto.")}>WhatsApp</a>, dan kijk ik mee. Druppelt het hard of bolt het plafond op, bel dan meteen: <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht.</p>
@@ -893,7 +895,7 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
   {a.faq.length > 0 && (
     <section class="section section--white">
       <div class="wrap">
-        <h2>Veelgestelde vragen</h2>
+        <h2 id="vragen">Veelgestelde vragen</h2>
         <div class="faq" style="margin-top:16px; max-width:760px;">
           {a.faq.map((f) => (
             <details>
