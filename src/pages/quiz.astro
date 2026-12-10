@@ -13,6 +13,8 @@ const faq = [
   { v: "Is de prijsindicatie gratis, en zit ik daarna ergens aan vast?", a: "Ja, hij is gratis, en nee, je zit nergens aan vast. Je krijgt een indicatie van wat de klus ongeveer kost. Wil je daarna dat ik kom, dan spreken we samen een moment af. De vaste prijs hoor je voordat ik begin." },
   { v: "Waarom krijg ik een indicatie en niet meteen de vaste prijs?", a: "Omdat ik je dak dan nog niet zelf heb gezien. Met je antwoorden en een foto kan ik vaak goed inschatten wat er nodig is. Zie ik bij het kijken dat er meer of juist minder nodig is, dan hoor je dat eerst. Pas daarna spreken we de vaste prijs af, en dan beslis jij." },
   { v: "Wat gebeurt er met wat ik invul?", a: "Ik gebruik het alleen om je vraag op te pakken en je de prijsindicatie te sturen. Meer lees je op de privacypagina." },
+  // 10-12-2026 ronde 3: vraag voor wie verder weg woont (de meeste bezoekers komen via uitlegpagina's uit heel Nederland; quiz gaf eerder tikken). Woorden van /over/ en de homepage, geen reiskosten, geen belofte.
+  { v: "Ik woon niet in de regio Den Bosch. Kan ik toch een prijsindicatie vragen?", a: "Ja. Beantwoord de vragen gewoon, en noem in je bericht ook je woonplaats. Stuur als het kan een foto van je dak vanaf de straat mee. Ik werk vanuit Den Bosch, vooral in Brabant en in de steden eromheen, en een klus verder weg plan ik vooraf met je in. Dan hoor je eerlijk of ik kan komen, en wanneer. De vaste prijs hoor je voordat ik begin." },
 ];
 const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
 ---
