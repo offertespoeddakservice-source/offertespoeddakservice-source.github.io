@@ -100,11 +100,13 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
         <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
         <a class="btn btn--wa" href={waHref("Hallo, ik zoek een dakdekker bij mij in de buurt.")}>WhatsApp Rens</a>
       </div>
+      {/* 10-12-2026 ronde 3: regel 'Spring naar' zoals op /spoed/ en de homepage (09-12). /werkgebied/ 1044 vertoningen op plek 36,6, 0 kliks; lange pagina met plaatsen, klussen per plaats en ruim twintig vragen. Alleen ankers naar koppen die er al staan. */}
+      <p style="margin:14px 0 0; color:#c2d2e3; font-size:.95rem;">Spring naar: <a href="#plaatsen" style="color:inherit; text-decoration:underline;">plaatsen</a> · <a href="#per-klus" style="color:inherit; text-decoration:underline;">klussen per plaats</a> · <a href="#vragen" style="color:inherit; text-decoration:underline;">vragen over mijn werkgebied</a> · <a href="#in-het-kort" style="color:inherit; text-decoration:underline;">in het kort</a></p>
     </div>
   </section>
   <section class="section">
     <div class="wrap">
-      <h2 class="sr-only">Plaatsen in mijn werkgebied</h2>
+      <h2 id="plaatsen" class="sr-only">Plaatsen in mijn werkgebied</h2>
       {/* 03-12-2026 ronde 2: kaartkop 'Dakdekker in <plaats>', gelijk aan de ItemList in de gegevens voor Google op deze pagina ('dakdekker + plaats' 0 kliks in 28 dagen). */}
       <div class="grid grid-3">
         {PLAATSEN.map((p) => (
@@ -116,7 +118,7 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
       </div>
       {/* 02-12-2026 ronde 1: een gewone alinea voor wie met een lek binnenkomt. /werkgebied/ noemde /spoed/ nog niet in de tekst (645 vertoningen op plek 39,9, 0 tikken). Oss (plek 15,2) en Boxtel (9,7) staan het dichtst bij de top. */}
       <p style="margin-top:24px;"><strong>Lekt het nu?</strong> Wat je meteen zelf kunt doen, staat op de <a href="/spoed/">spoedpagina</a>. Hoe ik een lek opspoor, lees je bijvoorbeeld bij daklekkage in <a href="/werkgebied/den-bosch/daklekkage/">Den Bosch</a>, <a href="/werkgebied/rosmalen/daklekkage/">Rosmalen</a>, <a href="/werkgebied/oss/daklekkage/">Oss</a> en <a href="/werkgebied/boxtel/daklekkage/">Boxtel</a>. Of bel <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht.</p>
-      <h2 style="margin-top:36px;">Per klus en plaats</h2>
+      <h2 id="per-klus" style="margin-top:36px;">Per klus en plaats</h2>
       <p>Voor de klussen waar het meest naar gevraagd wordt, heb ik per plaats een eigen pagina. Daar lees je hoe ik die klus aanpak en waar je bij de huizen in die plaats op let.</p>
       {perDienst.map((x) => (
         <p><strong>{KLUS_NAAM[x.d.slug] ?? x.d.titel}:</strong> {x.plaatsen.map((p, i) => (<>{i > 0 && ", "}<a href={`/werkgebied/${p.slug}/${x.d.slug}/`}>{p.naam}</a></>))}</p>
@@ -143,7 +145,7 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
   </section>
   <section class="section section--soft">
     <div class="wrap">
-      <h2>Vragen over mijn werkgebied</h2>
+      <h2 id="vragen">Vragen over mijn werkgebied</h2>
       <div class="faq" style="margin-top:16px; max-width:760px;">
         {faq.map((f) => (
           <details>
@@ -161,7 +163,7 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
   </section>
   <section class="section">
     <div class="wrap prose">
-      <h2>In het kort</h2>
+      <h2 id="in-het-kort">In het kort</h2>
       {/* 07-12-2026 ronde 4: Waar en Klussen gelijk aan de homepage en de plaatspagina's, en de regel Reviews erbij, voor AI. */}
       <ul>
         <li><strong>Wie:</strong> Spoed Dak Service, het bedrijf van {SITE.eigenaar}, dakdekker uit 's-Hertogenbosch. Je hebt één vaste man aan de lijn, geen callcenter.</li>
