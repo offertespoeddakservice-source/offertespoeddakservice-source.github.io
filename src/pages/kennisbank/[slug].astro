@@ -870,6 +870,14 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
           {SITE.reviews.werkspotAantal > 0 && (
             <p style="margin-top:12px; font-size:.9rem;">★ {String(SITE.reviews.score).replace(".", ",")} op <a href={SITE.werkspotUrl}>Werkspot</a> ({SITE.reviews.werkspotAantal} reviews)</p>
           )}
+          {/* 10-12-2026 ronde 4: één echte Werkspot-review in de zijkaart, letterlijk zoals op de homepage en de pagina's per plaats en klus (Rens 25-10: ja, met naam en plaats zoals op Werkspot). Geen review-schema. Uitlegpagina's ruim 900 bezoeken in 28 dagen, 1 tik op Bellen of WhatsApp in 7 dagen. Gootartikelen krijgen de review over goten, de andere de review over meedenken. */}
+          {SITE.reviews.werkspotAantal > 0 && (
+            <figure class="reviewkaart" style="margin:12px 0 0;">
+              <span class="rster" aria-label="5 van 5 sterren">★★★★★</span>
+              <blockquote>{GOOT_ZIJBLOK.has(a.slug) ? <>„Dakgoten keurig netjes schoongemaakt zonder de rommel uit de goten op het terras of in de tuin te morsen. Aanrader!"</> : <>„Prima werk geleverd. Was flexibel in het plannen, dacht mee en kwam met oplossingen."</>}</blockquote>
+              <figcaption>{GOOT_ZIJBLOK.has(a.slug) ? "Ard-Jan, Tiel · goten reinigen" : "Roos, Oosterbeek · regenpijp vervangen"} · <a href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot</a></figcaption>
+            </figure>
+          )}
         </div>
         {/* 26-11-2026 ronde 3: een tweede kaart voor de stormartikelen en de artikelen over pannen, met wat je meteen doet en een gewone link om een foto te appen of te bellen. De eerste kaart blijft zoals hij is. */}
         {STORM_ARTIKELEN.has(a.slug) && (
@@ -920,6 +928,8 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
     <div class="wrap prose">
       <h2>Over de schrijver</h2>
       <p>{SITE.bedrijfsnaam} is het bedrijf van {SITE.eigenaar}, dakdekker uit 's-Hertogenbosch (Den Bosch). Je belt of appt met {SITE.eigenaar} zelf, dag en nacht, op <a href={telHref}>{SITE.telefoonWeergave}</a>, niet met een callcenter. Hij werkt in de regio Den Bosch en verder in Brabant, is bedrijfsaansprakelijk verzekerd en staat bij de KvK ingeschreven onder nummer {SITE.kvk}.{SITE.reviews.werkspotAantal > 0 && <> Op <a href={SITE.werkspotUrl}>Werkspot</a> staat hij op {String(SITE.reviews.score).replace(".", ",")} uit {SITE.reviews.werkspotAantal} reviews.</>} Meer lees je op de pagina <a href="/over/">over {SITE.eigenaar}</a>.</p>
+      {/* 10-12-2026 ronde 4: een gewone link naar de foto's van eigen klussen, zodat de lezer ziet wie het werk doet. De alinea erboven blijft gelijk. */}
+      <p>Foto's die {SITE.eigenaar} zelf maakte bij zijn klussen in de regio Den Bosch, zoals een verschoven pan, het lood rond een schoorsteen en een goot die van binnen is gecoat, staan op de pagina <a href="/mijn-werk/">mijn werk</a>.</p>
     </div>
   </section>
 
