@@ -330,6 +330,8 @@ const bakgootStadZin = !d.verborgen && d.slug === "bakgoot-repareren" && ["breda
 const soldeerPlaatsZin = !d.verborgen && d.slug === "dakgoot-solderen" && ["sint-michielsgestel", "uden"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakgoot-vervangen")) ? `Hangt er nog een oude zinken goot aan je huis rond het centrum van Gestel of langs de Dommel, of aan een ouder pand rond de Markt in Uden? Wanneer solderen daar genoeg is en wanneer een nieuw stuk zink beter is, lees je bij dakgoot repareren in <a href="/werkgebied/sint-michielsgestel/dakgoot-vervangen/">Sint-Michielsgestel</a> en <a href="/werkgebied/uden/dakgoot-vervangen/">Uden</a>.` : "";
 // 10-12-2026 ronde 5: regenpijp vervangen linkt ook naar dakgoot repareren in Waalwijk, waar de lokale tekst gaat over een regenpijp die onderaan de grond in gaat en een goot die daardoor overloopt ('dakgoot lekkage waalwijk' 239 vertoningen op plek 32,3, 0 kliks). Alleen als die pagina in MATRIX staat.
 const regenpijpWaalwijkZin = !d.verborgen && d.slug === "regenpijp-vervangen" && MATRIX.some((c) => c.plaats === "waalwijk" && c.dienst === "dakgoot-vervangen") ? `Gaat je regenpijp onderaan de gevel de grond in, zoals bij veel oudere huizen in Besoyen en Baardwijk in Waalwijk, en loopt de goot erboven over terwijl hij leeg is? Waar dat meestal aan ligt en wat ik dan eerst nakijk, lees je bij <a href="/werkgebied/waalwijk/dakgoot-vervangen/">dakgoot repareren in Waalwijk</a>.` : "";
+// 10-12-2026 ronde 5: dakrenovatie linkt ook naar dakreparatie in Den Bosch en Rosmalen, waar een vraag uitlegt wanneer een heel dakvlak vernieuwen slimmer is ('dak vervangen den bosch' 99 vertoningen op plek 78,4, 'dakrenovatie rosmalen' 86 op plek 78,6, 0 kliks). Alleen als beide pagina's in MATRIX staan.
+const renovatieThuisZin = !d.verborgen && d.slug === "dakrenovatie" && ["den-bosch", "rosmalen"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakreparatie")) ? `Woon je in Den Bosch of Rosmalen? Wanneer een heel dakvlak vernieuwen daar slimmer is dan steeds weer repareren, bij de oude huizen in Den Bosch-Zuid en de Graafsewijk en bij de rijtjes in Molenhoek en Sparrenburg, lees je bij dakreparatie in <a href="/werkgebied/den-bosch/dakreparatie/">Den Bosch</a> en <a href="/werkgebied/rosmalen/dakreparatie/">Rosmalen</a>.` : "";
 // 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
 const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 ---
@@ -402,6 +404,7 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
         {bakgootStadZin && <p set:html={bakgootStadZin} />}
         {golfplatenVeghelZin && <p set:html={golfplatenVeghelZin} />}
         {gootBoxtelZin && <p set:html={gootBoxtelZin} />}
+        {renovatieThuisZin && <p set:html={renovatieThuisZin} />}
         {leesArtikelen.length > 0 ? (
           <>
             <p style="margin-top:18px;"><strong>Meer weten?</strong> Lees ook:</p>
