@@ -530,6 +530,8 @@ if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.m
         <a class="btn btn--primary" href={telHref}>Bel {SITE.telefoonWeergave}</a>
         <a class="btn btn--wa" href={waHref(`Hallo, ik zoek ${d.titel.toLowerCase()} in ${p.naam}.`)}>WhatsApp Rens</a>
       </div>
+      {/* 10-12-2026 ronde 3: regel 'Spring naar' zoals op /spoed/ en de homepage (09-12). De vragen met het nummer en de knoppen staan op de telefoon ver onderaan; pagina's per plaats en klus sinds 25-11 0 tikken. Alleen ankers naar koppen die er al staan. */}
+      <p style="margin:14px 0 0; color:#c2d2e3; font-size:.95rem;">Spring naar: <a href="#vragen" style="color:inherit; text-decoration:underline;">vragen over {(KLUS_NAAM[d.slug] ?? d.titel).toLowerCase()} in {p.naam}</a> · <a href="#in-het-kort" style="color:inherit; text-decoration:underline;">in het kort</a> · <a href="#meer-klussen" style="color:inherit; text-decoration:underline;">andere klussen in {p.naam}</a></p>
     </div>
   </section>
 
@@ -570,7 +572,7 @@ if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.m
           <p set:html={verder} />
         </>
       )}
-      <h3>In het kort</h3>
+      <h3 id="in-het-kort">In het kort</h3>
       <ul>
         <li><strong>Wie:</strong> Spoed Dak Service, het bedrijf van {SITE.eigenaar}, dakdekker uit 's-Hertogenbosch.</li>
         <li><strong>Klus:</strong> {KLUS_NAAM[d.slug] ?? d.titel} in {p.naam}{gemeente && gemeente !== p.naam ? ` (gemeente ${gemeente})` : ""}.</li>
@@ -645,7 +647,7 @@ if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.m
 
   <section class="section section--soft">
     <div class="wrap">
-      <h2>Veelgestelde vragen: {(KLUS_NAAM[d.slug] ?? d.titel).toLowerCase()} in {p.naam}</h2>
+      <h2 id="vragen">Veelgestelde vragen: {(KLUS_NAAM[d.slug] ?? d.titel).toLowerCase()} in {p.naam}</h2>
       <div class="faq" style="margin-top:16px; max-width:760px;">
         {faq.map((f) => (
           <details>
@@ -666,7 +668,7 @@ if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.m
 
   <section class="section section--white">
     <div class="wrap">
-      <h2>Meer in {p.naam} en omgeving</h2>
+      <h2 id="meer-klussen">Meer in {p.naam} en omgeving</h2>
       <div class="chips">
         <a class="chip" href={`/werkgebied/${p.slug}/`}>Dakdekker in {p.naam} →</a>
         {/* 10-12-2026 ronde 3: knoptekst in de woorden van de klus (KLUS_NAAM), zoals 'Over daklekkage' en 'Over dakgoot schoonmaken', in plaats van 'Over daklekkage & spoed' en 'Over goten reinigen'. Den Bosch en Rosmalen bij daklekkage blijven gelijk (meting tot 14-12). */}
