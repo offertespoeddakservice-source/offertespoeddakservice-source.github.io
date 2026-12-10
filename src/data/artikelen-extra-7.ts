@@ -445,6 +445,32 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Moet ik eerst de bouwer bellen, of mag ik jou bellen?`, a: `Is de opbouw nog nieuw en staat er in je contract iets over lekkage, meld het dan eerst bij de bouwer. Komt die niet, of druppelt het 's avonds of in het weekend, dan kun je mij bellen of appen. Ik kijk waar het water binnenkomt en maak foto's die je aan de bouwer kunt laten zien. Je hoort vooraf wat het kost.` },
     ],
   },
+  // 10-12-2026 ronde 2: nieuw artikel, een lekkende koekoek ('koekoek' stond nog nergens op de site). Lood en loodvervanger en naden in zink solderen bevestigd door Rens (03-11); een koekoek plaatsen of vernieuwen, kozijnen en glas doet hij niet. Koppelen in tip 15.
+  {
+    slug: `koekoek-lekt`,
+    datum: `2026-12-10`,
+    titel: `Koekoek lekt?`,
+    h1: `Je koekoek lekt: langs de zijkanten, onder het raam of in het dakje`,
+    metaTitle: `Koekoek lekt: waar zit het meestal?`,
+    metaDescription: `Lekt het bij de koekoek in je schuine dak? Meestal zit het in het lood langs de zijkanten, onder het raam of in het zinken dakje. Zo vind je het.`,
+    intro: `Een koekoek is het kleine raam dat met een eigen dakje uit je schuine dak steekt. Je ziet ze vooral op oudere huizen. Zo'n koekoek heeft veel aansluitingen op een klein stukje dak, en juist daar kan regen naar binnen komen. Hieronder lees je waar het meestal lekt, hoe je dat van binnen en vanaf de straat herkent, wat je zelf doet en wie je ervoor belt.`,
+    secties: [
+      { kop: `Lekt het nu? Eerst dit`, tekst: [`Zet een emmer of bak onder de druppel en leg handdoeken neer. Druppelt het bij een lamp of stopcontact, zet dan in de meterkast de groep van die kamer uit. Ga niet zelf het dak op en klim niet uit het raam van de koekoek. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`] },
+      { kop: `Plek 1: langs de zijkanten`, tekst: [`De twee zijkanten van een koekoek staan op de pannen. Daar ligt een strook lood of zink die het water dat langs de zijkant naar beneden loopt over de pannen leidt. Na veel jaren wordt die strook stug, scheurt hij in een hoek of laat hij los van de zijkant, en dan loopt het water erachter naar binnen. Binnen zie je dat als een natte plek naast het raam, vaak laag in de hoek. Lees ook <a href="/kennisbank/lood-op-dak/">lood op je dak lekt</a>.`] },
+      { kop: `Plek 2: onder het raam`, tekst: [`Aan de voorkant, onder het raam, ligt een strook lood die over de pannen eronder valt. Is die strook omhoog gekruld of gescheurd, of ligt er een pan onder die niet meer goed aansluit, dan loopt het water bij een bui onder het raam door naar binnen. Je ziet het dan op de vensterbank of op het plafond van de kamer eronder.`] },
+      { kop: `Plek 3: het dakje erboven`, tekst: [`Het dakje van een koekoek is vaak van zink. Een naad die is opengegaan of een dunne plek in het zink laat bij een bui water door, en dat zie je binnen boven het raam of in het plafond van de koekoek. Ook waar het dakje aan de achterkant tegen het schuine dak aansluit, kan water achter de pannen komen, zeker als daar blad blijft liggen. Lees ook <a href="/kennisbank/zinken-dak-lekt/">zinken dak lekt</a>.`] },
+      { kop: `Of zit het in het raam zelf?`, tekst: [`Komt het water binnen langs het kozijn, druppelt het vooral uit de hoeken van het raam, of is het hout zacht en de verf gebladderd, dan zit het vaak in het kozijn en niet in het dak. Zitten er op koude ochtenden druppels op het glas en de vensterbank, ook als het droog is, dan is het meestal condens. Lees ook <a href="/kennisbank/condens-of-lekkage-op-zolder/">condens of lekkage op zolder</a>.`] },
+      { kop: `Zo zie je waar het zit`, tekst: [`Kijk tijdens of vlak na een bui binnen waar het nat wordt: naast het raam, onder het raam of erboven. Kijk daarna vanaf de overkant van de straat met de zoom van je telefoon naar de koekoek. Staat er een strook omhoog, zie je een kier langs de zijkant of ligt er een pan scheef onder het raam, maak daar dan een foto van.`] },
+      { kop: `Hoe ik het aanpak`, tekst: [`Een koekoek vernieuwen of een nieuwe plaatsen doe ik niet, maar een lek eromheen zoek ik wel op. Ik kijk eerst waar het water echt binnenkomt. Een losse strook lood of zink zet ik weer vast, en een strook die op is vervang ik, meestal met loodvervanger en op wens met echt lood. Een open naad in het zinken dakje soldeer ik opnieuw, en de pannen langs de zijkanten en onder het raam leg ik weer goed. Zit het lek in het kozijn of het glas, dan zeg ik dat eerlijk, want dat is werk voor een timmerman of schilder. Zie <a href="/diensten/lood-vervangen/">lood vervangen</a> en <a href="/diensten/daklekkage/">daklekkage repareren</a>.`] },
+      { kop: `Wat kost het?`, tekst: [`Dat hangt af van waar het lek zit, hoeveel lood of zink er nieuw moet en hoe goed ik bij de koekoek kan. Een vast bedrag noem ik hier daarom niet. Stuur een foto via WhatsApp, dan hoor je vooraf wat het kost.`] },
+    ],
+    dienst: { label: `Bekijk: lood rond je koekoek laten vastzetten of vervangen`, href: `/diensten/lood-vervangen/` },
+    faq: [
+      { v: `Kan ik de kier langs de zijkant zelf dichtkitten?`, a: `Liever niet. Kit op een natte of vuile strook hecht slecht en houdt het water vaak maar kort tegen. Daarna zie ik ook minder goed waar het lek precies zat. Zet liever een emmer neer en stuur een foto.` },
+      { v: `Moet de hele koekoek eruit als hij lekt?`, a: `Meestal niet. Vaak zit het lek in het lood of zink eromheen, en dat is te herstellen zonder dat de koekoek zelf weg hoeft. Is het hout van de koekoek op veel plekken zacht, dan zeg ik eerlijk dat er meer nodig is, en daarvoor heb je een timmerman nodig.` },
+      { v: `Is een lekkende koekoek spoed?`, a: `Druppelt het binnen, of wordt het plafond onder de koekoek nat en bol, bel of app me dan met een foto. Is het een oude, droge vlek die niet groter wordt, dan kan het vaak een paar dagen wachten. Laat het wel nakijken voor de volgende storm.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -465,4 +491,6 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   "dakgoot-vervangen-rijtjeshuis": `Bij een rijtjeshuis kun je meestal alleen je eigen stuk dakgoot laten vervangen. De nieuwe goot sluit op de grens aan op die van de buren, op dezelfde hoogte en met afschot naar de regenpijp. Is de goot van de buren even oud, dan is het vaak slimmer om de hele lengte in één keer te doen. Spreek vooraf af wie wat betaalt.`,
   // 09-12-2026 ronde 3: nieuw artikel over een lekkende dakopbouw. Koppelen in tip 15.
   "dakopbouw-lekt": `Lekt je dakopbouw, dan zit het meestal op een van drie plekken: de strook lood of loodvervanger waar de opbouw op de pannen aansluit, de afvoer of rand van het platte dak erbovenop, of een kozijn in de wand. De eerste twee zijn dakwerk. Is de opbouw nog nieuw, meld het lek dan eerst bij de bouwer.`,
+  // 10-12-2026 ronde 2: nieuw artikel over een lekkende koekoek. Koppelen in tip 15.
+  "koekoek-lekt": `Lekt het bij de koekoek in je schuine dak, dan zit het meestal op een van drie plekken: het lood langs de zijkanten waar de koekoek op de pannen staat, de strook onder het raam, of een naad in het zinken dakje erboven. Dat is dakwerk. Zit het in het kozijn of het glas, dan is het werk voor een timmerman.`,
 };
