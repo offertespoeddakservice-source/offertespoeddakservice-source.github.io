@@ -860,6 +860,8 @@ export const DIENSTEN: Dienst[] = [
       "Lood rond de schoorsteen vastzetten of vervangen",
       "Lood langs de muur waar een lager dak tegen het huis zit",
       "Lood rond een dakraam of dakkapel",
+      // 10-12-2026 ronde 2: ook de koekoek (nieuw artikel tip 6) en de dakopbouw (vraag sinds 09-12) in het lijstje bovenaan.
+      "Lood of loodvervanger langs een koekoek of een dakopbouw",
       "Meteen een blik op de pannen eromheen",
     ],
     faq: [
