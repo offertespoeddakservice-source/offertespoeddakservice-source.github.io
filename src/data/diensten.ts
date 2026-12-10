@@ -39,7 +39,8 @@ export const DIENSTEN: Dienst[] = [
   {
     slug: "goten-reinigen",
     titel: "Goten reinigen",
-    h1: "Dakgoot schoonmaken: snel, netjes en met eerlijk advies",
+    // 10-12-2026 ronde 3: kop gelijk aan de woorden van de titel voor Google sinds 28-11 (pagina 3132 vertoningen op plek 79,8, 0 kliks), zonder 'snel'.
+    h1: "Dakgoot schoonmaken en goten reinigen: leeg, uitloop vrij en eerlijk advies",
     kort: "Verstopte of volle goten leeg, en ik meld het eerlijk als er meer speelt op je dak.",
     // 28-11-2026 ronde 1: titel zonder prijs, zodat hij niet meer bijna gelijk is aan het prijsartikel 'wat kost dakgoot schoonmaken' (dienstpagina 1533 vertoningen op plek 77, artikel 2225 op plek 74, samen 1 klik). Het artikel houdt de prijs in de titel.
     metaTitle: "Dakgoot schoonmaken en goten reinigen | Spoed Dak Service",
