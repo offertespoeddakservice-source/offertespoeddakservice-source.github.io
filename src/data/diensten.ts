@@ -745,7 +745,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Stormschade aan je dak", href: "/diensten/stormschade/" },
       { label: "Windveer vervangen of vastzetten", href: "/diensten/windveer-vervangen/" },
     ],
-    h1: "Dakpannen vervangen of recht leggen: voorkom lekkage",
+    // 10-12-2026 ronde 3: kop gelijk aan de titel voor Google ('dakpannen repareren' 206 vertoningen op plek 61; pagina 401 op plek 67, 0 kliks), zonder 'voorkom lekkage'.
+    h1: "Dakpannen repareren of vervangen: losse, scheve of kapotte pannen",
     kort: "Gebroken, verschoven of versleten pannen vervangen of opnieuw recht leggen.",
     // 02-12-2026 ronde 2: 'repareren' vooraan, zoals er gezocht wordt ('dakpannen repareren' 141 vertoningen op plek 69,7, 0 kliks). Titel nooit eerder aangepast. h1, omschrijving en vragen blijven.
     metaTitle: "Dakpannen repareren of vervangen | Spoed Dak Service",
