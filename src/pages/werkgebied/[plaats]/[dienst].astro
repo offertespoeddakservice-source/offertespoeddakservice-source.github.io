@@ -535,7 +535,8 @@ if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.m
 
   <section class="section">
     <div class="wrap prose">
-      <h2>{kop}</h2>
+      {/* 10-12-2026 ronde 3: tussenkop bij daklekkage per plaats zonder '& spoed' (dienstpagina heet sinds 30-11 'Daklekkage repareren', les 183 en 190). Den Bosch en Rosmalen niet: hun titels worden tot 14-12 gemeten (LEK_BEL_NIET). */}
+      <h2>{d.slug === "daklekkage" && !LEK_BEL_NIET.includes(p.slug) ? `Zo vind en dicht ik een daklek in ${p.naam}` : kop}</h2>
       <p>{d.intro}</p>
       {/* 30-11-2026 ronde 5: naast WhatsApp ook het nummer in de alinea's over wat je nu doet, op de pagina's over stormschade en dakreparatie per plaats. Daklekkage per plaats bewust niet (titels Den Bosch en Rosmalen vannacht, meting Vught, Oisterwijk, Vlijmen en Schijndel). */}
       {(d.slug === "daklekkage" || d.slug === "stormschade") && (
@@ -668,7 +669,8 @@ if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.m
       <h2>Meer in {p.naam} en omgeving</h2>
       <div class="chips">
         <a class="chip" href={`/werkgebied/${p.slug}/`}>Dakdekker in {p.naam} →</a>
-        <a class="chip" href={`/diensten/${d.slug}/`}>Over {d.titel.toLowerCase()} →</a>
+        {/* 10-12-2026 ronde 3: knoptekst in de woorden van de klus (KLUS_NAAM), zoals 'Over daklekkage' en 'Over dakgoot schoonmaken', in plaats van 'Over daklekkage & spoed' en 'Over goten reinigen'. Den Bosch en Rosmalen bij daklekkage blijven gelijk (meting tot 14-12). */}
+        <a class="chip" href={`/diensten/${d.slug}/`}>Over {(d.slug === "daklekkage" && LEK_BEL_NIET.includes(p.slug) ? d.titel : (KLUS_NAAM[d.slug] ?? d.titel)).toLowerCase()} →</a>
         <a class="chip" href="/werkgebied/">Heel mijn werkgebied →</a>
       </div>
       {zelfdePlaats.length > 0 && (
