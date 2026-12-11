@@ -459,6 +459,20 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Het stuk op en door het dak doe ik: de kraag en de doorvoerpan. Stuur een foto van de pijp vanaf de straat en van de natte plek binnen. Je hoort vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 5: bakgoot repareren (1394 vertoningen, 0 kliks). Feiten uit de inleiding en de vragen van deze dienst. Geen bedragen (Rens noemt bij gootreparatie nog geen prijs).
+  "bakgoot-repareren": {
+    kop: "Lekt je bakgoot? Zo zie je wat er speelt",
+    kolommen: ["Wat zie je?", "Wat het meestal is, en wat ik doe", "Lees verder"],
+    rijen: [
+      { a: "Een natte plek bovenin de muur, vlak onder het plafond, vooral bij regen", b: "Vaak een lekke naad, hoek of uitloop in de bakgoot erboven. Het kan ook water achter een gewone goot zijn, of los lood boven een raam. Eerst zoek ik waar het water echt binnenkomt.", c: "Natte plek bovenin de muur", href: "/kennisbank/natte-plek-bovenin-muur/" },
+      { a: "Het druppelt op één plek, bij een naad, een hoek of de uitloop, en het zink is verder stevig", b: "Een open naad. Die soldeer ik opnieuw.", c: "Dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Het lekt op meer plekken een beetje, of het zink wordt dun waar altijd water bleef staan", b: "Een goot die van binnen slijt maar nog goed ligt. Ik maak hem schoon en droog en coat hem van binnen.", c: "Dakgoot van binnen coaten", href: "/diensten/dakgoot-coaten/" },
+      { a: "De goot loopt bij een bui over, of er ligt blad in", b: "Een volle goot of een dichte uitloop. Bij een bakgoot zoekt het water dan sneller een weg de muur in. Ik maak de goot en de uitloop leeg.", c: "Dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "De verf op de houten lijst langs de gevel bladdert, of het hout voelt zacht", b: "Het water loopt al langer langs het hout. Ik kijk ook of de houten bak en de lijst nog stevig zijn. Is het hout zacht, dan hoor je dat voordat ik begin.", c: "Stuur een foto van de dakrand" },
+      { a: "De goot ligt niet in de rand van het dak, maar tussen twee daken in", b: "Een zakgoot. Ook die maak ik leeg, en een lekke naad soldeer ik of de goot coat ik van binnen.", c: "Zakgoot lekt", href: "/kennisbank/zakgoot-lekt/" },
+    ],
+    onder: "Stuur een foto van de dakrand vanaf de overkant van de straat en van de natte plek binnen. Is het zink op, dan zeg ik dat eerlijk. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
