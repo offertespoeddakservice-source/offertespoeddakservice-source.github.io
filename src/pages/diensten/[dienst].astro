@@ -579,6 +579,22 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Twijfel je? Stuur een foto van je dak vanaf de straat en, als het lukt, van die plek op zolder via WhatsApp. Dan zeg ik eerlijk of het vandaag moet, en je hoort vooraf wat het kost.",
   },
+  // 12-12-2026: keuzetabel stormschade ('noodreparatie dak' 331 vertoningen op plek 74, stormseizoen). Feiten uit de vragen op deze pagina. Geen bedragen, geen beloftes.
+  "stormschade": {
+    kop: "Wat is er na de storm gebeurd? Zo zie je wat eerst moet",
+    kolommen: ["Wat zie je?", "Wat het meestal betekent", "Lees verder"],
+    rijen: [
+      { a: "Er mist een pan, er zit een open plek in je dak, of het druppelt binnen", b: "Spoed. Ik dek eerst af, zodat het binnen droog blijft, en herstel het daarna netjes.", c: "Spoed: wat je nu zelf doet", href: "/spoed/" },
+      { a: "Een stuk dakpan of specie in je tuin of op de stoep", b: "Er zit iets los op je dak, vaak een pan of een nokvorst. Blijf uit de buurt van de plek waar het naar beneden kwam.", c: "Dakpan in je tuin gevonden", href: "/kennisbank/dakpan-in-tuin-gevonden/" },
+      { a: "De nok staat niet meer recht, of er ligt een nokvorst op straat", b: "Een nokvorst die los zit of eraf is gewaaid", c: "Nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "De plank langs de zijkant van je dak hangt los", b: "Een losse of rotte windveer. Blijf eronder weg en trek er niet aan.", c: "Windveer vervangen of vastzetten", href: "/diensten/windveer-vervangen/" },
+      { a: "Je dakgoot hangt half los", b: "Vaak zijn er een paar beugels losgetrokken. Ga er niet onder staan.", c: "Dakgoot losgeraakt na storm", href: "/kennisbank/dakgoot-losgeraakt/" },
+      { a: "Een oude antenne of schotel staat scheef", b: "Die kan bij de volgende windstoot verder losscheuren en pannen of het lood beschadigen.", c: "Antenne of schotel weghalen", href: "/diensten/antenne-verwijderen/" },
+      { a: "Een zonnepaneel ligt scheef of is los", b: "Aan de panelen zelf werkt je installateur. Is er een pan naast of onder gebroken, of lekt het op zolder, dan kijk ik daarnaar.", c: "Lekkage bij zonnepanelen", href: "/kennisbank/lekkage-bij-zonnepanelen/" },
+      { a: "Vanaf de straat zie je niets, en binnen blijft het droog", b: "Meestal is er niets aan de hand. Kijk bij de eerste flinke bui daarna even op zolder.", c: "Stormschade: eerste hulp", href: "/kennisbank/stormschade-eerste-hulp/" },
+    ],
+    onder: "Maak foto's van de schade voordat er iets wordt weggehaald, en stuur er een via WhatsApp. Ik maak foto's van wat ik aantref en van de reparatie, met een korte omschrijving die je aan je verzekeraar kunt sturen. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
