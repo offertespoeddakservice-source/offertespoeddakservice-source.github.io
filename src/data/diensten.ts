@@ -561,7 +561,8 @@ export const DIENSTEN: Dienst[] = [
     slug: "dakgoot-coaten",
     titel: "Dakgoot coaten",
     vanafPrijs: "stuur een foto",
-    h1: "Dakgoot van binnen coaten: een lekkende goot weer dicht, zonder nieuwe goot",
+    // 11-12-2026 ronde 4: kop gelijk aan de woorden van de titel sinds 05-12 ('dakgoot coaten' 234 vertoningen op plek 84, 'dakgoot laten coaten' en 'zinken dakgoot coaten' in Search Console; pagina 1657 vertoningen, 0 kliks). Kop nooit aangepast. Titel, omschrijving en vragen blijven.
+    h1: "Dakgoot laten coaten: je lekkende zinken goot of bakgoot van binnen weer dicht",
     kort: "Een goot die nog stevig hangt maar op een paar plekken lekt of dun wordt, van binnen gecoat, zodat het water weer in de goot blijft.",
     // 05-12-2026 ronde 1: titel zoals mensen zoeken ('dakgoot coaten' 201, 'zinken dakgoot coaten' 111 en 'dakgoot laten coaten' 83 vertoningen; pagina 1403 vertoningen op plek 68,9, 0 kliks; titel nooit aangepast).
     metaTitle: "Dakgoot laten coaten: zinken goot of bakgoot | Spoed Dak Service",
