@@ -337,6 +337,26 @@ const regenpijpWaalwijkZin = !d.verborgen && d.slug === "regenpijp-vervangen" &&
 const renovatieThuisZin = !d.verborgen && d.slug === "dakrenovatie" && ["den-bosch", "rosmalen"].every((pl) => MATRIX.some((c) => c.plaats === pl && c.dienst === "dakreparatie")) ? `Woon je in Den Bosch of Rosmalen? Wanneer een heel dakvlak vernieuwen daar slimmer is dan steeds weer repareren, bij de oude huizen in Den Bosch-Zuid en de Graafsewijk en bij de rijtjes in Molenhoek en Sparrenburg, lees je bij dakreparatie in <a href="/werkgebied/den-bosch/dakreparatie/">Den Bosch</a> en <a href="/werkgebied/rosmalen/dakreparatie/">Rosmalen</a>.` : "";
 // 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
 const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
+// 11-12-2026 ronde 4: korte keuzetabel per dienst (wat zie je, wat is het meestal, waar lees je verder), alleen met feiten die al op de site staan. Geen prijzen, geen beloftes. Een dienst zonder sleutel toont niets.
+type KeuzeRij = { a: string; b: string; c: string; href?: string };
+const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, string]; rijen: KeuzeRij[]; onder?: string }> = {
+  daklekkage: {
+    kop: "Waar zit jouw lek? Zo herken je de plek",
+    kolommen: ["Waar zie je het nat?", "Waar het water meestal binnenkomt", "Lees verder"],
+    rijen: [
+      { a: "Naast de schoorsteen, op zolder of in de kamer eronder", b: "Lood rond de voet van de schoorsteen dat los zit, omhoog krult of gescheurd is", c: "Lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Onder of naast een dakraam", b: "Het gootstuk onder het raam, de strook langs de zijkant of een pan die niet meer goed aansluit", c: "Lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
+      { a: "Langs een pijp door het dak, zoals de ontluchting of de afvoer van de cv-ketel", b: "De kraag of de doorvoerpan rond die pijp", c: "Lekkende dakdoorvoer", href: "/diensten/dakdoorvoer/" },
+      { a: "In een hoek waar twee daken tegen elkaar aan komen", b: "De kilgoot, vol blad of met een scheur in het lood of zink", c: "Kilgoot repareren", href: "/diensten/kilgoot-repareren/" },
+      { a: "Bovenin de muur, vlak onder het plafond, bij een houten lijst langs de gevel", b: "Een lekke naad of hoek in de bakgoot in de rand van het dak", c: "Bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Ergens op zolder of op de schuine wand, vooral bij harde wind of na een storm", b: "Een verschoven of kapotte pan, of een losse nokvorst", c: "Spoed dakreparatie: pannen, nok en lood", href: "/diensten/dakreparatie/" },
+      { a: "In de aanbouw, garage of berging met een plat dak", b: "Een naad, de rand, de afvoer of de strook tegen de muur", c: "Lekkend plat dak repareren", href: "/diensten/platte-daken/" },
+      { a: "Ook na een paar droge dagen", b: "Vaak een leiding, de cv-ketel of de badkamer erboven, en niet het dak", c: "Lekkage: dakdekker of loodgieter?", href: "/kennisbank/lekkage-dakdekker-of-loodgieter/" },
+    ],
+    onder: "Twijfel je waar het zit? Stuur een foto van de natte plek en, als het lukt, van je dak vanaf de straat. Dan zeg ik wat ik zie, en je hoort vooraf wat het kost.",
+  },
+};
+const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
 
 <Base title={d.metaTitle} description={d.metaDescription} path={path} schema={schema} noindex={d.verborgen === true}>
@@ -383,6 +403,8 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
         <ul class="checks">
           {d.punten.map((p) => <li>{p}</li>)}
         </ul>
+        {/* 11-12-2026 ronde 4: keuzetabel per dienst (KEUZETABEL), alleen bij diensten met een sleutel. */}
+        {keuzeTabel && (<><h3 style="margin-top:22px;">{keuzeTabel.kop}</h3><div style="overflow-x:auto;"><table style="width:100%; border-collapse:collapse; margin-top:10px; font-size:.95rem;"><thead><tr>{keuzeTabel.kolommen.map((k) => <th scope="col" style="text-align:left; padding:8px; border-bottom:2px solid #d9e2ec; vertical-align:bottom;">{k}</th>)}</tr></thead><tbody>{keuzeTabel.rijen.map((r) => (<tr><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.a}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.b}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.href ? <a href={r.href}>{r.c}</a> : r.c}</td></tr>))}</tbody></table></div>{keuzeTabel.onder && <p style="margin-top:10px;">{keuzeTabel.onder}</p>}</>)}
         <p>
           Werk je liever met één vast aanspreekpunt voor je hele dak? Dat is precies wat ik bied:
           ik kom langs, leg uit wat ik zie, en je krijgt een vaste prijs vooraf. Geen callcenter,
