@@ -564,6 +564,21 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Stuur een foto van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
   },
+  // 12-12-2026: keuzetabel spoed dakreparatie ('spoed dakreparatie' 672 vertoningen op plek 51, pagina 455 op plek 48, 0 kliks). Feiten uit de vragen op deze pagina. Geen bedragen, geen beloftes.
+  "dakreparatie": {
+    kop: "Ligt er iets los of kapot? Zo zie je of het spoed is",
+    kolommen: ["Wat zie je?", "Spoed of kan het wachten?", "Lees verder"],
+    rijen: [
+      { a: "Een pan ligt scheef of mist, en op zolder zie je daglicht, nat hout of natte folie", b: "Spoed: bij de volgende bui regent het binnen. Bel of app meteen.", c: "Spoed: wat je nu zelf doet", href: "/spoed/" },
+      { a: "Een pan of nokvorst ligt half over de rand, boven de stoep, de oprit of het pad van de buren", b: "Spoed: blijf daar weg en bel of app meteen.", c: "Stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "Een pan ligt scheef, maar op zolder is het droog en de folie onder de pannen is heel", b: "Kan vaak een paar dagen wachten. Laat het wel maken voordat er weer harde wind komt.", c: "Dakpan kapot of verschoven", href: "/kennisbank/dakpan-kapot-of-verschoven/" },
+      { a: "Brokjes specie in de goot, of een nokvorst die scheef ligt", b: "Vaak gaan de vorsten op de nok los liggen. Is de specie over de hele nok op, dan is de hele nok in één keer doen meestal slimmer.", c: "Nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Een natte plek naast de schoorsteen of het dakraam", b: "Vaak lood dat los zit, omhoog krult of gescheurd is. Druppelt het binnen, dan is het spoed.", c: "Lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Losse pannen langs de zijkant van je dak, boven de kopgevel", b: "Gevelpannen, waar de wind bij storm het hardst aan trekt. Blijf bij harde wind weg van die kant van het huis.", c: "Losse gevelpannen", href: "/kennisbank/gevelpannen-los/" },
+      { a: "Op veel plekken kapotte of poreuze pannen, of een dak dat op meer plekken lekt", b: "Dan is blijven repareren duurder dan het dak in één keer goed aanpakken.", c: "Dakrenovatie", href: "/diensten/dakrenovatie/" },
+    ],
+    onder: "Twijfel je? Stuur een foto van je dak vanaf de straat en, als het lukt, van die plek op zolder via WhatsApp. Dan zeg ik eerlijk of het vandaag moet, en je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
