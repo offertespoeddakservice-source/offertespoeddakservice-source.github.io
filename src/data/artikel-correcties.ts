@@ -435,7 +435,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakgoot-loopt-over": { metaTitle: "Water loopt over je dakgoot bij regen? | Spoed Dak Service" },
   "wat-kost-plat-dak-repareren": { metaTitle: "Lekkend plat dak repareren: wat kost het? | Spoed Dak Service" },
   // 07-12-2026 ronde 3: de prijsvraag vooraan, gelijk aan de kop, zodat de dienstpagina nokvorsten (29 vertoningen in 28 dagen) 'nokvorsten repareren of vervangen' voor zich heeft. Uitleg 446 vertoningen op plek 73.
-  "wat-kost-nokvorsten-repareren": { metaTitle: "Wat kost het om nokvorsten te repareren? | Spoed Dak Service" },
+  // 11-12-2026 ronde 5: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Bedragen via inclBtw uit prijzen.ts. De titel blijft.
+  "wat-kost-nokvorsten-repareren": { metaTitle: "Wat kost het om nokvorsten te repareren? | Spoed Dak Service", metaDescription: `Losse nokvorst of brokkelige specie? Eén vorst vastzetten kost ${inclBtw("dakpan")}, de nok opnieuw aansmeren ${inclBtw("nok_repareren")}. Stuur een foto.` },
   "daktermen-uitgelegd": { metaTitle: "Daktermen: nokvorst, kil, windveer en meer | Spoed Dak Service" },
   // 05-12-2026 ronde 4: knop onder daklekkage en je verzekering (881 vertoningen, 1 klik) en lekkage bij zonnepanelen (429 vertoningen, 4 kliks) in de woorden van de lezer, met de klus waar het om gaat. Titels en tekst blijven.
   "daklekkage-verzekering": { metaTitle: "Daklekkage en je verzekering: wat wordt vergoed? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten dichtmaken, met foto's voor je verzekeraar", href: "/diensten/daklekkage/" } },
@@ -765,4 +766,6 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "plat-dak-onderhouden": { metaDescription: "Een plat dak gaat langer mee als de afvoer vrij blijft en je op tijd ziet dat een naad of de rand loslaat. Zo kijk je het zelf na, en dit laat je doen." },
   "plat-dak-lekt-bij-afvoer": { metaDescription: "Lekt je platte dak bij de afvoer of de regenpijp? Meestal zit het in de aansluiting op de uitloop, of staat de afvoer half dicht. Zo zie je waar het zit." },
   "noodoverloop-plat-dak": { metaDescription: "Spuit er bij regen water uit het buisje in de rand van je platte dak? Dan kan de gewone afvoer het niet aan of zit hij dicht. Zo zie je wat er speelt." },
+  // 11-12-2026 ronde 5: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "zinken-dak-lekt": { metaDescription: "Lekt het zinken dak van je erker, uitbouw of bovenwoning? Vaak zit het in een open naad, langs de muur of bij de rand. Zo zie je waar het zit." },
 };
