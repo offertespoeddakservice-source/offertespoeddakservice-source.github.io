@@ -14,6 +14,8 @@ const GOTEN = kies(["dakgoot-hele-lengte-gecoat-973b86", "goot-vol-staand-water-
 const PLAT = kies(["nieuwe-dakplaten-aanbouw-1be656", "plat-dak-zonnepanelen-68c227", "regenpijp-aftakking-plat-dak-98b289", "regenpijp-met-aftakking-72b9bb", "veranda-overkapping-onderkant-9bf5ac"]);
 const VOGEL = kies(["vogelwering-onder-dakpannen-da1dea", "vogelschroot-onder-dakpannen-bf6057", "vogelwering-onder-dakpannen-d3c49f", "vogelwering-onder-dakpannen-0f55e0", "vogelpinnen-boven-raam-633f7f"]);
 const golfplatenDienst = DIENSTEN.some((d) => d.slug === "golfplaten-vervangen" && !d.verborgen);
+// 11-12-2026 ronde 5: zin bij de echte foto van de rookgasafvoer (653b84) naar de dienst dakdoorvoer, waar de best gelezen uitleg (lekkage bij een dakdoorvoer, 38 kliks) naartoe stuurt. Alleen als die foto in LOOD staat en de dienst zichtbaar is.
+const doorvoerZin = LOOD.some((b) => b.includes("653b84")) && DIENSTEN.some((d) => d.slug === "dakdoorvoer" && !d.verborgen);
 // 23-11-2026 ronde 3: twee vragen over de foto's, met FAQ-schema, voor vertrouwen, Google en AI. Alleen feiten die al op de site staan.
 const faq = [
   { v: `Zijn dit echte foto's van je eigen werk?`, a: `Ja. Ik maak ze zelf, op het dak of vanaf de ladder, bij klussen in de regio Den Bosch. Het zijn geen stockfoto's en geen plaatjes uit een folder. Bij de foto's staat geen adres of straat, zodat je niet kunt zien bij wie ik was.` },
@@ -69,6 +71,7 @@ const galerijSchema = {
       <h2 style="margin-top:36px;">Lood en zink bij de schoorsteen en de dakrand</h2>
       <p>Waar het dak tegen een schoorsteen of muur aan komt, ligt lood of zink. Laat dat los of scheurt het, dan loopt het water erachter. Ik zet het weer vast of vervang het, meestal met loodvervanger en op wens met echt lood. Zie <a href="/diensten/lood-vervangen/">lood vervangen</a>.</p>
       <EchteFotos bestanden={LOOD} max={6} inline />
+      {doorvoerZin && <p>Op een van de foto's hierboven gaat een rookgasafvoer door het pannendak. Rond zo'n pijp ligt een doorvoerpan met een kraag. Is die kraag hard of gescheurd, of ligt de pan niet meer goed tussen de andere pannen, dan loopt het regenwater langs de pijp naar binnen. Hoe ik dat weer dichtmaak, of een nieuwe doorvoer plaats voor een afzuigkap, ventilatie of warmtepomp, lees je bij <a href="/diensten/dakdoorvoer/">dakdoorvoer plaatsen of herstellen</a>.</p>}
       {/* 08-12-2026 ronde 1: van de lood- en schoorsteenfoto's naar daklekkage per plaats rond Den Bosch, die vanaf deze pagina nog niet gelinkt waren. */}
       <p>Lekt het bij jou naast de schoorsteen of langs een muur, in een van de dorpen rond Den Bosch? Hoe ik daar een lek zoek en dichtmaak, lees je bij daklekkage in <a href="/werkgebied/berlicum/daklekkage/">Berlicum</a>, <a href="/werkgebied/drunen/daklekkage/">Drunen</a> en <a href="/werkgebied/sint-michielsgestel/daklekkage/">Sint-Michielsgestel</a>.</p>
 
