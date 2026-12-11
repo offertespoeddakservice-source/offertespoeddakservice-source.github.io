@@ -10,6 +10,7 @@
  * 02-12-2026 ronde 1: je zinken regenpijp of een stuk dakgoot is gestolen.
  * 08-12-2026 ronde 1: water uit een ventiel of bij de ventilatiebox als het regent.
  * 08-12-2026 ronde 2: een nieuwe dakgoot aan een rijtjeshuis, alleen jouw stuk of samen met de buren.
+ * 11-12-2026 ronde 2: je dakgoot lekt na een vorstperiode.
  */
 import type { Artikel } from "./artikelen";
 
@@ -471,6 +472,31 @@ export const ARTIKELEN_EXTRA_7: Artikel[] = [
       { v: `Is een lekkende koekoek spoed?`, a: `Druppelt het binnen, of wordt het plafond onder de koekoek nat en bol, bel of app me dan met een foto. Is het een oude, droge vlek die niet groter wordt, dan kan het vaak een paar dagen wachten. Laat het wel nakijken voor de volgende storm.` },
     ],
   },
+  // 11-12-2026 ronde 2: nieuw artikel, een goot die na de vorst lekt (stond nog niet als eigen pagina op de site; gootlezers tikken het vaakst op bellen of WhatsApp). Solderen, verbindingen vervangen, op afschot hangen en van binnen coaten bevestigd door Rens (03-11). Geen bedrag (gootprijzen niet noemen). Koppelen in tip 15.
+  {
+    slug: `dakgoot-lekt-na-vorst`,
+    datum: `2026-12-11`,
+    titel: `Dakgoot lekt na de vorst?`,
+    h1: `Dakgoot lekt na de vorst: waarom hij nu ineens druppelt, en wat je doet`,
+    metaTitle: `Dakgoot lekt na de vorst: hoe kan dat? | Spoed Dak Service`,
+    metaDescription: `Druppelt je dakgoot na een vorstperiode op een plek die eerst droog was? Vaak heeft ijs een naad of verbinding opengedrukt. Zo zie je het.`,
+    intro: `Het heeft een paar dagen gevroren, het ijs in de goot is gesmolten, en nu druppelt je goot bij elke bui op een plek waar hij eerst gewoon dicht was. Dat is geen toeval. Water dat in een goot blijft staan en bevriest, zet uit, en dat duwt op de zwakste plekken. Hieronder lees je waar een goot na de vorst meestal gaat lekken, hoe je dat vanaf de grond ziet, wat je beter niet doet en hoe ik het maak.`,
+    secties: [
+      { kop: `Lekt het nu? Eerst dit`, tekst: [`Druppelt het buiten op de stoep of het terras, zet er dan iets onder of leg er een mat neer, want 's nachts kan het daar glad worden. Wordt het binnen nat, bovenin de muur vlak onder de goot, zet dan een emmer neer en haal spullen weg. Ga niet zelf op een ladder tegen de goot staan zolang er ijs in zit of het pad glad is. Wat je verder meteen kunt doen, staat op de <a href="/spoed/">spoedpagina</a>.`] },
+      { kop: `Waarom een goot na de vorst gaat lekken`, tekst: [`In een goot die goed afloopt, staat na een bui bijna geen water. Hangt de goot op een plek een beetje door, zit de uitloop naar de regenpijp half dicht of ligt er nog blad in, dan blijft daar water staan. Vriest dat, dan wordt het ijs, en ijs zet uit. Het duwt tegen de wanden van de goot en tegen de naden. Na een paar keer vriezen en dooien kan een naad die al oud was, net een stukje opengaan. Lees ook <a href="/kennisbank/ijspegels-aan-dakgoot/">ijspegels aan je dakgoot</a>.`] },
+      { kop: `Waar hij meestal lekt`, tekst: [`Bij een soldeernaad in een zinken goot. Waar twee stukken goot aan elkaar zitten, in een hoek of bij het eindstuk, zit een soldeernaad. Zink zet uit als het warm is en krimpt als het koud is, en het ijs in de goot komt daar nog bovenop. Is die naad al oud, dan gaat hij na de vorst vaak als eerste open. Zie <a href="/kennisbank/zinken-dakgoot-lekt/">zinken dakgoot lekt</a>.`, `Bij een verbinding in een kunststof goot. De stukken van een kunststof goot zitten aan elkaar met een verbindingsstuk met een rubber of lijm. Bij kou wordt kunststof stug, en staat er ijs in de goot, dan kan een verbinding een stukje losschuiven of het rubber uit zijn plek raken. Een eindkapje kan er zelfs helemaal af springen. Zie <a href="/kennisbank/kunststof-dakgoot-lekt/">kunststof dakgoot lekt</a>.`, `Bij de uitloop naar de regenpijp. Bevriest de uitloop of de bocht eronder, dan staat de goot vol ijs. Bij de dooi kan het smeltwater dan niet weg, en loopt het over de rand of langs de uitloop naar beneden. Is de regenpijp zelf gescheurd, lees dan <a href="/kennisbank/regenpijp-kapot-door-vorst/">regenpijp kapot door vorst</a>.`, `Waar de goot doorhangt. Een goot vol ijs is zwaar. Zat een beugel al wat los, dan kan de goot daar na de vorst lager hangen, en dan blijft er na elke bui water staan. Zie <a href="/kennisbank/dakgoot-hangt-door/">dakgoot hangt door</a>.`] },
+      { kop: `Zo zie je waar het zit`, tekst: [`Kijk tijdens of vlak na een bui vanaf de overkant van de straat naar je goot. Druppelt het op één vaste plek, ook als het al even droog is, dan is het meestal een naad of een verbinding. Loopt het water over een groot stuk over de voorkant, dan zit de goot of de uitloop vol, en dan is leegmaken vaak genoeg. Een donkere streep op de gevel of verf die bladdert, laat zien waar het al langer misgaat. Maak er een foto van met de zoom van je telefoon.`] },
+      { kop: `Wat je zelf beter niet doet`, tekst: [`Hak geen ijs uit de goot en giet er geen heet water in. Zo beschadig je de goot, of bevriest het water lager in de regenpijp opnieuw. Smeer geen kit op een natte of koude naad, want dat hecht slecht en houdt het water maar kort tegen. En klim niet op een ladder tegen een goot met ijs of op een glad pad.`] },
+      { kop: `Hoe ik het aanpak`, tekst: [`Eerst maak ik de goot leeg en kijk ik waar het water echt naar buiten komt. Een naad in een zinken goot soldeer ik opnieuw, op een droge dag zonder vorst, want soldeer hecht alleen op schoon en droog zink. Bij een kunststof goot vervang ik de verbinding, het hoekstuk of het eindkapje dat los of gescheurd is. Hangt de goot door, dan zet ik de beugels vast en hang ik hem weer op afschot naar de regenpijp, zodat er minder water blijft staan dat later weer kan bevriezen. Is het zink op meer plekken dun, maar hangt de goot nog stevig, dan kan ik hem van binnen coaten. Is hij echt op, dan zeg ik dat eerlijk. Zie <a href="/diensten/dakgoot-vervangen/">dakgoot repareren of vervangen</a> en <a href="/diensten/dakgoot-solderen/">dakgoot solderen</a>.`] },
+      { kop: `Wat kost het?`, tekst: [`Dat hangt af van wat er lek is, hoeveel naden of verbindingen het zijn en hoe goed ik bij de goot kan. Een vast bedrag noem ik hier daarom niet. Stuur een foto van de plek waar het druppelt en van de goot vanaf de straat via WhatsApp, dan hoor je vooraf wat het kost.`] },
+    ],
+    dienst: { label: `Bekijk: je lekkende dakgoot laten repareren`, href: `/diensten/dakgoot-vervangen/` },
+    faq: [
+      { v: `Moet het nu gebeuren, of kan het wachten tot het niet meer vriest?`, a: `Druppelt het alleen buiten op de stoep, dan kan het meestal wachten tot een droge dag zonder vorst. Zet wel iets neer tegen gladheid. Wordt het binnen nat, bovenin de muur onder de goot, of loopt het water steeds langs de gevel, laat het dan niet te lang zitten, want dan trekt het vocht in de muur. Stuur een foto, dan zeg ik eerlijk wat kan wachten.` },
+      { v: `Gaat mijn goot nu elke winter lekken?`, a: `Niet als het water goed weg kan. Een goot die leeg is en goed afloopt naar de regenpijp, heeft weinig last van vorst, want er blijft bijna geen water in staan om te bevriezen. Daarom maak ik bij een reparatie ook de goot leeg en kijk ik naar het afschot.` },
+      { v: `Is het misschien de regenpijp en niet de goot?`, a: `Dat kan. Druppelt het vlak bij de regenpijp, of zie je een scheur in de pijp zelf, dan zit het eerder in de pijp of de bocht eronder. Een regenpijp scheurt bij vorst als er water in bleef staan. Stuur een foto van de goot en de pijp, dan kijk ik mee.` },
+    ],
+  },
 ];
 
 // Kort antwoord bovenaan een artikel. Geen bedragen.
@@ -493,4 +519,6 @@ export const KORT_ANTWOORD_7: Record<string, string> = {
   "dakopbouw-lekt": `Lekt je dakopbouw, dan zit het meestal op een van drie plekken: de strook lood of loodvervanger waar de opbouw op de pannen aansluit, de afvoer of rand van het platte dak erbovenop, of een kozijn in de wand. De eerste twee zijn dakwerk. Is de opbouw nog nieuw, meld het lek dan eerst bij de bouwer.`,
   // 10-12-2026 ronde 2: nieuw artikel over een lekkende koekoek. Koppelen in tip 15.
   "koekoek-lekt": `Lekt het bij de koekoek in je schuine dak, dan zit het meestal op een van drie plekken: het lood langs de zijkanten waar de koekoek op de pannen staat, de strook onder het raam, of een naad in het zinken dakje erboven. Dat is dakwerk. Zit het in het kozijn of het glas, dan is het werk voor een timmerman.`,
+  // 11-12-2026 ronde 2: nieuw artikel over een goot die na de vorst lekt. Koppelen in tip 15.
+  "dakgoot-lekt-na-vorst": `Druppelt je goot na een vorstperiode op een plek die eerst droog was, dan heeft ijs meestal een naad of verbinding opengedrukt. Dat gebeurt waar water in de goot bleef staan: bij een oude soldeernaad in zink, een verbinding of eindkapje in kunststof, of bij de uitloop. Hak geen ijs los en smeer geen kit, maar laat de naad op een droge dag solderen of de verbinding vervangen.`,
 };
