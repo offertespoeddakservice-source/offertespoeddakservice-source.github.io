@@ -143,6 +143,8 @@ export const GET: APIRoute = () => {
     `- KvK: ${SITE.kvk}`,
     `- Bedrijfsaansprakelijk verzekerd`,
     `- Reviews: ${String(SITE.reviews.score).replace(".", ",")} op Werkspot (${SITE.reviews.werkspotAantal} reviews): ${SITE.werkspotUrl}`,
+    // 11-12-2026 ronde 1: de RSS-feed met de nieuwste uitleg (tip 9). Geen prijzen, geen beloftes.
+    `- Nieuwste uitleg uit de kennisbank (RSS): ${u}/kennisbank/feed.xml`,
     "",
     "## Zo werkt het",
     "- Stuur een foto via WhatsApp of bel. Je hoort de prijs voordat het werk begint.",
