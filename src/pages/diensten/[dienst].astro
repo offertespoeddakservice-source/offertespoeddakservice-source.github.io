@@ -489,6 +489,21 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Stuur een foto van je dak vanaf de overkant van de straat, met de zoom van je telefoon. Je hoort vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 5: dakonderhoud (186 vertoningen, 0 kliks; 'dakgoot onderhoud' 326 op plek 63,6, 'dak onderhoud' 207 op plek 68). Feiten uit de punten en vragen van deze dienst. Geen bedragen.
+  dakonderhoud: {
+    kop: "Wat ik bij onderhoud nakijk",
+    kolommen: ["Wat ik nakijk", "Waar ik op let", "Als er iets is"],
+    rijen: [
+      { a: "Je dakgoten", b: "Blad en mos eruit, en of de goot nog op afschot naar de regenpijp hangt, of er een beugel scheef zit en of een naad, hoek of eindstuk lekt.", c: "Dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De uitloop en de regenpijp", b: "De uitloop naar de regenpijp vrij, zodat het water weg kan.", c: "Regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "De nok", b: "Of er een nokvorst scheef ligt of de specie eronder brokkelt.", c: "Nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "De pannen", b: "Of er een pan is gaan schuiven of gebroken is.", c: "Dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Het lood", b: "Of het lood rond de schoorsteen en het dakraam nog vast ligt.", c: "Lood vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Een plat dak op de aanbouw, garage of berging", b: "De afvoer en de noodoverloop vrij, en een blik op de naden, de rand en de aansluiting tegen de muur.", c: "Platte daken", href: "/diensten/platte-daken/" },
+      { a: "Mos op de pannen", b: "Daken schoonmaken of ontmossen doe ik niet. Het mos uit je goot haal ik wel weg.", c: "Kraaien trekken mos van je dak", href: "/kennisbank/kraaien-mos-van-dak/" },
+    ],
+    onder: "Zit er iets los of kapot, dan hoor je eerst wat het kost om het te maken, en dan beslis jij. Stuur een paar foto's van je huis vanaf de straat en vanuit de tuin, dan hoor je vooraf de prijs voor het onderhoud.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
