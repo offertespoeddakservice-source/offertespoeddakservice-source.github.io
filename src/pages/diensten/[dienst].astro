@@ -443,6 +443,22 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Stuur een foto van het raam van binnen en, als het lukt, van buiten vanaf de straat. Je hoort vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 5: dakdoorvoer (401 vertoningen, 2 kliks; de uitleg over een lekkende dakdoorvoer heeft 38 kliks en stuurt naar deze dienst). Feiten uit de vragen van deze dienst en de korte antwoorden van de uitleg. Geen bedragen.
+  dakdoorvoer: {
+    kop: "Lekt het langs een pijp door het dak? Zo zie je wat het is",
+    kolommen: ["Waar druppelt het?", "Wat het meestal is", "Lees verder"],
+    rijen: [
+      { a: "Langs een pijp door het dak, zoals de ontluchting van het riool", b: "De kraag rond de pijp is hard of gescheurd, of de doorvoerpan ligt niet meer goed tussen de pannen. Die maak ik weer dicht of vervang ik.", c: "Lekkage bij een dakdoorvoer", href: "/kennisbank/lekkage-bij-dakdoorvoer/" },
+      { a: "Langs de pijp van je houtkachel", b: "Vaak de kraag of de slab rond de pijp op het dak, soms condens in de pijp.", c: "Lekkage bij de kachelpijp", href: "/kennisbank/lekkage-bij-kachelpijp/" },
+      { a: "Bij de cv-ketel of uit de afzuigkap, alleen als het regent", b: "Water dat langs de buitenkant van de pijp naar binnen loopt, bij de kraag of de doorvoerpan op het dak.", c: "Water bij je cv-ketel als het regent", href: "/kennisbank/cv-ketel-lekt-bij-regen/" },
+      { a: "Uit een ventiel in het plafond of bij de ventilatiebox op zolder", b: "Bij regen vaak de doorvoer op het dak. Op koude, droge dagen is het vaak condens in de buis, en dat is werk voor je installateur.", c: "Ventiel of ventilatiebox lekt bij regen", href: "/kennisbank/ventilatiebox-lekt-bij-regen/" },
+      { a: "Langs de afvoer van een gashaard of sfeerhaard", b: "De kraag of de doorvoerpan rond de pijp. Is de haard pas geplaatst, meld het dan eerst bij wie hem plaatste.", c: "Gashaard lekt bij regen", href: "/kennisbank/gashaard-lekt-bij-regen/" },
+      { a: "Bij de leidingen van een warmtepomp of airco", b: "Vaak de leidingen door het dak, de poten op de dakbedekking of het condenswater.", c: "Lekkage bij een warmtepomp of airco", href: "/kennisbank/lekkage-warmtepomp-of-airco/" },
+      { a: "Onder een pan met een roostertje, zonder pijp", b: "Een ventilatiepan die gebroken is of niet goed ligt. Ik vervang hem door een die bij je dak past.", c: "Ventilatiepan lekt", href: "/kennisbank/ventilatiepan-lekt/" },
+      { a: "Ook bij droog weer, of alleen na het koken of als de ketel brandt", b: "Eerder de ketel, het condenswater of het kanaal binnen. Dat is werk voor je installateur.", c: "Lekkage: dakdekker of loodgieter?", href: "/kennisbank/lekkage-dakdekker-of-loodgieter/" },
+    ],
+    onder: "Het stuk op en door het dak doe ik: de kraag en de doorvoerpan. Stuur een foto van de pijp vanaf de straat en van de natte plek binnen. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
