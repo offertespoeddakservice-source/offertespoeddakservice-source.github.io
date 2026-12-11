@@ -612,9 +612,10 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     metaDescription: "Lekt het dak van je schuur of garage met golfplaten? Vaak zit het bij een schroef, een overlap of de muur. Zo vind je het, en let op bij oude platen.",
   }, "welke-golfplaten-heb-ik": { dienst: { label: "Bekijk: golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" } } } : {}),
   // 02-12-2026 ronde 5: secties van dakonderhoud per seizoen via de correctie, met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
+  // 11-12-2026 ronde 4: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
   ...(DAKONDERHOUD_DIENST ? { "dakonderhoud-per-seizoen": { secties: (getArtikel("dakonderhoud-per-seizoen")?.secties ?? []).map((s) => s.kop === "Bij jou in de buurt" ? { kop: s.kop, tekst: [
         `Waar je voor de winter op let, hangt meer af van je dak dan van je plaats: hoe oud het is, of er bomen bij staan en of er een plat stuk bij zit. Wil je dat ik het in één keer voor je nakijk, lees dan wat ik doe bij <a href="/diensten/dakonderhoud/">dakonderhoud</a>. Hoe ik je goot leegmaak, lees je bij dakgoot schoonmaken in <a href="/werkgebied/den-bosch/goten-reinigen/">Den Bosch</a>, <a href="/werkgebied/rosmalen/goten-reinigen/">Rosmalen</a> en <a href="/werkgebied/vught/goten-reinigen/">Vught</a>. Andere plaatsen vind je bij <a href="/werkgebied/">mijn werkgebied</a>.`,
-      ] } : s), dienst: { label: "Bekijk: dakonderhoud", href: "/diensten/dakonderhoud/" }, metaTitle: "Je dak per seizoen nakijken: wat en hoe vaak? | Spoed Dak Service" } } : {}),
+      ] } : s), dienst: { label: "Bekijk: dakonderhoud", href: "/diensten/dakonderhoud/" }, metaTitle: "Je dak per seizoen nakijken: wat en hoe vaak? | Spoed Dak Service", metaDescription: "Hoe vaak moet je je dak onderhouden? Kijk twee keer per jaar, in het voorjaar en het najaar. Dit controleer je bij een pannendak en een plat dak." } } : {}),
   "tak-of-boom-op-dak": { metaTitle: "Boom of tak op je dak na storm: wie haalt hem weg? | Spoed Dak Service" },
   "lekkage-bij-schotel-of-antenne": { metaTitle: "Lekt het bij je schotel of antenne? Zo vind je het | Spoed Dak Service" },
   "vuurwerk-schade-dak": { metaTitle: "Vuurwerkpijl in je goot of een kapotte dakpan? | Spoed Dak Service", metaDescription: "Na oud en nieuw een vuurpijl in je goot, een kapotte pan of een brandplek op je platte dak? Zo kijk je veilig en regel je het met je verzekering." },
@@ -759,4 +760,9 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "dakdekker-failliet-dak-lekt": { dienst: { label: "Bekijk: een andere dakdekker in de regio Den Bosch", href: "/werkgebied/den-bosch/" } },
   // 11-12-2026 ronde 2: knop in de woorden van de lezer bij plafond naar beneden (278 vertoningen, 3 kliks, 0 tikken).
   "plafond-naar-beneden-door-lekkage": { dienst: { label: "Bekijk: eerst het lek erboven laten dichtmaken", href: "/diensten/daklekkage/" } },
+  // 11-12-2026 ronde 4: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "plat-dak-met-grind-lekt": { metaDescription: "Lekt je platte dak met grind? Meestal zit het bij de afvoer, de rand of een naad onder het grind. En het grind hoeft er vaak niet helemaal af." },
+  "plat-dak-onderhouden": { metaDescription: "Een plat dak gaat langer mee als de afvoer vrij blijft en je op tijd ziet dat een naad of de rand loslaat. Zo kijk je het zelf na, en dit laat je doen." },
+  "plat-dak-lekt-bij-afvoer": { metaDescription: "Lekt je platte dak bij de afvoer of de regenpijp? Meestal zit het in de aansluiting op de uitloop, of staat de afvoer half dicht. Zo zie je waar het zit." },
+  "noodoverloop-plat-dak": { metaDescription: "Spuit er bij regen water uit het buisje in de rand van je platte dak? Dan kan de gewone afvoer het niet aan of zit hij dicht. Zo zie je wat er speelt." },
 };
