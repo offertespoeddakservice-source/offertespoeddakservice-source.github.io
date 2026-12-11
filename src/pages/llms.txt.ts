@@ -17,6 +17,12 @@ const NAMEN: Record<string, string> = {
   "platte-daken": "Platte daken repareren",
   "regenpijp-vervangen": "Regenpijp vervangen of repareren",
   vogelwering: "Vogelwering onder de dakpannen en rond zonnepanelen",
+  // 11-12-2026 ronde 3: vijf diensten met een naam in de woorden van de klant, gelijk aan de titel en kop van hun dienstpagina. Geen prijzen, geen beloftes.
+  "lood-vervangen": "Lood rond schoorsteen, muur of dakraam vastzetten of vervangen (meestal loodvervanger)",
+  "dakraam-lekkage": "Lekkend dakraam repareren: de aansluiting op het dak (gootstuk, lood en pannen)",
+  dakdoorvoer: "Dakdoorvoer plaatsen of een lekkende doorvoer dichtmaken",
+  "kilgoot-repareren": "Lekkende kilgoot repareren of vervangen",
+  "nokvorsten-vervangen": "Losse nokvorsten vastzetten of de nok vernieuwen",
 };
 const ZICHTBARE_DIENSTEN = DIENSTEN.filter((d) => !d.verborgen);
 
