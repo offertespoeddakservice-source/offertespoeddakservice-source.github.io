@@ -75,6 +75,8 @@ const spoedFotos = FOTOS.filter((f) => f.soorten.includes("pannen")).slice(0, 2)
 const spoedSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
+  // 11-12-2026 ronde 3: vast @id, zodat uitleg die naar /spoed/ wijst in 'about' naar deze dienst kan verwijzen, met dezelfde naam.
+  "@id": `${SITE.url}/spoed/#dienst`,
   name: "Spoed dakdekker bij daklekkage en stormschade",
   serviceType: "Spoed dakreparatie",
   description: "Spoed bij daklekkage en stormschade aan je dak: eerst de schade beperken, daarna een nette reparatie. Dag en nacht bereikbaar.",
