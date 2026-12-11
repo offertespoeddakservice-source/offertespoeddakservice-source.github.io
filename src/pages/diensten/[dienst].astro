@@ -524,8 +524,14 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
         </>
       )}
       <p class="lead">Heel mijn werkgebied. Kies je plaats:</p>
+      {/* 11-12-2026 ronde 3: de plaatsen in twee groepen, net als op /werkgebied/: rond Den Bosch, en verder weg (verweg of '±' in de reistijd), waar een klus vooraf wordt ingepland. Geen nieuwe links. */}
+      <p style="margin:6px 0 6px;"><strong>Rond Den Bosch</strong></p>
       <div class="chips">
-        {PLAATSEN.map((p) => <a class="chip" href={`/werkgebied/${p.slug}/`}>{p.naam}</a>)}
+        {PLAATSEN.filter((p) => !p.verweg && !p.reistijd?.startsWith("±")).map((p) => <a class="chip" href={`/werkgebied/${p.slug}/`}>{p.naam}</a>)}
+      </div>
+      <p style="margin:14px 0 6px;"><strong>Verder weg</strong>: een klus plan ik vooraf met je in.</p>
+      <div class="chips">
+        {PLAATSEN.filter((p) => p.verweg || p.reistijd?.startsWith("±")).map((p) => <a class="chip" href={`/werkgebied/${p.slug}/`}>{p.naam}</a>)}
       </div>
     </div>
   </section>
