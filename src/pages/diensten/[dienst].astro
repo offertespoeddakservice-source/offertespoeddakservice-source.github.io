@@ -595,6 +595,21 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Maak foto's van de schade voordat er iets wordt weggehaald, en stuur er een via WhatsApp. Ik maak foto's van wat ik aantref en van de reparatie, met een korte omschrijving die je aan je verzekeraar kunt sturen. Je hoort vooraf wat het kost.",
   },
+  // 12-12-2026: keuzetabel lood vervangen (pagina 1144 vertoningen op plek 67, 0 kliks; 'lekkage schoorsteen open haard' 555 op 43). Feiten uit de vragen op deze pagina. Geen bedragen, geen beloftes.
+  "lood-vervangen": {
+    kop: "Lekt het bij je schoorsteen of langs een muur? Zo zie je welk lood het is",
+    kolommen: ["Wat zie je?", "Wat het meestal is", "Lees verder"],
+    rijen: [
+      { a: "Een natte plek op zolder vlak naast de schoorsteen, of strepen op de muur onder het lood", b: "Lood dat los zit, omhoog krult of een kier heeft. Een losse strook zet ik vaak weer vast, gescheurd lood vervang ik.", c: "Veelgestelde vragen hieronder", href: "#vragen" },
+      { a: "Het lekt bij de schoorsteen alleen als het hard waait en regent", b: "Het water waait achter lood dat een stukje los staat of uit de voeg is gekomen. Aan welke kant het nat is, zegt vaak welk stuk het is.", c: "Lekkage bij de schoorsteen", href: "/kennisbank/lekkage-bij-schoorsteen/" },
+      { a: "Het lood rond de voet van de schoorsteen is in de hoeken gescheurd, er mist een stuk of het is hard en bros", b: "De loodslabben zijn op. Nieuwe maak ik meestal van loodvervanger, op wens van echt lood.", c: "Lood rond je schoorsteen laten vervangen", href: "/kennisbank/lood-schoorsteen-vervangen/" },
+      { a: "Er is lood van je dak verdwenen", b: "Gestolen lood: je dak ligt daar open. Maak foto's en doe aangifte.", c: "Lood van je dak gestolen", href: "/kennisbank/lood-van-dak-gestolen/" },
+      { a: "Nat boven je erker of naast de voordeur, onder een luifel", b: "De strook lood of zink tegen de gevel boven het dakje is los of gescheurd.", c: "Erker of luifel lekt", href: "/kennisbank/erker-lekt/" },
+      { a: "Nat in de hoek waar een dakopbouw of een schuin aanbouwdak tegen het huis zit", b: "De strook lood of loodvervanger langs die wand is te kort, los of gescheurd.", c: "Dakopbouw lekt", href: "/kennisbank/dakopbouw-lekt/" },
+      { a: "Het druppelt binnen in de open haard of kachel, maar de muur ernaast blijft droog", b: "Dan komt het water vaker door het kanaal zelf. Vraag eerst je schoorsteenveger. Aan de stenen en voegen werk ik niet.", c: "Water in je open haard", href: "/kennisbank/schoorsteen-lekt-open-haard/" },
+    ],
+    onder: "Stuur een foto van de schoorsteen vanaf de straat, met de zoom van je telefoon, en van de natte plek binnen. Dan zeg ik wat ik zie, en je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
