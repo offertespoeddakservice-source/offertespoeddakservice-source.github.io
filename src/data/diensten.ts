@@ -312,6 +312,8 @@ export const DIENSTEN: Dienst[] = [
   },
   {
     slug: "platte-daken",
+    // 11-12-2026 ronde 2: vaste fotolijst, precies de drie echte foto's die de pagina nu al toont (soort plat-dak, eerste drie uit fotos.ts), zodat ze ook in de gegevens voor Google en AI staan. Zichtbaar verandert er niets, de tekst blijft zoals hij is.
+    fotos: ["68c227", "98b289", "72b9bb"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     titel: "Platte daken (EPDM)",
     vanafPrijs: PLATDAK_PRIJS,
     h1: "Plat dak lekt? Dakbedekking repareren of vervangen (EPDM en bitumen)",
@@ -1244,6 +1246,8 @@ export const DIENSTEN: Dienst[] = [
   },
   {
     slug: "vogelwering",
+    // 11-12-2026 ronde 2: vaste fotolijst, precies de drie echte foto's die de pagina nu al toont (soort vogelwering, eerste drie uit fotos.ts), zodat ze ook in de gegevens voor Google en AI staan. Zichtbaar verandert er niets.
+    fotos: ["d3c49f", "0f55e0", "da1dea"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     titel: "Vogelwering",
     vanafPrijs: "vaste prijs vooraf",
     h1: "Vogelwering onder je pannen en zonnepanelen",
