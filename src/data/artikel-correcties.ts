@@ -521,7 +521,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "lekkende-dakgoot-verzekering": { metaTitle: "Natte muur door lekkende dakgoot: verzekerd? | Spoed Dak Service" },
   "nokvorsten-los": { metaTitle: "Nokvorst los of scheef na een storm? | Spoed Dak Service" },
   "dak-lekt-bij-sneeuw-of-vorst": { metaTitle: "Dak lekt bij sneeuw, vorst of dooi? | Spoed Dak Service", dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
-  "lekkage-na-dakwerk-buren": { metaTitle: "Lekt het sinds dakwerk bij de buren? | Spoed Dak Service" },
+  // 11-12-2026 ronde 2: knop in de woorden van de lezer (300 vertoningen op plek 18,3, 3 kliks, 0 tikken). Titel blijft.
+  "lekkage-na-dakwerk-buren": { metaTitle: "Lekt het sinds dakwerk bij de buren? | Spoed Dak Service", dienst: { label: "Bekijk: een lek op de grens met de buren laten dichtmaken", href: "/diensten/daklekkage/" } },
   // 08-12-2026 ronde 2: omschrijving korter dan 155 tekens (scan 08-12: 176 tot 180 tekens, Google kapt af). Titels, kop en tekst blijven.
   "gedeelde-dakgoot-lekt": { metaTitle: "Dakgoot met de buren lekt: wie repareert? | Spoed Dak Service", metaDescription: "Lekt de dakgoot die je deelt met de buren? Vaak zit het in de naad op de grens of bij jullie regenpijp. Zo vind je het en regel je het samen." },
   "dakgoot-schoonmaken-in-de-winter": { metaDescription: "Zit je goot na de bladval nog vol? Ook in de winter kan hij leeg, op een droge dag zonder ijs. Zo zie je of het nog moet." },
@@ -756,4 +757,6 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   },
   // 11-12-2026 ronde 2: knop onder 'dakdekker failliet' naar de plaatspagina Den Bosch (15 bezoeken, 10 kliks op plek 5,5, 0 tikken). De lezer zoekt een andere dakdekker. Het label begint met 'Bekijk:'.
   "dakdekker-failliet-dak-lekt": { dienst: { label: "Bekijk: een andere dakdekker in de regio Den Bosch", href: "/werkgebied/den-bosch/" } },
+  // 11-12-2026 ronde 2: knop in de woorden van de lezer bij plafond naar beneden (278 vertoningen, 3 kliks, 0 tikken).
+  "plafond-naar-beneden-door-lekkage": { dienst: { label: "Bekijk: eerst het lek erboven laten dichtmaken", href: "/diensten/daklekkage/" } },
 };
