@@ -754,4 +754,6 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       ] },
     ],
   },
+  // 11-12-2026 ronde 2: knop onder 'dakdekker failliet' naar de plaatspagina Den Bosch (15 bezoeken, 10 kliks op plek 5,5, 0 tikken). De lezer zoekt een andere dakdekker. Het label begint met 'Bekijk:'.
+  "dakdekker-failliet-dak-lekt": { dienst: { label: "Bekijk: een andere dakdekker in de regio Den Bosch", href: "/werkgebied/den-bosch/" } },
 };
