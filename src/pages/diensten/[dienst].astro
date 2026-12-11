@@ -549,6 +549,21 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Vogelwering is bij mij standaard van kunststof. Stuur een foto van de onderste rij pannen of van je panelen vanaf de straat. Je hoort vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 5: antenne of schotel weghalen (49 vertoningen, 2 kliks, 4,1%; winterstormen). Feiten uit de vragen van deze dienst (Rens 03-11: ja). Geen bedragen.
+  "antenne-verwijderen": {
+    kop: "Hoe zit je oude antenne vast? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat het betekent, en wat ik doe", "Lees verder"],
+    rijen: [
+      { a: "De mast staat na de storm scheef boven de stoep, de oprit of je tuin", b: "Spoed: hij kan bij de volgende windstoot verder losscheuren. Blijf eronder weg en bel of app me met een foto.", c: "Spoed na een storm", href: "/spoed/" },
+      { a: "De mast zit met een band om de schoorsteen", b: "Bij elke storm trekt hij aan de schoorsteen en het lood. Ik haal mast en band weg en kijk het lood daar na.", c: "Lood vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "De mast zit aan een beugel onder de pannen", b: "Waar de beugel onder een pan door ging, ligt die pan vaak niet meer plat. Ik leg er een pan die past.", c: "Dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "De kabel loopt onder de pannen door naar binnen", b: "Een pan die op een kabel ligt, staat een stukje open. Ik haal de kabel weg en leg de pannen weer goed. Een gat in de muur laat je dichtmaken door een timmerman of metselaar.", c: "Stuur een foto van je gevel" },
+      { a: "Je schotel doet het nog, maar het lekt bij de beugel", b: "Dan maak ik het dak op die plek weer dicht. Verplaatsen of richten doet een installateur.", c: "Lekt het bij je schotel of antenne?", href: "/kennisbank/lekkage-bij-schotel-of-antenne/" },
+      { a: "Er komen binnenkort zonnepanelen", b: "Haal de oude mast het liefst weg voordat de installateur komt, dan ligt het dak er bij het leggen weer goed bij.", c: "Stuur een foto van je dak" },
+      { a: "Je huurt je huis", b: "Het dak is in de regel van je verhuurder. Vraag eerst toestemming en spreek af wie de rekening krijgt.", c: "Eerst je verhuurder vragen" },
+    ],
+    onder: "Stuur een foto van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
