@@ -355,6 +355,21 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Twijfel je waar het zit? Stuur een foto van de natte plek en, als het lukt, van je dak vanaf de straat. Dan zeg ik wat ik zie, en je hoort vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 4: dakgoot repareren of vervangen ('dakgoot repareren' 698, 'lekkende dakgoot' 521 vertoningen, 0 kliks). Geen bedragen.
+  "dakgoot-vervangen": {
+    kop: "Solderen, coaten of een nieuwe goot: wat past bij jouw goot?",
+    kolommen: ["Wat zie je aan je goot?", "Wat ik meestal doe", "Lees verder"],
+    rijen: [
+      { a: "Een zinken goot druppelt op één vaste plek, bij een naad, een hoek of de uitloop", b: "De naad opnieuw solderen", c: "Dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Een zinken goot of bakgoot lekt op een paar plekken of wordt dun, maar hangt nog stevig", b: "De goot van binnen coaten, over het stuk dat lekt of over de hele lengte", c: "Dakgoot van binnen coaten", href: "/diensten/dakgoot-coaten/" },
+      { a: "Een kunststof goot lekt bij een verbinding, een hoekstuk of het eindstuk", b: "Die verbinding of dat stuk vervangen", c: "Veelgestelde vragen hieronder", href: "#vragen" },
+      { a: "De goot hangt door, of er blijft water in staan", b: "De goot weer op afschot naar de regenpijp hangen, met losse beugels vast of nieuwe beugels", c: "Dakgoot hangt door", href: "/kennisbank/dakgoot-hangt-door/" },
+      { a: "Het zink is over een groot stuk op, doorgeroest of gescheurd", b: "Een nieuw stuk goot of een nieuwe goot, in zink of kunststof", c: "Veelgestelde vragen hieronder", href: "#vragen" },
+      { a: "De goot loopt over bij een bui, maar lekt niet", b: "De goot leegmaken en de uitloop naar de regenpijp vrijmaken", c: "Dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Het is nat bovenin de muur, bij een houten lijst langs de gevel", b: "Vaak een bakgoot: de naad solderen of de goot van binnen coaten", c: "Bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+    ],
+    onder: "Welke oplossing het bij jou wordt, zeg ik eerlijk als ik de goot op een foto of ter plekke heb gezien. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
