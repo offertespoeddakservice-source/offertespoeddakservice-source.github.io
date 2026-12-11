@@ -8,6 +8,7 @@ import { PRIJZEN } from "../../../data/prijzen.ts";
 import EchteFotos from "../../../components/EchteFotos.astro";
 import { ARTIKELEN } from "../../../data/artikelen.ts";
 import { FOTOS } from "../../../data/fotos.ts";
+import { BUREN } from "../../../data/buren.ts";
 
 export function getStaticPaths() {
   return MATRIX.map((c) => {
@@ -440,6 +441,9 @@ const zelfdePlaats = MATRIX.filter((c) => c.plaats === p.slug && c.dienst !== d.
 const zelfdeDienst = MATRIX.filter((c) => c.dienst === d.slug && c.plaats !== p.slug)
   .map((c) => getPlaats(c.plaats))
   .filter((x) => x);
+// 11-12-2026 ronde 3: '<klus> in de buurt' toont eerst de plaatsen die echt in de buurt liggen (BUREN uit buren.ts) en die deze klus ook hebben. Minder dan twee, dan blijft de oude lijst. Daklekkage in Den Bosch en Rosmalen blijft gelijk tot hun meting klaar is (LEK_BEL_NIET).
+const buurVoorDienst = (BUREN[p.slug] ?? []).map((s) => zelfdeDienst.find((x) => x?.slug === s)).filter((x) => x);
+const zelfdeDienstInDeBuurt = (d.slug === "daklekkage" && LEK_BEL_NIET.includes(p.slug)) || buurVoorDienst.length < 2 ? zelfdeDienst : buurVoorDienst;
 
 // FAQ: combineer plaats-specifiek + dienst-specifiek → uniek én rijk per pagina.
 // 28-11-2026 ronde 1: plaatsen met verweg krijgen dezelfde tekst zonder spoedbelofte als de plaatsen met '±' in de reistijd (nu alleen Wijchen).
@@ -685,11 +689,11 @@ if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.m
           </div>
         </>
       )}
-      {zelfdeDienst.length > 0 && (
+      {zelfdeDienstInDeBuurt.length > 0 && (
         <>
           <h3 style="margin-top:22px;">{KLUS_NAAM[d.slug] ?? d.titel} in de buurt</h3>
           <div class="chips">
-            {zelfdeDienst.map((x) => <a class="chip" href={`/werkgebied/${x.slug}/${d.slug}/`}>{x.naam}</a>)}
+            {zelfdeDienstInDeBuurt.map((x) => <a class="chip" href={`/werkgebied/${x.slug}/${d.slug}/`}>{x.naam}</a>)}
           </div>
         </>
       )}
