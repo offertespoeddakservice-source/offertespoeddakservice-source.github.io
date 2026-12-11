@@ -504,6 +504,22 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Zit er iets los of kapot, dan hoor je eerst wat het kost om het te maken, en dan beslis jij. Stuur een paar foto's van je huis vanaf de straat en vanuit de tuin, dan hoor je vooraf de prijs voor het onderhoud.",
   },
+  // 11-12-2026 ronde 5: golfplaten vervangen (uitleg golfplaten lekken 24 kliks, knop naar deze dienst; 'golfplaten dak vervangen' 129 op plek 57). Feiten uit deze dienst en de uitleg golfplaten lekken. Geen bedragen.
+  "golfplaten-vervangen": {
+    kop: "Lekt het dak van je schuur of carport? Zo zie je waar",
+    kolommen: ["Wat zie je?", "Wat het meestal is, en wat ik doe", "Lees verder"],
+    rijen: [
+      { a: "Het druppelt precies onder een schroef", b: "De ring onder de kop is hard geworden of de schroef zit los. Ik zet nieuwe schroeven met ringen. Is de plaat rond de schroef gescheurd, dan vervang ik die plaat.", c: "Golfplaten lekken", href: "/kennisbank/golfplaten-lekken/" },
+      { a: "Het loopt langs de naad tussen twee platen", b: "Een overlap die te klein is, of regen die er bij harde wind tussen waait. Vervang ik de platen, dan leg ik ze met genoeg overlap.", c: "Stuur een foto van de binnenkant" },
+      { a: "Het wordt nat langs de muur van het huis", b: "De strook lood, loodvervanger of het profiel tussen de platen en de muur laat los. Die maak ik opnieuw dicht.", c: "Lekkage bij de aanbouw", href: "/kennisbank/lekkage-bij-aanbouw/" },
+      { a: "Een streepje licht door een plaat", b: "Een scheur, bijvoorbeeld door een tak, hagel of iemand die erop stond. Ik vervang die plaat door een die in profiel en maat past.", c: "Welke golfplaten heb ik?", href: "/kennisbank/welke-golfplaten-heb-ik/" },
+      { a: "Na een storm is een plaat los of weg en regent het binnen", b: "Spoed. Eerst dek ik de open plek af, daarna komt er een nieuwe plaat.", c: "Spoed bij een lek of stormschade", href: "/spoed/" },
+      { a: "Druppels verspreid onder metalen platen op koude ochtenden, ook als het droog was", b: "Vaak condens en geen lek. Ventileren helpt dan meer dan een reparatie.", c: "Condens of lekkage?", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Grijze platen van voor 1994", b: "Daar kan asbest in zitten. Laat ze eerst onderzoeken, want daarin boor of zaag ik niet.", c: "Stuur eerst een foto" },
+      { a: "Er hangt geen goot, het water valt zo van de rand", b: "Het spat tegen de muur en bij vorst ligt er ijs op het pad. Vaak kan er een goot onder.", c: "Schuur of aanbouw zonder dakgoot", href: "/kennisbank/schuur-of-aanbouw-zonder-dakgoot/" },
+    ],
+    onder: "Stuur een foto van het dak en, als het kan, van de binnenkant. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
