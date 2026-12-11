@@ -427,6 +427,22 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Stuur een foto van de nok vanaf de straat, met de zoom van je telefoon. Dan hoor je vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 4: lekkend dakraam ('lekkage dakraam' 119 vertoningen; dienstpagina nog niet in de paginalijst van Search Console). Feiten uit de vragen van deze dienst en de korte antwoorden van de dakraam-uitleg. Geen bedragen.
+  "dakraam-lekkage": {
+    kop: "Waar lekt je dakraam? Zo zie je wat het is",
+    kolommen: ["Waar druppelt het?", "Wat het meestal is", "Wie lost het op?"],
+    rijen: [
+      { a: "Bovenaan het raam of langs de zijkant", b: "Het lood of de strook langs de zijkant, of blad boven het raam dat het water opzij onder de pannen stuurt", c: "Dakwerk: de aansluiting herstel ik" },
+      { a: "Onder het raam, bij elke bui", b: "Het gootstuk onder het raam, of een pan ernaast die niet meer goed aansluit", c: "Dakwerk: de aansluiting herstel ik" },
+      { a: "Alleen op koude ochtenden op de vensterbank, zonder regen", b: "Vaak condens en geen lek", c: "Condens of lekkage?", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Sinds er een rolluik of screen op zit", b: "De aansluiting aan de bovenkant bij de kast, bij een beugel of bij een pan die is opgetild", c: "Eerst melden bij wie het rolluik plaatste", href: "/kennisbank/dakraam-lekt-sinds-rolluik/" },
+      { a: "Sinds het raam nieuw is", b: "Het gootstuk rond het raam, de folie boven het raam of een pan die niet goed terugligt", c: "Eerst melden bij wie het raam plaatste", href: "/kennisbank/lekt-sinds-nieuw-dakraam/" },
+      { a: "Alleen als het raam op de ventilatiestand staat", b: "Het raam zelf", c: "Geen dakwerk: het raam zelf" },
+      { a: "Er zit een barst in het glas, of het hout van het kozijn is zacht", b: "Het raam zelf is op", c: "Geen dakwerk: ik zeg eerlijk wie het beter kan doen" },
+      { a: "In een koekoek, een raampje met een eigen dakje", b: "Het lood langs de zijkanten, de strook onder het raam of een naad in het zinken dakje", c: "Koekoek lekt", href: "/kennisbank/koekoek-lekt/" },
+    ],
+    onder: "Stuur een foto van het raam van binnen en, als het lukt, van buiten vanaf de straat. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
