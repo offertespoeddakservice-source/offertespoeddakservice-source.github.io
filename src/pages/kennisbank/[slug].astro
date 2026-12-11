@@ -516,6 +516,8 @@ const FOTOS_BESTANDEN: Record<string, string[]> = {
   // 10-12-2026 ronde 4: echte foto's van Rens (uit fotos.ts, door Rens met Ja goedgekeurd) bij twee uitlegpagina's zonder foto, alleen waar het bijschrift past: 5927e8 (lood langs de muur losgescheurd, aansluiting opnieuw gemaakt) bij koekoek lekt, waar plek 1 over de strook lood langs de zijkanten gaat, en f9152c (kapotte pan bij de nok, op afstand lijkt het dak in orde) bij hoe oud is mijn dak.
   "koekoek-lekt": ["5927e8"],
   "hoe-oud-is-mijn-dak": ["f9152c"],
+  // 11-12-2026 ronde 2: echte foto bij de nieuwe uitleg over een goot die na de vorst lekt. ae9944: goot met staand water, niet goed op afschot (dat water bevriest en drukt een naad open).
+  "dakgoot-lekt-na-vorst": ["ae9944"],
 };
 const fotoBestanden = FOTOS_BESTANDEN[a.slug]
   ?.map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
