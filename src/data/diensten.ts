@@ -434,7 +434,8 @@ export const DIENSTEN: Dienst[] = [
     // 04-12-2026 ronde 2: echte foto's van Rens die bij storm passen. Zonder dit veld koos de pagina ook de foto van het dak opmeten (9edf07). De foto's komen uit de goedgekeurde lijst FOTOS (fotos.ts): verschoven dakpan, kapotte pan bij de nok, nok met ondervorst.
     fotos: ["31e323", "f9152c", "a56a3a"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
     vanafPrijs: "spoed, prijs vooraf",
-    h1: "Stormschade aan je dak? Bel direct, ik beperk eerst de schade",
+    // 11-12-2026 ronde 4: kop met 'noodreparatie', gelijk aan de titel voor Google ('noodreparatie dak' 331 vertoningen op plek 74, 'nood reparatie' 90 op plek 47; kop nooit aangepast). Titel, omschrijving, tekst en vragen blijven.
+    h1: "Stormschade aan je dak: noodreparatie, daarna netjes herstellen",
     kort: "Weggewaaide pannen, losse delen of lekkage na storm? Snel actie.",
     metaTitle: "Stormschade aan je dak: noodreparatie | Spoed Dak Service",
     // 30-11-2026 ronde 4: omschrijving zonder 'Regio Den Bosch', zodat stormschade in Den Bosch die plaats krijgt (0 vertoningen in 28 dagen).
