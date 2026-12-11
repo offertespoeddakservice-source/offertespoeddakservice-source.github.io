@@ -9,6 +9,7 @@ import { ARTIKELEN } from "../../data/artikelen.ts";
 import DienstIcon from "../../components/DienstIcon.astro";
 import EchteFotos from "../../components/EchteFotos.astro";
 import { FOTOS } from "../../data/fotos.ts";
+import { BUREN } from "../../data/buren.ts";
 
 export function getStaticPaths() {
   return PLAATSEN.map((p) => ({ params: { plaats: p.slug }, props: { p } }));
@@ -172,6 +173,9 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
 const plaatsFotos = ["f9152c", "173c1a", "973b86"]
   .map((code) => FOTOS.find((f) => f.bestand.includes(`-${code}.`))?.bestand)
   .filter((b): b is string => !!b);
+// 11-12-2026 ronde 3: 'Ook dakdekker in de buurt' toont de plaatsen die echt in de buurt liggen (BUREN uit buren.ts), in plaats van alle 19 andere plaatsen op elke plaatspagina. Zijn het er minder dan twee, dan blijft de oude lijst staan.
+const buurPlaatsen = (BUREN[p.slug] ?? []).map((s) => PLAATSEN.find((x) => x.slug === s)).filter((x): x is (typeof PLAATSEN)[number] => !!x);
+const ookInDeBuurt = buurPlaatsen.length >= 2 ? buurPlaatsen : PLAATSEN.filter((x) => x.slug !== p.slug);
 const zichtbareTekst = [p.lokaal, p.extra ?? '', ...p.wijken, ...faq.map((f) => `${f.v} ${f.a}`)].join(' ');
 const dorpenOpPagina = (DORPEN_PER_PLAATS[p.slug] ?? []).filter((naam) => zichtbareTekst.includes(naam));
 
@@ -385,7 +389,8 @@ const schema = [
     <div class="wrap">
       <h2>Ook dakdekker in de buurt</h2>
       <div class="chips">
-        {PLAATSEN.filter((x) => x.slug !== p.slug).map((x) => <a class="chip" href={`/werkgebied/${x.slug}/`}>{x.naam}</a>)}
+        {ookInDeBuurt.map((x) => <a class="chip" href={`/werkgebied/${x.slug}/`}>{x.naam}</a>)}
+        <a class="chip" href="/werkgebied/">Heel mijn werkgebied →</a>
         <a class="chip" href="/diensten/">Alle diensten →</a>
       </div>
     </div>
