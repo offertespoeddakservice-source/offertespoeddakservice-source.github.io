@@ -385,6 +385,20 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Zie ik bij het leegmaken iets wat los zit of lekt, dan laat ik het je zien met een foto, en hoor je vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 4: kilgoot repareren (525 vertoningen op plek 56, 0 kliks; 'kilgoot lekkage' 150 op 44). Feiten uit de uitleg kilgoot lekt. Geen bedragen.
+  "kilgoot-repareren": {
+    kop: "Lekt je kil? Zo zie je wat er speelt",
+    kolommen: ["Wat zie je?", "Wat het meestal is", "Wat ik doe"],
+    rijen: [
+      { a: "Een natte plek in de hoek van de zolder, waar twee daken samenkomen, vooral bij een stortbui", b: "De kil zit vol blad of mos. Het water komt hoger dan het lood of zink en loopt opzij onder de pannen door.", c: "De kil leegmaken en nakijken" },
+      { a: "Vanaf de straat zie je blad of mos in de kil liggen", b: "Een kil die dicht begint te raken", c: "Leegmaken, het liefst na de bladval" },
+      { a: "Een scheur of gat in het lood of zink van de kil", b: "Na veel jaren gescheurd of dun, vaak op een plek waar water en vuil bleven liggen", c: "Die plek herstellen" },
+      { a: "Het lood of zink is over een groot stuk dun of gescheurd", b: "Een kil die op is", c: "Dat stuk kil vervangen" },
+      { a: "Pannen langs de kil liggen scheef, bijvoorbeeld na een storm", b: "De regen waait er bij harde wind onderdoor", c: "De pannen terugleggen of vervangen" },
+      { a: "Je ziet geen strook lood of zink tussen de pannen", b: "Een gesloten kil: de opening is smal, en blad en mos blijven er sneller steken", c: "Na de bladval laten nakijken" },
+    ],
+    onder: "Stuur een foto van de natte plek op zolder en van je dak vanaf de straat. Dan hoor je vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
