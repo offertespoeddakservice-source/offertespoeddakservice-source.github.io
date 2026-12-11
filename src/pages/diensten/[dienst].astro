@@ -473,6 +473,22 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Stuur een foto van de dakrand vanaf de overkant van de straat en van de natte plek binnen. Is het zink op, dan zeg ik dat eerlijk. Je hoort vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 5: dakpannen repareren of vervangen (432 vertoningen, 0 kliks; 'dakpan ligt scheef' 206 op plek 19,9, 'sneldekpannen vervangen' plek 19,8). Feiten uit de vragen van deze dienst. Geen bedragen.
+  "dakpannen-vervangen": {
+    kop: "Wat is er met je pan? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat het meestal is, en wat ik doe", "Lees verder"],
+    rijen: [
+      { a: "Een pan ligt scheef of steekt uit, maar binnen blijft het droog", b: "Verschoven door wind, een losse lat eronder of iemand die op het dak liep. Ik leg hem terug en kijk of de oorzaak eronder zit. Wacht niet tot de volgende storm.", c: "Dakpan ligt scheef of is kapot", href: "/kennisbank/dakpan-kapot-of-verschoven/" },
+      { a: "Een gebroken pan, of een scherf in de goot of de tuin", b: "Een kapotte pan. Die vervang ik door een pan die in vorm en maat past, want kitten of lijmen houdt meestal maar kort.", c: "Dakpan lijmen of kitten?", href: "/kennisbank/dakpan-lijmen-of-kitten/" },
+      { a: "Na de vorst liggen er schilfers in de goot", b: "Bij oude pannen is een laagje van de bovenkant gesprongen. Een gescheurde pan vervang ik, een pan die heel is mag meestal blijven liggen.", c: "Vorstschade aan dakpannen", href: "/kennisbank/vorstschade-dakpannen/" },
+      { a: "Je model pan wordt niet meer gemaakt", b: "Ik zoek een pan die zo goed mogelijk past, of haal een pan van een plek die je vanaf de straat niet ziet naar voren.", c: "Welke dakpan heb ik?", href: "/kennisbank/welke-dakpan-heb-ik/" },
+      { a: "Grote, vlakke pannen op een huis van na de oorlog", b: "Sneldekpannen, vaak van beton. Ik vervang ze door een pan die in maat en profiel past.", c: "Sneldekpannen vervangen", href: "/kennisbank/sneldekpannen-vervangen/" },
+      { a: "Regen of stuifsneeuw onder een pan met een roostertje", b: "Een ventilatiepan die gebroken is of niet goed ligt. Ik vervang hem door een die bij je dak past.", c: "Ventilatiepan lekt", href: "/kennisbank/ventilatiepan-lekt/" },
+      { a: "De pannen zijn nog goed, maar de latten zijn zacht of er ligt geen folie", b: "De pannen kunnen eraf en weer terug, op nieuwe latten en als je dat wilt op nieuwe folie.", c: "Dak omdekken", href: "/kennisbank/dak-omdekken/" },
+      { a: "Er ligt een pan op de stoep, of er zit een open plek in je dak", b: "Spoed: bel of app meteen. Eerst maak ik het dicht, daarna leg ik een passende pan.", c: "Spoed bij een lek", href: "/spoed/" },
+    ],
+    onder: "Stuur een foto van je dak vanaf de overkant van de straat, met de zoom van je telefoon. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
