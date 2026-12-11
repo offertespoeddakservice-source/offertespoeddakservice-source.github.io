@@ -370,6 +370,21 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Welke oplossing het bij jou wordt, zeg ik eerlijk als ik de goot op een foto of ter plekke heb gezien. Je hoort vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 4: dakgoot schoonmaken (3293 vertoningen op plek 79,8, 0 kliks). Feiten uit de korte antwoorden van zand in de goot, planten in de goot en kraaien en mos. Geen bedragen.
+  "goten-reinigen": {
+    kop: "Wat ik in je goot vind, en wat het zegt over je dak",
+    kolommen: ["Wat ligt er in je goot?", "Wat het vaak betekent", "Lees verder"],
+    rijen: [
+      { a: "Blad en takjes", b: "Normaal na de herfst. Staan er bomen vlak bij je huis, dan moet de goot vaak vaker dan één keer per jaar leeg.", c: "Hoe vaak goten reinigen?", href: "/kennisbank/hoe-vaak-dakgoot-reinigen/" },
+      { a: "Zand of grijs gruis", b: "Meestal van betonnen pannen waarvan de bovenste laag slijt. Een beetje is normaal.", c: "Zand in je dakgoot", href: "/kennisbank/zand-in-dakgoot/" },
+      { a: "Brokjes specie", b: "Vaak gaan de vorsten op de nok of een hoekkeper los liggen.", c: "Nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Een scherf van een dakpan", b: "Ergens op het dak ligt een gebroken pan.", c: "Dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Plukken mos", b: "Vaak getrokken door kraaien of kauwen, die eronder naar insecten zoeken. Voor de pannen meestal niet erg, wel voor je goot.", c: "Kraaien trekken mos van je dak", href: "/kennisbank/kraaien-mos-van-dak/" },
+      { a: "Gras of een plantje", b: "Er ligt al een tijd een laag natte aarde. Die houdt het water tegen en maakt de goot zwaar.", c: "Planten in je dakgoot", href: "/kennisbank/planten-in-dakgoot/" },
+      { a: "Water dat blijft staan terwijl de goot leeg is", b: "De goot ligt niet goed op afschot, of een beugel is gezakt.", c: "Dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+    ],
+    onder: "Zie ik bij het leegmaken iets wat los zit of lekt, dan laat ik het je zien met een foto, en hoor je vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
