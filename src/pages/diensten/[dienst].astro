@@ -535,6 +535,20 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Stuur een foto van de zijkant van je dak vanaf de straat. Je hoort vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 5: vogelwering, nu het seizoen is (buiten het broedseizoen). Feiten uit de vragen van deze dienst, standaard kunststof (Rens). Geen bedragen.
+  vogelwering: {
+    kop: "Wat zit er onder je pannen? Zo weet je wat mag",
+    kolommen: ["Wat zie of hoor je?", "Wat het meestal is, en wat ik doe", "Lees verder"],
+    rijen: [
+      { a: "Vogels vliegen 's ochtends in en uit onder de onderste rij pannen", b: "Vaak mussen of spreeuwen. Bij mussen vraag je eerst bij de gemeente wat er mag, want hun vaste nestplek is het hele jaar beschermd.", c: "Vogels onder je dakpannen", href: "/kennisbank/vogels-onder-dakpannen/" },
+      { a: "Duiven onder je zonnepanelen, met vuil op het dak en in de goot", b: "Een nestplek onder de panelen. Ik sluit de rand rond de panelen af met kunststof vogelwering.", c: "Duiven onder je zonnepanelen", href: "/kennisbank/duiven-onder-zonnepanelen/" },
+      { a: "In het voorjaar of de zomer piepen er jonge vogels onder de pannen", b: "Er wordt gebroed. Dan wacht ik tot de jongen zijn uitgevlogen, en sluit ik de rij het liefst in de herfst of winter af.", c: "Plan het na het broedseizoen" },
+      { a: "Kleine, droge keutels onder de dakrand die tot poeder verkruimelen", b: "Vaak vleermuizen, en die zijn beschermd. Vraag eerst advies aan een ecoloog of je gemeente, voordat er iets dicht gaat.", c: "Eerst advies vragen" },
+      { a: "Gestommel 's nachts, hoger in het dak", b: "Eerder een muis of een marter. Vogelwering is dan meestal niet de oplossing.", c: "Marter onder je dakpannen", href: "/kennisbank/marter-onder-dakpannen/" },
+      { a: "Duiven op de richel boven een raam", b: "Een zitplek. Daar kunnen pinnen op, zodat ze er niet meer lekker zitten.", c: "Stuur een foto van de richel" },
+    ],
+    onder: "Vogelwering is bij mij standaard van kunststof. Stuur een foto van de onderste rij pannen of van je panelen vanaf de straat. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
