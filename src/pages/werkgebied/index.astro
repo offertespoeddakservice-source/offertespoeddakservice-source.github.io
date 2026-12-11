@@ -14,6 +14,9 @@ const perDienst = [...new Set(MATRIX.map((c) => c.dienst))]
   .filter((x): x is { d: Dienst; plaatsen: Plaats[] } => !!x.d && !x.d.verborgen && x.plaatsen.length > 0);
 // Namen voor de klussen zoals mensen zoeken, gelijk aan de chips op de plaatspagina's.
 const KLUS_NAAM: Record<string, string> = { daklekkage: "Daklekkage", "dakgoot-vervangen": "Dakgoot repareren of vervangen", "goten-reinigen": "Dakgoot schoonmaken", stormschade: "Stormschade", dakreparatie: "Dakreparatie", dakrenovatie: "Dakrenovatie" };
+// 11-12-2026 ronde 3: de plaatsen in twee groepen, zoals reistijd en verweg in plaatsen.ts al zeggen: rond Den Bosch, en verder weg (verweg of '±' in de reistijd), waar een klus vooraf wordt ingepland. Dezelfde woorden als bovenaan deze pagina, geen nieuwe belofte.
+const plaatsenDichtbij = PLAATSEN.filter((p) => !p.verweg && !p.reistijd?.startsWith("±"));
+const plaatsenVerder = PLAATSEN.filter((p) => p.verweg || p.reistijd?.startsWith("±"));
 // Vragen over het werkgebied, ook als FAQPage-schema.
 const faq = [
   { v: "Hoe ver reis je vanuit Den Bosch?", a: "Ik werk vanuit Den Bosch, vooral in Brabant en in de steden eromheen, zoals Tilburg, Breda, Eindhoven, Helmond en Nijmegen. Rosmalen, Vught, Vlijmen en Berlicum liggen op een kwartier of minder. Breda, Eindhoven en Helmond zijn zo'n 40 minuten rijden. Woon je verder weg, bel of app dan met een foto van je dak. Dan zeg ik eerlijk of ik kan komen, en een klus verder weg plan ik vooraf met je in." },
@@ -108,14 +111,30 @@ const werkgebiedFotos = ["31e323", "742508", "ae9944"]
     <div class="wrap">
       <h2 id="plaatsen" class="sr-only">Plaatsen in mijn werkgebied</h2>
       {/* 03-12-2026 ronde 2: kaartkop 'Dakdekker in <plaats>', gelijk aan de ItemList in de gegevens voor Google op deze pagina ('dakdekker + plaats' 0 kliks in 28 dagen). */}
+      <h3>Rond Den Bosch</h3>
+      <p>Mijn vaste werkgebied rond mijn thuisbasis in 's-Hertogenbosch. Bij een lek kan ik hier vaak nog dezelfde dag komen.</p>
       <div class="grid grid-3">
-        {PLAATSEN.map((p) => (
+        {plaatsenDichtbij.map((p) => (
           <a class="card" href={`/werkgebied/${p.slug}/`}>
             <h3>Dakdekker in {p.naam}</h3>
             <p>{p.reistijd ?? "In mijn werkgebied"}{p.wijken.length > 0 && <><br />{p.wijken.slice(0, 3).join(", ")}</>}</p>
           </a>
         ))}
       </div>
+      {plaatsenVerder.length > 0 && (
+        <>
+          <h3 style="margin-top:28px;">Verder weg</h3>
+          <p>Hier kom ik ook, maar een klus plan ik vooraf met je in. Stuur eerst een foto, dan hoor je eerlijk wanneer ik kan komen.</p>
+          <div class="grid grid-3">
+            {plaatsenVerder.map((p) => (
+              <a class="card" href={`/werkgebied/${p.slug}/`}>
+                <h3>Dakdekker in {p.naam}</h3>
+                <p>{p.reistijd ?? "In mijn werkgebied"}{p.wijken.length > 0 && <><br />{p.wijken.slice(0, 3).join(", ")}</>}</p>
+              </a>
+            ))}
+          </div>
+        </>
+      )}
       {/* 02-12-2026 ronde 1: een gewone alinea voor wie met een lek binnenkomt. /werkgebied/ noemde /spoed/ nog niet in de tekst (645 vertoningen op plek 39,9, 0 tikken). Oss (plek 15,2) en Boxtel (9,7) staan het dichtst bij de top. */}
       <p style="margin-top:24px;"><strong>Lekt het nu?</strong> Wat je meteen zelf kunt doen, staat op de <a href="/spoed/">spoedpagina</a>. Hoe ik een lek opspoor, lees je bijvoorbeeld bij daklekkage in <a href="/werkgebied/den-bosch/daklekkage/">Den Bosch</a>, <a href="/werkgebied/rosmalen/daklekkage/">Rosmalen</a>, <a href="/werkgebied/oss/daklekkage/">Oss</a> en <a href="/werkgebied/boxtel/daklekkage/">Boxtel</a>. Of bel <a href={telHref}>{SITE.telefoonWeergave}</a>, dag en nacht.</p>
       <h2 id="per-klus" style="margin-top:36px;">Per klus en plaats</h2>
