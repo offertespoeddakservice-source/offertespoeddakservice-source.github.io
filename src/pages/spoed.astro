@@ -28,6 +28,17 @@ const stappen = [
   { n: "3", titel: "Maak foto's", tekst: "Foto's van de natte plek binnen en (vanaf de grond) van het dak. Handig voor mij om alvast mee te kijken, en voor je verzekering bij stormschade." },
   { n: "4", titel: "Bel of app mij direct", tekst: "Bel of stuur je foto's via WhatsApp. Ik zeg meteen wat je nu zelf kunt doen en wanneer ik er kan zijn, bij spoed in de regio vaak nog dezelfde dag." },
 ];
+// 11-12-2026 ronde 5: tabel 'Is het spoed, of kan het wachten?' onder 'Dit doe je nu eerst' (opnieuw tip 46 van ronde 4, zonder de rij over water in de meterkast, de reden van afkeuren). Alleen feiten die al op deze pagina staan. Geen prijzen, geen toeslag, geen beloftes.
+const spoedOfWachten: { a: string; b: string; c: string; link?: string; href?: string }[] = [
+  { a: "Het druppelt binnen, bij elke bui", b: "Ja", c: "Zet een emmer onder het lek, leg handdoeken neer en schuif spullen opzij. Bel of app me met een foto." },
+  { a: "Er komt water uit een lamp of spotje", b: "Ja", c: "Zet in de meterkast de groep van die kamer uit en raak de lamp niet aan. Bel of app me." },
+  { a: "Het plafond bolt op", b: "Ja", c: "Ga er niet onder staan. Hangt het ver door of zie je scheuren, blijf er dan weg en bel me." },
+  { a: "Na een storm ligt er een pan of nokvorst op straat, of je ziet een open plek in je dak", b: "Ja", c: "Blijf weg onder de dakrand en ga niet zelf het dak op. Maak vanaf de straat een foto en bel of app me." },
+  { a: "Er dreigt iets te vallen boven de stoep of de weg, zoals een stuk schoorsteen of een losse plaat", b: "Ja, eerst 112", c: "Bij direct gevaar voor mensen bel je 112. Stuur mij daarna een foto van de plek." },
+  { a: "Een pan ligt scheef, maar binnen blijft het droog", b: "Meestal niet", c: "Stuur een foto via WhatsApp, dan plannen we het samen in. Wacht niet tot de volgende storm." },
+  { a: "Een oude, droge kring op het plafond die niet groter wordt", b: "Meestal niet", c: "Stuur een foto. Dan zeg ik eerlijk of het kan wachten tot overdag op een werkdag." },
+  { a: "Druppels op zolder op een koude ochtend, terwijl het niet heeft geregend", b: "Vaak geen lek", c: "Vaak is het condens. Lees", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+];
 
 const faq = [
   { v: "Hoe snel kun je er zijn bij een lekkage?", a: "Bij spoed in de regio Den Bosch vaak nog dezelfde dag. Bel of WhatsApp 06 10 18 53 57, dan hoor je meteen wanneer ik kan. Bij een officiële stormwaarschuwing kan het drukker zijn. Ook dan hoor je meestal binnen een dag waar je aan toe bent." },
@@ -159,6 +170,10 @@ const stappenSchema = {
         <a class="btn btn--wa" href={waHref("Hallo, ik heb NU een lekkage/schade aan mijn dak. Ik stuur zo een foto mee.")}>WhatsApp een foto</a>
         <a class="btn btn--primary" href={telHref}>Bel direct {SITE.telefoonWeergave}</a>
       </div>
+      {/* 11-12-2026 ronde 5: tabel spoed of wachten (zie spoedOfWachten). */}
+      <h3 style="margin-top:24px;">Is het spoed, of kan het wachten?</h3>
+      <div style="overflow-x:auto;"><table style="width:100%; border-collapse:collapse; margin-top:10px; font-size:.95rem;"><thead><tr>{["Wat zie je?", "Spoed?", "Wat doe je nu?"].map((k) => <th scope="col" style="text-align:left; padding:8px; border-bottom:2px solid #d9e2ec; vertical-align:bottom;">{k}</th>)}</tr></thead><tbody>{spoedOfWachten.map((r) => (<tr><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.a}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.b}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.href ? <>{r.c} <a href={r.href}>{r.link}</a>.</> : r.c}</td></tr>))}</tbody></table></div>
+      <p style="margin-top:10px;">Twijfel je bij welke rij jij hoort? Stuur een foto via WhatsApp. Dan zeg ik eerlijk of het vandaag moet of kan wachten, en je hoort vooraf wat het kost.</p>
       {/* 09-12-2026 ronde 4: eerst de geld-pagina daklekkage, daarna de uitleg (les 223). Opnieuw de linkzin van tip 19 uit ronde 2, in de woorden die de tweede controle voorstelde. */}
       <p style="margin-top:20px;">
         Wil je alvast weten waar het lek kan zitten? Hoe ik een lek opspoor en dichtmaak, lees je bij <a href="/diensten/daklekkage/">daklekkage repareren</a>, en waar het water meestal binnenkomt, lees je in <a href="/kennisbank/daklekkage-opsporen/">waar zit het daklek</a>. Lekt het bij de schoorsteen of bij een dakraam, kijk dan bij <a href="/kennisbank/lekkage-bij-schoorsteen/">lekkage bij de schoorsteen</a> of <a href="/kennisbank/dakraam-lekt/">een lekkend dakraam</a>. Druppels op zolder terwijl het niet heeft geregend? Dan is het vaak <a href="/kennisbank/condens-of-lekkage-op-zolder/">condens en geen lek</a>. Is het na een storm gebeurd, lees dan <a href="/kennisbank/stormschade-eerste-hulp/">stormschade: eerste hulp</a>.
