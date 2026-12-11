@@ -280,6 +280,8 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
           <figcaption>Roos, Oosterbeek · regenpijp vervangen</figcaption>
         </figure>
       </div>
+      {/* 11-12-2026 ronde 2: gewone zin naar Over Rens (9 bezoeken en 1 tik in 28 dagen; homepage 101 bezoeken en 2 tikken). De tekst van de homepage linkte nog niet naar /over/. */}
+      <p style="margin:14px auto 0; color:#c2d2e3; max-width:60ch;">Wie ik ben en hoe ik werk, van je eerste foto tot de klus klaar is, lees je bij <a href="/over/" style="color:#fff; text-decoration:underline;">over Rens</a>.</p>
       <div class="btn-row" style="justify-content:center;">
         <a class="btn btn--ghost" href={SITE.werkspotUrl} target="_blank" rel="noopener">Lees alle {SITE.reviews.werkspotAantal} reviews op Werkspot</a>
         {googleReviewLink && <a class="btn btn--primary" href={googleReviewLink}>Plaats een review op Google</a>}
