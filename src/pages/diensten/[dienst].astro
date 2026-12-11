@@ -520,6 +520,21 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Stuur een foto van het dak en, als het kan, van de binnenkant. Je hoort vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 5: windveer vervangen, voor de winterstormen. Feiten uit de vragen van deze dienst, het boeideel zonder belofte (niet door Rens bevestigd). Geen bedragen.
+  "windveer-vervangen": {
+    kop: "Wat is er met je windveer? Zo zie je het",
+    kolommen: ["Wat zie je?", "Wat het meestal is, en wat ik doe", "Lees verder"],
+    rijen: [
+      { a: "De plank hangt na een storm half los boven de stoep, oprit of tuin", b: "Spoed: hij kan verder losscheuren. Eerst zet ik hem vast of haal ik het losse stuk weg. Blijf eronder weg.", c: "Spoed na een storm", href: "/spoed/" },
+      { a: "Hij klappert bij wind tegen de gevel", b: "Een losse windveer. Is het hout gezond, dan zet ik hem weer stevig vast en leg ik de pannen langs de rand goed.", c: "Windveer los of rot", href: "/kennisbank/windveer-los-of-rot/" },
+      { a: "Alleen de verf bladdert, het hout is nog hard", b: "Vaak een klus voor de schilder, en dat zeg ik dan eerlijk.", c: "Stuur een foto" },
+      { a: "Het hout is zacht of donker, vooral onderaan bij de goot", b: "Rot. Ik vervang het rotte stuk, of de hele windveer als hij over de lengte zacht is.", c: "Stuur een foto van de zijkant" },
+      { a: "Gaten in het hout, en je hoort vaak een specht", b: "Ik vervang het beschadigde stuk. Zit er een nest in, dan wacht ik tot de jongen zijn uitgevlogen.", c: "Stuur een foto vanaf de grond" },
+      { a: "De pannen langs de zijkant liggen scheef", b: "Gevelpannen die zijn gaan schuiven. Die leg ik terug en zet ik vast.", c: "Gevelpannen los", href: "/kennisbank/gevelpannen-los/" },
+      { a: "Het gaat om de plank onderaan het dak, bij de goot", b: "Die noemen de meeste mensen een boeideel. Ik zeg eerlijk of dat werk voor mij is of voor een timmerman of schilder.", c: "Stuur een foto vanaf de straat" },
+    ],
+    onder: "Stuur een foto van de zijkant van je dak vanaf de straat. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
