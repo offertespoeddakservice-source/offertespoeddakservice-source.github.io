@@ -264,7 +264,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "schimmel-op-zolder": { dienst: { label: "Bekijk: lek op zolder laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "dak-lekt-na-dagen-regen": { dienst: { label: "Bekijk: lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lekkage-meterkast-bij-regen": { dienst: { label: "Bekijk: lek boven je meterkast laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
-  "lekkage-dakdekker-of-loodgieter": { dienst: { label: "Bekijk: lek in je dak laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  // 11-12-2026 ronde 1: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "lekkage-dakdekker-of-loodgieter": { dienst: { label: "Bekijk: lek in je dak laten opsporen en dichtmaken", href: "/diensten/daklekkage/" }, metaDescription: "Nat plafond of muur? Alleen nat bij regen: meestal dak of goot, dus een dakdekker. Ook nat als het droog is: vaak een leiding, dus een loodgieter." },
   // 09-12-2026 ronde 4: omschrijving korter dan 155 tekens, zodat Google hem niet afkapt (scan 09-12: 163 tot 165 tekens). Titel, kop en tekst blijven.
   "bakgoot-lekt": { dienst: { label: "Bekijk: bakgoot repareren", href: "/diensten/bakgoot-repareren/" }, metaDescription: "Een bakgoot ligt in de rand van het dak. Lekt hij, dan komt het water vaak binnen, bovenin de buitenmuur. Zo herken je het en dit doe je eraan." },
   "dak-lekt-bij-harde-wind": { dienst: { label: "Bekijk: spoed dakreparatie (pannen, lood en nok)", href: "/diensten/dakreparatie/" } },
@@ -368,7 +369,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
       { kop: "Wat kost het?", tekst: ['Een nieuwe kraag of doorvoerpan is meestal een overzichtelijke klus. Is het water al een tijd langs de pijp naar binnen gelopen en zijn het hout of de isolatie eromheen nat, dan is het meer werk. Je hoort vooraf de vaste prijs, voordat ik begin. Richtprijzen staan op de <a href="/prijzen/">prijzenpagina</a>.'] },
     ],
     dienst: { label: "Bekijk: lekkende dakdoorvoer laten repareren", href: "/diensten/dakdoorvoer/" },
-    metaDescription: "Druppelt het langs de ontluchting, de afzuiging of de cv-pijp door je dak? Meestal zit het in de kraag of de doorvoerpan. Zo zie je of het een lek is of condens.",
+    // 11-12-2026 ronde 1: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+    metaDescription: "Druppelt het langs de ontluchting, de afzuiging of de cv-pijp door je dak? Meestal zit het in de kraag of de doorvoerpan. Lek of condens: zo zie je het.",
   },
   "dakleer-repareren": { metaTitle: "Dakleer reparatie: scheur, blaas of lek? | Spoed Dak Service" },
   // 30-11-2026 ronde 4: secties via de correctie (artikelen.ts is te groot), 'Repareren of vervangen?' zonder 'vervangen is op termijn goedkoper' en met solderen en dakgoot van binnen coaten, gelijk aan de dienstpagina's sinds 29-11.
@@ -415,14 +417,20 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   },
   // 05-12-2026 ronde 3: titel met 'horen' en 'bij regen', zoals in de kop en de omschrijving (plek 6,0, 441 vertoningen, 1,6% klikt; andere lekkage-uitleg in de top 6 haalt 4 tot 7%). Titel sinds 19-11.
   // 08-12-2026 ronde 1: knop in de woorden van wie een lek heeft bij druppelen horen (plek 6,5, 7 kliks, 0 tikken), plafond bolt op (spoed, dus naar /spoed/) en lekt het nog na de reparatie (6 kliks, 0 tikken). Het label begint met 'Bekijk:'. Titels en tekst blijven.
-  "druppelen-horen-plafond": { metaTitle: "Druppelen horen in je plafond bij regen? | Spoed Dak Service", dienst: { label: "Bekijk: lek boven je plafond laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
+  // 11-12-2026 ronde 1: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "druppelen-horen-plafond": { metaTitle: "Druppelen horen in je plafond bij regen? | Spoed Dak Service", dienst: { label: "Bekijk: lek boven je plafond laten opsporen en dichtmaken", href: "/diensten/daklekkage/" }, metaDescription: "Hoor je bij regen gedruppel boven je plafond, maar zie je geen natte plek? Zo zoek je uit of het van het dak, de goot of een leiding komt." },
   "plafond-bolt-op-door-lekkage": { dienst: { label: "Bekijk: wat je nu doet en hoe ik het lek dichtmaak", href: "/spoed/" } },
   "dak-lekt-na-reparatie": { dienst: { label: "Bekijk: het lek opnieuw laten opsporen en dichtmaken", href: "/diensten/daklekkage/" } },
   "lichtkoepel-lekt": { metaTitle: "Lichtkoepel lekt: rand of condens? | Spoed Dak Service", dienst: { label: "Bekijk: lekkend plat dak repareren", href: "/diensten/platte-daken/" } },
   "wat-kost-dakgoot-schoonmaken": { metaTitle: `Dakgoot schoonmaken kosten: ${prijsVan("goot_reinigen")} voor één goot` },
   "wat-kost-een-dakinspectie": { metaTitle: `Dakinspectie kosten: Dak-APK voor ${prijsVan("apk")} | Spoed Dak Service` },
   // 09-12-2026 ronde 2: titel voor Google van wat kost daklekkage repareren zonder de woorden 'daklekkage repareren', die de dienstpagina daklekkage in haar titel heeft (uitleg 1593 vertoningen op plek 71, 0 kliks; 'daklekkage repareren' 303 op plek 52). Kop, omschrijving, knop en tekst blijven.
-  "wat-kost-daklekkage-repareren": { metaTitle: `Kosten daklek laten maken: ${prijsVan("daklekkage")} | Spoed Dak Service` },
+  // 11-12-2026 ronde 1: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "wat-kost-daklekkage-repareren": { metaTitle: `Kosten daklek laten maken: ${prijsVan("daklekkage")} | Spoed Dak Service`, metaDescription: "Wat kost het om een daklek te laten maken? Waar de prijs van afhangt, wat een gerichte reparatie kost en waarom wachten met een lek vaak duurder uitpakt." },
+  // 11-12-2026 ronde 1: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "glazen-dakpan-lekt": { metaDescription: "Druppelt het onder de glazen pan op zolder? Vaak is het condens, soms een scheur of een pan die niet goed ligt. Zo zie je het verschil." },
+  // 11-12-2026 ronde 1: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "lood-van-dak-gestolen": { metaDescription: "Mist er lood rond je schoorsteen, langs een muur of onder je dakraam? Zo beperk je de schade, regel je aangifte en verzekering, en wordt je dak weer dicht." },
   "dakterras-lekt": { metaTitle: "Balkon of dakterras lekt naar beneden? | Spoed Dak Service" },
   "dakgoot-loopt-over": { metaTitle: "Water loopt over je dakgoot bij regen? | Spoed Dak Service" },
   "wat-kost-plat-dak-repareren": { metaTitle: "Lekkend plat dak repareren: wat kost het? | Spoed Dak Service" },
