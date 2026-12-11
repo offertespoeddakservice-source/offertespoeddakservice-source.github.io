@@ -849,7 +849,8 @@ export const DIENSTEN: Dienst[] = [
     slug: "lood-vervangen",
     titel: "Lood vervangen",
     vanafPrijs: "stuur een foto",
-    h1: "Lood vervangen bij je schoorsteen, muur of dakraam",
+    // 11-12-2026 ronde 4: kop met 'repareren' en 'schoorsteen' vooraan, zoals er gezocht wordt ('lood schoorsteen repareren' 155 vertoningen op plek 69, 'reparatie lood schoorsteen' 138 op 35,6; pagina 1147 vertoningen, 0 kliks). Kop nooit aangepast. Titel, omschrijving, punten en vragen blijven.
+    h1: "Lood bij je schoorsteen repareren of vervangen, ook langs een muur of dakraam",
     kort: "Los, gescheurd of opgekruld lood vastzetten of vervangen, zodat het water weer over de pannen loopt.",
     // 22-11-2026 ronde 1: titel zoals mensen zoeken ('reparatie lood schoorsteen' 45, 'schoorsteen lood reparatie' 36, 'schoorsteen lood vervangen' 36 vertoningen; pagina 481 vertoningen, 0 kliks).
     // 06-12-2026 ronde 2: titel met de klacht vooraan ('lekkage bij schoorsteen' 274 vertoningen op plek 41, 'schoorsteen lekkage repareren' 151 op 44; pagina 1053 vertoningen op plek 67,5, 0 kliks). Titel sinds 22-11 ongewijzigd. Zonder merknaam, zodat hij onder de 60 tekens blijft. Kop, omschrijving en vragen blijven.
