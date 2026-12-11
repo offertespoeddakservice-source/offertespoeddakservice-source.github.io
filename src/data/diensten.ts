@@ -1294,7 +1294,8 @@ export const DIENSTEN: Dienst[] = [
     slug: "dakrenovatie",
     titel: "Dakrenovatie",
     vanafPrijs: "stuur een foto",
-    h1: "Dakrenovatie: versleten pannen, lood, nok en goten in één keer aangepakt",
+    // 11-12-2026 ronde 4: kop gelijk aan de woorden van de titel sinds 02-12 ('dakrenovatie veghel' 110 vertoningen op plek 75, 'dakrenovatie rosmalen' 88 op 79; pagina 359 vertoningen, 0 kliks). Zonder 'dak vervangen' (reden van afkeuren op 30-11). Kop nooit aangepast. Titel, omschrijving en vragen blijven.
+    h1: "Dakrenovatie: je oude pannendak vernieuwen, met lood, nok en goten in één keer",
     kort: "Versleten dak grondig opknappen: pannen, lood, nok en goten in één keer aangepakt.",
     // 02-12-2026 ronde 3: titel met de woorden die al op de pagina staan (244 vertoningen op plek 53,3, 0 kliks; titel nooit aangepast). Zonder 'dak vervangen', de reden van afkeuren op 30-11.
     metaTitle: "Dakrenovatie: oud pannendak vernieuwen | Spoed Dak Service",
