@@ -610,6 +610,21 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Stuur een foto van de schoorsteen vanaf de straat, met de zoom van je telefoon, en van de natte plek binnen. Dan zeg ik wat ik zie, en je hoort vooraf wat het kost.",
   },
+  // 12-12-2026: keuzetabel dakgoot coaten (1688 vertoningen op plek 69,9, 0 kliks). Feiten uit de intro en de vragen op deze pagina. Geen bedragen, geen beloftes.
+  "dakgoot-coaten": {
+    kop: "Kan jouw goot gecoat worden? Zo zie je het",
+    kolommen: ["Hoe ziet je goot eruit?", "Coaten?", "Lees verder"],
+    rijen: [
+      { a: "Een zinken goot of bakgoot hangt nog stevig, maar lekt op een paar plekken of het zink wordt dun", b: "Ja, vaak wel. Ik maak hem leeg, schoon en droog en coat hem van binnen, over het lekke stuk of de hele lengte.", c: "Veelgestelde vragen hieronder", href: "#vragen" },
+      { a: "Een zinken goot lekt alleen bij één naad, een hoek of de uitloop", b: "Meestal niet nodig: opnieuw solderen is dan vaak genoeg.", c: "Dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "De goot hangt door, of er blijft water in staan", b: "Nog niet. Eerst hang ik de goot weer op afschot naar de regenpijp.", c: "Dakgoot hangt door", href: "/kennisbank/dakgoot-hangt-door/" },
+      { a: "Er zitten gaten in de bodem, of het zink is op of doorgeroest", b: "Nee. Dan is een nieuw stuk goot of een nieuwe goot beter.", c: "Dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Een kunststof goot lekt bij een verbinding, een hoekstuk of het eindstuk", b: "Meestal niet. Dan vervang ik liever die verbinding of dat stuk.", c: "Kunststof dakgoot lekt", href: "/kennisbank/kunststof-dakgoot-lekt/" },
+      { a: "De goot is al eens gecoat en lekt nu weer", b: "Vaak wel. Losse of bolle stukken van de oude laag gaan er eerst af, daarna komt er een nieuwe laag op.", c: "Veelgestelde vragen hieronder", href: "#vragen" },
+      { a: "Het hout achter of onder de goot is zacht", b: "Nog niet. Dat hout moet eerst hersteld worden.", c: "Bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+    ],
+    onder: "Coaten doe ik op een droge dag zonder vorst. Stuur een foto van de goot vanaf de straat en van de plek waar het druppelt, dan zeg ik eerlijk wat ik zou doen, en je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
