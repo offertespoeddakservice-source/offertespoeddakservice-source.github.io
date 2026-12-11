@@ -508,7 +508,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   // 05-12-2026 ronde 2: titel zonder 'dakgoot vernieuwen', zodat de gootpagina's per plaats die woorden voor zich hebben (uitleg 1899 vertoningen op plek 78, 0 kliks). 'Nieuwe goot' en 'zo gaat dat' staan al in de kop en de inleiding. Kop, omschrijving en tekst blijven.
   "dakgoot-vernieuwen": { metaTitle: "Nieuwe dakgoot nodig? Zo gaat dat | Spoed Dak Service" },
   "dakgoot-zelf-schoonmaken": { metaTitle: "Dakgoot zelf schoonmaken, ook zonder ladder? | Spoed Dak Service" },
-  "bladvanger-dakgoot": { metaTitle: "Dakgoot gaas of bladvanger: helpt het? | Spoed Dak Service" },
+  // 11-12-2026 ronde 1: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "bladvanger-dakgoot": { metaTitle: "Dakgoot gaas of bladvanger: helpt het? | Spoed Dak Service", metaDescription: "Helpt gaas, een borstel of bladvanger in je dakgoot tegen blad? Soms wel, maar leeg moet hij nog steeds. Zo zie je wat bij jouw goot past." },
   // 05-12-2026 ronde 3: titel voor Google zonder 'Lood schoorsteen vervangen' vooraan, zodat de dienstpagina lood vervangen (1046 vertoningen op plek 67,8, 0 kliks) die woorden voor zich heeft. De uitleg staat op plek 39,6. 'Nieuw lood' en 'stap voor stap' staan op de pagina. Kop, omschrijving, tekst en de vaste zinnen blijven.
   "lood-schoorsteen-vervangen": { metaTitle: "Nieuw lood rond je schoorsteen: stap voor stap | Spoed Dak Service" },
   // 05-12-2026 ronde 3: kop zonder 'Dakgoot vervangen:' vooraan, zodat de pagina's per plaats over dakgoot repareren of vervangen die woorden voor zich hebben ('dakgoot vervangen den bosch' plek 44,5, 'dakgoot vervangen vught' plek 23,6). De titel voor Google blijft.
@@ -618,7 +619,8 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   "vuurwerk-schade-dak": { metaTitle: "Vuurwerkpijl in je goot of een kapotte dakpan? | Spoed Dak Service", metaDescription: "Na oud en nieuw een vuurpijl in je goot, een kapotte pan of een brandplek op je platte dak? Zo kijk je veilig en regel je het met je verzekering." },
   "dak-fluit-bij-harde-wind": { metaDescription: "Gefluit of gegier op zolder bij storm? Vaak is het een kier bij de nok, een pan, een pijp of de schoorsteen. Zo vind je hem en zie je of het erg is." },
   "water-spat-over-dakgoot": { metaDescription: "Klettert de regen bij een bui over je goot heen, terwijl die bijna leeg is? Dan mist het water de goot. Zo zie je waarom en hoe hij weer goed hangt." },
-  "lood-of-loodvervanger": { metaTitle: "Lood of loodvervanger bij je schoorsteen: wat kies je? | Spoed Dak Service" },
+  // 11-12-2026 ronde 1: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
+  "lood-of-loodvervanger": { metaTitle: "Lood of loodvervanger bij je schoorsteen: wat kies je? | Spoed Dak Service", metaDescription: "Moet het lood rond je schoorsteen of dakraam vervangen worden? Het verschil met loodvervanger, wanneer echt lood beter past en wat ik meestal gebruik." },
   // 02-12-2026 ronde 5: secties via de correctie (artikelen.ts is te groot), met 'Bij jou in de buurt' zonder ervaring per plaats die niet uit het klantenboek komt. De andere secties zijn letterlijk overgenomen uit artikelen.ts.
   "daktrim-lekt": {
     secties: [
@@ -688,6 +690,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
     ],
   },
   // 06-12-2026 ronde 4: 'Hoe ik het aanpak' en 'Wat kost het?' zonder belofte over een kap (niet bevestigd, vraag 27-11 open). De andere secties letterlijk uit artikelen-extra.ts.
+  // 11-12-2026 ronde 1: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
   "schoorsteen-na-storm": {
     secties: [
       { kop: `Eerst veilig`, tekst: [
@@ -715,6 +718,7 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
         `Dat hangt af van wat er stuk is en hoe goed ik bij de schoorsteen kan. Een strook lood vastzetten is iets anders dan nieuw lood rondom. Stuur een foto van de schoorsteen vanaf de straat en, als het lekt, van de natte plek binnen. Dan hoor je vooraf wat het kost. Stormschade valt vaak onder je opstalverzekering, dus maak foto's voordat er iets wordt weggehaald. Lees ook <a href="/kennisbank/daklekkage-verzekering/">daklekkage en je verzekering</a>.`,
       ] },
     ],
+    metaDescription: "Lood los, een scheve kap of losse stenen aan je schoorsteen na een storm? Zo kijk je veilig, wat je meteen doet en wie wat herstelt.",
   },
   // 06-12-2026 ronde 4: in 'Wat in de winter meestal gewoon kan' geen kap op de schoorsteen meer (niet bevestigd), wel een oude antenne weghalen (wel bevestigd). De andere secties letterlijk uit artikelen-extra.ts.
   "dak-repareren-in-de-winter": {
