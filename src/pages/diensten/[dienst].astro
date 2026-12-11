@@ -413,6 +413,20 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Een gescheurde, losse of lekkende regenpijp vervang ik in kunststof of zink. Stuur een foto van de pijp vanaf de straat, dan hoor je vooraf wat het kost.",
   },
+  // 11-12-2026 ronde 4: nokvorsten ('nokvorsten vervangen' 115 vertoningen op plek 88,5, 'daknok reparatie' 82 op 86,9, 0 kliks; winterstormen). Feiten uit de bestaande vragen van deze dienst. Geen bedragen.
+  "nokvorsten-vervangen": {
+    kop: "Wat zie je bij je nok, en wat ik eraan doe",
+    kolommen: ["Wat zie je bij de nok?", "Wat het meestal is", "Wat ik doe"],
+    rijen: [
+      { a: "Een nokvorst ligt scheef, of er zit een kier tussen twee vorsten", b: "Een losse vorst", c: "Weer vastzetten: in specie opnieuw aansmeren, bij een droge nok met een nieuwe klem" },
+      { a: "Brokjes specie in de goot, in de tuin of op de stoep", b: "De specie onder de vorsten brokkelt af", c: "Opnieuw aansmeren met dakmortel, op een dag zonder vorst" },
+      { a: "Mos of gras tussen de vorsten", b: "Oude specie die scheurt, of vuil in een kier", c: "De losse oude specie weghalen en de vorsten opnieuw aansmeren" },
+      { a: "Er ligt een vorst op straat of in de tuin", b: "De nok ligt open, en bij de volgende bui regent het daar binnen", c: "Bel of app meteen. Eerst maak ik de nok dicht, daarna zet ik de vorsten vast of vervang ik de kapotte" },
+      { a: "Veel vorsten kapot, of de specie is overal op", b: "Een nok die op is", c: "De hele nok in één keer vernieuwen" },
+      { a: "Eén vorst gebroken, en dat model wordt niet meer gemaakt", b: "Een losse plek in de nok", c: "Een vorst zoeken die zo goed mogelijk past, of er een van een plek die je vanaf de straat niet ziet naar voren halen" },
+    ],
+    onder: "Stuur een foto van de nok vanaf de straat, met de zoom van je telefoon. Dan hoor je vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
