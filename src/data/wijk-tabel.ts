@@ -84,4 +84,23 @@ export const WIJK_TABEL: Record<string, WijkTabel> = {
     ],
     onder: "Breda is voor mij zo'n 40 minuten rijden, dus een klus plannen we vooraf samen in. Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan hoor je eerlijk wanneer ik kan komen en vooraf wat het kost.",
   },
+  // 13-12-2026: Tilburg en Uden, alleen feiten van hun eigen pagina's. De tien andere plaatspagina's houden bewust geen tabel, als vergelijking.
+  tilburg: {
+    kop: "Welk huis heb je in Tilburg? Zo zie je waar een lek vaak begint",
+    rijen: [
+      { waar: "Het Goirke, Korvel en de Hasselt", huis: "Arbeiderswoningen van rond 1900 tot 1930, in lange rijen met een laag pannendak en een schoorsteen per huis.", lek: "Meestal bij het lood rond de schoorsteen of bij een pan die is gaan schuiven. De goot loopt vaak in één stuk langs meerdere huizen, met een naad op de grens met de buren.", href: "/werkgebied/tilburg/daklekkage/", label: "Daklekkage in Tilburg" },
+      { waar: "De Reeshof", huis: "Grotendeels gebouwd in de jaren 80 en 90.", lek: "Eerder bij de nok, bij de kraag rond een pijp door het dak of bij een gootverbinding die los is geraakt.", href: "/diensten/dakdoorvoer/", label: "Lekkende dakdoorvoer" },
+      { waar: "Udenhout", huis: "Aan de rand van de Loonse en Drunense Duinen, met veel bomen in en rond het dorp.", lek: "Na een storm bij de pannen en de goot onder een tak die op het dak is gevallen. Zo'n grote tak laat je eerst weghalen door een boomverzorger.", href: "/diensten/stormschade/", label: "Stormschade aan je dak" },
+    ],
+    onder: "Tilburg is voor mij zo'n half uur rijden, en Udenhout en Berkel-Enschot liggen het dichtstbij. Een klus die kan wachten plannen we samen in. Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan hoor je eerlijk wanneer ik kan komen en vooraf wat het kost.",
+  },
+  uden: {
+    kop: "Welk huis heb je in Uden? Zo zie je waar een lek vaak begint",
+    rijen: [
+      { waar: "Rond de Markt", huis: "Winkelpanden met een plat dak op de winkel of het magazijn, vaak met een woning erboven.", lek: "Bij de afvoer, de rand en de plek waar het platte dak tegen de muur van de bovenwoning komt.", href: "/werkgebied/uden/daklekkage/", label: "Daklekkage in Uden" },
+      { waar: "De woonwijken", huis: "Ruim opgezette wijken met schuine pannendaken, waar bladval en mos de goten snel vullen.", lek: "Bij een verschoven of gebroken pan, een losse nokvorst, of een goot die vol zit en overloopt.", href: "/diensten/dakpannen-vervangen/", label: "Dakpannen repareren of vervangen" },
+      { waar: "Volkel en Odiliapeel", huis: "Boerderijen en vrijstaande huizen, vaak met een lange goot.", lek: "In de herfst raakt die lange goot vol blad en loopt hij bij een bui over. Een lekke naad soldeer ik.", href: "/werkgebied/uden/dakgoot-vervangen/", label: "Dakgoot repareren in Uden" },
+    ],
+    onder: "Uden is voor mij zo'n 25 minuten rijden. Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan hoor je wanneer ik kan komen en vooraf wat het kost.",
+  },
 };
