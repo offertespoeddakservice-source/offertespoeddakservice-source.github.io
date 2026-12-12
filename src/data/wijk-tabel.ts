@@ -56,4 +56,32 @@ export const WIJK_TABEL: Record<string, WijkTabel> = {
     ],
     onder: ONDER,
   },
+  // 13-12-2026: Eindhoven, Helmond en Breda, alleen feiten van hun eigen pagina's, zonder spoedbelofte.
+  eindhoven: {
+    kop: "Welk huis heb je in Eindhoven? Zo zie je waar een lek vaak begint",
+    rijen: [
+      { waar: "Het Villapark in Stratum, en Philipsdorp", huis: "Villa's en herenhuizen van voor de oorlog, met een steil pannendak, lood rond de schoorsteen en zinken goten.", lek: "Meestal in het oude lood rond de schoorsteen of in een naad van de zinken goot.", href: "/werkgebied/eindhoven/daklekkage/", label: "Daklekkage in Eindhoven" },
+      { waar: "Woensel-Noord", huis: "Vooral rijtjes uit de jaren 60, 70 en 80.", lek: "Bij nokvorsten die nog in specie liggen en losraken, of bij een goot die is gaan doorhangen en bij een flinke bui overloopt.", href: "/diensten/nokvorsten-vervangen/", label: "Nokvorsten repareren of vervangen" },
+    ],
+    onder: "Eindhoven is voor mij zo'n 40 minuten rijden, dus een klus plannen we vooraf samen in. Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan hoor je eerlijk wanneer ik kan komen en vooraf wat het kost.",
+  },
+  helmond: {
+    kop: "Welk huis heb je in Helmond? Zo zie je waar een lek vaak begint",
+    rijen: [
+      { waar: "De oude straten rond het centrum", huis: "Oudere woningen uit de tijd dat Helmond draaide op textiel, soms met een zinken bakgoot in de rand van het dak.", lek: "Bij een gescheurde naad of dun geworden zink in die bakgoot.", href: "/diensten/bakgoot-repareren/", label: "Bakgoot repareren" },
+      { waar: "Stiphout en Mierlo-Hout", huis: "Oude dorpen die aan Helmond zijn vastgegroeid, met nog veel oudere huizen met een schoorsteen.", lek: "Vaak in het lood rond die schoorsteen.", href: "/werkgebied/helmond/daklekkage/", label: "Daklekkage in Helmond" },
+      { waar: "Brandevoort", huis: "Vrij nieuwe huizen in een ouderwetse stijl, met steile pannendaken en veel hoeken en kilgoten.", lek: "In de kilgoten tussen de daken, waar in de herfst blad blijft liggen.", href: "/diensten/kilgoot-repareren/", label: "Kilgoot repareren" },
+      { waar: "Brouwhuis, Rijpelberg en Dierdonk", huis: "Grote woonwijken. Brouwhuis en Rijpelberg zijn vanaf de jaren 70 gebouwd.", lek: "Bij de kraag of de doorvoerpan rond een ventilatie- of cv-pijp die door de pannen steekt.", href: "/diensten/dakdoorvoer/", label: "Lekkende dakdoorvoer" },
+    ],
+    onder: "Helmond is voor mij zo'n 40 minuten rijden, dus een klus plannen we vooraf samen in. Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan hoor je eerlijk wanneer ik kan komen en vooraf wat het kost.",
+  },
+  breda: {
+    kop: "Welk huis heb je in Breda? Zo zie je waar een lek vaak begint",
+    rijen: [
+      { waar: "Ginneken en Boeimeer", huis: "Huizen van rond 1930, met de zinken goot in de rand van het dak.", lek: "In die goot: een losse naad, of zink dat dun is geworden. Het water komt dan binnen in de gevel en niet langs de buitenkant.", href: "/werkgebied/breda/daklekkage/", label: "Daklekkage in Breda" },
+      { waar: "De Heuvel en het Brabantpark", huis: "Wijken uit de jaren 50 en 60, met veel rijtjeshuizen en portiekwoningen.", lek: "Bij de rijtjes vaak bij het lood rond de schoorsteen en bij de nok in oude specie. Bij de portiekwoningen eerder bij de afvoer of de rand van het platte dak, en dat regelt meestal de VvE.", href: "/kennisbank/dak-jaren-50-huis-lekt/", label: "Het dak van een huis uit de jaren 50" },
+      { waar: "Prinsenbeek, Teteringen, Bavel en Ulvenhout", huis: "Veel vrijstaande huizen en twee-onder-een-kappers met een groot pannendak, vaak met een aanbouw of garage ertegen.", lek: "Bij de strook lood of zink waar de aanbouw tegen het huis zit, die na veel jaren loslaat, en bij de nok en de pannen langs de zijkant.", href: "/diensten/lood-vervangen/", label: "Lood repareren of vervangen" },
+    ],
+    onder: "Breda is voor mij zo'n 40 minuten rijden, dus een klus plannen we vooraf samen in. Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan hoor je eerlijk wanneer ik kan komen en vooraf wat het kost.",
+  },
 };
