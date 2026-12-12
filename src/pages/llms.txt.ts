@@ -7,6 +7,7 @@ import { DIENSTEN } from "../data/diensten.ts";
 import { ARTIKELEN } from "../data/artikelen.ts";
 import { MATRIX } from "../data/matrix.ts";
 import { FOTOS } from "../data/fotos.ts";
+import { WIJK_TABEL } from "../data/wijk-tabel.ts";
 
 // Duidelijke namen voor AI. Een dienst die hier niet staat, krijgt zijn gewone titel.
 const NAMEN: Record<string, string> = {
@@ -307,6 +308,15 @@ export const GET: APIRoute = () => {
     `- Helmond: een lekkende dakgoot repareren, dakgoten leegmaken, en losse dakpannen en nokvorsten vastzetten of vervangen. Uitleg: ${u}/werkgebied/helmond/`,
     `- Tilburg: een lekkende dakgoot of een losse dakpan. Uitleg: ${u}/werkgebied/tilburg/`,
     "- Zulke klussen in deze steden worden vooraf ingepland.",
+    "",
+    // 13-12-2026: per plaats welk soort huis waar staat en waar een lek vaak begint, uit WIJK_TABEL (dezelfde tekst als de tabellen op de plaatspagina's). Geen prijzen, geen beloftes.
+    "## Welk huis, en waar een lek vaak begint (per plaats)",
+    ...Object.entries(WIJK_TABEL).flatMap(([slug, t]) => {
+      const p = PLAATSEN.find((x) => x.slug === slug);
+      if (!p) return [];
+      const naam = slug === "den-bosch" ? "'s-Hertogenbosch (Den Bosch)" : p.naam;
+      return t.rijen.map((r) => `- ${naam}, ${r.waar}: ${r.huis} ${r.lek} Meer: ${u}/werkgebied/${slug}/#wijken`);
+    }),
     "",
     "## Lekt het nu?",
     "- Spoed is het als het binnen druppelt, als er een pan of nokvorst op straat ligt of als er een open plek in het dak zit. Een oude, droge kring op het plafond, of een scheve pan terwijl het binnen droog blijft, kan meestal een paar dagen wachten.",
