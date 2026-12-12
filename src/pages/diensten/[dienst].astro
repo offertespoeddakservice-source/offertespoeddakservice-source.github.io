@@ -641,6 +641,22 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Maak tijdens of vlak na een bui een foto van de plek waar het druppelt en stuur die via WhatsApp. Dan zeg ik eerlijk of solderen genoeg is, en je hoort vooraf wat het kost.",
   },
+  // 12-12-2026: keuzetabel platte daken (1080 vertoningen op plek 54,8, 0 kliks; 'lekkage plat dak' 568 op 65). Feiten uit de korte antwoorden van de gelinkte uitleg. Geen materiaal, geen bedragen, geen beloftes.
+  "platte-daken": {
+    kop: "Waar lekt je platte dak? Zo zie je waar het meestal zit",
+    kolommen: ["Wat zie je?", "Waar het meestal zit", "Lees verder"],
+    rijen: [
+      { a: "Nat langs de buitenrand van het dak", b: "Vaak een naad of hoek in de aluminium dakrand die is opengegaan, of dakbedekking die van de rand is losgetrokken.", c: "Plat dak lekt langs de rand", href: "/kennisbank/daktrim-lekt/" },
+      { a: "Nat bij de afvoer, of er blijft water staan rond de uitloop", b: "Meestal de aansluiting van de dakbedekking op de uitloop, en vaak zit de afvoer half dicht met blad of grind.", c: "Plat dak lekt bij de afvoer", href: "/kennisbank/plat-dak-lekt-bij-afvoer/" },
+      { a: "Druppels langs de binnenkant van de opstand van een lichtkoepel", b: "Vaak de dakbedekking rondom de koepel. Alleen een waas op koude ochtenden is meestal condens.", c: "Lichtkoepel lekt", href: "/kennisbank/lichtkoepel-lekt/" },
+      { a: "Na een paar droge dagen staat er nog een plas, of hij wordt groter", b: "Het water loopt niet goed weg. Vaak zit de afvoer vol, of is het dak op die plek wat gezakt.", c: "Water blijft staan op je platte dak", href: "/kennisbank/water-blijft-staan-op-plat-dak/" },
+      { a: "Het dak geeft op één plek mee", b: "Het hout onder de dakbedekking is daar nat en zacht geworden. Ga er niet meer op staan.", c: "Rot dakbeschot vervangen", href: "/diensten/dakbeschot-vervangen/" },
+      { a: "Nat in de aanbouw, vlak langs de muur van het huis", b: "De aansluiting op de gevel: een strook lood of zink die uit de muur is gekomen, of gescheurde dakbedekking eronder.", c: "Aanbouw lekt bij de muur", href: "/kennisbank/lekkage-bij-aanbouw/" },
+      { a: "Er komt bij regen water uit de noodoverloop", b: "Het water staat te hoog op het dak, meestal omdat de gewone afvoer of de regenpijp dicht zit. Maak de noodoverloop nooit dicht.", c: "Water uit de noodoverloop", href: "/kennisbank/noodoverloop-plat-dak/" },
+      { a: "De regenpijp van de bovenste goot komt uit op het platte dak", b: "Al het water van dat dakvlak valt op één plek, en daar slijt de dakbedekking sneller.", c: "Regenpijp komt uit op je dak", href: "/kennisbank/regenpijp-loost-op-dak/" },
+    ],
+    onder: "Stuur een foto van de natte plek binnen en, als het veilig kan, van het dak vanuit een raam boven. Ga niet zelf op een dak staan dat meegeeft. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
