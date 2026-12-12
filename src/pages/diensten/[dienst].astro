@@ -657,6 +657,21 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Stuur een foto van de natte plek binnen en, als het veilig kan, van het dak vanuit een raam boven. Ga niet zelf op een dak staan dat meegeeft. Je hoort vooraf wat het kost.",
   },
+  // 12-12-2026: keuzetabel dakrenovatie (363 vertoningen op plek 69, 0 kliks). Feiten uit de vragen op deze pagina en op dakreparatie. Niet 'dak vervangen' (reden van afkeuren op 30-11). Geen bedragen, geen beloftes.
+  "dakrenovatie": {
+    kop: "Repareren of vernieuwen? Zo zie je wat je dak nodig heeft",
+    kolommen: ["Wat zie je aan je dak?", "Wat het meestal betekent", "Lees verder"],
+    rijen: [
+      { a: "Eén of een paar losse of gebroken pannen, of een nokvorst die scheef ligt", b: "Repareren is dan genoeg.", c: "Spoed dakreparatie: pannen, nok en lood", href: "/diensten/dakreparatie/" },
+      { a: "Scheve of gebroken pannen, mos tussen de pannen, specie uit de nok in de goot en lood dat scheurt, op meer plekken tegelijk", b: "Steeds een losse reparatie is dan vaak duurder dan alles in één keer aanpakken.", c: "Veelgestelde vragen hieronder", href: "#vragen" },
+      { a: "Oude betonnen pannen die ruw zijn geworden, met zand in de goot", b: "Op zich geen lek, en nog geen reden om het dak te vernieuwen.", c: "Sneldekpannen vervangen", href: "/kennisbank/sneldekpannen-vervangen/" },
+      { a: "Op één dakvlak veel gebarsten pannen, pannen die steeds weer schuiven of zachte panlatten", b: "Dat dakvlak in één keer vernieuwen is dan vaak slimmer dan elk jaar losse pannen vervangen.", c: "Dak vernieuwen in een rijtjeshuis", href: "/kennisbank/dak-vernieuwen-rijtjeshuis/" },
+      { a: "Geen folie onder de pannen, of de oude folie is bros of gescheurd", b: "Bij een renovatie is nieuwe folie met nieuwe panlatten dan vaak slim. Jij kiest.", c: "Dakfolie kapot", href: "/kennisbank/dakfolie-kapot/" },
+      { a: "De ene kant van het dak is veel slechter dan de andere", b: "Eerst het slechtste dakvlak en het andere later, met de nok en het lood ertussen in één keer goed.", c: "Veelgestelde vragen hieronder", href: "#vragen" },
+      { a: "Je woont in een monument of in een beschermd stadsgezicht", b: "Vraag eerst bij de gemeente na wat er mag.", c: "Je dak repareren bij een monument", href: "/kennisbank/dak-monument-repareren/" },
+    ],
+    onder: "Twijfel je? Stuur een paar foto's van je dak vanaf de straat. Ik kom eerst kijken en zeg eerlijk of repareren nog genoeg is, en je hoort de vaste prijs voordat ik begin.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
