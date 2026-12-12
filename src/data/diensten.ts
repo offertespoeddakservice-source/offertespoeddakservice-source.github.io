@@ -319,8 +319,9 @@ export const DIENSTEN: Dienst[] = [
     h1: "Plat dak lekt? Dakbedekking repareren of vervangen (EPDM en bitumen)",
     kort: "Lekkage in plat dak opsporen en herstellen, of de hele bedekking vernieuwen.",
     metaTitle: "Plat dak lekt? Repareren of vervangen | Spoed Dak Service",
+    // 12-12-2026: omschrijving korter dan 160 tekens (live-controle 12-12), zonder 'regio Den Bosch' zodat de pagina's per plaats die plaats houden, net als bij daklekkage en dakreparatie. De woorden over EPDM en bitumen blijven gelijk.
     metaDescription:
-      "Lekkage in een plat dak? EPDM- en bitumendaken repareren of vervangen in de regio Den Bosch. Eerlijke prijs, 1 jaar garantie op reparatie en 2 jaar op vervangen.",
+      "Lekkage in een plat dak? EPDM- en bitumendaken repareren of vervangen, ook op een aanbouw, garage of berging. Je hoort de prijs vooraf.",
     icoon: "🏠",
     // 09-12-2026 ronde 2: link naar daklekkage en de spoedpagina (zoals bij de andere spoeddiensten op 06 en 07-12; 'lekkage plat dak' 524 vertoningen op plek 64,7).
     zieOok: [ { label: "Rot dakbeschot vervangen", href: "/diensten/dakbeschot-vervangen/" }, { label: "Golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" }, { label: "Dakonderhoud", href: "/diensten/dakonderhoud/" }, { label: "Daklekkage opsporen en repareren", href: "/diensten/daklekkage/" }, { label: "Spoed bij een lek: wat je nu zelf doet", href: "/spoed/" } ],
