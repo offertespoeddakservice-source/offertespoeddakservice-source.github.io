@@ -36,4 +36,24 @@ export const WIJK_TABEL: Record<string, WijkTabel> = {
     ],
     onder: ONDER,
   },
+  // 13-12-2026: Veghel en Oss, alleen feiten van hun eigen pagina's.
+  veghel: {
+    kop: "Welk huis heb je in Veghel? Zo zie je waar een lek vaak begint",
+    rijen: [
+      { waar: "De woonwijken uit de jaren 70 en 80", huis: "Rijtjes en twee-onder-een-kappers onder een schuin pannendak, vaak met een dakraam aan de achterkant.", lek: "Onder het dakraam: na zo'n veertig jaar is het gootstuk of het lood onder het raam vaak op, terwijl het glas nog goed is.", href: "/werkgebied/veghel/daklekkage/", label: "Daklekkage in Veghel" },
+      { waar: "Dezelfde rijtjes, bij de nok en de onderste rij pannen", huis: "Daken van zo'n veertig jaar oud.", lek: "Bij nokvorsten die nog in specie liggen die na jaren bros wordt, en bij de onderste rij pannen als er vogels onder zitten.", href: "/werkgebied/veghel/dakreparatie/", label: "Dakreparatie in Veghel" },
+      { waar: "Erp, Zijtaart en Eerde", huis: "Veel vrijstaande huizen en boerderijen, vaak met een schuur of oude stal.", lek: "Bij het pannendak van de schuur of bij golfplaten. In grijze golfplaten van voor 1994 kan asbest zitten, en daarin boor of zaag ik niet.", href: "/diensten/golfplaten-vervangen/", label: "Golfplaten vervangen" },
+    ],
+    onder: ONDER,
+  },
+  oss: {
+    kop: "Welk huis heb je in Oss? Zo zie je waar een lek vaak begint",
+    rijen: [
+      { waar: "Rond het centrum, zoals Schadewijk", huis: "Oudere rijtjes en arbeiderswoningen, vaak met een schoorsteen waarin al lang niet meer gestookt wordt.", lek: "Bij het lood rond de voet van de schoorsteen. Valt er regen in het open kanaal, dan komt er na een tijd een vochtplek op de schoorsteenmuur binnen.", href: "/kennisbank/vochtplek-schoorsteen-binnen/", label: "Vochtplek op de schoorsteen binnen" },
+      { waar: "De Ruwaard", huis: "Grotendeels gebouwd in de jaren 70 en 80, met veel huizen met een dakraam en een platte uitbouw.", lek: "Bij het dakraam en bij de platte uitbouw.", href: "/werkgebied/oss/daklekkage/", label: "Daklekkage in Oss" },
+      { waar: "Ussen", huis: "Bij een deel van de huizen loopt de regenpijp binnen in de muur.", lek: "Bij de uitloop van de goot naar die pijp, of bij een verbinding lager in de pijp.", href: "/werkgebied/oss/dakgoot-vervangen/", label: "Dakgoot repareren in Oss" },
+      { waar: "Berghem, Geffen en de dorpen langs de Maas", huis: "Meer vrijstaande huizen, dijkhuizen en oude boerderijen met een breed pannendak, vaak vrij in het open land.", lek: "Na een storm eerst bij de pannen langs de zijkant van het dak en bij de houten windveer.", href: "/diensten/windveer-vervangen/", label: "Windveer vervangen of vastzetten" },
+    ],
+    onder: ONDER,
+  },
 };
