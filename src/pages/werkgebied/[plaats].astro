@@ -10,6 +10,7 @@ import DienstIcon from "../../components/DienstIcon.astro";
 import EchteFotos from "../../components/EchteFotos.astro";
 import { FOTOS } from "../../data/fotos.ts";
 import { BUREN } from "../../data/buren.ts";
+import { WIJK_TABEL } from "../../data/wijk-tabel.ts";
 
 export function getStaticPaths() {
   return PLAATSEN.map((p) => ({ params: { plaats: p.slug }, props: { p } }));
@@ -128,6 +129,17 @@ const WONING_ARTIKEL: Record<string, { slug: string; zin: string; anker: string 
 };
 const woning = WONING_ARTIKEL[p.slug];
 const woningArtikel = woning ? ARTIKELEN.find((a) => a.slug === woning.slug && !a.verborgen) : undefined;
+// 13-12-2026: tabel per wijk of dorp (WIJK_TABEL). Een link in de tabel alleen als de pagina bestaat en zichtbaar is; anders blijft de rij staan zonder link.
+const wijkTabel = WIJK_TABEL[p.slug];
+const linkBestaat = (href: string): boolean => {
+  const klus = href.match(/^\/werkgebied\/([^/]+)\/([^/]+)\/$/);
+  if (klus) return MATRIX.some((c) => c.plaats === klus[1] && c.dienst === klus[2]) && !!getDienst(klus[2]) && !getDienst(klus[2])?.verborgen;
+  const artikel = href.match(/^\/kennisbank\/([^/]+)\/$/);
+  if (artikel) return ARTIKELEN.some((a) => a.slug === artikel[1] && !a.verborgen);
+  const dienst = href.match(/^\/diensten\/([^/]+)\/$/);
+  if (dienst) return !!getDienst(dienst[1]) && !getDienst(dienst[1])?.verborgen;
+  return false;
+};
 // 19-11-2026 ronde 5: een gewone zin naar de uitleg per bouwperiode en soort dak die op de plaatspagina's nog niet gelinkt is, alleen artikelen die bestaan en niet al in de zin van WONING_ARTIKEL staan. 21-11-2026 ronde 4: ook sneldekpannen en hoe oud is mijn dak, alleen als ze bestaan.
 const BOUWJAAR_LINKS = [
   { slug: "dak-jaren-50-huis-lekt", anker: "een huis uit de jaren '50" },
@@ -279,6 +291,8 @@ const schema = [
       {p.wijken.length > 0 && (
         <p>Ik kom door heel {p.naam}, waaronder {p.wijken.join(", ")}.</p>
       )}
+      {/* 13-12-2026: tabel per wijk of dorp (WIJK_TABEL), alleen met feiten die al op deze pagina's staan, zodat bezoekers en AI in één blik zien waar een lek bij hun soort huis vaak begint. */}
+      {wijkTabel && (<><h3 id="wijken">{wijkTabel.kop}</h3><div style="overflow-x:auto;"><table style="width:100%; border-collapse:collapse; margin-top:10px; font-size:.95rem;"><thead><tr>{["Wijk of dorp", "Wat voor huizen", "Waar een lek bij zo'n huis vaak begint"].map((k) => <th scope="col" style="text-align:left; padding:8px; border-bottom:2px solid #d9e2ec; vertical-align:bottom;">{k}</th>)}</tr></thead><tbody>{wijkTabel.rijen.map((r) => (<tr><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.waar}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.huis}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.lek}{r.href && r.label && linkBestaat(r.href) && <> Lees verder: <a href={r.href}>{r.label}</a>.</>}</td></tr>))}</tbody></table></div><p>{wijkTabel.onder}</p></>)}
       {woning && woningArtikel && (
         <p>{woning.zin} <a href={`/kennisbank/${woningArtikel.slug}/`}>{woning.anker}</a>.</p>
       )}
