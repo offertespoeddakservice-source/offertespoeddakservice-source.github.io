@@ -208,7 +208,6 @@ if (d.slug === "daklekkage" && LEK_TITEL_NIEUW[p.slug]) {
 // 30-11-2026 ronde 5: titel van daklekkage in de thuisbasis Den Bosch en Rosmalen ('daklekkage den bosch' 320 vertoningen op plek 57, pagina op plek 72,7; 'daklekkage rosmalen' 132 vertoningen op plek 69,6, op 29-10 nog plek 16). Beide titels stonden sinds oktober op de standaard. In de woorden van het AI-overzicht bij 'daklekkage den bosch' (24/7 bereikbaar). Kop (h1), omschrijving en vragen blijven.
 const LEK_TITEL_THUISBASIS: Record<string, string> = {
   "den-bosch": "Daklekkage Den Bosch: dag en nacht bereikbaar bij een lek",
-  rosmalen: "Daklekkage Rosmalen: dag en nacht bereikbaar bij een lek",
 };
 if (d.slug === "daklekkage" && LEK_TITEL_THUISBASIS[p.slug]) {
   metaTitelPerDienst.daklekkage = LEK_TITEL_THUISBASIS[p.slug];
@@ -222,6 +221,16 @@ const LEK_TITEL_STAD: Record<string, string> = {
 };
 if (d.slug === "daklekkage" && LEK_TITEL_STAD[p.slug]) {
   metaTitelPerDienst.daklekkage = LEK_TITEL_STAD[p.slug];
+}
+// 14-12-2026 ronde 1: de titelvorm van de vier steden (02-12) werkte: 'daklekkage eindhoven' van plek 57,7 naar 41,5, breda 55 naar 45, helmond 71 naar 38,9, tilburg 47 naar 36. Nu ook vier plaatsen waar 'daklekkage <plaats>' laag staat: rosmalen plek 70 (de titel 'dag en nacht bereikbaar' van 30-11 hielp niet), vught 41,9, drunen 62,4 en sint-michielsgestel 54,3, alle 0 kliks. Den Bosch houdt zijn titel (3 kliks). Kop (h1), omschrijving en vragen blijven.
+const LEK_TITEL_VINDEN: Record<string, string> = {
+  rosmalen: "Daklekkage Rosmalen: lek in je dak vinden en dichten",
+  vught: "Daklekkage Vught: lek in je dak vinden en dichten",
+  drunen: "Daklekkage Drunen: lek in je dak vinden en dichten",
+  "sint-michielsgestel": "Daklekkage Sint-Michielsgestel: lek in je dak vinden en dichten",
+};
+if (d.slug === "daklekkage" && LEK_TITEL_VINDEN[p.slug]) {
+  metaTitelPerDienst.daklekkage = LEK_TITEL_VINDEN[p.slug];
 }
 // 01-12-2026 ronde 5: bij daklekkage per plaats ook het nummer in de alinea 'Komt er nu water binnen?', net als bij stormschade sinds 30-11. Niet bij Den Bosch en Rosmalen (titels van 30-11) en niet bij Vught, Oisterwijk, Vlijmen en Schijndel (meting na het terugzetten van 26-11).
 // 08-12-2026 ronde 1: Vught, Oisterwijk, Vlijmen en Schijndel uit deze lijst. De meting na het terugzetten van hun titel op 26-11 is klaar (les 241). Den Bosch en Rosmalen blijven erin tot hun titels van 30-11 te meten zijn (14-12).
