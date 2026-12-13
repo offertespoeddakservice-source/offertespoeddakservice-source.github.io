@@ -685,6 +685,20 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Ga niet op een dak staan dat doorzakt. Stuur een foto van de onderkant van het dak, van binnen met een zaklamp, en als het kan ook van buiten. Je hoort vooraf wat het kost.",
   },
+  // 14-12-2026 ronde 1: keuzetabel voor de nieuwe dienst zinken dak repareren, met feiten uit de uitleg 'zinken dak lekt' en de inleiding van de dienst. Geen bedragen, geen beloftes.
+  "zinken-dak-repareren": {
+    kop: "Waar lekt je zinken dak? Zo zie je wat het meestal is",
+    kolommen: ["Waar zie je het nat?", "Wat het meestal is", "Lees verder"],
+    rijen: [
+      { a: "Midden onder het dakje, na elke bui", b: "Een naad die is opengegaan, vaak waar het water het langst blijft staan", c: "Zinken dak lekt: waar zit het?", href: "/kennisbank/zinken-dak-lekt/" },
+      { a: "Langs de muur waar het dakje tegen de gevel zit", b: "De strook lood of zink langs de muur zit los, en het water loopt erachter", c: "Lood langs de muur", href: "/diensten/lood-vervangen/" },
+      { a: "Aan de voorkant, vooral bij een flinke bui", b: "Blad in het gootje of een dichte uitloop, zodat het water over de rand onder het zink loopt", c: "Dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Rond een pijp of afvoer door het dakje", b: "De aansluiting rond de pijp", c: "Lekkage bij een dakdoorvoer", href: "/kennisbank/lekkage-bij-dakdoorvoer/" },
+      { a: "Op een koude ochtend, ook als het niet heeft geregend", b: "Vaak condens tegen de koude onderkant van het zink, en geen lek", c: "Condens of lekkage?", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Op meer plekken tegelijk, met kleine gaatjes in het zink", b: "Zink dat over een groot stuk dun is geworden", c: "Veelgestelde vragen hieronder", href: "#vragen" },
+    ],
+    onder: "Twijfel je waar het zit? Stuur een foto van het dakje vanaf de straat of uit een raam boven, en een van de natte plek binnen. Dan zeg ik wat ik zie, en je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
