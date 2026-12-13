@@ -655,7 +655,8 @@ export const ARTIKELEN_EXTRA_6: Artikel[] = [
     datum: `2026-11-21`,
     titel: `Lekt je zinken dak?`,
     h1: `Zinken dak lekt: bij een naad, langs de muur of bij de rand?`,
-    metaTitle: `Zinken dak repareren: waar lekt het? | Spoed Dak Service`,
+    // 14-12-2026 ronde 1: titel in de woorden van de kop, zodat de nieuwe dienstpagina 'zinken dak repareren' dat zoekwoord voor zich heeft (les 207 en 223; 'zinken dak repareren' 312 vertoningen op plek 48,6, 0 kliks). Kop, omschrijving, tekst, knop en vragen blijven.
+    metaTitle: `Zinken dak lekt: naad, muur of rand? | Spoed Dak Service`,
     metaDescription: `Lekt het zinken dak van je erker, uitbouw of bovenwoning? Meestal zit het in een open naad, langs de muur of bij de rand. Zo zie je waar en wat eraan te doen is.`,
     intro: `Zink ligt niet alleen in je dakgoot. Op een erker, een luifel, een uitbouw of het platte deel van een ouder huis ligt soms een heel dakje van zink. Zink gaat lang mee, maar na veel jaren gaat het op een paar vaste plekken lekken. Hieronder lees je hoe je een zinken dak herkent, waar het meestal lekt, wat je zelf beter niet doet en hoe ik het aanpak.`,
     secties: [
