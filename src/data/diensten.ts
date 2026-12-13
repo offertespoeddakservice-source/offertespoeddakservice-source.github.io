@@ -695,6 +695,41 @@ export const DIENSTEN: Dienst[] = [
       { v: "Mijn dakgoot is van hout en hij lekt. Kun je die repareren?", a: "Meestal wel. Een houten dakgoot is bijna altijd een bakgoot: een houten bak in de rand van het dak, met zink erin dat het water tegenhoudt. Lekt zo'n goot, dan zit het lek in dat zink, bij een naad, een hoek, de uitloop naar de regenpijp of een plek waar het zink na jaren dun is geworden. Een open naad soldeer ik opnieuw, en is het zink op meer plekken dun maar nog stevig, dan coat ik de goot van binnen. Loopt het water al langer langs het hout, dan kijk ik ook of de houten bak en de lijst eronder nog stevig zijn. Is dat hout zacht, dan zeg ik dat eerlijk voordat ik begin, want dan houdt een reparatie van het zink het niet lang. Stuur een foto van de dakrand vanaf de straat en van de plek waar het druppelt of waar de verf bladdert. Je hoort vooraf wat het kost." },
     ],
   },
+  // 14-12-2026 ronde 1: nieuwe dienstpagina voor een lekkend zinken dak of dakje ('zinken dak repareren' 312 vertoningen op plek 48,6, '"zinken dak repareren"' 133 op plek 7,1, 'zink dak repareren' 91 op plek 53,3, 0 kliks). Alleen werk dat al op de site staat: naden in zink solderen en de strook langs de muur met loodvervanger of op wens lood (Rens 03-11). Geen bedragen, geen beloftes, geen heel zinken dak vervangen.
+  {
+    slug: "zinken-dak-repareren",
+    titel: "Zinken dak repareren",
+    vanafPrijs: "stuur een foto",
+    h1: "Zinken dak of dakje repareren: een lekke naad solderen of de strook langs de muur vastzetten",
+    kort: "Lekt het zinken dakje van je erker, luifel of uitbouw? Ik soldeer een open naad of klein gaatje en zet de strook langs de muur weer vast.",
+    metaTitle: "Zinken dak of dakje repareren | Spoed Dak Service",
+    metaDescription: "Lekt het zinken dak van je erker, luifel of uitbouw? Ik soldeer een open naad of gaatje en zet de strook langs de muur weer vast. Stuur een foto.",
+    icoon: "🧰",
+    // Echte foto van Rens uit fotos.ts: ce4ab5 (zinken afdekking langs de dakrand), dezelfde die bij dakgoot solderen en de uitleg 'zinken dak lekt' staat.
+    fotos: ["ce4ab5"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
+    geenAfbeelding: true,
+    zieOok: [
+      { label: "Lekke naad in zinken dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { label: "Lood langs de muur of de schoorsteen", href: "/diensten/lood-vervangen/" },
+      { label: "Daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+    ],
+    intro:
+      "Spoed Dak Service repareert lekkende zinken daken en dakjes in de regio Den Bosch: boven een erker of de voordeur, op een uitbouw of op het platte stuk van een ouder huis. Zink houdt het lang, maar na tientallen jaren gaat het op een paar vaste plekken lekken. Een naad gaat open doordat het zink bij warmte uitzet en bij kou krimpt, de strook langs de muur laat los, of het zink wordt dun op een plek waar jarenlang blad heeft gelegen. Ik zoek eerst waar het water echt binnenkomt. Een open naad of klein gaatje soldeer ik opnieuw, en een losse strook langs de muur zet ik weer vast of vervang ik, meestal met loodvervanger en op wens met echt lood. Is het zink over een groot stuk op, dan zeg ik dat eerlijk voordat er iets gebeurt.",
+    punten: [
+      "Eerst zoeken waar het water binnenkomt: bij een naad, langs de muur, aan de rand of rond een pijp",
+      "Een open naad of klein gaatje opnieuw solderen, op een droge dag",
+      "De strook langs de muur weer vastzetten of vervangen, meestal met loodvervanger, op wens met echt lood",
+      "Het gootje aan de voorkant leeg en de uitloop vrij",
+      "Eerlijk advies als het zink over een groot stuk op is",
+    ],
+    faq: [
+      { v: "Wat kost het om een zinken dak te laten repareren?", a: "Dat hangt af van waar het lekt, hoe groot het dakje is en hoe ik erbij kan, met een ladder of vanuit een raam. Stuur via WhatsApp een foto van het dakje vanaf de straat of uit een raam boven, en een van de natte plek binnen. Dan hoor je vooraf wat het kost." },
+      { v: "Kun je zink ook solderen als het regent of vriest?", a: "Nee. Soldeer hecht alleen op zink dat schoon en droog is. Druppelt het nu binnen, dan kijk ik eerst wat er nu kan, bijvoorbeeld het gootje aan de voorkant leegmaken, en soldeer ik de naad op een droge dag." },
+      { v: "Er zit kit of teer op mijn zinken dakje en het lekt nog steeds. Wat nu?", a: "Kit en teer laten na een tijd los van het zink, en dan kruipt het water eronder door. Om opnieuw te kunnen solderen moet dat spul er eerst af, zodat het zink weer schoon is. Smeer er zelf niets meer bij. Stuur een foto van de plek, dan zeg ik eerlijk wat ik zie." },
+      { v: "Moet mijn zinken dak er helemaal af?", a: "Meestal niet. Vaak lekt het op één of twee plekken: een naad, de strook langs de muur of de rand bij het gootje. Die plekken repareer ik. Is het zink over een groot stuk dun, met gaatjes op meer plekken, of is het hout eronder zacht geworden, dan houdt een reparatie het niet lang. Dat zeg ik eerlijk als ik ernaar gekeken heb, en je hoort vooraf wat het kost." },
+      { v: "Het druppelt binnen onder mijn erker. Wat doe ik nu?", a: "Zet een bak of handdoek onder de druppel en haal spullen weg die nat kunnen worden. Zit de natte plek bij een lamp of stopcontact, zet dan die groep uit. Klim niet zelf op het dakje: zink deukt snel en is nat of berijpt erg glad. Maak een foto van de natte plek en van het dakje buiten, en stuur die via WhatsApp of bel. Dan zeg ik wat je nu zelf kunt doen en wanneer ik kan komen." },
+    ],
+  },
   {
     slug: "dakcoating",
     verborgen: true,
