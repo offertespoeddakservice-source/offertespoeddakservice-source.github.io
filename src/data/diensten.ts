@@ -625,6 +625,8 @@ export const DIENSTEN: Dienst[] = [
       { label: "Dakgoot van binnen coaten", href: "/diensten/dakgoot-coaten/" },
       { label: "Dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
       { label: "Bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      // 14-12-2026 ronde 1: link naar de nieuwe dienst zinken dak repareren (vraag over zinken dakjes staat al op deze pagina).
+      { label: "Zinken dak of dakje repareren", href: "/diensten/zinken-dak-repareren/" },
     ],
     intro:
       "Druppelt je zinken goot bij elke bui op dezelfde plek, bij een naad, een hoek of de uitloop naar de regenpijp? Dan is daar meestal de soldeernaad opengegaan. Zink zet uit als het warm is en krimpt als het koud is, en na jaren laat zo'n naad los. Vaak hoeft de goot er dan niet uit: ik maak de goot leeg en droog, schuur de naad schoon en soldeer hem opnieuw dicht. Lekt de goot op veel plekken of is het zink over een groot stuk dun, dan helpt solderen niet meer. Is de goot verder nog stevig, dan kan van binnen coaten nog, en is het zink echt op, dan is een nieuwe goot beter. Dat zeg ik je eerlijk als ik heb gekeken. Je hoort vooraf wat het kost.",
