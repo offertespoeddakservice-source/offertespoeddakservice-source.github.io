@@ -672,6 +672,19 @@ const KEUZETABEL: Record<string, { kop: string; kolommen: [string, string, strin
     ],
     onder: "Twijfel je? Stuur een paar foto's van je dak vanaf de straat. Ik kom eerst kijken en zeg eerlijk of repareren nog genoeg is, en je hoort de vaste prijs voordat ik begin.",
   },
+  // 13-12-2026: rot dakbeschot, de enige zichtbare dienst zonder keuzetabel. Feiten uit de inleiding en de vragen van deze dienst. Geen bedragen, geen beloftes.
+  "dakbeschot-vervangen": {
+    kop: "Veert je platte dak? Zo zie je wat er speelt",
+    kolommen: ["Wat zie of merk je?", "Wat het meestal is", "Wat ik doe"],
+    rijen: [
+      { a: "Een plek op het platte dak van je schuur, garage of aanbouw die veert of inzakt", b: "Het dakbeschot onder de dakbedekking is daar zacht of rot, vaak door een lek dat lang niet is opgemerkt", c: "Kijken hoe groot de rotte plek is, het hout vervangen en de dakbedekking daar weer dicht" },
+      { a: "Een kuil waar na elke bui water blijft liggen", b: "Hout dat doorzakt, of een afvoer die dicht zat", c: "Kijken of het hout eronder nog stevig is en waar het water vandaan komt" },
+      { a: "Van binnen donkere of vlekkerige planken of platen, of een schimmelige lucht", b: "Hout dat al een tijd nat is, door een lek of door condens in een schuur of garage zonder ventilatie", c: "Zoeken waar het water vandaan komt, en het rotte stuk vervangen" },
+      { a: "Het hout is op veel plekken zacht, of de dakbedekking is zelf ook op", b: "Een dak dat aan het eind is", c: "Eerlijk advies: vaak is het slimmer om het dak in één keer opnieuw te doen", href: "/diensten/platte-daken/" },
+      { a: "Sneeuw op een dak dat al veerde", b: "Kans dat het verder doorzakt", c: "Er niet op gaan staan en de sneeuw niet zelf wegscheppen. Stuur een foto van de onderkant van het dak" },
+    ],
+    onder: "Ga niet op een dak staan dat doorzakt. Stuur een foto van de onderkant van het dak, van binnen met een zaklamp, en als het kan ook van buiten. Je hoort vooraf wat het kost.",
+  },
 };
 const keuzeTabel = d.verborgen ? undefined : KEUZETABEL[d.slug];
 ---
