@@ -18,6 +18,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Twijfel je bij welke rij jij hoort? Stuur een foto van de pijp op je dak vanaf de straat en van de natte plek binnen via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-15",
   },
+  // 15-12-2026: lekkage bij de kachelpijp (35 bezoeken in 28 dagen, 22 kliks op plek 14, 0 tikken). Feiten uit het artikel zelf.
+  "lekkage-bij-kachelpijp": {
+    kop: "Lekt het bij je kachelpijp? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een natte plek of bruine kring rond de pijp, alleen na regen, ook als de kachel al dagen uit is", b: "De kraag rond de pijp is uitgedroogd, gescheurd of los", c: "Ik vervang de kraag.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "De slab of de pan rond de pijp ligt niet plat tussen de pannen", b: "Het water loopt onder de slab door", c: "Ik leg de slab of de doorvoerpan opnieuw.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "De pijp gaat door een gewone pan, en de kier eromheen is dichtgekit", b: "De kit laat los", c: "Ik vervang die pan door een doorvoer die bij je pannen past.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Vanaf de straat zie je dat de stormkraag boven de kraag gezakt of scheef is", b: "Het water loopt tussen de pijp en de kraag door", c: "De stormkraag hoort bij de kachelpijp, dus die zet je kachelinstallateur goed." },
+      { a: "Bruin of zwart water dat naar rook ruikt, ook op droge dagen, vooral als je stookt", b: "Condens in de pijp, geen daklek", c: "Bel je kachelinstallateur of schoorsteenveger." },
+      { a: "Je hebt een gemetselde schoorsteen en geen losse pijp", b: "Dan zit het lek vaak ergens anders", c: "Lees verder over een schoorsteen die lekt.", link: "water in je open haard of kachel", href: "/kennisbank/schoorsteen-lekt-open-haard/" },
+    ],
+    onder: "Stook liever niet tot je weet waar het water vandaan komt. Stuur een foto van de pijp op het dak vanaf de straat en van de natte plek binnen via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-15",
+  },
   // 15-12-2026: dakgoot lekt (3697 vertoningen op plek 45,6, 4 kliks, 1 tik). Per situatie de gootdienst eerst (les 223). Geen bedragen (Rens 03-11).
   "dakgoot-lekt": {
     kop: "Waar lekt je dakgoot? Zo zie je wat het meestal is",
