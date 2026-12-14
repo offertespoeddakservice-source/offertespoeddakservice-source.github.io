@@ -45,8 +45,9 @@ export const DIENSTEN: Dienst[] = [
     // 28-11-2026 ronde 1: titel zonder prijs, zodat hij niet meer bijna gelijk is aan het prijsartikel 'wat kost dakgoot schoonmaken' (dienstpagina 1533 vertoningen op plek 77, artikel 2225 op plek 74, samen 1 klik). Het artikel houdt de prijs in de titel.
     metaTitle: "Dakgoot schoonmaken en goten reinigen | Spoed Dak Service",
     // 30-11-2026 ronde 4: omschrijving zonder 'regio Den Bosch', zodat dakgoot schoonmaken in Den Bosch op die plaats kan ranken ('dakgoot schoonmaken den bosch' 339 vertoningen op plek 49,5; de pagina in Den Bosch 0 vertoningen in 28 dagen). Zelfde ingreep als bij daklekkage op 16-11.
+    // 15-12-2026: omschrijving korter dan 155 tekens (live-controle 15-12: ongeveer 165 tekens, Google kapt af). Prijs blijft uit prijzen.ts. Titel, kop en vragen blijven.
     metaDescription:
-      `Volle of verstopte dakgoot? Ik maak hem leeg, maak de uitloop naar de regenpijp vrij en neem de troep mee. Eén goot: ${inclBtw("goot_reinigen")}. Stuur een foto of app Rens.`,
+      `Volle of verstopte dakgoot? Ik maak hem leeg, maak de uitloop vrij en neem de troep mee. Eén goot: ${inclBtw("goot_reinigen")}. Stuur een foto.`,
     icoon: "🪣",
     vanafPrijs: GOTEN_PRIJS,
     // 07-12-2026 ronde 2: vaste echte foto's (uit fotos.ts) in plaats van de standaardkeuze op soort 'goot', die eerst twee vogelweringfoto's toonde: ae9944 (water blijft in de goot staan, de afvoer zit dicht) en 973b86 (goot van binnen gecoat). Ook op de 14 pagina's dakgoot schoonmaken per plaats.
