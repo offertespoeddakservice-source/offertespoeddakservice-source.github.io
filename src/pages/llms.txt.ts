@@ -8,6 +8,7 @@ import { ARTIKELEN } from "../data/artikelen.ts";
 import { MATRIX } from "../data/matrix.ts";
 import { FOTOS } from "../data/fotos.ts";
 import { WIJK_TABEL } from "../data/wijk-tabel.ts";
+import { ARTIKEL_TABEL } from "../data/artikel-tabel.ts";
 
 // Duidelijke namen voor AI. Een dienst die hier niet staat, krijgt zijn gewone titel.
 const NAMEN: Record<string, string> = {
@@ -352,6 +353,8 @@ export const GET: APIRoute = () => {
     `- Ligt er na een storm een stuk dakpan of specie in de tuin, dan zit er iets los op het dak, vaak een pan of een nokvorst. Een oude antenne die scheef staat, kan bij de volgende windstoot verder losscheuren. Uitleg: ${u}/diensten/stormschade/`,
     ...(ARTIKELEN.some((a) => a.slug === "zachte-plek-plat-dak" && !a.verborgen) ? [`- Geeft een plat dak op één plek mee, dan is het hout onder de dakbedekking daar meestal nat en zacht geworden. Ga er dan niet meer op staan. Uitleg: ${u}/kennisbank/zachte-plek-plat-dak/`] : []),
     "",
+    // 15-12-2026: de tabellen onder de uitleg (src/data/artikel-tabel.ts) als korte regels: wat je ziet en wat het meestal is, met een link naar de tabel. Alleen artikelen die bestaan en zichtbaar zijn. Geen bedragen, geen beloftes.
+    ...(Object.keys(ARTIKEL_TABEL).some((s) => ARTIKELEN.some((a) => a.slug === s && !a.verborgen)) ? ["## Zo zie je wat het is: tabellen uit de uitleg", ...Object.entries(ARTIKEL_TABEL).filter(([s]) => ARTIKELEN.some((a) => a.slug === s && !a.verborgen)).flatMap(([s, t]) => [`### ${ARTIKELEN.find((a) => a.slug === s)!.titel} (${u}/kennisbank/${s}/#tabel)`, ...t.rijen.map((r) => `- ${r.a}: ${r.b}.`)]), ""] : []),
     ...(PER_PLEK_ZICHTBAAR.length > 0 ? ["## Waar zit het lek? Per plek in huis", ...PER_PLEK_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/kennisbank/${r.slug}/`), ""] : []),
     ...(PANNEN_ZICHTBAAR.length > 0 ? ["## Losse pannen, nok en de rand van je dak", ...PANNEN_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/kennisbank/${r.slug}/`), ""] : []),
     ...(GOTEN_ZICHTBAAR.length > 0 ? ["## Lekt of loopt je dakgoot over?", ...GOTEN_ZICHTBAAR.map((r) => `- ${r.tekst} Uitleg: ${u}/kennisbank/${r.slug}/`), ""] : []),
