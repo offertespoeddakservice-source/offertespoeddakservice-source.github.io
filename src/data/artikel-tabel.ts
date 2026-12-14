@@ -18,4 +18,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Twijfel je bij welke rij jij hoort? Stuur een foto van de pijp op je dak vanaf de straat en van de natte plek binnen via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-15",
   },
+  // 15-12-2026: dakgoot lekt (3697 vertoningen op plek 45,6, 4 kliks, 1 tik). Per situatie de gootdienst eerst (les 223). Geen bedragen (Rens 03-11).
+  "dakgoot-lekt": {
+    kop: "Waar lekt je dakgoot? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het water loopt over de voorkant, over een groot stuk of midden in de goot", b: "De goot of de uitloop zit vol", c: "Ik maak de goot leeg en de uitloop vrij.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Een zinken goot druppelt op één vaste plek bij een naad of hoek, ook na de bui", b: "Een naad of hoek is gaan lekken", c: "Die naad soldeer ik opnieuw, op een droge dag.", link: "dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Kleine gaatjes of dunne plekken in een zinken goot die nog stevig hangt", b: "Het zink wordt dun", c: "Ik kan de goot van binnen coaten, zodat hij weer waterdicht is.", link: "dakgoot coaten", href: "/diensten/dakgoot-coaten/" },
+      { a: "Een kunststof goot druppelt bij een verbinding of een hoekstuk", b: "Een verbinding of rubber is uitgedroogd", c: "Ik vervang de verbinding of het stuk dat kapot is.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het druppelt waar de goot overgaat in de regenpijp", b: "De uitloop zit los of de verbinding lekt", c: "Ik zet de uitloop weer vast of vervang de verbinding. Lekt de pijp zelf, dan vervang ik dat stuk.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Na een bui blijft er water in het midden staan, of de goot hangt zichtbaar door", b: "Een beugel is los of verbogen", c: "Ik hang de goot weer op afschot naar de regenpijp.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Buiten zie je geen druppel, maar binnen is het nat bovenin de muur", b: "Het water loopt achter de goot langs de muur", c: "Dan zit het vaak in hoe de goot hangt.", link: "water achter de dakgoot", href: "/kennisbank/water-achter-dakgoot/" },
+      { a: "De goot lekt op meerdere plekken of zit vol roest", b: "De goot is op", c: "Dan zeg ik dat eerlijk en vervang ik hem.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+    ],
+    onder: "Maak tijdens of vlak na een bui vanaf de straat een foto van de plek waar het druppelt, en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-15",
+  },
 };
