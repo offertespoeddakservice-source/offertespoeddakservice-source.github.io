@@ -237,11 +237,12 @@ const schema = [
       </div>
       <h1>{H1_PER_PLAATS[p.slug] ? H1_PER_PLAATS[p.slug] : <>{titel}: goten, lekkage &amp; reparatie</>}</h1>
       {/* 01-12-2026 ronde 3: in de inleiding eerst een foto sturen of bellen, daarna pas de Dak-APK. Op 'dakdekker + plaats' kwam in 28 dagen geen klik, en vanaf de plaatspagina's kwam sinds 25-11 geen tik op Bellen of WhatsApp. */}
+      {/* 15-12-2026: 'Rens' in de inleiding linkt naar Over Rens (tip 12 van 13-12, overgeslagen voor de 14-dagenregel; de inleiding is sinds 01-12 niet aangepast). Tekst verder gelijk. */}
       <p class="lead">
         {p.slug === "den-bosch"
           ? <>Spoed Dak Service is een dakdekker uit 's-Hertogenbosch voor daklekkage, losse dakpannen en dakgoten in de hele stad en de dorpen eromheen.</>
           : <>Spoed Dak Service is een dakdekker uit 's-Hertogenbosch voor daklekkage, losse dakpannen en dakgoten in {p.naam} en omgeving.</>}
-        Zoek je een betrouwbare dakdekker in {p.naam}? Je krijgt mij, Rens, aan de lijn.
+        Zoek je een betrouwbare dakdekker in {p.naam}? Je krijgt mij, <a href="/over/">Rens</a>, aan de lijn.
         Stuur een foto van je dak of van de natte plek via WhatsApp, of bel me: dan zeg ik eerlijk wat ik zie, en je hoort de vaste prijs voordat ik begin.
         Wil je je hele dak laten nakijken, met een rapport met foto's? Dat kan met de <a href="/dak-apk/">Dak-APK</a> (voor {apkPrijs}).
       </p>
