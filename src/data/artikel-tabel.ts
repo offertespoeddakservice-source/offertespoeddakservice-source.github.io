@@ -50,4 +50,18 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Maak tijdens of vlak na een bui vanaf de straat een foto van de plek waar het druppelt, en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-15",
   },
+  // 15-12-2026: schoorsteen lekt in de open haard (862 vertoningen op plek 9,4, 17 kliks, 0 tikken). Eerst het lood, de klus van de dienst lood vervangen (1124 vertoningen, 0 kliks). Geen kap-belofte.
+  "schoorsteen-lekt-open-haard": {
+    kop: "Waar komt het water bij je schoorsteen vandaan? Zo zie je het",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een natte plek naast de schoorsteen, op het plafond of op zolder tegen de stenen, vooral na regen", b: "Vaak het lood of de loodvervanger rond de voet van de schoorsteen", c: "Dat zet ik weer vast of vervang ik, meestal met loodvervanger en als je dat wilt met echt lood.", link: "lood bij de schoorsteen repareren", href: "/diensten/lood-vervangen/" },
+      { a: "Water in de haard zelf bij harde regen met wind, terwijl het kanaal bovenin open staat", b: "Regen die in het open kanaal valt", c: "Stuur een foto van de schoorsteen vanaf de straat, dan zeg ik eerlijk wat ik zie. Laat het kanaal ook nakijken door een schoorsteenveger." },
+      { a: "Bruine of zwarte druppels die naar rook ruiken, ook op droge dagen terwijl je stookt", b: "Eerder condens of roet in het kanaal dan een lek", c: "Dat is werk voor een schoorsteenveger of je installateur." },
+      { a: "Losse stenen of open voegen in de schoorsteen", b: "De stenen of voegen zelf", c: "Aan de stenen en voegen werk ik niet, dat doet een metselaar. Het lood en de pannen eromheen doe ik wel." },
+      { a: "Na een storm ligt er lood of een stuk steen los", b: "Schade aan de schoorsteen door de storm", c: "Ga niet zelf het dak op. Dreigt er iets te vallen boven de stoep, bel dan 112.", link: "schoorsteen beschadigd na een storm", href: "/kennisbank/schoorsteen-na-storm/" },
+    ],
+    onder: "Wil je weten bij welke rij jij hoort? Maak een foto van de schoorsteen vanaf de straat en een van de natte plek binnen, en stuur ze via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-15",
+  },
 };
