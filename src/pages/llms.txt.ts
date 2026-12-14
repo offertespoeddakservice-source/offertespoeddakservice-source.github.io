@@ -153,6 +153,8 @@ export const GET: APIRoute = () => {
     `- KvK: ${SITE.kvk}`,
     `- Bedrijfsaansprakelijk verzekerd`,
     `- Reviews: ${String(SITE.reviews.score).replace(".", ",")} op Werkspot (${SITE.reviews.werkspotAantal} reviews): ${SITE.werkspotUrl}`,
+    // 15-12-2026: het Google-bedrijfsprofiel, dezelfde link als hasMap en sameAs in Base.astro en op /over/. Zonder score, zonder vraag om een review.
+    `- Google Maps (bedrijfsprofiel): ${SITE.reviewLink.replace(/\/review$/, "")}`,
     // 11-12-2026 ronde 1: de RSS-feed met de nieuwste uitleg (tip 9). Geen prijzen, geen beloftes.
     `- Nieuwste uitleg uit de kennisbank (RSS): ${u}/kennisbank/feed.xml`,
     "",
