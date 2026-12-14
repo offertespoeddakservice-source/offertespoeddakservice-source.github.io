@@ -64,4 +64,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Wil je weten bij welke rij jij hoort? Maak een foto van de schoorsteen vanaf de straat en een van de natte plek binnen, en stuur ze via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-15",
   },
+  // 15-12-2026: water achter de dakgoot (1267 vertoningen op plek 20,7, 17 kliks, 1 tik). Oorzaken uit het artikel, eerst de gootdienst. Geen bedragen.
+  "water-achter-dakgoot": {
+    kop: "Waar komt het water achter je goot vandaan? Zo zie je het",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een natte of groene streep op de gevel direct onder de goot, terwijl de voorkant droog blijft", b: "De goot hangt te laag, zodat het water van de onderste pan achter de goot langs druipt", c: "Ik zet de goot weer op de goede hoogte en op afschot.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het gebeurt vooral bij harde wind en regen", b: "Het water van de folie onder de pannen komt niet in de goot uit", c: "Ik zorg dat dat water weer in de goot loopt, bijvoorbeeld met een strook.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Een volle goot loopt over de achterrand naar de muur", b: "De goot hangt naar achteren of de beugels staan krom", c: "Ik hang de goot weer recht en op afschot.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het water komt over de voorkant van de goot", b: "De goot of de uitloop zit vol", c: "Ik maak de goot leeg en de uitloop vrij.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Het druppelt op één vaste plek uit de goot zelf", b: "De goot is daar lek, bij een naad, een hoek of de uitloop", c: "Waar een goot meestal lekt, staat op een rij in de uitleg.", link: "dakgoot lekt", href: "/kennisbank/dakgoot-lekt/" },
+      { a: "Je goot ligt als een bak in de dakrand, achter een houten lijst, en binnen is het nat", b: "Een lekkende bakgoot", c: "Die maak ik weer dicht.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "De goot is net vervangen en sindsdien loopt het water erachter", b: "De nieuwe goot hangt te laag, of de folie onder de pannen is ingekort", c: "Bel eerst degene die de goot heeft opgehangen. Lukt dat niet, stuur mij dan een foto." },
+    ],
+    onder: "Stuur een foto van de goot vanaf de straat en van de natte muur via WhatsApp. Is het hout achter de goot al zacht, dan zeg ik dat eerlijk. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-15",
+  },
 };
