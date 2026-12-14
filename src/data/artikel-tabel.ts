@@ -94,4 +94,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Maak foto's van de natte isolatie voordat je iets weghaalt, ook voor je verzekeraar. Stuur ze via WhatsApp, samen met een foto van je dak vanaf de straat. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-15",
   },
+  // 15-12-2026: golfplaten lekken (40 bezoeken in 28 dagen, 27 kliks op plek 13,9, 0 tikken). Eerst de asbestcheck, dan de dienst golfplaten vervangen.
+  "golfplaten-lekken": {
+    kop: "Waar lekt je golfplatendak? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Grijze golfplaten die er al van voor 1994 op liggen", b: "Ze kunnen asbest bevatten", c: "Laat ze eerst onderzoeken door een gecertificeerd bedrijf. In zulke platen boor of zaag ik niet." },
+      { a: "Het druppelt precies onder een schroef", b: "Het rubberen ringetje onder de kop is uitgedroogd of gescheurd", c: "Bij platen zonder asbest vervang ik de schroef door een nieuwe met een nieuwe ring.", link: "golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" },
+      { a: "Het loopt langs een naad tussen twee platen, vooral bij harde wind", b: "De overlap is te klein, of het dak ligt erg flauw", c: "Stuur een foto van de naad van binnen en van het dak van buiten, dan zeg ik eerlijk wat er nodig is." },
+      { a: "Het wordt vooral nat langs de muur", b: "De strook tussen de platen en de muur zit los of is nooit goed afgewerkt", c: "Bij platen zonder asbest maak ik de aansluiting op de muur opnieuw dicht.", link: "golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" },
+      { a: "Van binnen zie je een streepje licht in een plaat", b: "Een scheur, bijvoorbeeld door een tak, hagel of iemand die erop stond", c: "Bij platen zonder asbest vervang ik de plaat door een die past.", link: "golfplaten en dakplaten vervangen", href: "/diensten/golfplaten-vervangen/" },
+      { a: "Druppels verspreid onder een metalen dak op koude ochtenden, ook als het droog is", b: "Condens, geen lek", c: "Ventileren helpt dan meer dan een reparatie.", link: "condens of lekkage", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+    ],
+    onder: "Ga nooit zelf op golfplaten staan. Stuur een foto van de plek waar het lekt en van het dak van buiten via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-15",
+  },
 };
