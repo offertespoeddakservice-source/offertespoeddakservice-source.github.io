@@ -11,6 +11,7 @@ import { FOTOS } from "../../data/fotos.ts";
 import { PLAATSEN } from "../../data/plaatsen.ts";
 import { MATRIX } from "../../data/matrix.ts";
 import { DIENSTEN } from "../../data/diensten.ts";
+import { ARTIKEL_TABEL } from "../../data/artikel-tabel.ts";
 
 export function getStaticPaths() {
   // 18-11-2026 ronde 3: verborgen artikelen zonder eigen correctie gaan over werk dat ik niet doe. Google toont ze nog, dus ze krijgen een eerlijke korte tekst over wat ik wel doe.
@@ -160,7 +161,8 @@ const BIJGEWERKT: Record<string, string> = {
   // 11-12-2026 ronde 3: bijgewerkt bij de uitlegpagina's die vannacht in ronde 1 en 2 een nieuwe vraag kregen (nagekeken in FAQ_ERBIJ_2).
   "vergaarbak-lekt": "2026-12-11",
 };
-const bijgewerkt = BIJGEWERKT[a.slug] ?? a.datum;
+// 15-12-2026: heeft het artikel een tabel uit artikel-tabel.ts, dan telt de datum van die tabel als die nieuwer is. De lijst BIJGEWERKT zelf blijft gelijk.
+const bijgewerkt = [BIJGEWERKT[a.slug] ?? a.datum, ARTIKEL_TABEL[a.slug]?.bijgewerkt].filter((d): d is string => !!d).sort().pop();
 const MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
 // Maand en jaar uit de echte datum, zodat 'Bijgewerkt' ook na oktober klopt. Zonder datum blijft het juni 2026, zoals voorheen.
 const bijgewerktTekst = bijgewerkt && /^\d{4}-\d{2}/.test(bijgewerkt) ? `${MAANDEN[Number(bijgewerkt.slice(5, 7)) - 1]} ${bijgewerkt.slice(0, 4)}` : "juni 2026";
@@ -688,6 +690,9 @@ const articleSchema = {
 };
 // 08-12-2026 ronde 3: in de antwoorden op de pagina wordt het nummer een gewone tel:-link, zodat je op de telefoon met één tik belt en de teller de tik als 'bellen' ziet. Tekst, nummer en FAQ-schema blijven gelijk.
 const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
+// 15-12-2026: keuzetabel onder de tekst (src/data/artikel-tabel.ts). Een link naar een dienst of artikel dat niet bestaat of verborgen is, valt weg; de zin blijft staan.
+const tabel = ARTIKEL_TABEL[a.slug];
+const tabelLinkOk = (href?: string) => !!href && (href.startsWith("/diensten/") ? DIENSTEN.some((d) => `/diensten/${d.slug}/` === href && !d.verborgen) : href.startsWith("/kennisbank/") ? ARTIKELEN.some((x) => `/kennisbank/${x.slug}/` === href && !x.verborgen) : true);
 const faqSchema = a.faq.length
   ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: a.faq.map((f) => ({ "@type": "Question", name: f.v, acceptedAnswer: { "@type": "Answer", text: f.a } })) }
   : null;
@@ -764,6 +769,8 @@ const schema = faqSchema ? [articleSchema, faqSchema] : articleSchema;
             )}
           </>
         ))}
+        {/* 15-12-2026: keuzetabel uit src/data/artikel-tabel.ts, alleen bij artikelen die daarin staan. */}
+        {tabel && (<><h2 id="tabel">{tabel.kop}</h2><div style="overflow-x:auto;"><table style="width:100%; border-collapse:collapse; margin-top:10px; font-size:.95rem;"><thead><tr>{tabel.kolommen.map((k) => <th scope="col" style="text-align:left; padding:8px; border-bottom:2px solid #d9e2ec; vertical-align:bottom;">{k}</th>)}</tr></thead><tbody>{tabel.rijen.map((r) => (<tr><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.a}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.b}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.c}{tabelLinkOk(r.href) && <> Zie <a href={r.href}>{r.link}</a>.</>}</td></tr>))}</tbody></table></div><p style="margin-top:10px;">{tabel.onder}</p></>)}
         {KNOPPEN_NA_TEKST.has(a.slug) && (
           <>
             <p style="margin-top:20px;"><strong>Herken je dit bij jou thuis?</strong> Stuur me een foto van de plek via WhatsApp, of bel als het nu binnen druppelt. Dan zeg ik eerlijk wat ik zie, en je hoort vooraf wat het kost.</p>
