@@ -80,4 +80,18 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Stuur een foto van de goot vanaf de straat en van de natte muur via WhatsApp. Is het hout achter de goot al zacht, dan zeg ik dat eerlijk. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-15",
   },
+  // 15-12-2026: natte isolatie na een daklek (712 vertoningen op plek 6,5, 13 kliks, 0 tikken). Eerst het lek dicht; isoleren doet Rens niet.
+  "isolatie-nat-na-lekkage": {
+    kop: "Hoe nat is je isolatie? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het lekt nog, of het wordt na elke bui opnieuw nat", b: "Er komt nog water bij, dus drogen heeft nog geen zin", c: "Eerst moet het lek dicht. Dat doe ik.", link: "lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+      { a: "Een klein stuk glaswol of steenwol is kort nat geweest en ligt nog stevig", b: "Dat droogt vaak weer als er lucht bij kan", c: "Zet de zolder een paar dagen open en haal spullen weg die tegen de natte plek staan." },
+      { a: "De isolatie is door en door nat, ingezakt of ruikt muf", b: "Die droogt slecht, vervangen is meestal beter", c: "Isoleren doe ik zelf niet. Laat dat stuk vervangen door een isolatiebedrijf, nadat het lek dicht is." },
+      { a: "Harde platen van pir of pur, met een natte plek op het hout erachter", b: "Het water blijft achter of onder de plaat staan, tegen het dakbeschot", c: "Ik kijk waar het water binnenkomt en wat er achter de plaat gebeurt.", link: "lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+      { a: "Op koude ochtenden druppels op een plek waar het lek al dicht is", b: "Vaak condens op een koude, natte plek", c: "Dan lijkt het of het blijft lekken, terwijl het vocht van binnen komt.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+    ],
+    onder: "Maak foto's van de natte isolatie voordat je iets weghaalt, ook voor je verzekeraar. Stuur ze via WhatsApp, samen met een foto van je dak vanaf de straat. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-15",
+  },
 };
