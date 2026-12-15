@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { SITE, telHref, waHref } from "../../site.config.ts";
 import { ARTIKELEN } from "../../data/artikelen.ts";
+import { ARTIKEL_TABEL } from "../../data/artikel-tabel.ts";
 import EchteFotos from "../../components/EchteFotos.astro";
 // Kennisbank in groepjes per onderwerp, lekkage eerst. Artikelen die nergens in staan komen in de laatste groep.
 // 22-11-2026 ronde 3: lekt tijdens verbouwing, water van de buren op je dak en droge nok of specie gekoppeld (bleven in ronde 2 liggen, omdat de koppel-tip draaide voordat ze bestonden).
@@ -38,6 +39,8 @@ const VEEL_GELEZEN = ["lekkage-bij-dakdoorvoer", "water-uit-lamp-plafond", "lekk
 const veelGelezen = VEEL_GELEZEN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
 // 08-12-2026 ronde 3: regel 'Nieuw in de kennisbank' met de zes nieuwste zichtbare artikelen op datum, net als onder elk artikel sinds 14-11.
 const nieuwste = zichtbaar.filter((a) => a.datum).sort((a, b) => (b.datum ?? "").localeCompare(a.datum ?? "")).slice(0, 6);
+// 16-12-2026: regel 'Zo zie je wat het is' met de uitleg die een keuzetabel heeft (src/data/artikel-tabel.ts), met een link naar die tabel. Een artikel dat verborgen is of niet bestaat, valt vanzelf weg.
+const metTabel = Object.keys(ARTIKEL_TABEL).map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
 // Kopen, verkopen of huren: een gewone regel met de uitleg voor wie een huis koopt, verkoopt, huurt of een woning deelt (14-11-2026). Een artikel dat verborgen is of niet bestaat, valt vanzelf weg. 21-11-2026 ronde 4: ook hoe oud is mijn dak.
 const WONEN = ["dak-keuren-bij-huis-kopen", "huis-gekocht-dak-lekt", "dak-lekt-huis-verkopen", "lekkage-huurhuis", "dakgoot-schoonmaken-huurder-of-verhuurder", "dak-lekt-boven-en-benedenwoning", "hoe-oud-is-mijn-dak"];
 const wonen = WONEN.map((s) => zichtbaar.find((a) => a.slug === s)).filter((a) => a) as typeof ARTIKELEN;
@@ -161,6 +164,9 @@ const faqSchema = {
       )}
       {nieuwste.length > 0 && (
         <p style="margin:0 0 28px;"><strong>Nieuw in de kennisbank:</strong> {nieuwste.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
+      )}
+      {metTabel.length > 0 && (
+        <p style="margin:0 0 28px;"><strong>Zo zie je wat het is:</strong> {metTabel.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/#tabel`}>{a.titel.replace(/\?$/, "")}</a></>))}. Bij deze uitleg staat een tabel: wat je ziet, wat het meestal is en wat je nu doet.</p>
       )}
       {wonen.length > 0 && (
         <p style="margin:0 0 28px;"><strong>Kopen, verkopen of huren?</strong> {wonen.map((a, i) => (<>{i > 0 && ", "}<a href={`/kennisbank/${a.slug}/`}>{a.titel.replace(/\?$/, "")}</a></>))}.</p>
