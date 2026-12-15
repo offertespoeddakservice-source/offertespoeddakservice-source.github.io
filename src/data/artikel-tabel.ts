@@ -140,4 +140,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Maak foto's voordat er iets wordt opgeruimd of gemaakt, ook voor je verzekeraar. Komt er water binnen, bel of app dan. Stuur een foto van je dak vanaf de straat via WhatsApp, dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-16",
   },
+  // 16-12-2026: dak lekt bij sneeuw of vorst (566 vertoningen op plek 13,6, 11 kliks, 0 tikken), voor de winter. Feiten uit het artikel zelf. Geen bedragen, geen beloftes.
+  "dak-lekt-bij-sneeuw-of-vorst": {
+    kop: "Nat op zolder na sneeuw of vorst? Zo zie je wat het is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Na sneeuw met harde wind ligt er een laagje sneeuw op zolder, en bij dooi wordt het op veel plekken tegelijk nat", b: "Stuifsneeuw die tussen de pannen en onder de nok door is gewaaid", c: "Veeg of schep de sneeuw op zolder weg voordat het gaat dooien. Liggen de nokvorsten los of sluiten ze niet goed aan, dan zet ik ze weer vast.", link: "nokvorsten repareren", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Bij dooi een natte plek bovenin de muur, of op het plafond langs de buitenmuur", b: "Smeltwater dat niet weg kan, omdat de goot vol of bevroren is, en dat terugloopt onder de onderste pannen", c: "Ik maak de goot leeg en kijk of hij goed afloopt naar de regenpijp.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Grote ijspegels aan je dakgoot", b: "Het smeltwater kan niet weg", c: "Houd mensen weg onder de pegels, en sla ze niet zelf vanaf een ladder los.", link: "ijspegels aan je dakgoot", href: "/kennisbank/ijspegels-aan-dakgoot/" },
+      { a: "Op je platte dak blijft een plas staan, en het lekt bij een naad, de rand of een lichtkoepel", b: "De afvoer zit vol blad of is bevroren", c: "Ga er niet op staan. Stuur een foto, eventueel vanuit een raam boven.", link: "water blijft staan op je platte dak", href: "/kennisbank/water-blijft-staan-op-plat-dak/" },
+      { a: "Druppels aan de folie of aan de punten van spijkers, op koude, droge dagen", b: "Condens, geen lek", c: "Dat los je niet op het dak op.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Het wordt ook bij gewone regen nat, steeds op dezelfde plek", b: "Een echt lek, bijvoorbeeld een kapotte pan", c: "Ik zoek waar het water binnenkomt en maak het dicht.", link: "lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+    ],
+    onder: "Ga bij sneeuw of ijs niet zelf het dak of de ladder op, en giet geen heet water in een bevroren goot. Bij een oud dak zonder folie onder de pannen kun je stuifsneeuw niet helemaal tegenhouden, en dat zeg ik dan eerlijk. Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-16",
+  },
 };
