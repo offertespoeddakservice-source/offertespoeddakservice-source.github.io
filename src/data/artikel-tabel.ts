@@ -109,4 +109,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga nooit zelf op golfplaten staan. Stuur een foto van de plek waar het lekt en van het dak van buiten via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-15",
   },
+  // 16-12-2026: water uit je lamp of spotjes (663 vertoningen op plek 6,3, 28 kliks, 37 bezoeken, 1 tik). Feiten uit het artikel zelf, eerst de stroom. Geen bedragen, geen beloftes.
+  "water-uit-lamp-plafond": {
+    kop: "Water uit je lamp of spotje? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Er druppelt water uit een lamp, een spotje of een rookmelder", b: "Water bij de stroom, waar het ook vandaan komt", c: "Raak niets aan en zet in de meterkast de groep van die lamp uit, of de hoofdschakelaar als je niet weet welke groep het is. Laat een installateur de lamp nakijken voordat de stroom weer aangaat." },
+      { a: "De lamp zit op de bovenste verdieping, en het druppelt alleen tijdens of vlak na een bui", b: "Meestal water van het dak, de goot of een pijp door het dak", c: "Ik zoek buiten en op zolder waar het binnenkomt en maak dat dicht.", link: "lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+      { a: "Er zit een badkamer, toilet of keuken boven, en het druppelt ook na dagen droog weer", b: "Vaker een leiding of een lekkende douche", c: "Bel een loodgieter. Lekt het flink, draai dan ook de hoofdkraan dicht.", link: "vochtplek in het plafond", href: "/kennisbank/vochtplek-plafond/" },
+      { a: "De spotjes zitten in het plafond van een aanbouw met een plat dak", b: "Water dat binnenkomt bij een naad, langs de rand of waar het platte dak tegen de muur van je huis zit", c: "Lees waar een aanbouw meestal lekt.", link: "lekkage bij de aanbouw", href: "/kennisbank/lekkage-bij-aanbouw/" },
+      { a: "Spotjes in de badkamer met een koude zolder erboven, vooral na het douchen op koude dagen, ook als het droog is", b: "Condens: vochtige lucht die tegen het koude dak neerslaat", c: "Dat los je niet op het dak op.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Het plafond rond de lamp bolt op", b: "Er staat water boven het plafond", c: "Ga er niet onder staan.", link: "plafond bolt op door lekkage", href: "/kennisbank/plafond-bolt-op-door-lekkage/" },
+    ],
+    onder: "Zet eerst de stroom eraf. Stuur daarna een foto van de plek en, als het lukt, van je dak vanaf de straat via WhatsApp. Ik zeg eerlijk of het van het dak lijkt te komen, en je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-16",
+  },
 };
