@@ -155,4 +155,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga bij sneeuw of ijs niet zelf het dak of de ladder op, en giet geen heet water in een bevroren goot. Bij een oud dak zonder folie onder de pannen kun je stuifsneeuw niet helemaal tegenhouden, en dat zeg ik dan eerlijk. Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-16",
   },
+  // 16-12-2026: dakpan kapot of verschoven (782 vertoningen op plek 19, 11 kliks, 0 tikken; 'dakpan ligt scheef' plek 20,8). Per situatie eerst de dienst (les 223). Feiten uit het artikel en de vragen. Geen bedragen.
+  "dakpan-kapot-of-verschoven": {
+    kop: "Wat zie je aan je dakpan? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een pan ligt scheef of steekt een stukje uit, maar is heel", b: "De pan is gaan schuiven, meestal door harde wind", c: "Zit de lat eronder nog vast, dan leg ik hem terug, zodat hij weer in de pannen ernaast haakt.", link: "scheve of kapotte dakpan laten rechtleggen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Dezelfde pan ligt na een tijd weer scheef", b: "Er zit iets onder: een lat die los of zacht is, een vogelnest of een pan die net niet bij de rest past", c: "Dat los ik eerst op, daarna leg ik de pan terug.", link: "scheve of kapotte dakpan laten rechtleggen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een pan met een barst of een hoekje eraf, of een stuk pan in de goot of de tuin", b: "Een gebroken pan, door vorst, hagel, een tak of iemand die op het dak stond", c: "Ik vervang hem door een pan die in vorm en maat past.", link: "dakpannen vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een donkere streep of een gat in de rij pannen", b: "Een pan is verschoven en je ziet de panlat eronder", c: "Laat het niet tot de volgende storm liggen, want een losse pan vangt wind.", link: "spoed dakreparatie", href: "/diensten/dakreparatie/" },
+      { a: "Op zolder een streepje daglicht tussen de pannen, of na regen een natte plek op het hout of de folie", b: "Een verschoven of gebroken pan erboven, en het water komt vaak een stuk verderop binnen", c: "Lekt het al binnen, bel of app dan.", link: "spoed bij een lek", href: "/spoed/" },
+      { a: "Na een storm liggen er meer pannen los, of ligt er een pan op straat", b: "Stormschade", c: "Ga niet zelf het dak op. Ik dek het eerst af en herstel het daarna.", link: "stormschade", href: "/diensten/stormschade/" },
+      { a: "Op veel plekken pannen die gebroken, poreus of afgebrokkeld zijn", b: "Het gaat niet meer om een paar pannen", c: "Dan kijken we samen naar een groter stuk dak.", link: "dakrenovatie", href: "/diensten/dakrenovatie/" },
+    ],
+    onder: "Duw een pan niet zelf terug en plak een gebroken pan niet met kit of tape. Maak vanaf de overkant van de straat een paar foto's met de zoom van je telefoon en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-16",
+  },
 };
