@@ -171,4 +171,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Duw een pan niet zelf terug en plak een gebroken pan niet met kit of tape. Maak vanaf de overkant van de straat een paar foto's met de zoom van je telefoon en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-16",
   },
+  // 16-12-2026: bakgoot lekt (445 vertoningen op plek 58,5, 1 klik, 1 tik op Bellen of WhatsApp). Per situatie eerst de gootdienst (les 223). Feiten uit het artikel. Geen bedragen (gootreparatie, Rens 03-11).
+  "bakgoot-lekt": {
+    kop: "Lekt je bakgoot? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Na een flinke bui is het nat bovenin de buitenmuur of langs het plafond, en er ligt veel blad in de goot", b: "De bak of de uitloop zit vol, en het water komt hoger dan de rand van het zink", c: "Dan is leegmaken vaak genoeg.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Het wordt steeds op dezelfde plek nat, onder een naad of een hoek", b: "Een naad in het zink is opengetrokken", c: "Is het zink eromheen nog goed, dan soldeer ik die naad opnieuw, op een droge dag.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Het wordt nat rond de plek waar de regenpijp zit", b: "De uitloop lekt, die bij een bakgoot vaak door de bodem van de goot gaat", c: "Die maak ik weer dicht.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Het zink is op meer plekken dun, maar de bak ligt goed en het hout eronder is stevig", b: "Het zink raakt op", c: "Dan kan ik de goot van binnen coaten, zodat hij weer waterdicht is.", link: "dakgoot coaten", href: "/diensten/dakgoot-coaten/" },
+      { a: "De verf op de houten gootlijst bladdert, of het hout voelt zacht", b: "Er loopt al langer water langs het hout", c: "Wacht er niet mee. Zit het hout eronder al zacht, dan is de bak opnieuw bekleden vaak slimmer, en dat zeg ik eerlijk als ik ernaar gekeken heb.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Je goot hangt aan de voorkant van het dak, en het water loopt erachter langs de gevel", b: "Dan is het geen bakgoot", c: "Lees waar dat water vandaan komt.", link: "water achter de dakgoot", href: "/kennisbank/water-achter-dakgoot/" },
+    ],
+    onder: "Kit een bakgoot niet zelf dicht, want op nat of vuil zink hecht dat slecht. Stuur een foto van de natte plek binnen en van de dakrand vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-16",
+  },
 };
