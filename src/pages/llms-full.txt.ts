@@ -8,6 +8,7 @@ import { DIENSTEN } from "../data/diensten.ts";
 import { PLAATSEN } from "../data/plaatsen.ts";
 import { MATRIX } from "../data/matrix.ts";
 import { ARTIKEL_CORRECTIES } from "../data/artikel-correcties.ts";
+import { ARTIKEL_TABEL } from "../data/artikel-tabel.ts";
 
 const NIET = ["schoorsteen-na-storm"];
 const ANTWOORDEN = ARTIKELEN.filter((a) => !a.verborgen && !NIET.includes(a.slug) && KORT_ANTWOORD[a.slug] && !/\d/.test(KORT_ANTWOORD[a.slug]));
@@ -54,6 +55,12 @@ const SPOED_VRAGEN = [
   { v: "Mijn dak lekt nu. Wat doe ik zelf tot de dakdekker er is?", a: "Zet een emmer onder de druppel, leg handdoeken neer en schuif spullen opzij. Komt het water bij een lamp of stopcontact, zet dan in de meterkast de groep van die kamer uit en raak niets aan. Bolt het plafond op, ga er dan niet onder staan. Ga niet zelf het dak op en leg geen zeil op het dak, zeker niet bij regen of wind. Maak een foto van de natte plek en, als het veilig kan, van je dak vanaf de straat, en stuur die via WhatsApp." },
   { v: "Is het spoed, of kan het wachten?", a: "Druppelt het binnen, ligt er een pan of nokvorst op straat of zie je een open plek in je dak, dan is het spoed: bel of app dan. Een oude, droge kring op het plafond, of een scheve pan terwijl het binnen droog blijft, kan meestal een paar dagen wachten. Twijfel je, stuur dan een foto via WhatsApp. Dan zeg ik eerlijk of het nu moet of kan wachten tot een werkdag." },
 ];
+// 16-12-2026: de keuzetabellen uit de uitleg (src/data/artikel-tabel.ts) ook in dit bestand, zoals llms.txt sinds 15-12. Per rij 'wat zie je: wat is het meestal. wat doe je nu'. Een rij met een cijfer of een woorddeel uit WEG valt weg (magMee), net als bij de vragen. Een artikel dat verborgen is of niet bestaat, valt weg. Geen prijzen.
+const TABEL_BLOKKEN = Object.entries(ARTIKEL_TABEL)
+  .map(([slug, t]) => ({ a: ARTIKELEN.find((x) => x.slug === slug && !x.verborgen), t }))
+  .filter((x) => x.a)
+  .map((x) => ({ a: x.a!, kop: x.t.kop, rijen: x.t.rijen.filter((r) => magMee({ v: r.a, a: `${r.b} ${r.c}` })) }))
+  .filter((x) => x.rijen.length > 0);
 
 export const GET: APIRoute = () => {
   const regels = [
@@ -88,6 +95,7 @@ export const GET: APIRoute = () => {
     "",
     ...SPOED_VRAGEN.filter(magMee).flatMap((f) => [`Vraag: ${f.v}`, `Antwoord: ${f.a}`, ""]),
     `Meer: ${SITE.url}/spoed/`,
+    ...(TABEL_BLOKKEN.length > 0 ? ["", "## Zo zie je wat het is: tabellen uit de uitleg", "", ...TABEL_BLOKKEN.flatMap((x) => [`### ${x.kop}`, ...x.rijen.map((r) => `- ${r.a}: ${r.b}. ${r.c}`), `Meer: ${SITE.url}/kennisbank/${x.a.slug}/#tabel`, ""])] : []),
     "",
     ...ANTWOORDEN.flatMap((a) => [
       `## ${a.titel}`,
