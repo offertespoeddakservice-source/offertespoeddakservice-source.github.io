@@ -124,4 +124,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Zet eerst de stroom eraf. Stuur daarna een foto van de plek en, als het lukt, van je dak vanaf de straat via WhatsApp. Ik zeg eerlijk of het van het dak lijkt te komen, en je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-16",
   },
+  // 16-12-2026: vuurwerk en je dak (plek 4,7, 72 vertoningen; er wordt vooral rond de jaarwisseling op gezocht). Feiten uit het artikel zelf. Geen bedragen, geen beloftes.
+  "vuurwerk-schade-dak": {
+    kop: "Na oud en nieuw iets op je dak? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Rook of vuur op je dak, in de goot of onder de pannen", b: "Brand of smeulend vuurwerk", c: "Bel meteen 112. Ga niet zelf het dak of de ladder op." },
+      { a: "Een vuurpijl of een stuk karton in de goot, en bij regen loopt de goot over", b: "De uitloop naar de regenpijp zit dicht", c: "Ik haal de resten eruit en kijk of de goot nog goed afloopt.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Een gebroken pan, of een stuk pan in de goot of de tuin", b: "Een pijl of een stuk vuurwerk heeft de pan geraakt", c: "Ik vervang hem door een pan die past.", link: "dakpannen vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een stuk kunststof goot is gesmolten of gescheurd", b: "Een pijl die in de goot is blijven liggen", c: "Ik vervang dat stuk goot.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Een gaatje of zwarte plek in de dakbedekking van je platte dak", b: "Een zwakke plek, waar bij de volgende bui water door kan komen", c: "Kijk binnen onder die plek of het nat wordt, en stuur een foto, eventueel vanuit een raam boven.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Vuurwerk dat niet is afgegaan, op je dak of in de goot", b: "Vuurwerk dat nog kan afgaan", c: "Raak het niet aan en ga er niet zelf met een ladder bij staan." },
+      { a: "Alleen wat troep op het dak of in de goot, en binnen blijft het droog", b: "Meestal geen spoed", c: "Dat kan vaak een paar dagen wachten. Maak wel foto's voordat er iets wordt opgeruimd." },
+    ],
+    onder: "Maak foto's voordat er iets wordt opgeruimd of gemaakt, ook voor je verzekeraar. Komt er water binnen, bel of app dan. Stuur een foto van je dak vanaf de straat via WhatsApp, dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-16",
+  },
 };
