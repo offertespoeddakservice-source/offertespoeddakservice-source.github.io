@@ -234,4 +234,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Druppelt het bij de lampjes, laat de afzuigkap dan uit tot hij droog is. Stuur een foto van de pijp op je dak vanaf de straat en, als je erbij kunt, van het kanaal op zolder via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 17-12-2026: druppelen horen in je plafond (518 vertoningen op plek 7, 12 kliks, 12 bezoeken, 0 tikken). Feiten uit het artikel. Geen bedragen.
+  "druppelen-horen-plafond": {
+    kop: "Hoor je druppelen? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat hoor of zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Je hoort het alleen tijdens of vlak na regen, en op zolder zie je nat hout of natte isolatie", b: "Er komt water binnen dat nog op de isolatie of een balk ligt", c: "Ik kijk eerst op zolder en daarna buiten waar het water binnenkomt.", link: "lek boven je plafond laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+      { a: "Je hoort getik bij regen, maar op zolder is alles droog", b: "Regen die buiten valt op een loodslab, een metalen kap, het profiel rond een dakraam of een vensterbank", c: "Kijk bij de volgende bui uit het raam waar het water op valt." },
+      { a: "Water uit de goot klettert op een vensterbank of een plat dakje eronder", b: "Een goot die lekt of overloopt", c: "Ik kijk of de goot vol zit of lekt.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Je hoort het ook als het dagen droog is, of als er iemand doucht of een kraan openstaat", b: "Een leiding of de afvoer", c: "Dan heb je een loodgieter nodig." },
+      { a: "Je hoort het vooral op koude ochtenden, ook als het droog is geweest", b: "Condens tegen het koude dak of een koude pijp", c: "Dat los je niet op het dak op.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Je hoort het boven een lamp, een stopcontact of een plafond van gipsplaat, of de plek gaat bollen of verkleuren", b: "Water dat zich boven het plafond verzamelt", c: "Zet de stroom van die kamer uit, blijf niet onder een bolling staan en bel of app me.", link: "plafond bolt op door lekkage", href: "/kennisbank/plafond-bolt-op-door-lekkage/" },
+    ],
+    onder: "Schrijf op wanneer je het hoort en waar in huis, en stuur dat met een foto van het plafond en van die kant van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-17",
+  },
 };
