@@ -186,4 +186,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Kit een bakgoot niet zelf dicht, want op nat of vuil zink hecht dat slecht. Stuur een foto van de natte plek binnen en van de dakrand vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-16",
   },
+  // 17-12-2026: kan een dakdekker in de regen werken ('kan een dakdekker in de regen werken' 195 vertoningen op plek 51, artikel plek 23,8 met 2 kliks). Feiten uit het artikel zelf. Geen bedragen, geen beloftes.
+  "lek-repareren-in-de-regen": {
+    kop: "Kan het in de regen? Zo zie je wat nu kan en wat wacht op een droge dag",
+    kolommen: ["Wat is er?", "Kan het in de regen?", "Wat doe ik?"],
+    rijen: [
+      { a: "Een verschoven of gebroken pan", b: "Ja, meestal: pannen leggen kan op een nat dak", c: "Ik leg de pan terug in de sluiting of vervang hem door een pan die past.", link: "spoed dakreparatie", href: "/diensten/dakreparatie/" },
+      { a: "Een open plek waar een pan of nokvorst is weggewaaid", b: "Ja, meestal", c: "Ik dek de plek af en zet de afdekking stevig vast, zodat het binnen droog blijft.", link: "stormschade", href: "/diensten/stormschade/" },
+      { a: "Een goot, kilgoot of afvoer van een plat dak die vol blad zit", b: "Ja, meestal", c: "Ik maak hem leeg, zodat het water weer weg kan in plaats van onder de pannen of over de rand te lopen.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Lood of loodvervanger dat opnieuw vast moet, of een kitnaad", b: "Nee, dat hecht alleen op een droge, schone ondergrond", c: "Ik maak de plek eerst waterdicht en kom op een droge dag terug voor de nette reparatie.", link: "lood vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Een naad in een zinken goot die gesoldeerd moet worden, of een coating in de goot", b: "Nee, alleen op een droge dag", c: "Eerst maak ik de goot leeg, zodat het water weer naar de regenpijp loopt. Het solderen of coaten volgt op een droge dag.", link: "dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Nokvorsten die opnieuw met dakmortel moeten worden aangesmeerd", b: "Nee, alleen op een dag zonder regen en zonder vorst", c: "Ligt er een open plek bij de nok, dan dek ik die eerst af.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "De dakbedekking van een plat dak", b: "Nee, die hecht alleen op een droge ondergrond", c: "Eerst moet het binnen droog blijven, de nette reparatie volgt op een droge dag.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Onweer, harde windstoten of ijs op het dak", b: "Dan ga ik het dak niet op, ook niet als het binnen lekt", c: "Ik zeg eerlijk wanneer het wel kan. Zet tot die tijd een emmer onder de druppel en blijf weg onder een plafond dat opbolt." },
+    ],
+    onder: "Wacht met bellen niet tot het droog is. Stuur een foto van de natte plek en, als het lukt, van je dak vanaf de straat via WhatsApp, en zeg erbij of het bij elke bui gebeurt of alleen bij harde wind. Je hoort vooraf wat beide stappen kosten.",
+    bijgewerkt: "2026-12-17",
+  },
 };
