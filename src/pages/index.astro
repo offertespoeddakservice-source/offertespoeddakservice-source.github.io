@@ -84,6 +84,18 @@ const faq = [
   // 07-12-2026 ronde 3: stookseizoen, een natte plek bij de schoorsteen (de homepage had nog geen schoorsteenvraag; dienstpagina lood vervangen 1083 vertoningen op plek 67, 0 kliks). Geen kap, geen bedrag.
   { v: "Nu de kachel of open haard weer aan gaat, zie ik een natte plek bij de schoorsteen. Kom je daarvoor?", a: "Ja, als het water van buiten komt. Wordt de plek vooral nat na regen, en zit hij naast de schoorsteen of op zolder tegen de stenen, dan zit het vaak in het lood of de loodvervanger rond de voet. Dat zet ik weer vast of vervang ik, meestal met loodvervanger en als je dat wilt met echt lood. Zie je bruine of zwarte druppels die naar rook ruiken, ook op droge dagen terwijl je stookt, dan is het eerder condens of roet in het kanaal, en dat is werk voor een schoorsteenveger of je installateur. Aan de stenen en voegen werk ik niet. Maak een foto van de schoorsteen vanaf de straat en een van de natte plek binnen, en stuur ze via WhatsApp. Dan zeg ik eerlijk wat ik zie, en je hoort vooraf wat het kost." },
 ];
+// 17-12-2026: keuzetabel op de homepage, zoals /spoed/ en de dienstpagina's al hebben (homepage 4417 vertoningen op plek 61,7, 123 bezoeken, 3 tikken). Zinnen uit llms.txt en de dienstpagina's. Een link naar een dienst die verborgen is of niet bestaat, valt weg. Geen bedragen.
+const welkeKlus = [
+  { a: "Het druppelt binnen bij regen, op het plafond, langs de muur of op zolder", b: "Water dat ergens hoger binnenkomt, bij een pan, de nok, het lood of een pijp door het dak. De natte plek zit zelden recht onder het lek", c: "Ik zoek waar het water echt binnenkomt en maak het dicht.", link: "daklekkage repareren", href: "/diensten/daklekkage/" },
+  { a: "Een pan ligt scheef, mist of is gebroken, of je ziet daglicht op zolder", b: "Een pan die is gaan schuiven of gebroken is, vaak na harde wind", c: "Ik leg hem terug of vervang hem door een pan die past.", link: "dakpannen vervangen", href: "/diensten/dakpannen-vervangen/" },
+  { a: "Brokjes specie in de goot, of een nokvorst die scheef ligt", b: "Nokvorsten die los gaan liggen", c: "Ik zet ze weer vast of vervang ze.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+  { a: "Nat naast de schoorsteen, vooral bij regen met harde wind", b: "Lood dat los staat, omhoog is gekruld of gescheurd is", c: "Ik zet het vast of vervang het, meestal met loodvervanger en op wens met echt lood.", link: "lood vervangen", href: "/diensten/lood-vervangen/" },
+  { a: "Het lekt langs een pijp door het dak, zoals de afvoer van de cv-ketel of de afzuigkap", b: "De kraag of de doorvoerpan rond de pijp", c: "Ik vervang de kraag of de doorvoerpan.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+  { a: "De goot loopt bij een bui over de voorkant", b: "De goot of de uitloop naar de regenpijp zit vol", c: "Ik maak de goot leeg en de uitloop vrij.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+  { a: "Een zinken goot druppelt op één vaste plek, ook nog na de bui", b: "Een soldeernaad die is opengegaan", c: "Opnieuw solderen is vaak genoeg.", link: "dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+  { a: "Na een storm een open plek in je dak, of een pan op straat", b: "Stormschade", c: "Ga niet zelf het dak op. Ik dek het eerst af en herstel het daarna.", link: "stormschade", href: "/diensten/stormschade/" },
+];
+const klusLinkOk = (href: string) => DIENSTEN.some((d) => `/diensten/${d.slug}/` === href && !d.verborgen);
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -160,6 +172,10 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
           </a>
         ))}
       </div>
+      {/* 17-12-2026: keuzetabel 'Wat zie je aan je dak?' onder de dienstkaarten, in dezelfde opmaak als de tabel op /spoed/. Een link valt weg als de dienst verborgen is of niet bestaat. */}
+      <h3 id="welke-klus" style="margin-top:28px;">Wat zie je aan je dak? Zo zie je welke klus het is</h3>
+      <div style="overflow-x:auto;"><table style="width:100%; border-collapse:collapse; margin-top:10px; font-size:.95rem;"><thead><tr>{["Wat zie je?", "Wat is het meestal?", "Welke klus is het?"].map((k) => <th scope="col" style="text-align:left; padding:8px; border-bottom:2px solid #d9e2ec; vertical-align:bottom;">{k}</th>)}</tr></thead><tbody>{welkeKlus.map((r) => (<tr><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.a}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.b}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{klusLinkOk(r.href) ? <>{r.c} Zie <a href={r.href}>{r.link}</a>.</> : r.c}</td></tr>))}</tbody></table></div>
+      <p style="margin-top:10px;">Twijfel je bij welke rij jij hoort? Stuur een foto van de plek en van je dak vanaf de straat via <a href={FOTO_WA}>WhatsApp</a>. Dan zeg ik eerlijk wat ik zie, en je hoort vooraf wat het kost.</p>
       <p style="margin:14px 0 0; color:var(--muted); font-size:.95rem;">Alle bedragen zijn inclusief btw.</p>
       <p style="margin:10px 0 0;">Woon je in Den Bosch zelf? Hoe ik een lek bij jou aanpak, van de binnenstad tot Maaspoort, lees je bij <a href="/werkgebied/den-bosch/daklekkage/">daklekkage in Den Bosch</a>. Lekt je goot, kijk dan bij <a href="/werkgebied/den-bosch/dakgoot-vervangen/">dakgoot repareren in Den Bosch</a>, en na een storm bij <a href="/werkgebied/den-bosch/stormschade/">stormschade in Den Bosch</a>.</p>
       {/* 26-11-2026 ronde 1: ook dakreparatie en dakgoot schoonmaken in Den Bosch ('dakreparatie den bosch' plek 82, 'dakgoot schoonmaken den bosch' 205 vertoningen op plek 47). */}
