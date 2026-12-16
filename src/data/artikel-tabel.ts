@@ -294,4 +294,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet op de platen staan en kit de naad met de muur niet zelf dicht. Stuur een foto van de plek waar het druppelt en, als het lukt, uit een raam boven een foto van de overkapping via WhatsApp. Lekt het ook binnen in huis, bel dan. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 17-12-2026: plat dak lekt bij de afvoer (372 vertoningen op plek 19,9, 13 kliks, 13 bezoeken, 0 tikken; dienstpagina 1864 vertoningen, 0 kliks). Feiten uit het artikel. Geen bedragen.
+  "plat-dak-lekt-bij-afvoer": {
+    kop: "Lekt je platte dak bij de afvoer? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Na een bui staat er een plas rond de afvoer, of er ligt blad of grind op het rooster", b: "De afvoer zit half dicht, en het water zoekt een kier in de aansluiting", c: "Ik maak de afvoer, het rooster en de bak aan de gevel leeg, zodat het water weer weg kan.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Binnen een natte plek in de hoek waar buiten de regenpijp loopt", b: "De dakbedekking is op de rand van de uitloop losgelaten of gescheurd", c: "Ik maak die plek schoon en droog en sluit de bedekking weer goed op de uitloop aan.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Een natte plek bovenin de muur, vlak onder het platte dak", b: "De bak aan de gevel loopt over, of de regenpijp eronder zit dicht", c: "Ik maak de bak leeg en kijk of de regenpijp vrij is.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Een oude uitloop van zink of kunststof die gescheurd is of los zit, soms na vorst", b: "De uitloop zelf is op", c: "Dan vervang ik de uitloop.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "De afvoer zit midden in het dak en de pijp loopt binnen naar beneden", b: "Het kan ook een verbinding in die pijp zijn", c: "Lees waar zo'n pijp lekt.", link: "regenpijp in de muur lekt", href: "/kennisbank/regenpijp-in-de-muur-lekt/" },
+      { a: "De natte plek zit langs de muur van het huis of langs de rand", b: "Dan zit het meestal niet bij de afvoer", c: "Lees waar een aanbouw langs de muur lekt.", link: "lekkage bij de aanbouw", href: "/kennisbank/lekkage-bij-aanbouw/" },
+    ],
+    onder: "Prik niet met iets scherps in de afvoer en smeer er geen kit omheen. Maak na een bui vanuit een raam boven een foto van de afvoer en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-17",
+  },
 };
