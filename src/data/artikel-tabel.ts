@@ -278,4 +278,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Het knieschot hoeft er meestal niet uit: via het luikje zie ik vaak al genoeg. Stuur foto's van de natte plek, het hout erboven en je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 17-12-2026: veranda of overkapping lekt (580 vertoningen op plek 6,2, 9 kliks, 11 bezoeken, 0 tikken). Feiten uit het artikel. Geen bedragen.
+  "veranda-of-overkapping-lekt": {
+    kop: "Lekt je veranda of overkapping? Zo zie je waar het zit",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het druppelt precies langs de muur van je huis", b: "De strook lood of zink, of het profiel met kit langs de gevel, zit los of de kit is uitgedroogd", c: "Ik zet de strook weer goed vast of vervang hem.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Het lekt vooral als de regen tegen die muur slaat, soms pas uren later", b: "Water dat door de gevel erboven zakt", c: "Zit het in de voegen of de stenen, dan heb je een metselaar nodig, en dat zeg ik eerlijk." },
+      { a: "Druppels langs een ligger, precies onder een naad tussen de platen", b: "Een rubber dat is gekrompen, of een plaat die een stukje is geschoven", c: "Ik kijk of de plaat vast kan of vervangen moet worden." },
+      { a: "Groen of vocht in de kanaaltjes van een kanaalplaat", b: "De afsluiting aan de boven- of onderkant van de plaat is niet meer dicht", c: "Stuur een foto van de plaat, dan kijk ik mee." },
+      { a: "Het water loopt over de voorkant, of terug onder de platen", b: "Het smalle gootje aan de voorkant zit vol, of de regenpijp in de paal is dicht", c: "Ik maak het gootje leeg, met de uitloop naar de regenpijp vrij.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Druppels verspreid onder een plaat op een koude ochtend, terwijl het niet heeft geregend", b: "Condens, geen lek", c: "Dan helpt een reparatie meestal niet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Veel blad op de platen, vooral in de hoek tegen de muur", b: "Het water loopt niet goed naar de goot en blijft tegen de aansluiting bij de muur staan", c: "Haal het blad eraf met een zachte bezem aan een lange steel, niet staand op de platen." },
+    ],
+    onder: "Ga niet op de platen staan en kit de naad met de muur niet zelf dicht. Stuur een foto van de plek waar het druppelt en, als het lukt, uit een raam boven een foto van de overkapping via WhatsApp. Lekt het ook binnen in huis, bel dan. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-17",
+  },
 };
