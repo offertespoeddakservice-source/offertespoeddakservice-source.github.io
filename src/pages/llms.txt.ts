@@ -441,7 +441,9 @@ export const GET: APIRoute = () => {
     "## Ook in de dorpen eromheen",
     "Deze dorpen hebben geen eigen pagina. Ze staan op de pagina van de plaats ernaast.",
     `- Helvoirt en Cromvoirt: [Dakdekker in Vught](${u}/werkgebied/vught/)`,
-    `- Engelen, Bokhoven, Nuland, Vinkel, Hedel, Ammerzoden, Kerkdriel, Velddriel, Hoenzadriel, Alem, Rossum, Well, Heerewaarden, Zaltbommel, Brakel, Gameren en Kerkwijk: [Dakdekker in Den Bosch](${u}/werkgebied/den-bosch/)`,
+    // 17-12-2026: de dorpen in de Bommelerwaard wijzen naar /werkgebied/, de vragen erover staan niet meer op de pagina over Den Bosch.
+    `- Engelen, Bokhoven, Nuland en Vinkel: [Dakdekker in Den Bosch](${u}/werkgebied/den-bosch/)`,
+    `- Hedel, Ammerzoden, Kerkdriel, Velddriel, Rossum, Zaltbommel, Brakel, Gameren en Kerkwijk, in de Bommelerwaard: [Werkgebied](${u}/werkgebied/)`,
     `- Kruisstraat, Maliskamp, Hintham, Maren-Kessel, Kessel en Lithoijen: [Dakdekker in Rosmalen](${u}/werkgebied/rosmalen/)`,
     `- Nieuwkuijk en Haarsteeg: [Dakdekker in Vlijmen](${u}/werkgebied/vlijmen/)`,
     `- Elshout: [Dakdekker in Drunen](${u}/werkgebied/drunen/)`,
