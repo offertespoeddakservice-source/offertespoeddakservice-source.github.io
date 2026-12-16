@@ -249,4 +249,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Schrijf op wanneer je het hoort en waar in huis, en stuur dat met een foto van het plafond en van die kant van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 17-12-2026: condens of lekkage op zolder (24 bezoeken, 372 vertoningen op plek 13,2, 7 kliks, 0 tikken). Feiten uit het artikel en de vragen. Geen bedragen.
+  "condens-of-lekkage-op-zolder": {
+    kop: "Condens of een lek? Zo zie je het verschil",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Druppels of een natte waas verspreid over een groot deel van het hout of de folie, ook op droge dagen, vaak na een koude nacht", b: "Condens: vocht uit je eigen huis dat tegen het koude dak neerslaat", c: "Hang geen was te drogen op zolder, zet de zolder af en toe even open en houd het zolderluik dicht als je doucht of kookt." },
+      { a: "Een natte plek of kring op één plek, alleen na regen, vaak bij wind uit één richting", b: "Een lek, bijvoorbeeld bij de schoorsteen, een dakraam, een doorvoer of vlak onder de nok", c: "Ik zoek waar het water echt binnenkomt, want de natte plek zit zelden precies onder het lek.", link: "lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+      { a: "Druppels precies onder een glazen dakpan", b: "Het kan allebei: op het koude glas slaat condens als eerste neer", c: "Lees hoe je het verschil ziet.", link: "glazen dakpan lekt", href: "/kennisbank/glazen-dakpan-lekt/" },
+      { a: "Druppels of natte plekken kort nadat je dak of zolder is geïsoleerd", b: "Vaak condens achter de isolatie, omdat de folie aan de warme kant niet goed dicht zit", c: "Neem eerst contact op met wie het werk heeft gedaan." },
+      { a: "Bij strenge vorst een witte laag rijp of ijs aan de binnenkant van het dak, die bij dooi gaat druppelen", b: "Bevroren condens, geen lek", c: "Zet de zolder af en toe even open en kijk of er warme, vochtige lucht van de badkamer naar boven komt." },
+      { a: "Weer druppels op dezelfde plek, terwijl het lek al dicht is", b: "Natte isolatie is een koude plek, en daar slaat vocht eerder neer", c: "Lees of drogen genoeg is of dat het eruit moet.", link: "isolatie nat na een lekkage", href: "/kennisbank/isolatie-nat-na-lekkage/" },
+    ],
+    onder: "Twijfel je? Maak een foto van de natte plek en van het hout eromheen en stuur die via WhatsApp. Vaak kan ik dan al zeggen of het condens is of een lek. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-17",
+  },
 };
