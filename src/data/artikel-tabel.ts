@@ -309,4 +309,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Prik niet met iets scherps in de afvoer en smeer er geen kit omheen. Maak na een bui vanuit een raam boven een foto van de afvoer en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 17-12-2026: dakraam lekt ('dakraam lekt bij harde regen' 60 vertoningen op plek 33, 1 klik). Eerst de dienst lekkend dakraam (les 223). Feiten uit het artikel. Geen bedragen.
+  "dakraam-lekt": {
+    kop: "Lekt je dakraam? Zo zie je waar het zit",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het wordt eerst nat bovenin, bij de bovenkant van het kozijn of op het plafond erboven", b: "Water dat boven het raam binnenkomt, bij een pan die niet goed ligt of bij blad dat boven het raam blijft liggen", c: "Ik haal het blad weg en leg verschoven pannen weer recht.", link: "lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
+      { a: "Het lekt alleen bij een flinke stortbui", b: "Het water boven het raam kan niet hard genoeg weg en stroomt over het gootstuk heen naar binnen", c: "Ik haal het blad en vuil boven het raam weg en kijk of het gootstuk goed aansluit.", link: "lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
+      { a: "Het wordt vooral nat langs één zijkant, zeker bij wind uit die richting", b: "De wind blaast de regen langs de zijkant onder het gootstuk of een pan door", c: "Ik kijk vooral naar de aansluiting aan die kant en zet losse delen weer goed vast.", link: "lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
+      { a: "Vanaf de straat zie je dat het lood rond het raam los staat of gescheurd is", b: "De aansluiting met het dak laat water door", c: "Waar nodig vervang ik het lood, meestal met loodvervanger en op wens met echt lood.", link: "lood vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Alleen de vensterbank is nat, en het glas is aan de binnenkant beslagen op een koude ochtend", b: "Condens die langs het glas naar beneden druipt, geen lek", c: "Lees hoe je het verschil ziet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Het water lijkt uit het raam zelf te komen, bij de rubbers", b: "Soms zit het in de rubbers of de dichting van het raam zelf", c: "Dan zeg ik eerlijk wat er nodig is en of ik dat voor je kan oplossen." },
+    ],
+    onder: "Kit niet zelf rond het raam, want kit op de verkeerde plek stuurt het water de verkeerde kant op. Maak bij de volgende bui een foto van de plek waar je het water als eerste ziet en, als het lukt, van het raam vanaf de straat, en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-17",
+  },
 };
