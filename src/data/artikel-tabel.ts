@@ -203,4 +203,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Wacht met bellen niet tot het droog is. Stuur een foto van de natte plek en, als het lukt, van je dak vanaf de straat via WhatsApp, en zeg erbij of het bij elke bui gebeurt of alleen bij harde wind. Je hoort vooraf wat beide stappen kosten.",
     bijgewerkt: "2026-12-17",
   },
+  // 17-12-2026: lekkage bij de aanbouw (349 vertoningen op plek 7, 11 kliks, 16 bezoeken, 0 tikken). Feiten uit het artikel zelf. Geen bedragen.
+  "lekkage-bij-aanbouw": {
+    kop: "Lekt je aanbouw? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een natte streep op het plafond van de aanbouw, vlak langs de muur van het huis, bij elke flinke bui", b: "Het lood of zink langs de muur is losgekomen, of de dakbedekking eronder is los of gescheurd, vaak in een hoek", c: "Ik zet de strook weer goed vast of vervang hem, en maak de aansluiting langs de muur opnieuw dicht.", link: "lekkend plat dak repareren", href: "/diensten/platte-daken/" },
+      { a: "Het lekt vooral als de regen tegen die gevel slaat, soms pas een dag later", b: "Water dat door de muur erboven naar beneden zakt, terwijl het dak dicht is", c: "Zit het in de voegen of de stenen, dan heb je een metselaar nodig, en dat zeg ik eerlijk." },
+      { a: "Na een bui blijft er water op het dak staan, tegen de gevel aan", b: "Het dak loopt niet goed af of de afvoer zit vol, zodat de aansluiting steeds onder water staat", c: "Maak vanuit een raam boven een foto van de plas.", link: "water blijft staan op je platte dak", href: "/kennisbank/water-blijft-staan-op-plat-dak/" },
+      { a: "Tussen het lood en de muur zit al kit, en het lekt nog steeds", b: "Het lek zit dan vaak in de dakbedekking onder het lood of in de muur erboven", c: "Geen nieuwe laag kit: ik kijk eerst of het water door het dak of door de muur komt.", link: "lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+      { a: "Het druppelt onder een veranda of overkapping met platen tegen je huis", b: "Dan zit het vaak bij de muur, bij een naad tussen de platen of in het gootje aan de voorkant", c: "Lees waar een overkapping meestal lekt.", link: "veranda of overkapping lekt", href: "/kennisbank/veranda-of-overkapping-lekt/" },
+      { a: "De natte plek zit bij een lamp of stopcontact in de aanbouw", b: "Water bij de stroom", c: "Zet de stroom van die groep uit en bel of app me met een foto." },
+    ],
+    onder: "Kit niet zelf tussen het lood en de muur. Maak een foto van de natte plek binnen en van de muur boven de aanbouw, en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-17",
+  },
 };
