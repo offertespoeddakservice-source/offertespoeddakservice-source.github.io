@@ -264,4 +264,18 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Twijfel je? Maak een foto van de natte plek en van het hout eromheen en stuur die via WhatsApp. Vaak kan ik dan al zeggen of het condens is of een lek. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 17-12-2026: nat achter het knieschot (230 vertoningen op plek 9,9, 13 kliks, 12 bezoeken, 0 tikken). Feiten uit het artikel. Geen bedragen.
+  "nat-achter-knieschot": {
+    kop: "Nat achter je knieschot? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Nat na regen, vooral bij harde wind uit één richting", b: "Water dat onder de onderste rij pannen door waait, zeker als een pan scheef ligt of er een nest onder zit", c: "Ligt een pan scheef, dan leg ik hem terug.", link: "scheve of kapotte dakpan laten rechtleggen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Het druppelt vlak boven de goot naar binnen, op het hout of de folie onderaan", b: "De folie onder de pannen is onderaan ingescheurd of te kort, en komt niet in de goot uit", c: "Ik zorg dat het water weer in de goot loopt, en ik maak alleen open wat nodig is.", link: "lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+      { a: "Het wordt vooral nat bij een flinke bui, en de goot zit vol of hangt te laag", b: "Het water loopt terug onder de pannen of achter de goot langs", c: "Een volle goot maak ik leeg.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Een nat spoor op het hout dat van hoger op het dak komt", b: "Een lek hoger op het dak, bij een dakraam, de schoorsteen of een kilgoot, dat naar beneden loopt", c: "Volg het spoor met een zaklamp naar boven en maak er foto's van, dan zoek ik gericht.", link: "lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+      { a: "Een vochtige waas of zwarte stipjes op een groter stuk hout, ook als het dagen droog is geweest", b: "Condens: vocht uit huis dat in de koude hoek neerslaat", c: "Lees hoe je het verschil ziet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+    ],
+    onder: "Het knieschot hoeft er meestal niet uit: via het luikje zie ik vaak al genoeg. Stuur foto's van de natte plek, het hout erboven en je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-17",
+  },
 };
