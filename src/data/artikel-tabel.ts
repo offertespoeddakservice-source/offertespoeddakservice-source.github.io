@@ -218,4 +218,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Kit niet zelf tussen het lood en de muur. Maak een foto van de natte plek binnen en van de muur boven de aanbouw, en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 17-12-2026: water uit je afzuigkap (611 vertoningen op plek 5,3, 16 kliks, 20 bezoeken, 1 tik). Feiten uit het artikel. Eerst de dienst dakdoorvoer (les 223). Geen bedragen.
+  "afzuigkap-lekt-bij-regen": {
+    kop: "Water uit je afzuigkap? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Er komt water uit de afzuigkap tijdens of na regen, ook als je niet hebt gekookt", b: "Regen die langs de pijp door het dak naar binnen loopt, omdat de kraag of de doorvoerpan niet meer dicht is", c: "Ik vervang de kraag of de doorvoerpan.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Vanaf de straat zie je dat de pijp op je dak geen kapje meer heeft, of het kapje staat scheef na een storm", b: "De regen valt recht in de pijp", c: "Mist het kapje of is de doorvoer op, dan plaats ik een nieuwe doorvoer die bij je pannen past.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Op zolder is het hout of de folie rond de pijp nat", b: "Het water komt van het dak, langs de buitenkant van de pijp", c: "Ik kijk op zolder waar het water langs de pijp loopt en daarna op het dak.", link: "lekkage bij een dakdoorvoer", href: "/kennisbank/lekkage-bij-dakdoorvoer/" },
+      { a: "Alleen water na het koken, vooral als het koud is, ook als het droog is geweest", b: "Condens in het kanaal over de koude zolder", c: "Dat los je niet op het dak op. Laat het kanaal nakijken door je installateur of keukenleverancier." },
+      { a: "Op zolder zit de slang van de afzuigkap los van de pijp door het dak", b: "Vochtige kooklucht blaast de zolder in en slaat neer tegen het koude dak", c: "Het kanaal en de aansluiting zijn werk voor je installateur of keukenleverancier.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Je afzuigkap heeft geen kanaal naar buiten, en toch komt er water uit of eromheen", b: "Het druppelt van hoger: een lek in het plafond erboven, een leiding of de badkamer", c: "Stuur een foto van het plafond, dan zeg ik eerlijk of het bij het dak hoort of bij een loodgieter." },
+      { a: "Het druppelt uit een rond ventiel in het plafond van de badkamer, de wc of de keuken", b: "Meestal de ventilatie van je huis: regen langs de pijp of condens in het kanaal", c: "Lees hoe je dat verschil ziet.", link: "nat plafond in de badkamer", href: "/kennisbank/lekkage-badkamer-plafond/" },
+    ],
+    onder: "Druppelt het bij de lampjes, laat de afzuigkap dan uit tot hij droog is. Stuur een foto van de pijp op je dak vanaf de straat en, als je erbij kunt, van het kanaal op zolder via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-17",
+  },
 };
