@@ -324,4 +324,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Kit niet zelf rond het raam, want kit op de verkeerde plek stuurt het water de verkeerde kant op. Maak bij de volgende bui een foto van de plek waar je het water als eerste ziet en, als het lukt, van het raam vanaf de straat, en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 18-12-2026: water uit je stopcontact bij regen (AI-overzichten 180 vertoningen en 0 kliks; Google 577 vertoningen op plek 8,6, 3 kliks). Eerst de groep uit, daarna per plek de klus.
+  "water-uit-stopcontact-bij-regen": {
+    kop: "Water uit je stopcontact? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Water uit een stopcontact of schakelaar op zolder of op de bovenste verdieping, na een bui", b: "Het water komt hoger binnen, bij de goot, de dakrand, het lood of een pan, en zakt langs de buis met de draden naar beneden", c: "Zet de groep uit. Ik zoek buiten, recht boven die muur, waar het binnenkomt.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Het is ook nat bovenin de muur, vlak onder de goot, of de goot loopt bij een bui over", b: "Een volle goot, of water dat achter de goot langs de muur naar binnen loopt", c: "Een goot die overloopt maak ik leeg, en een lekke naad in een zinken goot soldeer ik.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Je huis heeft een bakgoot in de rand van het dak", b: "Een lekke bakgoot, waarvan het water binnen in de muur zakt", c: "Stuur een foto van de dakrand vanaf de straat.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Het stopcontact zit in een aanbouw, uitbouw of garage met een plat dak", b: "Een lek bij de rand van het platte dak, bij de afvoer of waar het dak tegen de muur van het huis loopt", c: "Stuur een foto van het platte dak en de muur erboven.", link: "lekkage bij de aanbouw", href: "/kennisbank/lekkage-bij-aanbouw/" },
+      { a: "Het stopcontact zit beneden in een buitenmuur, zonder dak of goot vlak erboven", b: "Water door de gevel, langs een kozijn of via een buitenlamp", c: "Dat is geen werk voor een dakdekker. Zit er wel een dakje of luifel boven, lees dan verder.", link: "erker of luifel lekt", href: "/kennisbank/erker-lekt/" },
+      { a: "Het druppelt ook na dagen droog weer, of er zit een badkamer, toilet of keuken boven of naast die muur", b: "Eerder een waterleiding of afvoer dan het dak", c: "Bel dan een loodgieter.", link: "lekkage: dakdekker of loodgieter?", href: "/kennisbank/lekkage-dakdekker-of-loodgieter/" },
+      { a: "Het is nat in de meterkast, bij de groepenkast of langs de kabels", b: "Vaak het afdakje boven de voordeur, of water dat langs de kabels van buiten binnenkomt", c: "Raak niets aan met natte handen.", link: "water in je meterkast", href: "/kennisbank/lekkage-meterkast-bij-regen/" },
+    ],
+    onder: "Zet altijd eerst de groep uit en laat een installateur het stopcontact nakijken. Aan het stopcontact en de draden kom ik niet. Stuur een foto van de muur en van je dak of goot erboven vanaf de straat via WhatsApp, dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
