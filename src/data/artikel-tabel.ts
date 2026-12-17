@@ -371,4 +371,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf de nok op, dat is het hoogste en steilste stuk van je dak. Zet een emmer onder de druppel, kijk vanaf de overkant van de straat met de zoom van je telefoon naar de nok en stuur die foto via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: kunststof dakgoot lekt (645 vertoningen op plek 26, 2 kliks; AI-overzichten 99 vertoningen, 0 kliks). Gootlezers tikken het vaakst (les 305).
+  "kunststof-dakgoot-lekt": {
+    kop: "Lekt je kunststof goot? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een druppel die steeds onder dezelfde verbinding valt", b: "Het rubber in de verbinding is hard geworden, of de goot is bij kou een stukje uit de verbinding geschoven", c: "Ik vervang het verbindingsstuk.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het lekt bij een hoek of een gelijmde naad, vaak na een paar winters", b: "Een lijmnaad kan niet meebewegen en laat los, of er komt een scheurtje naast", c: "Ik vervang het hoekstuk of maak de verbinding opnieuw.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Aan het eind van de goot loopt het water over de zijkant naar beneden", b: "Het eindstuk is losgeschoten of gescheurd", c: "Ik vervang het eindstuk.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De goot loopt halverwege over, terwijl er geen blad in ligt", b: "Hij hangt door tussen de beugels, of er is een beugel gebroken", c: "Ik zet de goot weer op afschot en zet er waar nodig een beugel bij.", link: "dakgoot hangt door", href: "/kennisbank/dakgoot-hangt-door/" },
+      { a: "Het druppelt precies waar de regenpijp begint", b: "De uitloop naar de regenpijp", c: "Lees hoe je de uitloop, de bocht en de pijp uit elkaar houdt.", link: "dakgoot lekt bij de regenpijp", href: "/kennisbank/dakgoot-lekt-bij-regenpijp/" },
+      { a: "Het kunststof is over de hele lengte dof en hard, en breekt als je erop drukt", b: "De goot is op", c: "Dan zeg ik eerlijk dat een nieuwe goot slimmer is.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+    ],
+    onder: "Smeer geen kit op een verbinding en zet geen ladder tegen de goot, want koud kunststof breekt makkelijk. Maak tijdens een bui een foto of filmpje van de plek waar het druppelt en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
