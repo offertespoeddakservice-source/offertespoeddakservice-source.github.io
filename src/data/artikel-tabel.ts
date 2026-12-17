@@ -356,4 +356,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Schrijf op uit welke hoek de wind kwam en hoe hard het regende, en maak een foto van de natte plek, ook als het later weer droog is. Ga bij harde wind niet zelf het dak op. Stuur de foto via WhatsApp, dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: dak lekt bij de nok (430 vertoningen op plek 19, 4 kliks). Eerst de dienst nokvorsten (staat nog niet tussen de pagina's met vertoningen).
+  "lekkage-bij-de-nok": {
+    kop: "Nat bovenin, onder de nok? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Vanaf de straat zie je een nokvorst die scheef ligt, of er liggen brokjes specie in de goot", b: "Een losse nokvorst: de specie eronder is bros geworden", c: "Ik zet de vorst weer vast. Is de specie onder de hele nok op, dan zeg ik eerlijk dat de hele nok opnieuw slimmer is.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "De vorsten liggen netjes, maar het wordt nat bij harde wind", b: "Bij een droge nok kan de strook onder de vorsten gescheurd of los zijn", c: "Is die strook gescheurd, dan vervang ik hem.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Nat op het hoogste punt, terwijl de nok er goed uitziet", b: "Een kapotte of verschoven pan in de bovenste rij, vlak onder de vorsten", c: "Ik vervang de pan door een die past.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Het water loopt langs een pijp die vlak bij de nok door het dak gaat", b: "De kraag rond de pijp is gescheurd", c: "Stuur een foto van de pijp op je dak.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "De schoorsteen staat op of vlak naast de nok", b: "Het water komt langs het lood rond de schoorsteen binnen", c: "Ik zet het lood weer vast of vervang het.", link: "lood bij de schoorsteen repareren", href: "/diensten/lood-vervangen/" },
+      { a: "Druppels bovenin na een koude nacht, ook zonder regen", b: "Condens: warme, vochtige lucht uit je huis slaat neer onder de nok", c: "Dan helpt een reparatie aan de nok niet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+    ],
+    onder: "Ga niet zelf de nok op, dat is het hoogste en steilste stuk van je dak. Zet een emmer onder de druppel, kijk vanaf de overkant van de straat met de zoom van je telefoon naar de nok en stuur die foto via WhatsApp. Dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
