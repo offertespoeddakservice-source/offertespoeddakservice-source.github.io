@@ -431,4 +431,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet op een ladder staan om de bak zelf leeg te halen, want hij hangt vaak hoog onder de dakrand. Maak tijdens een bui vanaf de straat een foto of kort filmpje van de bak en de gevel eronder, en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: gedeelde dakgoot lekt (404 vertoningen op plek 22,6, 4 kliks; AI-overzichten 107 vertoningen, 2 kliks). Per plek op de grens de klus.
+  "gedeelde-dakgoot-lekt": {
+    kop: "Lekt de goot op de grens met de buren? Zo zie je waar het zit",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het druppelt op één plek rond de grens, ook nog als het gestopt is met regenen", b: "De naad of het koppelstuk op de grens", c: "Een zinken naad soldeer ik opnieuw, bij kunststof vervang ik het koppelstuk.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Op de grens zit zink aan kunststof vast, en daar lekt het", b: "Die twee zetten bij warmte en kou niet even veel uit, en de verbinding laat los", c: "Ik kijk of die verbinding opnieuw kan, of dat een ander overgangsstuk beter is.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Bij een flinke bui loopt de goot over, vaak boven de muur tussen de huizen", b: "De uitloop die jullie samen gebruiken zit vol blad", c: "Ik maak de goot rond de grens en de uitloop leeg.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Na een bui blijft er water staan op de grens", b: "De goot ligt daar niet meer op één lijn, bijvoorbeeld omdat één huis nieuwe beugels kreeg", c: "Ik hang de goot weer op afschot naar de regenpijp.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Binnen is het nat bovenin de muur, langs de muur met de buren", b: "Vaak een lekkende goot op de grens", c: "Lees hoe je dat uit elkaar houdt.", link: "lekkage langs de muur met de buren", href: "/kennisbank/lekkage-muur-buren/" },
+      { a: "De goot is bij jou en bij de buren even oud", b: "Dan is de hele lengte in één keer vaak handiger, met één nette verbinding op de grens", c: "Lees hoe dat gaat bij een rij huizen.", link: "nieuwe dakgoot aan een rijtjeshuis", href: "/kennisbank/dakgoot-vervangen-rijtjeshuis/" },
+    ],
+    onder: "Praat eerst met je buren, liefst met de foto erbij, en spreek vooraf af hoe jullie de kosten verdelen. Ik kijk naar beide kanten van de grens en zeg eerlijk aan wiens kant het lek zit. Maak vanaf de straat een foto waarop ook het stuk van de buren staat en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
