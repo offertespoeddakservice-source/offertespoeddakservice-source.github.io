@@ -446,4 +446,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Praat eerst met je buren, liefst met de foto erbij, en spreek vooraf af hoe jullie de kosten verdelen. Ik kijk naar beide kanten van de grens en zeg eerlijk aan wiens kant het lek zit. Maak vanaf de straat een foto waarop ook het stuk van de buren staat en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: dak fluit bij harde wind (tik op Bellen of WhatsApp; 375 vertoningen op plek 6,7, 6 kliks; AI-overzichten 109 vertoningen, 2 kliks). Wat onschuldig is en wat gemaakt moet worden.
+  "dak-fluit-bij-harde-wind": {
+    kop: "Fluit of giert het op zolder? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat hoor of zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Gefluit helemaal bovenin, over de lengte van het dak of op één plek", b: "Een kier onder de nok: de specie is verbrokkeld of een vorst ligt los", c: "Ik zet de vorst vast of smeer de vorsten opnieuw aan met dakmortel.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Op zolder zie je bij een pan daglicht of voel je tocht", b: "Een pan die niet goed in de sluiting ligt", c: "Ik leg de pan terug in de sluiting of vervang hem door een die past.", link: "dakreparatie", href: "/diensten/dakreparatie/" },
+      { a: "Het fluit bij een ventilatiepan of bij een pijp die bovenaan open is", b: "Wind die er schuin langs blaast, meestal geen probleem", c: "Zit er een kapje los of scheef op de pijp, dan zet ik dat vast of vervang ik het.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Gegier uit de schoorsteen, vooral als je hem niet meer gebruikt", b: "Een open schoorsteenkanaal, dat is op zich gewoon", c: "Zie je na een tijd vocht op de schoorsteen binnen, stuur dan een foto." },
+      { a: "Het fluit langs de rand van een dakraam", b: "Het raam sluit niet helemaal, of een rubber is uitgedroogd", c: "Het raam zelf is werk voor de leverancier of een glaszetter. De aansluiting op het dak doe ik.", link: "lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
+      { a: "Een zoemend of trillend geluid dicht bij één plek op zolder", b: "Een losse of gescheurde flap in de folie onder de pannen", c: "Lees wat je dan doet.", link: "dakfolie kapot", href: "/kennisbank/dakfolie-kapot/" },
+    ],
+    onder: "Gefluit uit een ventilatiepan of een open pijp hoeft niet weg. Laat het wel nakijken als je tocht of daglicht ziet, als het na een bui nat is of als het geluid er pas sinds een storm is. Ga bij wind niet het dak op. Stuur een foto via WhatsApp en schrijf erbij uit welke hoek de wind kwam, dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
