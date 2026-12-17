@@ -401,4 +401,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Gooi geen heet water of zout in de goot en hak het ijs niet los. Maak vanaf de straat een foto van de plek waar de pegels hangen, met de hele goot erop, en stuur die via WhatsApp. Na de vorst hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: dakgoot lekt bij de regenpijp (320 vertoningen, 5 kliks; AI-overzichten 96 vertoningen, 4 kliks). Uitloop, pijp of verstopping, elk met de eigen klus.
+  "dakgoot-lekt-bij-regenpijp": {
+    kop: "Lekt je goot bij de regenpijp? Zo zie je wat het is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een druppel net onder de goot, naast de pijp, ook nog een tijdje na de bui", b: "De uitloop in de goot lekt: bij kunststof de lijm of het rubber, bij zink de soldeernaad", c: "Een kunststof uitloop maak ik opnieuw of vervang ik, een zinken uitloop soldeer ik opnieuw in de goot.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Tijdens een flinke bui spuit het water langs de pijp naar buiten", b: "De pijp is een stukje gezakt, vaak door een losse beugel, en steekt niet ver genoeg meer in de uitloop", c: "Ik zet de pijp weer goed in de uitloop en maak de beugel vast.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Het water klotst bij een bui uit de goot rond de uitloop", b: "Blad en mos in de bocht onder de goot", c: "Ik maak de goot en de uitloop leeg.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Onderaan komt bijna niets uit de pijp, terwijl de goot vol staat", b: "Een verstopping in de pijp", c: "Lees hoe dat zit.", link: "verstopte regenpijp", href: "/kennisbank/verstopte-regenpijp-lekkende-dakgoot/" },
+      { a: "De goot loopt alleen bij een stortbui vlak bij de pijp over, en er is niets lek", b: "Eén uitloop kan het water van een groot dak niet bijhouden", c: "Dan kijken we samen of er een tweede uitloop met een eigen pijp bij kan.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het water komt verderop uit de pijp, bij een verbinding of een scheur", b: "De regenpijp zelf lekt", c: "Dan vervang ik dat stuk pijp.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+    ],
+    onder: "Smeer geen kit rond de uitloop en trek niet aan de pijp. Maak tijdens een bui een foto of filmpje van de plek waar het water naar buiten komt en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
