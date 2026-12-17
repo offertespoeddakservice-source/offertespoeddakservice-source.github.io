@@ -340,4 +340,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Zet altijd eerst de groep uit en laat een installateur het stopcontact nakijken. Aan het stopcontact en de draden kom ik niet. Stuur een foto van de muur en van je dak of goot erboven vanaf de straat via WhatsApp, dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: dak lekt bij harde wind (478 vertoningen, 7 kliks; AI-overzichten 76 vertoningen, 2 kliks). Voor de winterstormen. Per plek eerst de dienstpagina (les 223).
+  "dak-lekt-bij-harde-wind": {
+    kop: "Lekt het alleen bij harde wind? Zo zie je waar het meestal zit",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Nat bovenin, onder de nok, of brokjes specie in de goot", b: "De specie onder de nokvorsten is verweerd, of er ligt een vorst los", c: "Ik zet de vorsten weer vast.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Een natte plek midden in het dakvlak, vaak sinds een eerdere storm", b: "Een verschoven of gebroken pan", c: "Ik leg de pan terug of vervang hem door een die past.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Nat naast de schoorsteen of het dakraam, aan de kant waar de wind op stond", b: "Het lood sluit niet meer goed aan", c: "Ik zet het lood weer vast of vervang het.", link: "lood repareren of vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Nat langs de schuine zijkant van het dak, bij de kopgevel", b: "Losse gevelpannen of een losse windveer, op de plek waar het dak de meeste wind vangt", c: "Ik zet de windveer en de pannen langs de rand weer vast.", link: "windveer vervangen of vastzetten", href: "/diensten/windveer-vervangen/" },
+      { a: "Het lekt vlak bij de plek waar een antenne, schotel of kabel zit", b: "De mast gaat bij storm heen en weer en trekt een pan uit de sluiting of het lood rond de schoorsteen open", c: "Een oude antenne of schotel haal ik weg, en daarna maak ik het dak weer dicht.", link: "antenne of schotel weghalen", href: "/diensten/antenne-verwijderen/" },
+      { a: "Je hoort bij wind getik of geklapper boven je hoofd", b: "Er zit iets los: een pan die opwipt, een nokvorst, een strook lood of de windveer", c: "Lees hoe je vindt wat het is.", link: "dakpannen klapperen bij wind", href: "/kennisbank/dakpannen-klapperen-bij-wind/" },
+      { a: "Op een ouder dak komt het water direct op zolder", b: "Onder de pannen ligt geen goede waterkerende laag meer, of die is op plekken vergaan", c: "Stuur een foto van zolder en van je dak vanaf de straat." },
+    ],
+    onder: "Schrijf op uit welke hoek de wind kwam en hoe hard het regende, en maak een foto van de natte plek, ook als het later weer droog is. Ga bij harde wind niet zelf het dak op. Stuur de foto via WhatsApp, dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
