@@ -386,4 +386,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Smeer geen kit op een verbinding en zet geen ladder tegen de goot, want koud kunststof breekt makkelijk. Maak tijdens een bui een foto of filmpje van de plek waar het druppelt en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: ijspegels aan je dakgoot (409 vertoningen op plek 8,4, 4 kliks), voor de vorst. Per plek van de pegel de klus.
+  "ijspegels-aan-dakgoot": {
+    kop: "IJspegels aan je goot? Zo zie je wat ze zeggen",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Pegels over een flink stuk van de voorkant van de goot", b: "De goot of de uitloop naar de regenpijp zit vol blad, mos of naalden, en het water loopt over de rand", c: "Na de vorst maak ik de goot leeg en de uitloop vrij.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Steeds een pegel op één vaste plek midden in de goot", b: "De goot hangt daar door en er blijft water staan", c: "Ik zet de goot weer op afschot naar de regenpijp.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Een pegel precies onder een naad, een hoek of het eindstuk", b: "Daar lekt de goot: bij zink vaak een soldeernaad, bij kunststof een verbinding", c: "Een zinken naad soldeer ik op een droge dag, een kunststof verbinding vervang ik.", link: "dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Pegels rond de regenpijp, of ijs in de bocht onder de goot", b: "De afvoer is bevroren of verstopt", c: "Zie je na de dooi een scheur in de pijp, stuur dan een foto.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Een dikke rand ijs langs de hele goot, en daarna een natte plek laag op zolder", b: "Smeltwater van het dak bevriest bij de koude goot en loopt achter het ijs onder de onderste pannen door", c: "Laat het na de dooi nakijken.", link: "lekken bij vorst en dooi", href: "/kennisbank/dak-lekt-bij-sneeuw-of-vorst/" },
+      { a: "Grote pegels boven een voordeur, stoep of pad", b: "Ze kunnen bij dooi of een windstoot naar beneden vallen", c: "Zet er iets neer zodat niemand eronder loopt, en haal ze niet zelf weg vanaf een ladder." },
+    ],
+    onder: "Gooi geen heet water of zout in de goot en hak het ijs niet los. Maak vanaf de straat een foto van de plek waar de pegels hangen, met de hele goot erop, en stuur die via WhatsApp. Na de vorst hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
