@@ -416,4 +416,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Smeer geen kit rond de uitloop en trek niet aan de pijp. Maak tijdens een bui een foto of filmpje van de plek waar het water naar buiten komt en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: vergaarbak lekt (gaf een tik op Bellen of WhatsApp; 96 vertoningen op plek 19, 3 kliks). Per situatie de klus.
+  "vergaarbak-lekt": {
+    kop: "Loopt je vergaarbak over of lekt hij? Zo zie je wat het is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Bij een flinke bui loopt het water over de rand van de bak", b: "De opening naar de regenpijp zit dicht met blad, mos, zand of naalden", c: "Ik maak de bak leeg en de opening vrij, en kijk of de goot erboven ook vol zit.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Het druppelt onder de bak, ook als hij niet overloopt", b: "Een naad of de bodem van een zinken bak lekt", c: "Een lekke naad soldeer ik opnieuw.", link: "dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Het water loopt langs de buitenkant van de pijp naar beneden", b: "De pijp is uit de bak gezakt, of de bak hangt scheef door een losse beugel", c: "Ik zet de pijp weer goed en maak hem vast met beugels.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Een kunststof bak met een scheur, of een zinken bak die op is", b: "De bak moet vervangen worden", c: "Ik vervang hem, vaak samen met het stuk regenpijp eronder.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Na een vorstperiode lekt de bak op een plek die eerst droog bleef", b: "Water in de bak is bevroren en heeft een naad opengeduwd", c: "Lees ook wat vorst met je regenpijp doet.", link: "regenpijp kapot door vorst", href: "/kennisbank/regenpijp-kapot-door-vorst/" },
+      { a: "Binnen wordt het nat, bovenin de muur of langs een kozijn onder de bak", b: "Het water loopt steeds op dezelfde plek tegen de muur en trekt erin", c: "Zet er een bak of handdoek neer en stuur een foto. Komt het water uit een bakgoot, lees dan verder.", link: "bakgoot lekt", href: "/kennisbank/bakgoot-lekt/" },
+    ],
+    onder: "Ga niet op een ladder staan om de bak zelf leeg te halen, want hij hangt vaak hoog onder de dakrand. Maak tijdens een bui vanaf de straat een foto of kort filmpje van de bak en de gevel eronder, en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
