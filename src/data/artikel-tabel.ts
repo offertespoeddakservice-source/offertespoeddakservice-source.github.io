@@ -521,4 +521,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Twijfel je? Stuur me een foto van de natte plek en zet erbij wanneer het nat wordt: bij regen, bij wind of ook als het droog is. Vaak kan ik dan al zeggen of het bij mij hoort of bij een loodgieter. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 19-12-2026: daklekkage en je verzekering (1478 vertoningen op plek 31,4, 0 kliks; AI-overzichten 151 vertoningen, 0 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
+  "daklekkage-verzekering": {
+    kop: "Betaalt je verzekering het lek? Zo zit het meestal",
+    kolommen: ["Wat is er gebeurd?", "Hoe zit het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Bij een storm zijn pannen van je dak gewaaid, en daardoor regent het binnen", b: "Plotselinge schade: die valt bij de meeste opstalverzekeringen onder de dekking", c: "Maak foto's, schrijf de datum op en laat de open plek afdekken.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "Het lekt door een goot die al jaren vol zit, pannen die al lang poreus zijn of lood dat langzaam loskwam", b: "Slijtage of onderhoud: de reparatie van het dak valt dan meestal buiten de dekking. De schade binnen wordt soms nog wel vergoed", c: "Kijk in je polis, en laat het lek toch snel dichtmaken.", link: "daklekkage repareren", href: "/diensten/daklekkage/" },
+      { a: "Je tapijt, een kast of je bed is nat geworden", b: "Schade aan je spullen hoort bij je inboedelverzekering", c: "Gooi niets weg voordat je er foto's van hebt gemaakt." },
+      { a: "Je weet nog niet waar het water vandaan komt", b: "In veel opstalpolissen staan opsporingskosten, als de schade zelf onder de dekking valt", c: "Bewaar de rekening en de foto's.", link: "lek laten opsporen en dichtmaken", href: "/diensten/daklekkage/" },
+      { a: "Je huurt je huis", b: "Het dak is de zaak van je verhuurder", c: "Meld het lek eerst bij je verhuurder." },
+      { a: "Het lek zit bij de buren, maar de schade is bij jou", b: "De reparatie is voor wie dat stuk dak bezit. De schade binnen meld je bij je eigen verzekeraar", c: "Maak foto's en praat met je buren, zodat het lek snel gemaakt wordt." },
+    ],
+    onder: "Of en hoeveel je verzekeraar vergoedt, beslist die zelf. Wacht met dichtmaken niet op de verzekeraar: ik maak foto's van wat ik aantref en van de reparatie, met een korte omschrijving die je kunt meesturen. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-19",
+  },
 };
