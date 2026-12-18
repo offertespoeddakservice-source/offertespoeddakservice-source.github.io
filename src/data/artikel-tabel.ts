@@ -551,6 +551,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Poets de schimmel niet weg en schilder er niet overheen zolang je niet weet waar het vocht vandaan komt. Stuur via WhatsApp een foto van dichtbij en van een afstand, en zeg erbij of de plek na een bui natter wordt. Is het condens, dan zeg ik dat eerlijk.",
     bijgewerkt: "2026-12-19",
   },
+  // 19-12-2026: lekkage na dakwerk bij de buren (316 vertoningen op plek 17,3, 5 kliks; AI-overzichten 100 vertoningen, 4 kliks). Feiten uit het artikel. Per plek eerst de dienst (les 223). Geen bedragen.
+  "lekkage-na-dakwerk-buren": {
+    kop: "Lekt het sinds het werk bij de buren? Zo zie je waar het meestal zit",
+    kolommen: ["Wat zie je?", "Waar zit het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Nat op zolder vlak langs de muur met de buren, sinds zij nieuwe pannen kregen", b: "De overgang tussen de twee soorten pannen op de grens", c: "Laat je foto's aan de buren zien en vraag wie het werk deed.", link: "lekkage langs de muur met de buren", href: "/kennisbank/lekkage-muur-buren/" },
+      { a: "Nat onder de nok", b: "Waar de nieuwe nokvorsten van de buren op jouw oude nok aansluiten, of oude specie die bij het werk is losgeraakt", c: "Maak vanaf de overkant van de straat een foto van beide daken.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Een pan ligt scheef of is gebarsten, terwijl er aan jouw dak niet gewerkt is", b: "Er heeft iemand op gestaan", c: "Ik leg hem terug of vervang hem.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Water blijft staan in de goot op de grens, of loopt langs de muur", b: "De nieuwe verbinding met de goot van de buren lekt, of de twee stukken liggen niet op één lijn", c: "Dan kijk ik naar die verbinding.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De buren kregen zonnepanelen vlak bij de grens", b: "Een verschoven of gebroken pan, of een kabel onder de pannen", c: "Vraag eerst hun installateur om te komen kijken.", link: "lekkage bij zonnepanelen", href: "/kennisbank/lekkage-bij-zonnepanelen/" },
+      { a: "Hun dakdekker komt niet, of jullie twijfelen", b: "Dan helpt het als iemand anders kijkt", c: "Ik zoek waar het water binnenkomt en maak foto's met een korte omschrijving. Wie de rekening krijgt, spreken jullie samen af.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+    ],
+    onder: "Ga niet zelf het dak op, en ook niet op een steiger die er nog van de buren staat. Lekt het nu en kan het niet wachten, dan maak ik het eerst waterdicht. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-19",
+  },
   // 19-12-2026: daklekkage en je verzekering (1478 vertoningen op plek 31,4, 0 kliks; AI-overzichten 151 vertoningen, 0 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
   "daklekkage-verzekering": {
     kop: "Betaalt je verzekering het lek? Zo zit het meestal",
