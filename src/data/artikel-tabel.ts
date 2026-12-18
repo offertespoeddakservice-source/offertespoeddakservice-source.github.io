@@ -611,6 +611,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Bewaar de foto's, de offerte en de rekening van de eerste reparatie. Heb ik bij jou een lek gerepareerd en is het weer nat, bel of app me dan direct met een foto van de plek, dan kijk ik waar het water nu vandaan komt.",
     bijgewerkt: "2026-12-19",
   },
+  // 19-12-2026: marter onder je dakpannen (tik op Bellen of WhatsApp; 308 vertoningen op plek 21,1, 6 kliks; AI-overzichten 55 vertoningen, 6 kliks). Feiten uit het artikel. Vogelwering is standaard kunststof. Geen bedragen.
+  "marter-onder-dakpannen": {
+    kop: "Marter, muis of vogel onder je pannen? Zo zie je het",
+    kolommen: ["Wat merk je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "'s Nachts zwaar gestommel of geren boven je slaapkamer", b: "Vaak een steenmarter", c: "Bel eerst een bedrijf in plaagdierbeheersing of je gemeente. De steenmarter is beschermd, dus geen klem of gif." },
+      { a: "Fijn geknaag en geritsel", b: "Eerder muizen of ratten", c: "Ook dat is werk voor plaagdierbeheersing." },
+      { a: "Gekwetter vooral 's ochtends vroeg, vlak boven de goot", b: "Vaak vogels onder de onderste rij pannen", c: "Daar is kunststof vogelwering voor, buiten het broedseizoen.", link: "vogelwering onder de pannen", href: "/diensten/vogelwering/" },
+      { a: "Isolatie uit elkaar getrokken, of folie onder de pannen kapot", b: "Een marter maakt er een nest in", c: "Liggen de pannen goed, dan is kapotte folie meestal geen spoed. Isoleren doe ik niet.", link: "dakfolie kapot of vergaan", href: "/kennisbank/dakfolie-kapot/" },
+      { a: "Een pan of nokvorst ligt een stukje omhoog of scheef", b: "Opgeduwd toen de marter eronderdoor kroop", c: "Is de marter weg, dan leg ik de pan goed of vervang ik hem.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Bij harde wind komt er regen binnen op zolder", b: "Door de kier bij een opgeduwde pan of nokvorst", c: "Ik zet de nokvorst weer vast en leg de pannen goed.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+    ],
+    onder: "Maak de opening niet dicht terwijl de marter nog binnen zit, zeker niet in het voorjaar als er jongen kunnen zijn. Is hij weg, stuur dan een foto van je dak vanaf de straat en van de plek op zolder via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-19",
+  },
   // 19-12-2026: daklekkage en je verzekering (1478 vertoningen op plek 31,4, 0 kliks; AI-overzichten 151 vertoningen, 0 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
   "daklekkage-verzekering": {
     kop: "Betaalt je verzekering het lek? Zo zit het meestal",
