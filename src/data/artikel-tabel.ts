@@ -536,6 +536,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Schilder pas over de plek als het lek gemaakt is en het plafond helemaal droog is. Twijfel je, stuur dan een foto via WhatsApp en zet erbij wanneer de plek groter wordt. Dan zeg ik eerlijk of het van het dak komt. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 19-12-2026: schimmel op zolder (561 vertoningen op plek 10,7, 7 kliks, 12 bezoeken, 0 tikken; AI-overzichten 96 vertoningen, 3 kliks). Feiten uit het artikel. Isoleren doet Rens niet. Geen bedragen.
+  "schimmel-op-zolder": {
+    kop: "Schimmel op zolder: lek of condens? Zo zie je het",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Schimmel op één plek, met een bruine of gele rand, die na een bui donker of nat wordt", b: "Water van buiten: een lek, vaak recht boven die plek of iets hoger", c: "Ik zoek waar het water binnenkomt en maak het dicht.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "De schimmel zit naast de schoorsteen of rond een pijp door het dak, en wordt na regen natter", b: "Vaak het lood rond de schoorsteen of de kraag rond de pijp", c: "Dat maak ik dicht.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Fijne zwarte puntjes verspreid over een groot stuk dakbeschot, ook vochtig op droge dagen", b: "Meestal condens: vocht uit je huis dat tegen het koude dak neerslaat", c: "De oplossing ligt binnen, bij ventilatie en vocht. Isoleren doe ik niet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Schimmel in de hoeken van het dakraam, met druppels op het glas", b: "Vaak condens tegen de koude plek", c: "Wordt de wand onder het raam na een bui nat terwijl het glas droog is, dan is het eerder een lek.", link: "lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
+      { a: "Schimmel achter het knieschot, en na een bui een plas op de vloer", b: "Eerder een lek bij de onderste rij pannen of een volle goot", c: "Stuur een foto, dan kijk ik waar het binnenkomt.", link: "nat achter het knieschot", href: "/kennisbank/nat-achter-knieschot/" },
+      { a: "De schimmel komt terug nadat je hem hebt weggehaald", b: "Er blijft vocht komen", c: "Let op wanneer: na veel regen wijst het eerder naar een lek, in een koude, droge periode eerder naar condens." },
+    ],
+    onder: "Poets de schimmel niet weg en schilder er niet overheen zolang je niet weet waar het vocht vandaan komt. Stuur via WhatsApp een foto van dichtbij en van een afstand, en zeg erbij of de plek na een bui natter wordt. Is het condens, dan zeg ik dat eerlijk.",
+    bijgewerkt: "2026-12-19",
+  },
   // 19-12-2026: daklekkage en je verzekering (1478 vertoningen op plek 31,4, 0 kliks; AI-overzichten 151 vertoningen, 0 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
   "daklekkage-verzekering": {
     kop: "Betaalt je verzekering het lek? Zo zit het meestal",
