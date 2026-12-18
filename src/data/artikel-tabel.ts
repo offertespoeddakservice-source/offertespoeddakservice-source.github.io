@@ -581,6 +581,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op om een pan te lijmen, zeker niet als het nat is of waait. Stuur een foto van je dak vanaf de straat via WhatsApp, dan zeg ik eerlijk hoe snel het moet. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 19-12-2026: lekkage bij zonnepanelen (439 vertoningen op plek 18,1, 3 kliks; AI-overzichten 77 vertoningen, 3 kliks). Feiten uit het artikel; aan de panelen zelf werkt Rens niet (llms.txt). Geen bedragen.
+  "lekkage-bij-zonnepanelen": {
+    kop: "Lekt het sinds de zonnepanelen? Zo zie je waar het meestal zit",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een natte plek op zolder onder de panelen, of een stukje lager, sinds de panelen erop liggen", b: "Een pan bij een dakhaak ligt niet meer goed in de sluiting, of is bij het plaatsen gescheurd", c: "Zijn de panelen pas gelegd, meld het dan eerst bij je installateur. Anders leg ik de pan goed of vervang ik hem.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Het lekt vooral bij harde regen of regen met wind", b: "Het water loopt onder een pan bij een haak door", c: "Stuur een foto van je dak vanaf de straat en van de natte plek.", link: "dak lekt bij harde wind", href: "/kennisbank/dak-lekt-bij-harde-wind/" },
+      { a: "Nat op de plek waar de kabel van de panelen het huis in gaat", b: "De kabeldoorvoer door het dak is niet goed afgewerkt", c: "Daar kan een doorvoerpan komen die bij je pannen past.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Een gebroken pan tussen de panelen, nadat er iemand op het dak is geweest", b: "Er is op de pannen gelopen", c: "Die vervang ik. Moet er een paneel even los, dan bespreken we eerst samen hoe dat het beste kan.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Panelen op een plat dak, en het lekt", b: "Het frame of het gewicht heeft de dakbedekking beschadigd, de kabeldoorvoer lekt of er ligt blad bij de afvoer", c: "Stuur een foto vanuit een raam boven.", link: "platte daken repareren", href: "/diensten/platte-daken/" },
+      { a: "Een paneel zelf zit los of is kapot", b: "Dat hoort bij de installatie", c: "Bel daarvoor je installateur. Aan de panelen zelf werk ik niet." },
+    ],
+    onder: "Ga niet zelf het dak op: tussen de panelen is het glad en je stapt zo een pan kapot. Vang het water op, maak een foto van de natte plek en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-19",
+  },
   // 19-12-2026: daklekkage en je verzekering (1478 vertoningen op plek 31,4, 0 kliks; AI-overzichten 151 vertoningen, 0 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
   "daklekkage-verzekering": {
     kop: "Betaalt je verzekering het lek? Zo zit het meestal",
