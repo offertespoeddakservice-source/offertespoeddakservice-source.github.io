@@ -927,6 +927,10 @@ export const FAQ_ERBIJ_2: Record<string, Artikel["faq"]> = {
   "plafond-bolt-op-door-lekkage": [
     { v: `Wie kan ik in de regio Den Bosch bellen als mijn plafond opbolt door een lek?`, a: `Mij: Rens van Spoed Dak Service, dakdekker uit 's-Hertogenbosch. Ga niet onder de bolling staan, haal spullen weg en zet de groep in de meterkast uit als er een lamp of rookmelder in of vlak bij zit. Bel me dan, dag en nacht, op 06 10 18 53 57. Komt het water van het dak, dan zoek ik op het dak waar het binnenkomt en zorg ik eerst dat het droog blijft. Het plafond zelf herstel ik niet: dat doet daarna een stukadoor of klusbedrijf, als alles goed droog is. Ik kom in Den Bosch, Rosmalen, Vught en de rest van de regio. Stuur een foto van het plafond en van je dak vanaf de straat, dan hoor je vooraf wat het kost.` },
   ],
+  // 18-12-2026: vraag in het woord van de zoeker ('stadsuitloop plat dak lekt' plek 5, 1 klik uit 5 vertoningen; het woord stond nergens op de site). Alleen feiten uit het artikel.
+  "plat-dak-lekt-bij-afvoer": [
+    { v: `Mijn platte dak lekt bij de stadsuitloop. Wat is dat, en waar zit het lek dan meestal?`, a: `Met de stadsuitloop wordt meestal de uitloop bedoeld waar het water van je platte dak in verdwijnt: een buis met een platte rand die in de dakbedekking ligt en het water naar de regenpijp brengt. Lekt het daar, dan zit het meestal op dezelfde plekken als bij elke afvoer. De dakbedekking laat los rond de rand van de uitloop, zodat het water ernaast onder de bedekking door loopt. Of de uitloop zit half dicht met blad, mos, zand of grind, en dan blijft er na een bui een plas omheen staan. Ook kan een oude uitloop gescheurd zijn of losgeraakt van de buis. Haal het blad van het rooster als je er veilig bij kunt, prik niet met iets scherps in de afvoer en smeer er geen kit omheen. Stuur een foto van de uitloop en van de natte plek binnen via WhatsApp, dan zeg ik wat ik zie en hoor je vooraf wat het kost.` },
+  ],
 };
 
 // Artikelen en korte antwoorden uit artikelen-extra-3.ts (sinds 12-11-2026) erachter, zodat ze via artikelen-extra.ts in ARTIKELEN en KORT_ANTWOORD komen.
