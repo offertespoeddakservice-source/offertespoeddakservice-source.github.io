@@ -566,6 +566,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op, en ook niet op een steiger die er nog van de buren staat. Lekt het nu en kan het niet wachten, dan maak ik het eerst waterdicht. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 19-12-2026: dakpan lijmen of kitten (683 vertoningen op plek 19,6, 2 kliks). Eerlijke vergelijking (ISS-idee 4), feiten uit het artikel. Eerst de dienst dakpannen (673 vertoningen op plek 66, 0 kliks). Geen bedragen.
+  "dakpan-lijmen-of-kitten": {
+    kop: "Lijmen, kitten of een nieuwe pan? Zo zie je wat je pan nodig heeft",
+    kolommen: ["Wat is er met je pan?", "Lijmen of kitten?", "Wat werkt wel?"],
+    rijen: [
+      { a: "Een barst of een afgebroken hoek, en het lekt binnen", b: "Houdt zelden lang: na een paar maanden laat het los", c: "Een nieuwe pan die past bij de pannen eromheen.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een barst, maar het is binnen nog droog", b: "Bij vorst duwt ijs de barst verder open, ook onder een laagje kit", c: "Laat hem niet te lang zitten. Stuur een foto vanaf de straat.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Het lekt nu, en de pan kan pas later vervangen worden", b: "Tape of kit kan een paar dagen of weken het ergste water tegenhouden", c: "Zie het als een emmer onder de druppel: het koopt tijd, meer niet.", link: "daklek tijdelijk dichten", href: "/kennisbank/daklek-tijdelijk-dichten/" },
+      { a: "De pan is gebarsten door vorst, een tak of iemand die erop stond", b: "Een gelijmde pan blijft zwak en breekt vaak net naast de naad", c: "Neemt je dak op meer plekken water op, dan kijk ik verder dan die ene pan.", link: "poreuze dakpannen", href: "/kennisbank/poreuze-dakpannen/" },
+      { a: "Er zit al kit of schuim op je dak van een eerdere reparatie", b: "Kit tussen de pannen houdt vocht vast, en dan worden de latten eronder sneller zacht", c: "Ik haal het weg waar het in de weg zit.", link: "dak lekt na een reparatie", href: "/kennisbank/dak-lekt-na-reparatie/" },
+      { a: "Je oude model pan is niet meer te krijgen", b: "Lijmen maakt de oude pan niet sterker", c: "Ik zoek een oplossing, bijvoorbeeld een pan van een plek die je niet ziet.", link: "welke dakpan heb ik", href: "/kennisbank/welke-dakpan-heb-ik/" },
+    ],
+    onder: "Ga niet zelf het dak op om een pan te lijmen, zeker niet als het nat is of waait. Stuur een foto van je dak vanaf de straat via WhatsApp, dan zeg ik eerlijk hoe snel het moet. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-19",
+  },
   // 19-12-2026: daklekkage en je verzekering (1478 vertoningen op plek 31,4, 0 kliks; AI-overzichten 151 vertoningen, 0 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
   "daklekkage-verzekering": {
     kop: "Betaalt je verzekering het lek? Zo zit het meestal",
