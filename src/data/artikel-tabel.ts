@@ -461,4 +461,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Gefluit uit een ventilatiepan of een open pijp hoeft niet weg. Laat het wel nakijken als je tocht of daglicht ziet, als het na een bui nat is of als het geluid er pas sinds een storm is. Ga bij wind niet het dak op. Stuur een foto via WhatsApp en schrijf erbij uit welke hoek de wind kwam, dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: dakgoot zelf schoonmaken (1378 vertoningen op plek 45, 6 kliks). Eerlijke keuze zelf of laten doen (ISS-idee 4), de tweede groep naar de dienst dakgoot schoonmaken (4029 vertoningen op plek 79, 0 kliks).
+  "dakgoot-zelf-schoonmaken": {
+    kop: "Zelf doen of laten doen? Zo zie je wat bij jouw goot past",
+    kolommen: ["Hoe zit jouw goot?", "Zelf of laten doen?", "Waarom"],
+    rijen: [
+      { a: "Een lage goot aan een schuur, garage, berging of aanbouw", b: "Vaak prima zelf, met een trap of een korte ladder", c: "Begin bij de uitloop naar de regenpijp en duw niets de pijp in." },
+      { a: "Een goot op de eerste verdieping of hoger", b: "Liever laten doen", c: "Een val van een paar meter loopt al gauw slecht af.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "De ladder moet op een schuin pad, in de border of tussen de struiken staan", b: "Liever laten doen", c: "Een ladder die niet stevig staat, schuift het makkelijkst weg.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Je hebt een bakgoot in de rand van het dak, of een kilgoot", b: "Laten doen", c: "Een fout loopt daar niet langs de gevel, maar naar binnen.", link: "bakgoot lekt", href: "/kennisbank/bakgoot-lekt/" },
+      { a: "Het regent, waait of vriest, of het wordt al donker", b: "Niet doen, ook niet bij een lage goot", c: "Natte bladeren op een sport zijn glad." },
+      { a: "Na het leegmaken blijft er halverwege de goot een plas staan", b: "Leegmaken alleen is niet genoeg", c: "De goot hangt niet meer goed op afschot.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+    ],
+    onder: "Laat je het doen, dan kijk ik terwijl ik boven ben ook naar de pannen, het lood en de goot zelf, en je hoort eerlijk wat ik zie. Stuur een foto van je huis vanaf de straat via WhatsApp, dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
