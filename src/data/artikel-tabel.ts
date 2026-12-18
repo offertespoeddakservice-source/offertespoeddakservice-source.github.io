@@ -596,6 +596,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op: tussen de panelen is het glad en je stapt zo een pan kapot. Vang het water op, maak een foto van de natte plek en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 19-12-2026: dak lekt nog na de reparatie (12 bezoeken in 28 dagen; AI-overzichten 60 vertoningen, 4 kliks). Feiten uit het artikel. Geen bedragen.
+  "dak-lekt-na-reparatie": {
+    kop: "Lekt het nog na de reparatie? Zo zie je wat het is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "De vlek blijft donker, maar wordt na een droge week kleiner of lichter", b: "Restvocht dat nog opdroogt, geen nieuw water", c: "Teken de rand af met potlood en kijk na de volgende bui.", link: "plafond laten drogen na een lekkage", href: "/kennisbank/plafond-drogen-na-lekkage/" },
+      { a: "De vlek wordt na een bui groter of natter", b: "Er komt nog water bij: een tweede lek, of het echte lek zit hoger of opzij", c: "Dan moet er opnieuw gezocht worden waar het water binnenkomt.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Het lekt nog bij de schoorsteen, terwijl daar al gewerkt is", b: "Het lood kan aan meer dan één kant lekken", c: "Laat alle kanten van het lood nakijken.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Het lekt alleen bij harde wind uit één richting, of alleen bij een stortbui", b: "Een plek die bij gewone regen droog blijft", c: "Schrijf op bij wat voor weer het lekt.", link: "dak lekt bij harde wind", href: "/kennisbank/dak-lekt-bij-harde-wind/" },
+      { a: "Druppels op koude ochtenden, ook na dagen droog weer, verspreid over de folie of het hout", b: "Vaak condens, geen lek", c: "Dan helpt een reparatie op het dak niet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "De reparatie is pas gedaan", b: "Wie hem deed, weet wat hij heeft gedaan en waar hij heeft gezocht", c: "Bel of app eerst die dakdekker, met foto's en de datum. Komen jullie er niet uit, dan kan ik als tweede kijken." },
+    ],
+    onder: "Bewaar de foto's, de offerte en de rekening van de eerste reparatie. Heb ik bij jou een lek gerepareerd en is het weer nat, bel of app me dan direct met een foto van de plek, dan kijk ik waar het water nu vandaan komt.",
+    bijgewerkt: "2026-12-19",
+  },
   // 19-12-2026: daklekkage en je verzekering (1478 vertoningen op plek 31,4, 0 kliks; AI-overzichten 151 vertoningen, 0 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
   "daklekkage-verzekering": {
     kop: "Betaalt je verzekering het lek? Zo zit het meestal",
