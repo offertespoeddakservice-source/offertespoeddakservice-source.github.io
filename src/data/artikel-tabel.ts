@@ -476,4 +476,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Laat je het doen, dan kijk ik terwijl ik boven ben ook naar de pannen, het lood en de goot zelf, en je hoort eerlijk wat ik zie. Stuur een foto van je huis vanaf de straat via WhatsApp, dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: hoe lang gaat een dakgoot mee ('hoe lang gaat een zinken dakgoot mee' 220 vertoningen op plek 41,9, 0 kliks). Eerlijke vergelijking repareren of vervangen (ISS-idee 4).
+  "hoe-lang-gaat-een-dakgoot-mee": {
+    kop: "Repareren of een nieuwe goot? Zo zie je wat je goot nodig heeft",
+    kolommen: ["Wat zie je?", "Wat betekent het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "De goot lekt op één naad, één hoek of bij de uitloop, en de rest is nog goed", b: "Repareren is meestal de slimste keus", c: "Ik herstel die ene plek.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De goot hangt door, omdat een beugel los of krom is", b: "Een nieuwe goot is niet nodig", c: "Ik hang hem weer op afschot. Daar kun je vaak nog jaren mee vooruit.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Een zinken goot met witte of grijze vlekken en kleine putjes in de bodem, en naden die steeds opnieuw lekken", b: "Het zink raakt op", c: "Lekt hij op meer plekken tegelijk, dan zeg ik eerlijk dat een nieuwe goot slimmer is.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Een kunststof goot die dof en hard is, met haarscheurtjes bij de hoeken en verbindingen", b: "Het kunststof raakt op", c: "Breekt het als je erop drukt, dan houdt een reparatie het meestal niet lang.", link: "kunststof dakgoot lekt", href: "/kennisbank/kunststof-dakgoot-lekt/" },
+      { a: "Het hout achter of onder de goot is zacht geworden", b: "Dat moet eerst hersteld worden", c: "Anders houdt ook een nieuwe goot het niet lang." },
+      { a: "Je huis is een monument, of staat in een beschermd stadsgezicht", b: "Je mag niet zomaar een ander materiaal kiezen", c: "Vraag het eerst na bij de gemeente." },
+    ],
+    onder: "Een vaste leeftijd is er niet: een goot waar elk jaar weken water en blad in blijft staan, slijt daar eerder dan de rest. Stuur een foto van je goot vanaf de straat via WhatsApp, dan zeg ik eerlijk of repareren nog loont, en je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
