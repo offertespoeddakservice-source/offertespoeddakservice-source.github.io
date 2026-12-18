@@ -521,6 +521,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Twijfel je? Stuur me een foto van de natte plek en zet erbij wanneer het nat wordt: bij regen, bij wind of ook als het droog is. Vaak kan ik dan al zeggen of het bij mij hoort of bij een loodgieter. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 19-12-2026: vochtplek in het plafond (387 vertoningen op plek 17, 4 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
+  "vochtplek-plafond": {
+    kop: "Vochtplek in je plafond: dak, leiding of condens? Zo zie je het",
+    kolommen: ["Wat zie je?", "Waar komt het meestal vandaan?", "Wat doe je nu?"],
+    rijen: [
+      { a: "De plek zit op de bovenste verdieping of op zolder, en wordt groter na regen", b: "Het dak", c: "Stuur een foto, dan zoek ik waar het water binnenkomt.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "De plek zit onder de schoorsteen, bij een dakraam of onder de nok", b: "Vaak de aansluiting van de schoorsteen of het dakraam op het dak, of de nok", c: "Dat is dakwerk.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "De plek wordt ook groter als het al dagen droog is, en zit onder een badkamer, toilet of keuken", b: "Een leiding", c: "Bel een loodgieter. Lekt het flink, draai dan de hoofdkraan dicht." },
+      { a: "Een vochtige waas of zwarte puntjes in de hoeken van het badkamerplafond", b: "Condens van het douchen", c: "Ventileren helpt dan meer dan een dakdekker.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "De plek zit in het plafond van je aanbouw", b: "Vaak de plek waar het platte dak tegen de muur van je huis zit", c: "Stuur een foto vanuit een raam boven.", link: "platte daken repareren", href: "/diensten/platte-daken/" },
+      { a: "Je woont in een rijtjeshuis en de buren zien ook iets", b: "Een goot, schoorsteen of plat dak dat over meerdere huizen doorloopt", c: "Zit het lek aan hun kant, dan moet het daar gemaakt worden." },
+    ],
+    onder: "Schilder pas over de plek als het lek gemaakt is en het plafond helemaal droog is. Twijfel je, stuur dan een foto via WhatsApp en zet erbij wanneer de plek groter wordt. Dan zeg ik eerlijk of het van het dak komt. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-19",
+  },
   // 19-12-2026: daklekkage en je verzekering (1478 vertoningen op plek 31,4, 0 kliks; AI-overzichten 151 vertoningen, 0 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
   "daklekkage-verzekering": {
     kop: "Betaalt je verzekering het lek? Zo zit het meestal",
