@@ -506,4 +506,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op, zeker niet als het waait. Een foto van je dak vanaf de straat zegt mij vaak al genoeg. Gaat het om een groter stuk dak, dan bespreek ik eerst met je wat zin heeft, en je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 19-12-2026: dakdekker of loodgieter (214 vertoningen op plek 16,5, 3 kliks; AI-overzichten 42 vertoningen, 2 kliks). Feiten uit het artikel. Per situatie eerst de dienst (les 223). Geen bedragen.
+  "lekkage-dakdekker-of-loodgieter": {
+    kop: "Dakdekker of loodgieter? Zo zie je wie je belt",
+    kolommen: ["Wat zie je?", "Waar komt het meestal vandaan?", "Wie bel je?"],
+    rijen: [
+      { a: "Het wordt alleen nat tijdens of vlak na een bui, of bij harde wind met regen", b: "Van buiten: het dak, de goot of een regenpijp", c: "Een dakdekker. Ik zoek waar het water binnenkomt.", link: "daklekkage repareren", href: "/diensten/daklekkage/" },
+      { a: "Nat naast de schoorsteen, rond een dakraam of rond een pijp die door het dak gaat", b: "De aansluiting op het dak, zoals het lood of de kraag rond de pijp", c: "Een dakdekker.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Nat bovenin een buitenmuur, vlak onder het plafond", b: "Vaak de dakgoot erboven", c: "Een dakdekker.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het wordt natter als er iemand doucht, in bad gaat of de wc doortrekt", b: "Een afvoer of leiding in huis", c: "Een loodgieter." },
+      { a: "Je watermeter draait terwijl alle kranen dicht zijn, of de druk van je cv-ketel zakt steeds", b: "Een lekkende waterleiding of cv-leiding", c: "Een loodgieter of je installateur." },
+      { a: "Druppels op zolder op koude, droge ochtenden, verspreid over de folie of het hout", b: "Vaak condens", c: "Geen van beiden: ventileren helpt dan meer.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+    ],
+    onder: "Twijfel je? Stuur me een foto van de natte plek en zet erbij wanneer het nat wordt: bij regen, bij wind of ook als het droog is. Vaak kan ik dan al zeggen of het bij mij hoort of bij een loodgieter. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-19",
+  },
 };
