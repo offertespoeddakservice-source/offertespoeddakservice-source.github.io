@@ -491,4 +491,19 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Een vaste leeftijd is er niet: een goot waar elk jaar weken water en blad in blijft staan, slijt daar eerder dan de rest. Stuur een foto van je goot vanaf de straat via WhatsApp, dan zeg ik eerlijk of repareren nog loont, en je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 18-12-2026: dakpannen vastzetten tegen storm (539 vertoningen op plek 23,3, 2 kliks), voor de winterstormen. Eerst de dienst dakpannen (657 vertoningen op plek 66, 0 kliks).
+  "dakpannen-vastzetten-tegen-storm": {
+    kop: "Waar waaien je pannen het eerst los? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Na een storm ligt er een pan scheef of mist er een, langs de zijkant van het dak", b: "Daar trekt de wind om de hoek, en de pan lag los op de latten", c: "Ik leg de pan terug en kijk of er een stormhaak bij moet.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een pan in de onderste rij, vlak boven de goot, is verschoven", b: "Daar kan de wind onder de pannen komen", c: "Ik leg hem terug en zet hem vast.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Pannen rond een dakraam, een schoorsteen of zonnepanelen liggen scheef", b: "Daar wordt de rij onderbroken", c: "Ik leg ze terug en zet ze vast waar dat zin heeft.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Bij elke storm waait er wel ergens een pan los, of je hoort getik en geratel boven je zolder", b: "Er liggen pannen los op de latten", c: "Op een ouder dak zonder haken laat je in elk geval de zijkanten, de onderste rij en de pannen rond een dakraam vastzetten.", link: "dakpannen klapperen bij wind", href: "/kennisbank/dakpannen-klapperen-bij-wind/" },
+      { a: "Een nokvorst bovenop het dak ligt los", b: "Voor de nok gaat vastzetten anders dan met een stormhaak", c: "Lees hoe ik de nok weer vastzet.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Je wilt een losse pan zelf vastzetten met kit of schuim", b: "Dan zit hij muurvast", c: "Bij een volgende reparatie breken de pannen eromheen als hij eruit moet. Laat het liever doen." },
+    ],
+    onder: "Ga niet zelf het dak op, zeker niet als het waait. Een foto van je dak vanaf de straat zegt mij vaak al genoeg. Gaat het om een groter stuk dak, dan bespreek ik eerst met je wat zin heeft, en je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-18",
+  },
 };
