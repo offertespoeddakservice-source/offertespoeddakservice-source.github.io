@@ -788,4 +788,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op: een verweerde pan breekt makkelijk onder je voet, en bij vorst is het dak glad. Spuit oude pannen niet schoon met een hogedrukreiniger en kit geen gescheurde pan. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: dakgoot schoonmaken, huurder of verhuurder (411 vertoningen op plek 29, 3 kliks; AI-overzichten 91 vertoningen, 1 klik). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
+  "dakgoot-schoonmaken-huurder-of-verhuurder": {
+    kop: "Huurder of verhuurder? Zo zit het met je goot meestal",
+    kolommen: ["Wat is er?", "Hoe zit het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een lage goot aan een berging of overkapping, waar je vanaf de grond of een trapje bij kunt", b: "Vaak een klus voor de huurder", c: "Maak hem zelf leeg, als dat veilig kan.", link: "dakgoot zelf schoonmaken", href: "/kennisbank/dakgoot-zelf-schoonmaken/" },
+      { a: "Een dakgoot op hoogte, waar een lange ladder of een steiger voor nodig is", b: "Meestal de zaak van de verhuurder", c: "Meld het met een foto en de datum, en bewaar dat bericht.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "De goot lekt, hangt door of zit los", b: "Repareren is in de regel de zaak van de eigenaar", c: "Meld het bij je verhuurder, met een foto.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Je huurt van een woningcorporatie", b: "Op hun website staat vaak precies wie wat doet", c: "Kijk daar bij onderhoud of reparaties." },
+      { a: "De goot loopt over en het wordt binnen of tegen de muur nat", b: "Dan is het geen klein klusje meer", c: "Zeg dat er duidelijk bij als je het meldt.", link: "lekkage in een huurhuis", href: "/kennisbank/lekkage-huurhuis/" },
+      { a: "Je verhuurder reageert niet", b: "Stuur nog een bericht met foto's en de datum", c: "Kijk bij het Juridisch Loket of de Huurcommissie. Laat je het zelf doen, spreek dan eerst af wie betaalt." },
+      { a: "Je bent zelf de verhuurder", b: "Je hoeft er niet bij te zijn", c: "Ik spreek een moment af met je huurder." },
+    ],
+    onder: "Wat er bij jou precies geldt, staat in je huurcontract. Zie ik bij het schoonmaken dat de goot lekt of los hangt, dan maak ik er een foto van, zodat je het aan je verhuurder kunt laten zien. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-20",
+  },
 };
