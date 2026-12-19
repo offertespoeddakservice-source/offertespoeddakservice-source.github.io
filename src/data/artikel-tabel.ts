@@ -723,4 +723,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Een prijs per meter noem ik niet: je hoort vooraf één vaste prijs voor de hele klus, en de troep gaat mee. Stuur een foto van je goot vanaf de straat via WhatsApp.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: gedeelde schoorsteen (848 vertoningen op plek 39, 5 kliks; AI-overzichten 91 vertoningen). Feiten uit het artikel. Zonder kap of afdekplaat als klus (niet bevestigd), aan de stenen werkt Rens niet. Eerst de dienst (les 223). Geen bedragen.
+  "lekkage-gedeelde-schoorsteen": {
+    kop: "Lekt de schoorsteen die je deelt? Zo zie je aan welke kant het zit",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Bij jou nat, bij de buren op zolder droog", b: "Vaak het lood of de pannen aan jouw kant", c: "Ik zet het lood weer vast of vervang het, en leg de pannen goed.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Bij jullie allebei nat rond de schoorsteen", b: "Vaak bovenin, bij de kop van de schoorsteen, die van jullie samen is", c: "Laat de hele schoorsteen in één keer bekijken en spreek vooraf af hoe jullie de kosten verdelen." },
+      { a: "Het lekt vooral bij wind uit één richting", b: "Vaak aan de kant waar die wind op staat, ook als dat de kant van de buren is", c: "Vraag je buren of ik ook hun kant mag bekijken." },
+      { a: "Een van de twee daken is ooit vernieuwd", b: "Het nieuwe lood sluit midden op de schoorsteen niet altijd goed aan op het oude", c: "Ik zet het lood op de grens weer vast of vervang het.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Een van jullie stookt niet meer, en dat kanaal staat bovenin open", b: "De regen valt in het kanaal en trekt in de stenen, ook naar het huis ernaast", c: "Stuur een foto van de bovenkant van de schoorsteen vanaf de straat." },
+      { a: "Een pan naast de schoorsteen ligt scheef", b: "Het water loopt onder die pan door", c: "Ik leg hem recht.", link: "dakreparatie", href: "/diensten/dakreparatie/" },
+      { a: "Scheuren in het metselwerk", b: "De stenen zelf", c: "Daarvoor heb je een metselaar nodig." },
+      { a: "Je huurt je huis", b: "Het dak is de zaak van je verhuurder", c: "Meld het lek bij je verhuurder." },
+    ],
+    onder: "Spreek vooraf met de buren af hoe jullie het verdelen. Ik maak foto's van wat ik zie, zodat jullie allebei weten waar het om gaat. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-20",
+  },
 };
