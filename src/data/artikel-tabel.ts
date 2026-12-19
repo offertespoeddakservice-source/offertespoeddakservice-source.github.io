@@ -690,4 +690,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Kijk na een bui op zolder aan welke kant van de schoorsteen het nat is, en maak een foto van de schoorsteen vanaf de straat. Stuur ze via WhatsApp, dan zeg ik wat ik zie. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: losse nokvorsten (226 vertoningen op plek 21,5). De dienstpagina nokvorsten staat niet in de paginalijst van Search Console; de nokvragen gaan naar de uitleg. Per rij eerst de nokdienst (les 223). Feiten uit het artikel. Geen bedragen.
+  "nokvorsten-los": {
+    kop: "Wat zie je aan je nok? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Brokjes specie in de goot of op de stoep onder je dak", b: "De specie onder de vorsten brokkelt af, en de vorsten liggen er bijna los op", c: "Ik zet de vorsten opnieuw vast met dakmortel.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Een vorst ligt scheef, of er zit een kier tussen twee vorsten", b: "Een losse vorst, die bij een storm kan wegwaaien", c: "Laat hem vastzetten voordat de volgende storm komt.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Er ligt een vorst op straat of in de tuin", b: "Spoed: het hoogste punt van je dak ligt open", c: "Bel of app me meteen met een foto. Ga niet zelf het dak op.", link: "wat je nu zelf doet", href: "/spoed/" },
+      { a: "Je nok ligt droog, zonder specie, en één vorst ligt scheef", b: "Een klem is gebroken of losgeschoten", c: "Vaak is die ene vorst terugleggen en vastzetten genoeg.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Over de hele nok is de specie op", b: "Elk jaar een paar vorsten vastzetten houdt het niet lang", c: "Dan is de hele nok in één keer opnieuw slimmer.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Een vorst is gebroken", b: "Een kapotte vorst", c: "Ik vervang hem door een passende.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Er is bij een storm een vorst van je dak gewaaid", b: "Stormschade valt vaak onder je opstalverzekering, een vorst die al lang los lag soms niet", c: "Maak foto's en kijk in de voorwaarden van je verzekeraar.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+    ],
+    onder: "Ga niet zelf de nok op: het is het hoogste en steilste stuk van je dak. Kijk vanaf de straat, maak een foto met de zoom van je telefoon en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-20",
+  },
 };
