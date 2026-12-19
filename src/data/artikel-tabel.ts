@@ -658,4 +658,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op, tijdens en vlak na een storm al helemaal niet. Maak foto's voor je verzekering, binnen en vanaf de straat. Ik lever foto's en een korte omschrijving van wat ik aantref en herstel. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: dakgoot los of losgewaaid (328 vertoningen op plek 39,7, 3 kliks), voor het stormseizoen. Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
+  "dakgoot-losgeraakt": {
+    kop: "Hangt je goot los? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Na een storm hangt een stuk goot half los boven de stoep, de oprit of je terras", b: "Spoed: bij harde wind kan een los stuk verder losscheuren", c: "Blijf eronder weg, trek er niet aan en bel of app me met een foto. Eerst maak ik het veilig.", link: "wat je nu zelf doet", href: "/spoed/" },
+      { a: "De goot staat schuin van de muur af, of er steekt een beugel omhoog", b: "Een beugel is verbogen of afgebroken", c: "Is het hout nog stevig, dan zet ik nieuwe beugels en hang ik de goot weer op afschot naar de regenpijp.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Een stuk goot is gescheurd of geknikt, door een tak of een ladder", b: "Dat stuk is kapot", c: "Ik vervang dat stuk.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De goot zakte eerst een stukje en liet bij de storm los", b: "Het hout waar de beugels in zitten, kan zacht zijn geworden", c: "Dan hoor je dat eerst, want dan moet dat hout gemaakt worden." },
+      { a: "De goot zat vol nat blad, zand of ijs", b: "Het gewicht trok de beugels langzaam scheef", c: "Lees wat een volle goot nog meer doet.", link: "dakgoot loopt over", href: "/kennisbank/dakgoot-loopt-over/" },
+      { a: "De goot hangt over een groot stuk in het midden lager, en daar blijft na een bui water staan", b: "Vaak in de loop van de jaren doorgezakt, niet ineens losgeraakt", c: "Lees hoe dat zit.", link: "dakgoot hangt door", href: "/kennisbank/dakgoot-hangt-door/" },
+      { a: "De uitloop is uit de regenpijp geschoten", b: "Dat gebeurt vaak als de goot losraakt", c: "Bij de volgende bui loopt het water langs je muur. Stuur een foto.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+    ],
+    onder: "Ga niet op een ladder staan om de goot terug te duwen of vast te binden, en zet hem niet zelf vast met een paar extra schroeven. Maak vanaf een veilige plek een foto en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-20",
+  },
 };
