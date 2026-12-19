@@ -249,8 +249,9 @@ export const DIENSTEN: Dienst[] = [
     // 27-11-2026 ronde 3: titel zonder 'regio Den Bosch', zodat /werkgebied/den-bosch/dakreparatie/ op 'dakreparatie den bosch' kan ranken (156 vertoningen op plek 82). Bij daklekkage ging 'daklekkage den bosch' na zo'n titel (16-11) van plek 86 naar 57. 'Spoed dakreparatie' blijft vooraan.
     metaTitle: "Spoed dakreparatie: pannen, nok en lood | Spoed Dak Service",
     // 05-12-2026 ronde 3: omschrijving zonder 'regio Den Bosch', zodat /werkgebied/den-bosch/dakreparatie/ op 'dakreparatie den bosch' kan ranken (plek 79), net als de titel sinds 27-11. 'Dakreparatie met spoed' vooraan ('dakreparatie spoed' plek 17,3).
+    // 20-12-2026: omschrijving korter dan 155 tekens (live-controle 20-12: 188 tekens, Google kapt af). 'Dakreparatie met spoed' blijft vooraan, zonder bedrag en zonder 'regio Den Bosch'.
     metaDescription:
-      "Dakreparatie met spoed: een losse of kapotte pan, lood dat loslaat of een scheve nokvorst. Eerst maak ik het dicht, daarna herstel ik het netjes. Stuur een foto, je hoort vooraf de prijs.",
+      "Dakreparatie met spoed: een kapotte pan, los lood of een losse nokvorst. Eerst dicht, daarna netjes hersteld. Stuur een foto, je hoort vooraf de prijs.",
     icoon: "🧰",
     // 09-12-2026 ronde 4: vaste fotolijst, precies de drie foto's die hier nu via de soort pannen staan, zodat ze ook in de gegevens voor Google staan (ook op dakreparatie per plaats). Zichtbaar verandert er niets.
     fotos: ["31e323", "f9152c", "9edf07"].map((code) => FOTOS.find((f) => f.bestand.includes(code))?.bestand).filter((b): b is string => !!b),
@@ -1301,8 +1302,9 @@ export const DIENSTEN: Dienst[] = [
     // 09-12-2026 ronde 2: titel zonder 'Den Bosch' (die plaats is voor de pagina's over Den Bosch, net als de omschrijvingen op 30-11 en 06-12) en zonder '&'. Titel nooit eerder aangepast. Kop, omschrijving, vragen en tekst blijven.
     metaTitle: "Vogelwering onder pannen en zonnepanelen | Spoed Dak Service",
     // 05-12-2026 ronde 3: omschrijving gelijk aan de inleiding van 29-11 (standaard kunststof, het liefst buiten het broedseizoen), zonder de stellige zin 'Voorkomt schade'. 'Regio Den Bosch' blijft (reden van afkeuren op 02-12).
+    // 20-12-2026: omschrijving korter dan 155 tekens (live-controle 20-12: 197 tekens). 'In de regio Den Bosch' blijft (reden van afkeuren op 02-12 en 19-12), net als kunststof en buiten het broedseizoen.
     metaDescription:
-      "Kunststof vogelwering onder je dakpannen of rond je zonnepanelen, in de regio Den Bosch. Het liefst in de herfst of winter, buiten het broedseizoen. Stuur een foto, je hoort vooraf de prijs.",
+      "Kunststof vogelwering onder je dakpannen of zonnepanelen, in de regio Den Bosch. Het liefst buiten het broedseizoen. Stuur een foto voor de prijs vooraf.",
     icoon: "🐦",
     // 29-11-2026 ronde 4: inleiding met de standaard kunststof vogelwering en het seizoen, zoals de vragen eronder al zeggen.
     // 01-12-2026 ronde 2: blok Hoort hier ook bij (vogelwering had er nog geen).
