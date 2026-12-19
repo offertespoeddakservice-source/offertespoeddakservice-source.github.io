@@ -641,4 +641,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Of en hoeveel je verzekeraar vergoedt, beslist die zelf. Wacht met dichtmaken niet op de verzekeraar: ik maak foto's van wat ik aantref en van de reparatie, met een korte omschrijving die je kunt meesturen. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 20-12-2026: stormschade eerste hulp (557 vertoningen op plek 65,4, 0 kliks), voor het stormseizoen. Feiten uit het artikel en de vragen eronder. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
+  "stormschade-eerste-hulp": {
+    kop: "Wat zie je na de storm? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een open plek in je dak, of het regent nu binnen", b: "Spoed", c: "Bel of app me met een foto. Eerst dek ik het af of maak ik het tijdelijk dicht, de nette reparatie volgt als het droog is.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "Een pan ligt scheef of mist", b: "Daar komt bij de volgende bui water onder", c: "Maak vanaf de straat een foto en stuur die via WhatsApp.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "Specie of een stuk pan in de goot of op de grond, of een nok die niet meer recht loopt", b: "Er zit iets los, vaak op de nok", c: "Ga niet zelf het dak op.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Lood bij de schoorsteen of het dakraam staat omhoog", b: "Het water kan daar achter het lood lopen", c: "Stuur een foto met de zoom van je telefoon.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Een goot hangt los", b: "Bij de volgende windstoot kan hij verder loskomen", c: "Blijf eronder weg en zorg dat niemand eronder loopt.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Op zolder zie je daglicht, of een natte plek op het hout of de folie", b: "Daar komt water binnen", c: "Maak er met een zaklamp een foto van en stuur die via WhatsApp.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Een pan van je dak viel op de auto of op het dak van de buren", b: "Bij een echte storm geldt dat vaak als overmacht", c: "Maak foto's van je dak en van de schade, en meld het bij je eigen verzekeraar." },
+      { a: "Bij de buren zijn pannen weggewaaid, bij jou niet", b: "De wind pakt dezelfde plekken: de zijkant, de onderste rij en vlak onder de nok", c: "Kijk daar vanaf de straat. Pannen op die plekken kunnen met stormhaken worden vastgezet.", link: "dakpannen vastzetten tegen storm", href: "/kennisbank/dakpannen-vastzetten-tegen-storm/" },
+    ],
+    onder: "Ga niet zelf het dak op, tijdens en vlak na een storm al helemaal niet. Maak foto's voor je verzekering, binnen en vanaf de straat. Ik lever foto's en een korte omschrijving van wat ik aantref en herstel. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-20",
+  },
 };
