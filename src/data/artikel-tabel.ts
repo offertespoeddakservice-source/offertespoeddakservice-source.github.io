@@ -756,4 +756,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga voor een kijkje niet zelf op een ladder tegen de goot staan. Een foto met de zoom van je telefoon is vaak al genoeg: stuur hem via WhatsApp, dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: lekkage bij een schotel of antenne, voor de winterstormen. Antenne weghalen en het dak dichtmaken bevestigd door Rens (03-11). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
+  "lekkage-bij-schotel-of-antenne": {
+    kop: "Lekt het bij je schotel of antenne? Zo zie je waar het zit",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Op zolder een natte streep langs de kabel, of een druppel aan de kabel zelf", b: "Het water loopt langs de kabel mee naar binnen, vaak onder een pan die op de kabel ligt", c: "Ik leg de pan goed, en waar nodig komt er een pan met een opening voor de kabel.", link: "dakreparatie", href: "/diensten/dakreparatie/" },
+      { a: "De pan naast de mast ligt hoger dan de rest", b: "Die pan ligt over de beugel, en bij harde wind waait de regen eronder", c: "Ik leg de pan weer goed.", link: "dakreparatie", href: "/diensten/dakreparatie/" },
+      { a: "Het lekt sinds de schotel is opgehangen, soms pas bij de eerste flinke bui", b: "Vaak een pan die bij het ophangen is gebroken", c: "Is hij pas geplaatst, vraag het dan eerst aan wie hem ophing. Anders vervang ik de pan.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Nat bij de schoorsteen, waar de mast met een band tegenaan staat", b: "De band heeft het lood ingedrukt of opengetrokken", c: "Ik herstel het lood.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Een oude antenne die je niet meer gebruikt", b: "Bij elke storm gaat hij heen en weer en schuurt hij aan de pannen en het lood", c: "Laat hem het liefst voor de winterstormen weghalen. Daarna maak ik het dak op die plek weer dicht.", link: "antenne of schotel weghalen", href: "/diensten/antenne-verwijderen/" },
+      { a: "De mast staat na een storm scheef", b: "Spoed", c: "Blijf uit de buurt van de kant waar hij naartoe hangt, en bel of app me met een foto.", link: "antenne of schotel weghalen", href: "/diensten/antenne-verwijderen/" },
+      { a: "De schotel moet opnieuw gericht of verplaatst worden", b: "Dat is werk voor een installateur", c: "Dat laat je door de installateur doen." },
+    ],
+    onder: "Smeer geen kit rond de kabel of de beugel, en trek niet van binnenuit aan de kabel. Stuur een foto van de natte plek op zolder en van de schotel of antenne vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-20",
+  },
 };
