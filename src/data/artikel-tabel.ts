@@ -740,4 +740,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Spreek vooraf met de buren af hoe jullie het verdelen. Ik maak foto's van wat ik zie, zodat jullie allebei weten waar het om gaat. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: hoe vaak dakgoot reinigen (2287 vertoningen op plek 64,5, 1 klik). Feiten uit het artikel en de vragen. Eerst de dienst (les 223). Geen bedragen.
+  "hoe-vaak-dakgoot-reinigen": {
+    kop: "Hoe vaak moet jouw goot leeg? Zo zie je het",
+    kolommen: ["Jouw huis", "Hoe vaak meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Geen bomen vlak bij je huis", b: "Eén keer per jaar is meestal genoeg, het liefst in het najaar als het blad gevallen is", c: "Laat hem leegmaken als het meeste blad eraf is.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Loofbomen vlak bij je huis", b: "Twee keer per jaar is slimmer", c: "Verliezen ze hun blad laat, dan is december soms een beter moment dan oktober.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Dennen of sparren bij je huis", b: "Er valt het hele jaar iets in de goot, en naalden zakken door de meeste bladvangers heen", c: "Laat de goot in het voorjaar nog een keer leegmaken." },
+      { a: "Je huis heeft een kilgoot of een bakgoot", b: "Daar komt meer water samen, en een volle goot loopt dan naar binnen in plaats van langs de gevel", c: "Zorg dat hij voor de winter leeg is.", link: "bakgoot lekt", href: "/kennisbank/bakgoot-lekt/" },
+      { a: "Veel mos op je pannen", b: "Het mos spoelt bij elke bui in brokjes de goot in", c: "Dan zit de goot sneller vol, ook zonder bomen in de buurt." },
+      { a: "Bij een flinke bui hoor je weinig water in de regenpijp, of er steken plantjes boven de rand uit", b: "Het water komt er niet in, of er ligt al een laag aarde", c: "Tijd om hem te laten leegmaken.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "De goot loopt over terwijl er weinig blad in ligt", b: "Vaak zit de uitloop dicht, of loopt de goot niet meer goed af naar de regenpijp", c: "Stuur een foto, dan kijk ik mee.", link: "dakgoot loopt over", href: "/kennisbank/dakgoot-loopt-over/" },
+    ],
+    onder: "Ga voor een kijkje niet zelf op een ladder tegen de goot staan. Een foto met de zoom van je telefoon is vaak al genoeg: stuur hem via WhatsApp, dan hoor je vooraf wat het kost.",
+    bijgewerkt: "2026-12-20",
+  },
 };
