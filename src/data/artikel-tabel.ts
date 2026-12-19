@@ -674,4 +674,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet op een ladder staan om de goot terug te duwen of vast te binden, en zet hem niet zelf vast met een paar extra schroeven. Maak vanaf een veilige plek een foto en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: lekkage bij de schoorsteen (1165 vertoningen op plek 54,4, 2 kliks). Feiten uit het artikel en de vragen in FAQ_ERBIJ_2. Zonder kap (niet bevestigd), aan de stenen werkt Rens niet. Eerst de dienst (les 223). Geen bedragen.
+  "lekkage-bij-schoorsteen": {
+    kop: "Aan welke kant lekt je schoorsteen? Zo zie je wat het is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Nat aan de onderkant van de schoorsteen, aan de kant van de goot", b: "De brede strook lood over de pannen krult omhoog, of er zit een scheur in een hoek", c: "Ik zet het lood weer goed vast of vervang het.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Nat langs een zijkant, vooral bij regen met wind uit die richting", b: "Een stuk lood langs de zijkant zit los, of de bovenrand is uit de schoorsteen gekomen", c: "Ik zet het lood weer goed vast of vervang het.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Nat aan de bovenkant, aan de kant van de nok, na een flinke bui of bij dooi", b: "Achter de schoorsteen komt al het water samen. Daar ligt geen goed stuk lood, of het ligt vol blad en mos", c: "Op een droge dag kijk ik naar het lood en maak ik het daar weer dicht.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Een pan naast de schoorsteen ligt scheef", b: "Het water loopt onder de verschoven pan door", c: "Ik leg de pannen recht.", link: "dakreparatie", href: "/diensten/dakreparatie/" },
+      { a: "Het water komt in de haard of de kachel zelf naar beneden", b: "Dan komt het meestal van boven, door het kanaal of de kop van de schoorsteen", c: "Lees verder over water in je open haard.", link: "water in je open haard of kachel", href: "/kennisbank/schoorsteen-lekt-open-haard/" },
+      { a: "Scheuren in de stenen of de voegen", b: "Het metselwerk zelf", c: "Daarvoor heb je een metselaar nodig. Aan de stenen werk ik niet." },
+      { a: "Bruine vlekken die plakken en naar roet ruiken, vooral als je stookt, en die na regen niet groter worden", b: "Vaak condens in het kanaal, geen lek", c: "Laat de aansluiting van je kachel nakijken door de vakman die hem heeft geplaatst." },
+    ],
+    onder: "Kijk na een bui op zolder aan welke kant van de schoorsteen het nat is, en maak een foto van de schoorsteen vanaf de straat. Stuur ze via WhatsApp, dan zeg ik wat ik zie. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-20",
+  },
 };
