@@ -772,4 +772,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Smeer geen kit rond de kabel of de beugel, en trek niet van binnenuit aan de kabel. Stuur een foto van de natte plek op zolder en van de schotel of antenne vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: vorstschade aan dakpannen (212 vertoningen op plek 16, 4 kliks), voor de winter. Feiten uit het artikel. Alleen klussen die Rens doet: pannen vervangen en dakrenovatie, geen behandeling van pannen. Eerst de dienst (les 223). Geen bedragen.
+  "vorstschade-dakpannen": {
+    kop: "Schilfers of scheuren in je pannen? Zo zie je wat het is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Dunne schilfers of stukjes pan in de goot of rond je huis, na een periode met vorst", b: "Vorstschade: de pan neemt water op, en dat water bevriest in de pan", c: "Stuur een paar foto's vanaf de straat, met de zoom van je telefoon.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een paar pannen met schilfers, een haarscheur of een hoek die eraf is", b: "Die lekken niet meteen, maar elke vorstperiode maakt het erger", c: "Ik vervang ze los, met een pan die in vorm en maat past.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Op veel plekken op hetzelfde dakvlak schilferen of scheuren pannen", b: "Dan zegt het iets over je hele dak", c: "Dan is een groter stuk vervangen slimmer dan elk jaar een paar pannen.", link: "dakrenovatie", href: "/diensten/dakrenovatie/" },
+      { a: "Pannen blijven na een bui lang donker en nat, terwijl de rest al droog is", b: "Die pannen nemen meer water op dan de andere", c: "Kijk daar na een vorstperiode extra goed." },
+      { a: "Betonpannen worden ruw en korrelig", b: "De bovenlaag slijt weg, en de pan houdt meer water en mos vast", c: "Op den duur kunnen ook die pannen scheuren." },
+      { a: "Schilfers in de uitloop van je goot", b: "Samen met het blad kunnen ze de uitloop dichtzetten", c: "Laat je goot leegmaken.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Het lekt al binnen", b: "Er komt water door een pan", c: "Kijk wat je meteen zelf doet.", link: "spoed bij een lek", href: "/spoed/" },
+    ],
+    onder: "Ga niet zelf het dak op: een verweerde pan breekt makkelijk onder je voet, en bij vorst is het dak glad. Spuit oude pannen niet schoon met een hogedrukreiniger en kit geen gescheurde pan. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-20",
+  },
 };
