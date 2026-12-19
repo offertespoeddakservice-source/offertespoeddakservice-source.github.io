@@ -706,4 +706,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf de nok op: het is het hoogste en steilste stuk van je dak. Kijk vanaf de straat, maak een foto met de zoom van je telefoon en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: wat kost dakgoot schoonmaken (3695 vertoningen op plek 72, 1 klik; prijsvragen over goten op plek 67 tot 81). Geen bedragen: het bedrag staat al in de tekst via prijzen.ts. Feiten uit het artikel en de vragen. Eerst de dienst (les 223).
+  "wat-kost-dakgoot-schoonmaken": {
+    kop: "Wat bepaalt wat je goot schoonmaken kost? Zo zie je het",
+    kolommen: ["Jouw situatie", "Wat telt mee?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Alleen de voorgoot van een rijtjeshuis, goed bereikbaar", b: "Eén goot: daarvoor geldt de prijs die hierboven staat", c: "Stuur een foto, dan plannen we het in.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Beide goten, een hoekhuis, een twee-onder-een-kap of een vrijstaand huis", b: "Meer meters goot", c: "Stuur een foto, dan hoor je vooraf de vaste prijs.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Je goten zitten hoog of lastig", b: "De hoogte en hoe goed ik erbij kan", c: "Een foto vanaf de straat is vaak genoeg om de prijs te noemen." },
+      { a: "Jaren niet schoongemaakt, met modder, mos of plantjes erin", b: "Hoe vol de goot zit", c: "Stuur een foto, dan zie ik hoe vol hij zit." },
+      { a: "Veel bomen bij je huis", b: "De goot zit sneller vol, en twee keer per jaar is dan soms slimmer", c: "Lees hoe vaak je je goot laat leegmaken.", link: "hoe vaak je je dakgoot reinigt", href: "/kennisbank/hoe-vaak-dakgoot-reinigen/" },
+      { a: "De goot lekt, of het water komt niet door de regenpijp", b: "De verstopping zit dieper in de regenpijp, of de goot zelf lekt", c: "Dat is een andere klus dan schoonmaken.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Je goot loopt door naar die van de buren", b: "Het water van een paar huizen gaat vaak naar dezelfde uitloop", c: "Doe het samen: dan maak ik het hele stuk in één keer leeg, en ieder hoort vooraf wat het kost." },
+      { a: "Een lage goot van een schuur of garage", b: "Die kun je vaak prima zelf leeghalen", c: "Bij een goot op hoogte laat je het liever doen.", link: "dakgoot zelf schoonmaken", href: "/kennisbank/dakgoot-zelf-schoonmaken/" },
+    ],
+    onder: "Een prijs per meter noem ik niet: je hoort vooraf één vaste prijs voor de hele klus, en de troep gaat mee. Stuur een foto van je goot vanaf de straat via WhatsApp.",
+    bijgewerkt: "2026-12-20",
+  },
 };
