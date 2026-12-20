@@ -674,6 +674,10 @@ const nieuwste = ARTIKELEN
 const aboutHref = a.dienst?.href ? (a.dienst.href.endsWith("/") ? a.dienst.href : a.dienst.href + "/") : "";
 const aboutDienst = DIENSTEN.find((d) => !d.verborgen && `/diensten/${d.slug}/` === aboutHref);
 
+// 21-12-2026: 'mentions' met het vaste @id van de dienstpagina's waar de tabel naar linkt, alleen voor de zes uitlegpagina's die op 21-12 een tabel kregen (geen beschermde pagina's; opnieuw tip 14 van 20-12, nu beperkt zoals de tweede controle voorstelde). Zichtbaar verandert er niets.
+const TABEL_MENTIONS = new Set(["daklek-tijdelijk-dichten", "lood-op-dak", "schoorsteen-lekt-verzekering", "dakgoot-loopt-over", "bladvanger-dakgoot", "sneldekpannen-vervangen"]);
+const mentionDiensten = TABEL_MENTIONS.has(a.slug) && ARTIKEL_TABEL[a.slug] ? [...new Set(ARTIKEL_TABEL[a.slug].rijen.map((r) => r.href).filter((h): h is string => !!h && h.startsWith("/diensten/")))].map((h) => DIENSTEN.find((d) => !d.verborgen && `/diensten/${d.slug}/` === h)).filter((d): d is (typeof DIENSTEN)[number] => !!d && d.slug !== aboutDienst?.slug).map((d) => ({ "@type": "Service", "@id": `${SITE.url}/diensten/${d.slug}/#dienst`, name: d.titel, url: `${SITE.url}/diensten/${d.slug}/` })) : [];
+
 // 21-11-2026 ronde 2: bij de schrijver ook het beroep, net als op /over/.
 // 02-12-2026 ronde 5: de dienst in 'about' krijgt ook het werkgebied, gelijk aan Base.astro en de plaatspagina's ('s-Hertogenbosch met de andere naam Den Bosch, en Noord-Brabant).
 const articleSchema = {
@@ -690,6 +694,7 @@ const articleSchema = {
   isPartOf: { "@id": `${SITE.url}/#website` },
   // 11-12-2026 ronde 3: wijst de knop naar /spoed/, dan krijgt 'about' het vaste @id van de spoeddienst, met dezelfde naam als op /spoed/.
   ...(aboutDienst ? { about: { "@type": "Service", "@id": `${SITE.url}/diensten/${aboutDienst.slug}/#dienst`, name: aboutDienst.titel, url: `${SITE.url}/diensten/${aboutDienst.slug}/` } } : aboutHref === "/spoed/" ? { about: { "@type": "Service", "@id": `${SITE.url}/spoed/#dienst`, name: "Spoed dakdekker bij daklekkage en stormschade", url: `${SITE.url}/spoed/` } } : a.dienst?.href ?{ about: { "@type": "Service", name: a.dienst.label.replace(/^Bekijk:\s*/, ""), url: `${SITE.url}${a.dienst.href.endsWith("/") ? a.dienst.href : a.dienst.href + "/"}`, provider: { "@id": `${SITE.url}/#bedrijf` }, areaServed: [{ "@type": "City", name: "'s-Hertogenbosch", alternateName: "Den Bosch" }, { "@type": "State", name: "Noord-Brabant" }] } } : {}),
+  ...(mentionDiensten.length > 0 ? { mentions: mentionDiensten } : {}),
   image: `${SITE.url}/og.png`,
   // 09-12-2026 ronde 2: heeft het artikel een vaste lijst in FOTOS_BESTANDEN, dan staan die (al goedgekeurd en al op de pagina) als ImageObject in de gegevens voor Google en AI, met Rens als maker, net als op de dienst- en plaatspagina's. Op 07-12 en 08-12 als gedaan gemeld, maar niet in de code. Zonder vaste lijst blijft de regel erboven gelden.
   ...(fotoBestanden && fotoBestanden.length > 0
