@@ -804,4 +804,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Wat er bij jou precies geldt, staat in je huurcontract. Zie ik bij het schoonmaken dat de goot lekt of los hangt, dan maak ik er een foto van, zodat je het aan je verhuurder kunt laten zien. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 20-12-2026: daklekkage bij een VvE (601 vertoningen op plek 58,8, 3 kliks, 10 bezoeken zonder tik). Feiten uit het artikel en de vragen. Eerst spoed en de dienst (les 223). Geen bedragen.
+  "daklekkage-vve": {
+    kop: "Lekt het in je appartement? Zo zie je wie wat regelt",
+    kolommen: ["Wat is er?", "Hoe zit het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het druppelt nu binnen", b: "Eerst de schade binnen beperken", c: "Zet een emmer onder de druppel. Druppelt het bij een lamp of stopcontact, zet dan de groep van die kamer uit.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Je woont bovenin en het lekt na regen", b: "Vaak het platte dak, de dakrand of een afvoer boven je", c: "Meld het bij het bestuur of de beheerder van de VvE, met foto's en de datum.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Je woont lager, of het druppelt ook na een paar droge dagen", b: "Eerder een balkon, een leiding of de woning boven je", c: "Vraag de bewoners boven je of het bij hen ook nat is.", link: "dakdekker of loodgieter bij lekkage", href: "/kennisbank/lekkage-dakdekker-of-loodgieter/" },
+      { a: "Het is avond of weekend, niemand van de VvE is te bereiken en het blijft druppelen", b: "Je mag de schade in de regel eerst laten beperken", c: "Laat het lek tijdelijk dichtmaken, bewaar de rekening en meld het daarna bij de VvE.", link: "noodreparatie aan je dak", href: "/kennisbank/noodreparatie-dak/" },
+      { a: "Wie betaalt de reparatie van het dak?", b: "Is het dak van alle eigenaren samen, dan de VvE, meestal uit het reservefonds", c: "In de splitsingsakte staat wat van wie is." },
+      { a: "Je plafond of vloer is beschadigd", b: "Vaak via je eigen verzekering of de opstalverzekering van de VvE", c: "Maak foto's voordat er iets wordt gemaakt.", link: "daklekkage en je verzekering", href: "/kennisbank/daklekkage-verzekering/" },
+      { a: "Een klein gebouw zonder actief bestuur", b: "De eigenaren regelen het samen", c: "Spreek vooraf af wie de opdracht geeft en hoe jullie de rekening verdelen, het liefst in een appje of mail." },
+      { a: "Het dakterras of balkon boven je lekt naar je woning", b: "Vaak is de dakbedekking eronder van alle eigenaren samen. Dat staat in de splitsingsakte", c: "Meld het bij de VvE en bij je bovenburen.", link: "balkon of dakterras lekt naar beneden", href: "/kennisbank/dakterras-lekt/" },
+    ],
+    onder: "Wie de opdracht geeft, hoort de prijs voordat ik begin. Je krijgt foto's van wat ik aantref en van wat ik doe, met een korte omschrijving die je aan de VvE en de verzekeraar kunt laten zien.",
+    bijgewerkt: "2026-12-20",
+  },
 };
