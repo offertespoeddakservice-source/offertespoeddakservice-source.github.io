@@ -821,4 +821,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Wie de opdracht geeft, hoort de prijs voordat ik begin. Je krijgt foto's van wat ik aantref en van wat ik doe, met een korte omschrijving die je aan de VvE en de verzekeraar kunt laten zien.",
     bijgewerkt: "2026-12-20",
   },
+  // 21-12-2026: daklek tijdelijk dichten (318 vertoningen op plek 31,1, 2 kliks, staat op de homepage). Feiten uit het artikel. Eerst spoed en de dienst (les 223). Geen bedragen.
+  "daklek-tijdelijk-dichten": {
+    kop: "Lekt het en duurt het nog even? Zo zie je wat je zelf veilig doet",
+    kolommen: ["Wat zie je?", "Wat betekent het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het druppelt bij een stopcontact, een lamp of de meterkast", b: "Spoed: wacht niet", c: "Zet in de meterkast de groep van die kamer uit en bel of app me meteen.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Het plafond bolt op, of na een storm ligt er een open plek in je dak", b: "Spoed: wacht niet", c: "Ga niet onder de bolling staan en bel of app me meteen met een foto.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Een druppel op zolder, of een natte plek die langzaam groter wordt", b: "Vaak kan het even wachten tot de reparatie", c: "Zet een emmer of bak onder de druppel met een oude doek erin, en leeg hem op tijd, ook voordat je gaat slapen.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Op zolder komt het water binnen op een plek waar je net geen bak kwijt kunt", b: "Het water moet de goede kant op lopen", c: "Leg een stuk plastic of een open vuilniszak zo neer dat het in de bak loopt en niet in je isolatie. Maak een foto van de plek waar het vandaan lijkt te komen." },
+      { a: "De isolatie op zolder is nat", b: "Natte isolatie moet kunnen drogen", c: "Trek hem met handschoenen aan een stukje weg.", link: "isolatie nat na een lek", href: "/kennisbank/isolatie-nat-na-lekkage/" },
+      { a: "Het druppelt buiten uit de goot boven je stoep of voordeur", b: "Vaak een volle of lekke goot", c: "Zet er een bak onder, zodat er bij vorst geen ijs ligt. Ga niet met een ladder bij een volle of losse goot staan.", link: "dakgoot lekt", href: "/kennisbank/dakgoot-lekt/" },
+      { a: "Je wilt zelf een pan rechtleggen, een zeil op het dak leggen of kit op de natte plek smeren", b: "Dat maakt het zelden beter: natte pannen zijn glad en breken, een zeil gaat bij wind klapperen, en het lek zit vaak ergens anders dan waar je het water ziet", c: "Vang het water liever binnen op tot ik er ben.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+    ],
+    onder: "Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan zeg ik eerlijk of het vandaag moet. Bij een lek is mijn eerste klus dat het binnen niet verder nat wordt, daarna volgt de nette reparatie. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-21",
+  },
 };
