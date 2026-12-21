@@ -769,4 +769,6 @@ export const ARTIKEL_CORRECTIES: Record<string, Partial<Pick<Artikel, "secties" 
   // 11-12-2026 ronde 5: omschrijving korter dan 155 tekens (live-controle 11-12: boven 160 tekens, Google kapt af). Titel, kop en tekst blijven.
   // 19-12-2026: knop naar de nieuwe dienst zinken dak repareren (14-12) in plaats van dakgoot solderen (les 223). Omschrijving, titel, kop en tekst blijven.
   "zinken-dak-lekt": { metaDescription: "Lekt het zinken dak van je erker, uitbouw of bovenwoning? Vaak zit het in een open naad, langs de muur of bij de rand. Zo zie je waar het zit.", dienst: { label: "Bekijk: lekkend zinken dak laten repareren", href: "/diensten/zinken-dak-repareren/" } },
+  // 22-12-2026: omschrijving korter dan 155 tekens (live-controle 22-12: boven 160 tekens, Google kapt af; vrij sinds 22-12, artikel van 08-12). Titel, kop en tekst blijven.
+  "ventilatiebox-lekt-bij-regen": { metaDescription: "Druppelt er bij regen water uit een ventiel of bij de ventilatiebox? Vaak zit het in de doorvoer op het dak, soms is het condens in de buis." },
 };
