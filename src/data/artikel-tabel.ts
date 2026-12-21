@@ -611,6 +611,23 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Bewaar de foto's, de offerte en de rekening van de eerste reparatie. Heb ik bij jou een lek gerepareerd en is het weer nat, bel of app me dan direct met een foto van de plek, dan kijk ik waar het water nu vandaan komt.",
     bijgewerkt: "2026-12-19",
   },
+  // 22-12-2026: zinken dak lekt (1806 vertoningen op plek 54,1, 6 kliks; AI-overzichten 116 vertoningen, 2 kliks). Per rij eerst de dienst zinken dak repareren (les 223 en 327). Feiten uit het artikel en de dienstpagina. Geen bedragen.
+  "zinken-dak-lekt": {
+    kop: "Waar lekt je zinken dak? Zo zie je wat het is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het druppelt bij elke bui op dezelfde plek", b: "Een soldeernaad of gevouwen naad is opengegaan, vaak waar het water het langst blijft staan", c: "Is het zink eromheen nog goed, dan is die plek vaak opnieuw te solderen, op een droge dag.", link: "zinken dak repareren", href: "/diensten/zinken-dak-repareren/" },
+      { a: "Het wordt vooral nat tegen de muur van het huis", b: "De strook langs de muur is losgekomen, en het water loopt erachter naar binnen", c: "Die zet ik weer vast of vervang ik, meestal met loodvervanger, op wens met echt lood.", link: "zinken dak repareren", href: "/diensten/zinken-dak-repareren/" },
+      { a: "De natte plek zit aan de voorkant, bij de rand", b: "Het gootje aan de voorkant zit vol of de uitloop is dicht, en het water loopt onder het zink door", c: "Zet geen ladder tegen het gootje en stuur een foto.", link: "zinken dak repareren", href: "/diensten/zinken-dak-repareren/" },
+      { a: "Kleine gaatjes op een plek waar lang blad, mos of water lag", b: "Het zink is daar dun geworden", c: "Is het over een groot stuk dun, dan houdt solderen het niet lang. Dat hoor je eerlijk voordat er iets gebeurt.", link: "zinken dak repareren", href: "/diensten/zinken-dak-repareren/" },
+      { a: "Er loopt een pijp of afvoer door het zinken dak", b: "Het lek zit vaak in de aansluiting rond die pijp", c: "Stuur een foto van de pijp en van de natte plek binnen.", link: "lekkende dakdoorvoer", href: "/diensten/dakdoorvoer/" },
+      { a: "Er zit al kit of teer op de naad, en het lekt nog steeds", b: "Kit en teer laten na een tijd los, en dan kruipt het water eronder door", c: "Smeer er niets meer bij: om te kunnen solderen moet het er eerst af.", link: "zinken dak repareren", href: "/diensten/zinken-dak-repareren/" },
+      { a: "Het is vooral nat op koude ochtenden, ook als het niet heeft geregend", b: "Vaak condens tegen de koude onderkant van het zink, geen lek", c: "Lees hoe je het verschil ziet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Het wordt nat als de regen hard tegen de gevel slaat, terwijl het zink er goed uitziet", b: "Soms komt het water van hoger, via het kozijn of de gevel", c: "Komt het door de stenen of de voegen, dan is dat werk voor een gevelspecialist, en dat zeg ik eerlijk." },
+    ],
+    onder: "Loop niet over het zinken dak: zink deukt, en nat of berijpt is het erg glad. Maak vanuit een raam boven of vanaf de straat een foto van het dakje en een van de natte plek binnen, en stuur ze via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-22",
+  },
   // 19-12-2026: marter onder je dakpannen (tik op Bellen of WhatsApp; 308 vertoningen op plek 21,1, 6 kliks; AI-overzichten 55 vertoningen, 6 kliks). Feiten uit het artikel. Vogelwering is standaard kunststof. Geen bedragen.
   "marter-onder-dakpannen": {
     kop: "Marter, muis of vogel onder je pannen? Zo zie je het",
