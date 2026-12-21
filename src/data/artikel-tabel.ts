@@ -740,6 +740,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Spreek vooraf met de buren af hoe jullie het verdelen. Ik maak foto's van wat ik zie, zodat jullie allebei weten waar het om gaat. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 22-12-2026: schoorsteen lekt en de verzekering ('schoorsteen lekkage verzekering' plek 8,5 en 'lekkage schoorsteen verzekering' plek 11,9, samen 295 vertoningen en 0 kliks; AI-overzichten 39 vertoningen, 0 kliks). Opnieuw tip 3 van 21-12, die alleen botste met een afgekeurde tip. Feiten uit het artikel en de vragen. Zonder kap, aan de stenen werkt Rens niet. Eerst de dienst (les 223). Geen bedragen, geen beloftes.
+  "schoorsteen-lekt-verzekering": {
+    kop: "Lekt je schoorsteen? Zo zit het meestal met de verzekering",
+    kolommen: ["Hoe kwam het water binnen?", "Hoe zit het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Bij een storm is een pan rond de schoorsteen losgewaaid, of is er iets van de schoorsteen beschadigd", b: "Dat is plotseling ontstaan. De schade binnen valt dan vaak onder je opstalverzekering", c: "Maak foto's, schrijf de datum en het weer op en laat het lek snel dichtmaken.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "Het lood rond de schoorsteen is na veel jaren gescheurd of losgekomen", b: "Verzekeraars zien dat meestal als slijtage of onderhoud. Vooral de reparatie zelf wordt dan vaak niet vergoed", c: "Laat het lood weer vastzetten of vervangen.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "De voegen van de schoorsteen zijn open", b: "Ook dat zien verzekeraars meestal als slijtage of onderhoud", c: "Daarvoor heb je een metselaar nodig. Aan de stenen en de voegen werk ik niet." },
+      { a: "De regen valt bovenin een kanaal dat niet meer gebruikt wordt en open staat", b: "Veel verzekeraars zien dat als iets wat je had kunnen voorkomen", c: "Lees hoe je water in je haard of kachel herkent.", link: "water in je open haard of kachel", href: "/kennisbank/schoorsteen-lekt-open-haard/" },
+      { a: "Na een schoorsteenbrand is het lood losgekomen of zijn er pannen gebroken", b: "Dat kan onder brandschade vallen", c: "Vraag het na bij je verzekeraar, en laat eerst het kanaal nakijken door een erkende schoorsteenveger.", link: "je dak nakijken na een schoorsteenbrand", href: "/kennisbank/dak-nakijken-na-schoorsteenbrand/" },
+      { a: "De schoorsteen staat op de muur met de buren", b: "Dan is hij vaak van jullie samen", c: "Regel de reparatie samen. De schade bij jou binnen meld je bij je eigen verzekeraar.", link: "lekkage bij een gedeelde schoorsteen", href: "/kennisbank/lekkage-gedeelde-schoorsteen/" },
+      { a: "Je wilt met dichtmaken wachten tot de verzekeraar is geweest", b: "Schade die erger wordt omdat je lang wacht, wordt niet altijd vergoed", c: "Een noodreparatie om erger te voorkomen mag meestal gewoon. Maak eerst foto's en bewaar de rekening." },
+    ],
+    onder: "Ik ben geen verzekeraar, en elke polis is anders: of en hoeveel je verzekeraar vergoedt, beslist die zelf. Ik kijk waar het water echt binnenkomt en maak foto's van wat ik aantref en van de reparatie, met een korte omschrijving die je kunt meesturen. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-22",
+  },
   // 20-12-2026: hoe vaak dakgoot reinigen (2287 vertoningen op plek 64,5, 1 klik). Feiten uit het artikel en de vragen. Eerst de dienst (les 223). Geen bedragen.
   "hoe-vaak-dakgoot-reinigen": {
     kop: "Hoe vaak moet jouw goot leeg? Zo zie je het",
