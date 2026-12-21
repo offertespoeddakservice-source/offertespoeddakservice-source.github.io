@@ -658,6 +658,23 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op, tijdens en vlak na een storm al helemaal niet. Maak foto's voor je verzekering, binnen en vanaf de straat. Ik lever foto's en een korte omschrijving van wat ik aantref en herstel. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 22-12-2026: tak of boom op je dak ('boom gevallen op dak' 92 vertoningen op plek 3,4, 0 kliks; pagina 183 vertoningen op plek 9,9; AI-overzichten 65 vertoningen, 0 kliks), voor de winterstormen. Feiten uit het artikel en de vragen. Eerst spoed en de dienst (les 223). Geen bedragen, geen beloftes.
+  "tak-of-boom-op-dak": {
+    kop: "Tak of boom op je dak? Zo zie je wat je nu doet",
+    kolommen: ["Wat zie je?", "Wat betekent het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "De boom ligt op een stroomkabel of op de weg, of kan elk moment verder zakken", b: "Direct gevaar", c: "Bel 112 en blijf uit de buurt." },
+      { a: "Het plafond buigt door, of er komt water binnen onder de plek waar de tak ligt", b: "Spoed", c: "Blijf uit die kamer en bel of app me met een foto.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Een grote tak of een hele boom ligt op je dak", b: "Die moet er eerst af voordat er iets hersteld kan worden. Dat is werk voor een boomverzorger, en als het gevaarlijk is soms voor de brandweer", c: "Trek er niet aan: een grote tak staat vaak onder spanning. Maak foto's voordat er iets wordt weggehaald." },
+      { a: "Een kleine tak op de pannen of in de goot, en binnen is het droog", b: "Vaak kan het een dag wachten, maar wacht niet tot de volgende bui", c: "Een losse tak haal ik weg als ik toch op het dak sta. Stuur een foto.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "De tak is weg, en er liggen pannen scheef of kapot", b: "Een tak raakt vaak meer dan de plek waar hij bleef liggen, en een gescheurde pan zie je vanaf de straat vaak niet", c: "Ik kijk over het hele dakvlak: de pannen, de nok, het lood en de goot.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "De goot is uit de haken getrokken", b: "Bij de volgende windstoot kan hij verder loskomen", c: "Blijf eronder weg en stuur een foto.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De boom is van de buren of van de gemeente", b: "Bij een echte storm geldt het vaak als overmacht", c: "Meld het bij hen, en meld de schade aan je dak bij je eigen opstalverzekering.", link: "daklekkage en je verzekering", href: "/kennisbank/daklekkage-verzekering/" },
+      { a: "Er is iets met de zonnepanelen gebeurd", b: "Dat is werk voor je installateur", c: "Bel je installateur. Aan de panelen zelf werk ik niet." },
+    ],
+    onder: "Ga niet zelf het dak of de ladder op. Maak foto's van de tak op je dak, de plek waar hij afbrak en de schade binnen, voordat er iets wordt weggehaald. Is er een gat in je dak, dan dek ik het eerst af. Daarna herstel ik wat er stuk is. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-22",
+  },
   // 20-12-2026: dakgoot los of losgewaaid (328 vertoningen op plek 39,7, 3 kliks), voor het stormseizoen. Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
   "dakgoot-losgeraakt": {
     kop: "Hangt je goot los? Zo zie je wat er nodig is",
