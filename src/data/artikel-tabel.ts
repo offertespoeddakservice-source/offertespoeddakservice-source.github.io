@@ -936,4 +936,20 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan zeg ik eerlijk of het vandaag moet. Bij een lek is mijn eerste klus dat het binnen niet verder nat wordt, daarna volgt de nette reparatie. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-21",
   },
+  // 22-12-2026: water uit je ventilatie als het regent (197 vertoningen op plek 16,7, 4 kliks; AI-overzichten 49 vertoningen, 1 klik). Eerst de dienst dakdoorvoer (331 vertoningen op plek 25,8, 3 kliks; les 223). Feiten uit het artikel en de vragen. Condens en de box zelf zijn werk voor de installateur. Geen bedragen.
+  "ventilatiebox-lekt-bij-regen": {
+    kop: "Water bij je ventilatie? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het druppelt op of vlak bij de ventilatiebox", b: "Water en stroom bij elkaar", c: "Raak de box niet met natte handen aan, zet bij twijfel de groep uit en bel of app me.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Het wordt alleen nat tijdens of vlak na een bui, vooral als het ook waait", b: "Meestal van buiten: de kraag rond de buis is hard of gescheurd, of de doorvoerpan zit los", c: "Dan vervang ik de kraag of de doorvoerpan, zodat het water weer om de buis heen loopt.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Op zolder een natte plek op het hout of de folie rond de buis, en water langs de buitenkant van de buis", b: "Het water komt langs de doorvoer op het dak naar binnen", c: "Maak er een foto van en stuur die via WhatsApp.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Een pan naast de doorvoer ligt een stukje scheef", b: "De regen waait onder die pan door", c: "Ik leg de pan weer goed.", link: "dakreparatie", href: "/diensten/dakreparatie/" },
+      { a: "Het druppelt ook op koude, droge dagen, vooral uit een ventiel in het plafond", b: "Vaak condens in een koude buis", c: "Dat los je niet op het dak op: dat is werk voor je installateur." },
+      { a: "Je hebt een WTW-unit", b: "Vaak gaan er twee buizen door het dak, elk met een eigen doorvoer, en die kunnen net zo lekken", c: "Water uit de unit zelf of uit de afvoer van de unit is werk voor je installateur.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Er komt een nieuwe ventilatiebox", b: "Het stuk door het dak doe ik, je installateur sluit de buis aan op de box", c: "Spreek vooraf af wie wat doet.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+    ],
+    onder: "Smeer geen kit rond de buis op het dak en plak het ventiel niet dicht. Druppelt het op of bij de box, zet de ventilatie dan uit tot het droog is, en daarna weer aan. Stuur een foto van de natte plek en zeg erbij wat voor weer het was. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-22",
+  },
 };
