@@ -674,6 +674,23 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet op een ladder staan om de goot terug te duwen of vast te binden, en zet hem niet zelf vast met een paar extra schroeven. Maak vanaf een veilige plek een foto en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 22-12-2026: dakgoot loopt over (446 vertoningen op plek 53,6, 0 kliks; AI-overzichten 65 vertoningen, 0 kliks). Opnieuw tip 6 van 21-12, die alleen botste met een afgekeurde tip. Lezers met een gootprobleem tikken het vaakst (les 305). Feiten uit het artikel en de vragen. Per rij eerst de gootdienst (les 223). Geen bedragen (gootreparatie, Rens 03-11).
+  "dakgoot-loopt-over": {
+    kop: "Loopt je goot over? Zo zie je waar het aan ligt",
+    kolommen: ["Waar loopt hij over?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Vlak bij de regenpijp", b: "De uitloop naar de regenpijp zit dicht, vaak met een prop blad", c: "Prik niet van onderen met een stok in de regenpijp: dan druk je de prop vaak verder vast.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Over een flink stuk, en er groeien plantjes of gras in de goot", b: "De goot zit vol blad, mos, naalden of zand", c: "Laat hem leegmaken, het liefst als het meeste blad gevallen is.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Op één plek in het midden, waar na de bui nog lang water blijft staan", b: "De goot hangt daar door, vaak door een losse of kromme beugel", c: "Dan moet hij weer op afschot naar de regenpijp.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Aan het eind waar geen regenpijp zit, terwijl de goot schoon is", b: "De goot loopt de verkeerde kant op, of één regenpijp kan een lange goot bij een stortbui niet bijhouden", c: "Een tweede uitloop met een eigen regenpijp helpt dan vaak beter dan een nieuwe goot.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Onderaan de regenpijp komt bijna niets uit, terwijl de goot overloopt", b: "De verstopping zit in de uitloop of in de pijp", c: "Lees hoe je dat ziet.", link: "verstopte regenpijp", href: "/kennisbank/verstopte-regenpijp-lekkende-dakgoot/" },
+      { a: "Het water schiet over de goot heen, terwijl die bijna leeg is", b: "Het water mist de goot: hij hangt te laag of te ver naar achteren", c: "Leegmaken helpt dan niet. Stuur tijdens een bui een kort filmpje.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het druppelt op één vaste plek, ook als de goot leeg is", b: "Dan loopt hij niet over maar lekt hij, vaak bij een naad of een hoek", c: "Dat is een andere klus dan leegmaken.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het wordt binnen nat, bovenin de muur of rond een kozijn", b: "Dan komt het water naar binnen", c: "Kijk wat je meteen doet, en stuur een foto.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+    ],
+    onder: "Ga niet bij regen of wind de ladder op, en zet geen ladder tegen een kunststof goot: die breekt makkelijk. Maak tijdens of vlak na een bui een foto of filmpje van de plek waar het overloopt en een van de goot vanaf de straat, en stuur ze via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-22",
+  },
   // 20-12-2026: lekkage bij de schoorsteen (1165 vertoningen op plek 54,4, 2 kliks). Feiten uit het artikel en de vragen in FAQ_ERBIJ_2. Zonder kap (niet bevestigd), aan de stenen werkt Rens niet. Eerst de dienst (les 223). Geen bedragen.
   "lekkage-bij-schoorsteen": {
     kop: "Aan welke kant lekt je schoorsteen? Zo zie je wat het is",
