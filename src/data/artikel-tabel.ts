@@ -724,6 +724,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Kijk na een bui op zolder aan welke kant van de schoorsteen het nat is, en maak een foto van de schoorsteen vanaf de straat. Stuur ze via WhatsApp, dan zeg ik wat ik zie. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 22-12-2026: lood op je dak (310 vertoningen op plek 13,3, 2 kliks; AI-overzichten 54 vertoningen, 1 klik). Opnieuw tip 2 van 21-12, zonder de zin die de tweede controle als opdracht las. Eerst de dienst lood vervangen (969 vertoningen op plek 65,7, 0 kliks; les 223). Feiten uit het artikel en de vragen. Geen bedragen.
+  "lood-op-dak": {
+    kop: "Wat zie je aan het lood? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een kier tussen het lood en de schoorsteen of de muur", b: "De bovenrand is losgekomen, en het water loopt achter het lood naar binnen", c: "Vaak is de strook weer goed vastzetten genoeg.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Kleine scheurtjes in de vouwen, vooral bij de hoeken van de schoorsteen of het dakraam", b: "Het lood is daar na veel jaren warm en koud gebroken", c: "Dan vervang ik meestal alleen dat stuk.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Lood dat omhoog krult en niet meer plat op de pannen ligt", b: "Daar waait de regen bij harde wind onder", c: "Stuur een foto, gemaakt met de zoom van je telefoon.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Het lood rond de hele schoorsteen of langs de hele muur is dun, gescheurd of los", b: "Het lood is op", c: "Dan is nieuw lood de betere keus, anders blijf je lappen. Meestal werk ik met loodvervanger, op wens met echt lood.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Een grijze strook van kunststof met een gaasje erin, die hard is geworden of scheurt", b: "Loodvervanger die na jaren in de zon op is. Komt zo'n strook los, dan lekt het net als bij oud lood", c: "Stuur een foto.", link: "lood bij schoorsteen, muur of dakraam", href: "/diensten/lood-vervangen/" },
+      { a: "Binnen een natte plek op de muur naast de schoorsteen, of op het plafond eronder", b: "Vaak het lood erboven, ook als de natte plek een eind verderop zit", c: "Zet een emmer neer en kijk wat je nu zelf doet.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Er zit kit op een scheur in het lood of in de kier", b: "Kit hecht slecht op oud lood en laat na een winter weer los", c: "Smeer er niets meer bij en stuur een foto." },
+    ],
+    onder: "Ga niet zelf het dak op om naar het lood te kijken, en duw het lood niet zelf terug: oud lood scheurt dan nog verder. Maak vanaf de straat een foto met de zoom van je telefoon en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-22",
+  },
   // 20-12-2026: losse nokvorsten (226 vertoningen op plek 21,5). De dienstpagina nokvorsten staat niet in de paginalijst van Search Console; de nokvragen gaan naar de uitleg. Per rij eerst de nokdienst (les 223). Feiten uit het artikel. Geen bedragen.
   "nokvorsten-los": {
     kop: "Wat zie je aan je nok? Zo zie je wat er nodig is",
