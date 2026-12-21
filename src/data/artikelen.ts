@@ -715,7 +715,7 @@ export const ARTIKELEN: Artikel[] = [
         "Ga niet zelf de nok op. Het is het hoogste en steilste stuk van je dak, en losse vorsten kunnen onder je voeten wegschuiven. Kijk vanaf de grond, maak een foto en stuur die door via WhatsApp.",
       ] },
       { kop: "Hoe ik het herstel", tekst: [
-        'Ik kijk eerst hoe de vorsten liggen. Losse vorsten zet ik opnieuw goed vast, kapotte vervang ik door passende. Is de specie over de hele nok op, dan is het vaak slimmer om de hele nok in één keer opnieuw te doen dan elk jaar een paar vorsten. Je hoort eerlijk wat nodig is. Zie <a href="/diensten/dakreparatie/">dakreparatie</a>.',
+        'Ik kijk eerst hoe de vorsten liggen. Losse vorsten zet ik opnieuw goed vast, kapotte vervang ik door passende. Is de specie over de hele nok op, dan is het vaak slimmer om de hele nok in één keer opnieuw te doen dan elk jaar een paar vorsten. Je hoort eerlijk wat nodig is. Zie <a href="/diensten/nokvorsten-vervangen/">nokvorsten repareren of vervangen</a>.',
       ] },
       { kop: "Wat kost het?", tekst: [
         `Een of twee losse vorsten weer vastzetten kost ${panPrijs}. De nokvorsten opnieuw aansmeren met dakmortel kost ${nokPrijs}. Moeten de vorsten vervangen worden, stuur dan een foto. Meer daarover lees je bij <a href="/diensten/nokvorsten-vervangen/">nokvorsten repareren of vervangen</a>. Alle bedragen staan op de <a href="/prijzen/">prijzenpagina</a>.`,
