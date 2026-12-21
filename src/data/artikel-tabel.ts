@@ -839,6 +839,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga voor een kijkje niet zelf op een ladder tegen de goot staan. Een foto met de zoom van je telefoon is vaak al genoeg: stuur hem via WhatsApp, dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 22-12-2026: bladvanger of gaas in je dakgoot ('dakgoot gaas' 97 vertoningen op plek 9,8; pagina 466 vertoningen op plek 16,1, 2 kliks). Eerlijke vergelijking (ISS-idee 4). Opnieuw tip 7 van 21-12, die alleen botste met een afgekeurde tip. Feiten uit het artikel en de vragen. Eerst de dienst (les 223). Geen bedragen.
+  "bladvanger-dakgoot": {
+    kop: "Gaas, borstel of bolletje? Zo zie je wat bij jouw goot past",
+    kolommen: ["Jouw situatie", "Helpt het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een lage goot onder één of twee bomen met groot blad, zoals een eik, esdoorn of kastanje", b: "Een gaas of borstel helpt vaak goed: grote bladeren blijven eruit", c: "Kijk na een flinke bui of het water nog in de goot loopt, en niet over het gaas heen." },
+      { a: "Veel dennen of sparren bij je huis", b: "Meestal weinig: naalden glijden door de meeste gazen en borstels heen, of blijven erin steken", c: "Laat de goot op tijd leegmaken.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Veel mos op je dak, of zand dat van oude pannen afspoelt", b: "Weinig: fijn vuil komt er toch onder, en is daar lastiger weg te halen", c: "Laat de goot op tijd leegmaken.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Een bakgoot of een kilgoot", b: "Weinig, want daar komt vooral fijn vuil in", c: "Zorg dat hij voor de winter leeg is.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Je regenpijp raakt steeds verstopt", b: "Een bolletje of korfje in de uitloop houdt blad uit de pijp", c: "Het bolletje raakt zelf ook vol. Laat het meteen schoonmaken als je goot wordt leeggemaakt.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Je goot loopt over, terwijl er een bolletje in de uitloop zit", b: "Vaak zit het bolletje zelf vol blad", c: "Is het schoon, dan loopt het water vaak meteen weer weg.", link: "dakgoot loopt over", href: "/kennisbank/dakgoot-loopt-over/" },
+      { a: "Er ligt al een gaas of borstel op je goot", b: "Je goot hoeft dan vaak minder vaak leeg, maar af en toe blijft nodig", c: "Haal het blad weg dat erbovenop ligt, en kijk een keer per jaar onder het gaas, of laat dat doen.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+    ],
+    onder: "Ga voor een hoge goot niet zelf op de ladder staan. Als ik je goot leegmaak, haal ik ook het vuil onder een gaas of uit een borstel weg als ik erbij kan, en zeg ik eerlijk of een gaas bij jouw goot zin heeft. Stuur een foto van je goot vanaf de straat en zet erbij welke bomen er bij je huis staan. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-22",
+  },
   // 20-12-2026: lekkage bij een schotel of antenne, voor de winterstormen. Antenne weghalen en het dak dichtmaken bevestigd door Rens (03-11). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
   "lekkage-bij-schotel-of-antenne": {
     kop: "Lekt het bij je schotel of antenne? Zo zie je waar het zit",
