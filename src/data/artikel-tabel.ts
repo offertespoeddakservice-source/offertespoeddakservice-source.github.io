@@ -521,6 +521,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Twijfel je? Stuur me een foto van de natte plek en zet erbij wanneer het nat wordt: bij regen, bij wind of ook als het droog is. Vaak kan ik dan al zeggen of het bij mij hoort of bij een loodgieter. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 23-12-2026: aardlekschakelaar slaat af bij regen (174 vertoningen op plek 18,6, 3 kliks). Feiten uit het artikel. De elektra is werk voor de installateur, het lek voor mij. Geen bedragen.
+  "aardlekschakelaar-slaat-af-bij-regen": {
+    kop: "Slaat je aardlek af als het regent? Zo zie je waar het water zit",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Je ruikt een brandlucht of ziet vonken", b: "Direct gevaar", c: "Bel 112." },
+      { a: "De meterkast zelf is nat", b: "Water bij de stroom van je hele huis", c: "Raak niets aan en lees eerst wat je dan doet.", link: "water in je meterkast", href: "/kennisbank/lekkage-meterkast-bij-regen/" },
+      { a: "Hij slaat af bij één groep met een lamp of stopcontact buiten", b: "Heel vaak water in die lamp of dat stopcontact aan de gevel", c: "Laat die groep uit staan. De lamp of het stopcontact is werk voor een installateur." },
+      { a: "Die buitenlamp hangt vlak onder de goot, of onder een afdakje boven de voordeur", b: "De goot loopt bij een bui over of het afdak lekt, en het water valt precies op de lamp", c: "Laat ook de goot of het afdak maken, anders gebeurt het bij de volgende bui weer.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De groep zit op zolder, op de bovenste verdieping of in een aanbouw met een plat dak", b: "Het water kan van het dak komen en via de folie, een balk of de isolatie in een lampdoos of lasdoos lopen", c: "Kijk tijdens of vlak na een bui met een zaklamp op zolder boven die lampen en stopcontacten.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Op zolder loopt er water langs de kabel van je zonnepanelen", b: "De kabel gaat onder een pan of door het dak naar binnen en neemt het water mee", c: "Maak er een foto van en stuur die via WhatsApp.", link: "lekkage bij zonnepanelen", href: "/kennisbank/lekkage-bij-zonnepanelen/" },
+      { a: "Het gebeurt alleen bij harde regen uit één richting", b: "Regen die naar binnen waait: een lamp aan die kant, of een pan die scheef ligt of lood dat omhoog staat", c: "Kijk na zo'n bui op zolder aan die kant van het huis.", link: "dakreparatie", href: "/diensten/dakreparatie/" },
+    ],
+    onder: "Zet de aardlekschakelaar niet steeds opnieuw aan, schroef geen lamp of stopcontact open en ga niet zelf het dak op. De installateur maakt de elektra weer veilig, ik maak het lek dicht waardoor het water erbij kwam. Stuur een foto van de plek op zolder of buiten en zeg welke groep het is. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-23",
+  },
   // 19-12-2026: vochtplek in het plafond (387 vertoningen op plek 17, 4 kliks). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
   "vochtplek-plafond": {
     kop: "Vochtplek in je plafond: dak, leiding of condens? Zo zie je het",
