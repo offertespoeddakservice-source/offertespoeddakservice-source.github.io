@@ -677,7 +677,8 @@ const aboutHref = a.dienst?.href ? (a.dienst.href.endsWith("/") ? a.dienst.href 
 const aboutDienst = DIENSTEN.find((d) => !d.verborgen && `/diensten/${d.slug}/` === aboutHref);
 
 // 21-12-2026: 'mentions' met het vaste @id van de dienstpagina's waar de tabel naar linkt, alleen voor de zes uitlegpagina's die op 21-12 een tabel kregen (geen beschermde pagina's; opnieuw tip 14 van 20-12, nu beperkt zoals de tweede controle voorstelde). Zichtbaar verandert er niets.
-const TABEL_MENTIONS = new Set(["daklek-tijdelijk-dichten", "lood-op-dak", "schoorsteen-lekt-verzekering", "dakgoot-loopt-over", "bladvanger-dakgoot", "sneldekpannen-vervangen"]);
+// 22-12-2026: ook de drie uitlegpagina's die vannacht een nieuwe tabel kregen (zinken dak lekt, tak of boom op je dak, water uit je ventilatie). Geen beschermde pagina's. Zichtbaar verandert er niets.
+const TABEL_MENTIONS = new Set(["daklek-tijdelijk-dichten", "lood-op-dak", "schoorsteen-lekt-verzekering", "dakgoot-loopt-over", "bladvanger-dakgoot", "sneldekpannen-vervangen", "zinken-dak-lekt", "tak-of-boom-op-dak", "ventilatiebox-lekt-bij-regen"]);
 const mentionDiensten = TABEL_MENTIONS.has(a.slug) && ARTIKEL_TABEL[a.slug] ? [...new Set(ARTIKEL_TABEL[a.slug].rijen.map((r) => r.href).filter((h): h is string => !!h && h.startsWith("/diensten/")))].map((h) => DIENSTEN.find((d) => !d.verborgen && `/diensten/${d.slug}/` === h)).filter((d): d is (typeof DIENSTEN)[number] => !!d && d.slug !== aboutDienst?.slug).map((d) => ({ "@type": "Service", "@id": `${SITE.url}/diensten/${d.slug}/#dienst`, name: d.titel, url: `${SITE.url}/diensten/${d.slug}/` })) : [];
 
 // 21-11-2026 ronde 2: bij de schrijver ook het beroep, net als op /over/.
