@@ -1,0 +1,50 @@
+// 23-12-2026: per plaats welke dakgoot waar hangt en waar hij vaak lekt, voor de pagina's dakgoot repareren of vervangen per plaats. Alleen feiten die al op die pagina's (hook en vragen in matrix.ts) of in WIJK_TABEL staan. Geen ervaring per wijk, geen prijzen, geen beloftes.
+export type GootRij = { waar: string; goot: string; lek: string; href?: string; label?: string };
+export type GootTabel = { kop: string; rijen: GootRij[]; onder: string };
+
+const ONDER = "Weet je niet welke goot je hebt, of staat je wijk er niet bij? Stuur tijdens of vlak na een bui een foto van je goot vanaf de straat via WhatsApp, of bel. Dan zeg ik wat ik zie, en je hoort vooraf wat het kost.";
+
+export const GOOT_WIJK_TABEL: Record<string, GootTabel> = {
+  "den-bosch": {
+    kop: "Welke goot heb je in Den Bosch? Zo zie je waar hij vaak lekt",
+    rijen: [
+      { waar: "De binnenstad", goot: "Zinken goten aan oude panden dicht op elkaar, soms één goot tussen twee panden. De binnenstad is beschermd stadsgezicht.", lek: "Bij een naad, de uitloop of de goot tussen de panden. Ik herstel hem het liefst met materiaal dat bij het pand past. Wil je een ander materiaal, vraag dan eerst bij de gemeente na wat mag.", href: "/kennisbank/gedeelde-dakgoot-lekt/", label: "Dakgoot met de buren lekt" },
+      { waar: "De Muntel en de Vliert", goot: "Huizen uit de jaren 20 en 30, vaak nog met zinken goten, soms als bakgoot achter een houten lijst.", lek: "Bij de naden, de hoeken en de uitloop naar de regenpijp. Een open naad soldeer ik. Is het zink nog goed maar lekt hij op meer plekken, dan kan ik de goot van binnen coaten.", href: "/diensten/dakgoot-solderen/", label: "Dakgoot solderen" },
+      { waar: "Boschveld en de Kruiskamp", goot: "Rijtjes waar de goot vaak zonder onderbreking langs meerdere huizen loopt.", lek: "Op de grens met de buren, of op jouw stuk als dat op is. Dan vervang ik alleen jouw stuk, met een nette overgang naar de goot van de buren.", href: "/kennisbank/dakgoot-vervangen-rijtjeshuis/", label: "Dakgoot vervangen bij een rijtjeshuis" },
+      { waar: "Maaspoort en Empel", goot: "Vaker kunststof goten.", lek: "Meestal in een verbinding of een losse beugel. Tikt de goot steeds op dezelfde plek, dan zit hij daar vaak te vast of is een verbinding losgeschoten. Dat herstel ik, meestal zonder nieuwe goot.", href: "/kennisbank/kunststof-dakgoot-lekt/", label: "Kunststof dakgoot lekt" },
+      { waar: "Engelen en Bokhoven", goot: "Lage dijkhuizen en oude boerderijen aan de Maas, met een goot die laag en vaak onder de bomen langs de dijk hangt.", lek: "In de herfst zit hij snel vol, en dan loopt hij bij een bui over. Leegmaken is dan vaak genoeg.", href: "/werkgebied/den-bosch/goten-reinigen/", label: "Dakgoot schoonmaken in Den Bosch" },
+    ],
+    onder: ONDER,
+  },
+  rosmalen: {
+    kop: "Welke goot heb je in Rosmalen? Zo zie je waar hij vaak lekt",
+    rijen: [
+      { waar: "Sparrenburg, Hondsberg en de andere wijken uit de jaren 60 en 70", goot: "Aan een deel van de rijtjes nog een zinken goot op houten gootklossen.", lek: "Waar een klos zacht wordt, zakt de goot een stukje en blijft na een bui water staan. Daar slijt het zink het snelst en gaat een naad lekken. Een open naad soldeer ik. Is een klos zacht, dan hoor je dat voordat ik verder ga.", href: "/diensten/dakgoot-solderen/", label: "Dakgoot solderen" },
+      { waar: "Rijtjes waar het zink al vervangen is", goot: "Een kunststof goot.", lek: "Zitten de beugels te ver uit elkaar, dan buigt hij na een paar warme zomers door en loopt hij bij een flinke bui over op de laagste plek. Vaak hang ik hem opnieuw op afschot, met beugels op de goede afstand.", href: "/kennisbank/dakgoot-hangt-door/", label: "Dakgoot hangt door" },
+      { waar: "De Maliskamp en Kruisstraat", goot: "Meer vrijstaande huizen en boerderijen, vaak met een lange goot langs het hele dak en soms een tweede goot aan een schuur of garage.", lek: "Waar zo'n lange goot in het midden is gaan hangen, blijft na een bui water staan, en daar gaat hij het eerst lekken.", href: "/diensten/dakgoot-vervangen/", label: "Dakgoot repareren of vervangen" },
+      { waar: "De Groote Wielen", goot: "Jonge huizen, vaak met een kunststof goot.", lek: "Bij een verbinding waarvan het rubber is uitgedroogd, of een goot die zonder blad overloopt omdat hij niet goed op afschot hangt. Is je huis pas een paar jaar oud, kijk dan eerst of de bouwer het nog moet oplossen.", href: "/kennisbank/kunststof-dakgoot-lekt/", label: "Kunststof dakgoot lekt" },
+    ],
+    onder: ONDER,
+  },
+  vught: {
+    kop: "Welke goot heb je in Vught? Zo zie je waar hij vaak lekt",
+    rijen: [
+      { waar: "De villawijken langs de Taalstraat en richting de Loonsebaan", goot: "Lange zinken goten, vaak als bakgoot achter een houten lijst, onder hoge bomen.", lek: "Waar het blad lang in de goot blijft liggen, wordt het zink na jaren dun en gaan de naden lekken. Lekt hij op één naad of hoek, dan herstel ik dat stuk. Is het zink over een groot stuk dun, dan is een nieuw stuk beter.", href: "/diensten/bakgoot-repareren/", label: "Bakgoot repareren" },
+      { waar: "Oudere villa's en herenhuizen zonder goot aan de voorkant", goot: "Een bakgoot in de rand van het dak, of een verholen goot hoger in het dakvlak.", lek: "Het water komt binnen, bovenin de muur of op zolder, en niet langs de gevel. Vaak is de uitloop vrijmaken of een naad opnieuw solderen genoeg.", href: "/kennisbank/verholen-goot-lekt/", label: "Verholen goot lekt" },
+      { waar: "Vught-Noord", goot: "Rijtjes, vaker met een kunststof goot.", lek: "In een verbinding waarvan het rubber hard is geworden, of waar de goot bij vorst een stukje uit is geschoven. Dan vervang ik dat verbindingsstuk. Hangt hij door, dan zet ik hem weer op afschot naar de regenpijp.", href: "/kennisbank/kunststof-dakgoot-lekt/", label: "Kunststof dakgoot lekt" },
+      { waar: "De bosrand bij de IJzeren Man en de Vughtse Heide", goot: "Goten tussen dennen en eiken.", lek: "Dennennaalden glippen langs een bladvanger en zetten de uitloop naar de regenpijp dicht. Op die plek blijft water staan, en daar gaat een zinken goot na jaren lekken. Laat hem daarom vaker dan één keer per jaar leegmaken.", href: "/werkgebied/vught/goten-reinigen/", label: "Dakgoot schoonmaken in Vught" },
+      { waar: "Helvoirt", goot: "Boerderijen en brede vrijstaande huizen met een lange goot.", lek: "Al het water van dat grote dakvlak loopt naar een of twee regenpijpen. Ligt er blad bij zo'n uitloop of is er een naad open, dan zie je dat bij een flinke bui meteen.", href: "/kennisbank/dakgoot-lekt-bij-regenpijp/", label: "Dakgoot lekt bij de regenpijp" },
+    ],
+    onder: ONDER,
+  },
+  boxtel: {
+    kop: "Welke goot heb je in Boxtel? Zo zie je waar hij vaak lekt",
+    rijen: [
+      { waar: "Selissen en de andere naoorlogse wijken", goot: "Rijtjes waar de goot van het ene huis doorloopt in die van de buren, met een naad op de grens.", lek: "Op die naad, en het water komt vaak een stukje verderop naar beneden, soms bij de buren. Ik kijk over de hele lengte en laat met een foto zien aan welke kant het lek zit.", href: "/kennisbank/gedeelde-dakgoot-lekt/", label: "Dakgoot met de buren lekt" },
+      { waar: "Rijtjes waar de buren al kunststof hebben en jij nog zink", goot: "Een overgangsstuk van kunststof naar zink op de grens.", lek: "Kunststof zet bij warmte en kou meer uit dan zink, en juist die overgang laat na een paar jaar los. Dan maak ik op de grens een nette overgang.", href: "/diensten/dakgoot-vervangen/", label: "Dakgoot repareren of vervangen" },
+      { waar: "Zinken goten die op een paar plekken lekken", goot: "Een zinken goot die nog stevig hangt.", lek: "Lekt hij bij één naad, dan soldeer ik die liever. Lekt hij op meer plekken of is het zink over een stuk dun, dan kan ik hem van binnen coaten.", href: "/diensten/dakgoot-coaten/", label: "Dakgoot coaten" },
+      { waar: "De oude kern en de straten richting de Dommel", goot: "Erkers en luifels met een eigen klein gootje, vaak van zink.", lek: "Bij een naad of hoek, of het gootje zit vol blad en loopt over tegen de gevel. Wordt het binnen nat boven het raam, dan kijk ik ook naar de strook lood waar het dakje tegen de gevel zit.", href: "/diensten/zinken-dak-repareren/", label: "Zinken dakje of luifel repareren" },
+    ],
+    onder: ONDER,
+  },
+};

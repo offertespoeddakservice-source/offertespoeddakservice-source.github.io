@@ -10,6 +10,7 @@ import { ARTIKELEN } from "../../../data/artikelen.ts";
 import { FOTOS } from "../../../data/fotos.ts";
 import { BUREN } from "../../../data/buren.ts";
 import { WIJK_TABEL } from "../../../data/wijk-tabel.ts";
+import { GOOT_WIJK_TABEL } from "../../../data/goot-wijk-tabel.ts";
 
 export function getStaticPaths() {
   return MATRIX.map((c) => {
@@ -328,6 +329,17 @@ const RENOVATIE_EXTRA = [
 if (RENOVATIE_EXTRA) verderLezen.dakrenovatie = `${verderLezen.dakrenovatie} ${RENOVATIE_EXTRA}`;
 // 18-11-2026 ronde 5: bij dakgoot repareren en daklekkage per plaats een eigen extra zin naar de nieuwe uitleg van 18-11, alleen als die artikelen bestaan. De bestaande zinnen in verderLezen blijven zoals ze zijn.
 const bestaatArtikel = (slug: string) => ARTIKELEN.some((a) => a.slug === slug && !a.verborgen);
+// 23-12-2026: zelfde controle als in [plaats].astro, voor de links in GOOT_WIJK_TABEL: alleen naar pagina's die bestaan en zichtbaar zijn.
+const linkBestaat = (href: string): boolean => {
+  const klus = href.match(/^\/werkgebied\/([^/]+)\/([^/]+)\/$/);
+  if (klus) return MATRIX.some((c) => c.plaats === klus[1] && c.dienst === klus[2]) && !!getDienst(klus[2]) && !getDienst(klus[2])?.verborgen;
+  const artikel = href.match(/^\/kennisbank\/([^/]+)\/$/);
+  if (artikel) return ARTIKELEN.some((a) => a.slug === artikel[1] && !a.verborgen);
+  const dienst = href.match(/^\/diensten\/([^/]+)\/$/);
+  if (dienst) return !!getDienst(dienst[1]) && !getDienst(dienst[1])?.verborgen;
+  return false;
+};
+const gootTabel = d.slug === "dakgoot-vervangen" ? GOOT_WIJK_TABEL[p.slug] : undefined;
 const gootInHetDak = [bestaatArtikel("verholen-goot-lekt") ? '<a href="/kennisbank/verholen-goot-lekt/">verholen goot lekt</a>' : "", bestaatArtikel("zakgoot-lekt") ? '<a href="/kennisbank/zakgoot-lekt/">zakgoot lekt</a>' : ""].filter(Boolean).join(" of ");
 const GOOT_EXTRA = [
   bestaatArtikel("dakgoot-vernieuwen") ? 'Is je goot echt op, lees dan hoe het gaat als ik hem vernieuw: <a href="/kennisbank/dakgoot-vernieuwen/">je dakgoot laten vernieuwen</a>.' : "",
@@ -580,6 +592,8 @@ if (klusFotos.length) (schema[0] as Record<string, unknown>).image = klusFotos.m
       {d.slug === "dakgoot-vervangen" && (
         <p><strong>Druppelt of lekt je goot?</strong> Maak tijdens of vlak na een bui vanaf de straat een foto van de plek waar het druppelt of overloopt, en stuur die via <a href={waHref(`Hallo, mijn dakgoot lekt in ${p.naam}. Ik stuur je een foto.`)}>WhatsApp</a> of bel <a href={telHref}>{SITE.telefoonWeergave}</a>. Dan zeg ik wat ik zie, en je hoort vooraf wat het kost.</p>
       )}
+      {/* 23-12-2026: tabel per wijk met de soort goot en waar die vaak lekt (GOOT_WIJK_TABEL), alleen op dakgoot repareren in Den Bosch, Rosmalen, Vught en Boxtel. Gootlezers tikken het vaakst op Bellen of WhatsApp; de AI nam eerder zinnen per wijk over. Geen prijzen, geen beloftes. */}
+      {d.slug === "dakgoot-vervangen" && gootTabel && (<><h3 id="goten">{gootTabel.kop}</h3><div style="overflow-x:auto;"><table style="width:100%; border-collapse:collapse; margin-top:10px; font-size:.95rem;"><thead><tr>{["Waar", "Wat voor goot", "Waar hij vaak lekt, en wat ik doe"].map((k) => <th scope="col" style="text-align:left; padding:8px; border-bottom:2px solid #d9e2ec; vertical-align:bottom;">{k}</th>)}</tr></thead><tbody>{gootTabel.rijen.map((r) => (<tr><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.waar}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.goot}</td><td style="padding:8px; border-bottom:1px solid #e5ebf1; vertical-align:top;">{r.lek}{r.href && r.label && linkBestaat(r.href) && <> Lees verder: <a href={r.href}>{r.label}</a>.</>}</td></tr>))}</tbody></table></div><p>{gootTabel.onder}</p></>)}
       {d.slug === "dakreparatie" && (
         <p><strong>Ligt er een pan scheef of los?</strong> Maak vanaf de overkant van de straat een foto van je dak, het liefst met de zoom van je telefoon, en stuur die via <a href={waHref(`Hallo, er ligt een pan of nokvorst los op mijn dak in ${p.naam}. Ik stuur je een foto.`)}>WhatsApp</a> of bel <a href={telHref}>{SITE.telefoonWeergave}</a>. Dan zeg ik wat ik zie, en je hoort vooraf wat het kost. Ga zelf niet het dak op.</p>
       )}
