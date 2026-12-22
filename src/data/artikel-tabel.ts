@@ -936,6 +936,23 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan zeg ik eerlijk of het vandaag moet. Bij een lek is mijn eerste klus dat het binnen niet verder nat wordt, daarna volgt de nette reparatie. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-21",
   },
+  // 23-12-2026: hoe lang kan een daklek wachten (191 vertoningen op plek 10,4, 2 kliks). Feiten uit het artikel en de vragen. Eerst spoed en de dienst (les 223). Geen bedragen, geen belofte over wanneer ik kom.
+  "daklek-hoe-lang-wachten": {
+    kop: "Kan je lek wachten? Zo zie je of het vandaag moet",
+    kolommen: ["Wat zie je?", "Kan het wachten?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het druppelt of stroomt binnen", b: "Nee", c: "Zet een emmer onder de druppel, leg er een handdoek onder en bel of app me met een foto.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Het plafond bolt op of krijgt scheuren", b: "Nee", c: "Ga er niet onder staan en bel of app me.", link: "plafond bolt op door lekkage", href: "/kennisbank/plafond-bolt-op-door-lekkage/" },
+      { a: "Het water komt bij een lamp, spotje of stopcontact", b: "Nee", c: "Raak de lamp of het stopcontact niet aan en bel of app me met een foto.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Na een storm mist er een pan, nokvorst of stuk lood en ligt je dak open", b: "Nee", c: "Ga niet zelf het dak op. Maak vanaf de straat een foto en bel of app me.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "Er wordt nog een flinke bui of storm voorspeld", b: "Liever niet", c: "Stuur nu al een foto, dan zeg ik eerlijk of het voor die bui nog moet." },
+      { a: "Een oude, droge kring op het plafond die niet groter wordt", b: "Meestal een paar dagen", c: "Zet met potlood een streepje langs de rand en kijk na de volgende flinke bui of hij groter wordt." },
+      { a: "Een pan ligt scheef, maar binnen blijft het droog", b: "Meestal een paar dagen", c: "Stuur een foto, dan plannen we een droge werkdag.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Alleen na een stortbui een paar druppels op zolder, die daarna weer opdrogen", b: "Meestal een paar dagen, maar niet de hele winter", c: "Zet een bak onder de plek en kijk na elke bui of het erger wordt.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+    ],
+    onder: "Wacht je te lang, dan worden het hout en de isolatie onder je pannen nat, en wordt een kleine reparatie een grotere klus. Maak foto's zodra je het lek ziet, ook voor je verzekering. Twijfel je, stuur dan een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan zeg ik eerlijk of het vandaag moet. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-23",
+  },
   // 22-12-2026: water uit je ventilatie als het regent (197 vertoningen op plek 16,7, 4 kliks; AI-overzichten 49 vertoningen, 1 klik). Eerst de dienst dakdoorvoer (331 vertoningen op plek 25,8, 3 kliks; les 223). Feiten uit het artikel en de vragen. Condens en de box zelf zijn werk voor de installateur. Geen bedragen.
   "ventilatiebox-lekt-bij-regen": {
     kop: "Water bij je ventilatie? Zo zie je waar het vandaan komt",
