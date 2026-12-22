@@ -552,6 +552,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Schilder pas over de plek als het lek gemaakt is en het plafond helemaal droog is. Twijfel je, stuur dan een foto via WhatsApp en zet erbij wanneer de plek groter wordt. Dan zeg ik eerlijk of het van het dak komt. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 23-12-2026: water in je meterkast als het regent (291 vertoningen op plek 27,2, 2 kliks). Feiten uit het artikel. De stroom is werk voor de installateur of netbeheerder, het lek van boven voor mij. Geen bedragen.
+  "lekkage-meterkast-bij-regen": {
+    kop: "Water in je meterkast? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Er staat water in de kast, bij de groepenkast of langs de kabels", b: "Eerst veilig", c: "Raak niets aan met natte handen en ga niet in de plas staan. Zet de hoofdschakelaar alleen uit als je erbij kunt zonder natte onderdelen aan te raken. Ruik je een brandlucht of zie je vonken, ga dan weg bij de kast en bel je netbeheerder. Bij direct gevaar bel je 112." },
+      { a: "De muur bovenin is nat, of er loopt een streep langs de kabels naar beneden, alleen bij regen", b: "Het water komt van boven, vaak via het afdakje boven de voordeur, waar een strook lood of zink tegen de gevel zit", c: "Kijk buiten of je boven de voordeur bladderende verf of een donkere streep op de gevel ziet.", link: "zinken dakje of luifel repareren", href: "/diensten/zinken-dak-repareren/" },
+      { a: "De goot aan de voorkant loopt over of lekt bij een naad of de uitloop", b: "Bij een bui komt er veel water tegen de gevel boven je voordeur", c: "Laat de goot maken, anders trekt het bij elke bui weer naar binnen.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De regenpijp loopt binnen door een koker in de hal", b: "Een verbinding in die pijp die lekt", c: "Kijk na een bui of de koker nat is.", link: "regenpijp in de muur lekt", href: "/kennisbank/regenpijp-in-de-muur-lekt/" },
+      { a: "Langs een ontluchtingspijp of de kabel van de omvormer komt water naar beneden", b: "Water dat boven binnenkomt, waar die pijp of kabel door het dak gaat", c: "Kijk op zolder of de pijp of kabel daar ook nat is.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Alleen de vloer of de onderkant van de kast is nat, de muren erboven zijn droog", b: "Water van onderen, langs de kabels uit de straat", c: "Dat is geen werk voor een dakdekker: meld het bij je netbeheerder of laat een installateur kijken." },
+      { a: "Het wordt ook nat na een paar droge dagen, of er staan druppels op de koude leiding zelf", b: "Een leiding die lekt, of condens op de waterleiding", c: "Bij een lekkende leiding heb je een loodgieter nodig.", link: "lekkage: dakdekker of loodgieter", href: "/kennisbank/lekkage-dakdekker-of-loodgieter/" },
+    ],
+    onder: "Laat een installateur de groepenkast nakijken voordat de stroom weer aangaat. Aan de stroom zelf kom ik niet. Stuur een foto van de natte plek en van je voorgevel vanaf de overkant van de straat via WhatsApp, en zeg of het alleen bij regen nat wordt. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-23",
+  },
   // 19-12-2026: schimmel op zolder (561 vertoningen op plek 10,7, 7 kliks, 12 bezoeken, 0 tikken; AI-overzichten 96 vertoningen, 3 kliks). Feiten uit het artikel. Isoleren doet Rens niet. Geen bedragen.
   "schimmel-op-zolder": {
     kop: "Schimmel op zolder: lek of condens? Zo zie je het",
