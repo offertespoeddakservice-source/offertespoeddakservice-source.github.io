@@ -356,6 +356,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Schrijf op uit welke hoek de wind kwam en hoe hard het regende, en maak een foto van de natte plek, ook als het later weer droog is. Ga bij harde wind niet zelf het dak op. Stuur de foto via WhatsApp, dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 24-12-2026: dak lekt alleen bij een stortbui (plek 23,4). Opnieuw tip 6 van 23-12, nu met cellen die elk een hele zin zijn (de tabel zet er zelf ' Zie <link>.' achter). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
+  "dak-lekt-bij-hevige-regen": {
+    kop: "Lekt het alleen bij een stortbui? Zo zie je waar het water niet weg kan",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Bij een flinke bui gutst het water over de voorkant van je goot", b: "De goot of de uitloop naar de regenpijp zit vol blad", c: "Ik maak de goot leeg en de uitloop vrij.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Na de bui blijft de goot op één vaste plek druppelen", b: "Daar is de goot waarschijnlijk lek, vaak bij een naad of hoek", c: "Een open naad in een zinken goot soldeer ik op een droge dag.", link: "dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Je goot ligt in de rand van het dak, en binnen wordt het nat bovenin de muur", b: "De bakgoot loopt over, en het water loopt dan naar binnen in plaats van langs de gevel", c: "Ik maak de bakgoot leeg en kijk of er een naad lekt.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Een natte plek in de hoek waar twee dakvlakken samenkomen", b: "Blad of mos in de kilgoot, waardoor het water hoger komt dan de rand van het lood of zink", c: "Ik maak de kil leeg en kijk het lood of zink na.", link: "kilgoot repareren of vervangen", href: "/diensten/kilgoot-repareren/" },
+      { a: "Na de bui blijft er water staan op je platte dak", b: "De afvoer zit vol blad of vuil, en het water komt tot over de rand of bij een naad", c: "Ik maak de afvoer vrij, zodat het water weer weg kan.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Het wordt nat boven of naast een dakraam", b: "Er ligt blad boven het raam, en het water stroomt over de aansluiting heen", c: "Ik haal het blad weg en kijk of de aansluiting rond het raam dicht is.", link: "lekkend dakraam repareren", href: "/diensten/dakraam-lekkage/" },
+      { a: "Het lekt vooral als het hard waait, niet bij een rechte stortbui", b: "De wind blaast de regen onder de pannen door", c: "Dan zit het meestal op een andere plek dan bij een stortbui.", link: "dak lekt bij harde wind", href: "/kennisbank/dak-lekt-bij-harde-wind/" },
+    ],
+    onder: "Ga niet het dak op en zet geen ladder tegen de goot zolang het hard regent. Schrijf op wanneer het lekte en hoe hard het regende. Stuur een foto van de natte plek binnen en van de goot of het dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-24",
+  },
   // 18-12-2026: dak lekt bij de nok (430 vertoningen op plek 19, 4 kliks). Eerst de dienst nokvorsten (staat nog niet tussen de pagina's met vertoningen).
   "lekkage-bij-de-nok": {
     kop: "Nat bovenin, onder de nok? Zo zie je waar het vandaan komt",
