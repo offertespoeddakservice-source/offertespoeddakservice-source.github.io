@@ -309,6 +309,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet op de platen staan en kit de naad met de muur niet zelf dicht. Stuur een foto van de plek waar het druppelt en, als het lukt, uit een raam boven een foto van de overkapping via WhatsApp. Lekt het ook binnen in huis, bel dan. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 24-12-2026: serre lekt bij de muur (AI-overzichten 62 vertoningen, 0 kliks). Feiten uit het artikel en de vragen. Eerst de dienst (les 223). Werk aan de serre zelf is voor de leverancier. Geen bedragen.
+  "serre-lekt": {
+    kop: "Lekt je serre? Zo zie je waar het water binnenkomt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Druppels of een natte streep bovenin, vlak tegen de muur van het huis, vaak over een groot stuk van de breedte", b: "De strook lood, loodvervanger of het profiel over de aansluiting zit los of is te kort, of er zit alleen een gescheurde kitnaad", c: "Ik zet de strook weer vast of vervang hem, meestal met loodvervanger en op wens met echt lood.", link: "lood vastzetten of vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Het lekt vooral bij harde wind en regen", b: "De regen waait tegen de muur boven de serre en loopt achter de strook of het profiel naar binnen", c: "Kijk na de bui waar het als eerste nat is, en stuur daar een foto van.", link: "lood vastzetten of vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Tijdens een bui komt er water over de dakgoot van het huis boven de serre", b: "Die goot loopt over of lekt bij een naad, en het water valt met kracht op de aansluiting", c: "Ik maak de goot leeg of repareer de naad.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Er blijft water op het dak van de serre staan", b: "Het smalle gootje aan de voorkant van de serre zit vol blad", c: "Leegmaken is dan vaak genoeg. Dat gootje neem ik mee als ik je dakgoten leegmaak.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Water tussen twee glasplaten, langs een profiel midden in het dak, of bij een raam of deur van de serre", b: "Het lek zit in de serre zelf", c: "Dat is werk voor de leverancier of monteur van de serre, en dat zeg ik je eerlijk." },
+      { a: "Het druppelt alleen op koude ochtenden, ook na een droge nacht", b: "Condens aan de binnenkant van het glas, geen lek", c: "Dan helpt een reparatie aan de buitenkant niet." },
+    ],
+    onder: "Ga niet op het dak van de serre staan: glas en kunststof platen kunnen breken. Stuur een foto van de natte plek binnen en een van de serre en de muur erboven via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-24",
+  },
   // 17-12-2026: plat dak lekt bij de afvoer (372 vertoningen op plek 19,9, 13 kliks, 13 bezoeken, 0 tikken; dienstpagina 1864 vertoningen, 0 kliks). Feiten uit het artikel. Geen bedragen.
   "plat-dak-lekt-bij-afvoer": {
     kop: "Lekt je platte dak bij de afvoer? Zo zie je wat het meestal is",
