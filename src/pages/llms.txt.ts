@@ -8,6 +8,7 @@ import { ARTIKELEN } from "../data/artikelen.ts";
 import { MATRIX } from "../data/matrix.ts";
 import { FOTOS } from "../data/fotos.ts";
 import { WIJK_TABEL } from "../data/wijk-tabel.ts";
+import { GOOT_WIJK_TABEL } from "../data/goot-wijk-tabel.ts";
 import { ARTIKEL_TABEL } from "../data/artikel-tabel.ts";
 
 // Duidelijke namen voor AI. Een dienst die hier niet staat, krijgt zijn gewone titel.
@@ -327,6 +328,8 @@ export const GET: APIRoute = () => {
       return t.rijen.map((r) => `- ${naam}, ${r.waar}: ${r.huis} ${r.lek} Meer: ${u}/werkgebied/${slug}/#wijken`);
     }),
     "",
+    // 23-12-2026: per plaats welke dakgoot waar hangt en waar hij vaak lekt, uit GOOT_WIJK_TABEL (dezelfde tekst als de tabel op de pagina's dakgoot repareren per plaats). Alleen als de pagina in MATRIX staat en de dienst zichtbaar is. Geen prijzen, geen beloftes.
+    ...(Object.keys(GOOT_WIJK_TABEL).some((slug) => MATRIX.some((c) => c.plaats === slug && c.dienst === "dakgoot-vervangen")) && DIENSTEN.some((d) => d.slug === "dakgoot-vervangen" && !d.verborgen) ? ["## Welke dakgoot, en waar hij vaak lekt (per plaats)", ...Object.entries(GOOT_WIJK_TABEL).flatMap(([slug, t]) => { const p = PLAATSEN.find((x) => x.slug === slug); if (!p || !MATRIX.some((c) => c.plaats === slug && c.dienst === "dakgoot-vervangen")) return []; const naam = slug === "den-bosch" ? "'s-Hertogenbosch (Den Bosch)" : p.naam; return t.rijen.map((r) => `- ${naam}, ${r.waar}: ${r.goot} ${r.lek} Meer: ${u}/werkgebied/${slug}/dakgoot-vervangen/#goten`); }), ""] : []),
     "## Lekt het nu?",
     "- Spoed is het als het binnen druppelt, als er een pan of nokvorst op straat ligt of als er een open plek in het dak zit. Een oude, droge kring op het plafond, of een scheve pan terwijl het binnen droog blijft, kan meestal een paar dagen wachten.",
     "- Wat je zelf meteen doet: een emmer onder de druppel, spullen opzij, de groep in de meterkast uit als het bij een lamp of stopcontact lekt, en niet zelf het dak op.",
