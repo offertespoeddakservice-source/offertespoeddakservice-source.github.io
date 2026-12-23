@@ -386,6 +386,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Smeer geen kit op een verbinding en zet geen ladder tegen de goot, want koud kunststof breekt makkelijk. Maak tijdens een bui een foto of filmpje van de plek waar het druppelt en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 23-12-2026: welke dakgoot heb ik (477 vertoningen op plek 39, 2 kliks). Feiten uit het artikel. Per soort goot eerst de gootdienst (les 223). Geen bedragen.
+  "welke-dakgoot-heb-ik": {
+    kop: "Welke goot heb je? Zo zie je wat een lek betekent",
+    kolommen: ["Wat zie je vanaf de straat?", "Welke goot is het?", "Wat betekent dat bij een lek?"],
+    rijen: [
+      { a: "Een grijze, matte goot op beugels voor de onderste rij pannen, met dunne randjes soldeer bij de naden", b: "Een hangende zinken goot", c: "Een lek valt meestal buiten. Een lekke naad is vaak opnieuw te solderen.", link: "dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Een gladde goot in grijs, wit, zwart of bruin, met losse verbindings- en hoekstukken", b: "Een hangende kunststof goot", c: "Hij lekt meestal bij een verbinding of hoekstuk, en dat ene stuk is vaak te vervangen.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Geen goot aan de voorkant, wel een houten lijst of rand onderaan het dak", b: "Een bakgoot in de rand van het dak, meestal van zink", c: "Lekt hij, dan loopt het water de muur in. Wacht dan niet.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Een dikke houten bak op klossen, een stuk voor de muur", b: "Een mastgoot, met meestal zink erin", c: "Eerst wordt het hout nat: de verf bladdert en het hout wordt zacht.", link: "mastgoot lekt", href: "/kennisbank/mastgoot-lekt/" },
+      { a: "Een regenpijp die bovenaan in het dakvlak verdwijnt", b: "Een verholen goot, een stukje boven de onderrand van het dak", c: "Lekt hij, dan komt het water meestal binnen.", link: "verholen goot lekt", href: "/kennisbank/verholen-goot-lekt/" },
+      { a: "Een goot in het dal tussen twee daken, bijvoorbeeld tussen het huis en een aanbouw", b: "Een zakgoot", c: "Lekt hij, dan komt het water meestal binnen.", link: "zakgoot lekt", href: "/kennisbank/zakgoot-lekt/" },
+      { a: "Een strook lood of zink in de hoek waar twee schuine dakvlakken samenkomen", b: "Een kilgoot", c: "Lekt hij, dan zie je het binnen in die hoek.", link: "kilgoot repareren", href: "/diensten/kilgoot-repareren/" },
+    ],
+    onder: "Bij een hangende goot valt een lek buiten, en dan kan het vaak een paar dagen wachten. Bij een bakgoot, verholen goot, zakgoot of kilgoot komt het water binnen, en dan wacht je beter niet. Twijfel je, stuur dan een foto van de onderkant van je dak en van de plek waar de regenpijp bovenaan uitkomt via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-23",
+  },
   // 18-12-2026: ijspegels aan je dakgoot (409 vertoningen op plek 8,4, 4 kliks), voor de vorst. Per plek van de pegel de klus.
   "ijspegels-aan-dakgoot": {
     kop: "IJspegels aan je goot? Zo zie je wat ze zeggen",
