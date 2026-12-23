@@ -478,6 +478,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Smeer geen kit rond de uitloop en trek niet aan de pijp. Maak tijdens een bui een foto of filmpje van de plek waar het water naar buiten komt en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 24-12-2026: regenpijp kapot door vorst (AI-overzichten 26 vertoningen, 0 kliks), voor de vorst in januari. Feiten uit het artikel en de vragen. Eerst de dienst (les 223). Geen bedragen.
+  "regenpijp-kapot-door-vorst": {
+    kop: "Regenpijp kapot na de vorst? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een rechte scheur in de lengte van een kunststof pijp, en bij een bui spuit of druppelt het daar", b: "Er stond water in de pijp dat is bevroren, en het ijs heeft hem opengeduwd", c: "Ik vervang het stuk met de scheur door een nieuw stuk dat past.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Een bocht of verbinding is uit elkaar geschoven, en het water loopt langs de buitenkant van de pijp", b: "Het ijs heeft de stukken uit elkaar gedrukt", c: "Ik zet de stukken weer in elkaar en maak de pijp vast met beugels.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Het water valt naast de pijp langs de gevel", b: "De pijp is bovenaan uit de uitloop van de goot gedrukt", c: "Ik zet de pijp weer goed op de uitloop en maak hem vast.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Een zinken pijp met een barst of een open naad", b: "IJs heeft een soldeernaad of een zwakke plek opengeduwd", c: "Ik vervang dat stuk door een nieuw stuk in zink of kunststof.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Bij een bui komt er onderaan bijna niets uit, terwijl de goot vol staat", b: "De pijp zit onderaan dicht, in de bocht of in de aansluiting onder de bestrating", c: "Zit het in een bocht waar ik bij kan, dan maak ik die vrij. Zit het dieper, onder de grond of in het riool, dan heb je een ontstoppingsbedrijf nodig.", link: "verstopte regenpijp of lekkende dakgoot", href: "/kennisbank/verstopte-regenpijp-lekkende-dakgoot/" },
+      { a: "De pijp zit vol ijs", b: "Het water kan niet weg tot het dooit", c: "Laat hem vanzelf ontdooien. Hak er niet in en giet er geen heet water in." },
+      { a: "Het wordt binnen nat, bij een regenpijp die in de muur zit", b: "Dan komt het water in huis", c: "Stuur me direct een foto van de natte plek.", link: "regenpijp in de muur lekt", href: "/kennisbank/regenpijp-in-de-muur-lekt/" },
+    ],
+    onder: "Zet geen ladder tegen de pijp. Maak tijdens een bui een foto of filmpje van de plek waar het water eruit komt, en stuur dat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-24",
+  },
   // 18-12-2026: vergaarbak lekt (gaf een tik op Bellen of WhatsApp; 96 vertoningen op plek 19, 3 kliks). Per situatie de klus.
   "vergaarbak-lekt": {
     kop: "Loopt je vergaarbak over of lekt hij? Zo zie je wat het is",
