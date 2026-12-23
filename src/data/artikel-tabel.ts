@@ -919,6 +919,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op: een verweerde pan breekt makkelijk onder je voet, en bij vorst is het dak glad. Spuit oude pannen niet schoon met een hogedrukreiniger en kit geen gescheurde pan. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 23-12-2026: sneldekpannen vervangen of repareren ('sneldekpannen vervangen' 165 vertoningen op plek 13,8; pagina 1703 vertoningen, 1 klik). Opnieuw tip 3 van 22-12, met 'vaak' en 'komen er' zoals de tweede controle vroeg. Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
+  "sneldekpannen-vervangen": {
+    kop: "Sneldekpannen op je dak? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Eén pan is gebroken of verschoven", b: "Vaak een kleine klus", c: "Ik vervang de pan of leg hem terug, met een pan die in maat en profiel past.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een pan is een stukje gezakt, en bij harde wind komt er regen door de kier erboven", b: "Een gebroken nokje aan de achterkant van de pan, of een panlat eronder die zacht is geworden", c: "Ik leg de pan opnieuw en kijk naar de lat eronder.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Pannen langs de zijkant, de onderste rij of onder de nok liggen los", b: "Op oudere daken liggen die rijen lang niet altijd vast met een haak", c: "Lees hoe die rijen vast komen te liggen.", link: "dakpannen vastzetten tegen storm", href: "/kennisbank/dakpannen-vastzetten-tegen-storm/" },
+      { a: "Brokjes specie bij de nok of in de goot", b: "De nokvorsten liggen nog in specie, en die brokkelt na veel jaren af", c: "Ik zet de nok weer vast.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Betonpannen zijn ruw geworden en je vindt zand in je goot", b: "De toplaag slijt. Op zich nog geen lek, maar zo'n pan neemt wel meer water op", c: "Laat je goot leegmaken als de uitloop vol zand zit.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Op één dakvlak zijn veel pannen gebarsten of ruw, of ze schuiven steeds opnieuw", b: "Dan zegt het iets over dat hele dakvlak", c: "Dan is dat dakvlak in één keer vernieuwen vaak verstandiger dan blijven repareren. Als je dat wilt, komen er meteen nieuwe folie en panlatten onder. Ik zeg eerlijk of een paar pannen vervangen nog genoeg is.", link: "dakrenovatie", href: "/diensten/dakrenovatie/" },
+      { a: "Van jouw model wordt geen nieuwe pan meer gemaakt", b: "Bij oudere modellen komt dat vaker voor", c: "Dan zoek ik een pan met dezelfde maat en vorm, of een gebruikte pan van hetzelfde type. Heb je nog losse pannen van de bouw, gooi ze dan niet weg." },
+    ],
+    onder: "Ga niet op de pannen lopen: een oude betonpan kan breken, en op een nat dak glijd je zo weg. Smeer geen kit of lijm op een gebarsten pan. Stuur een foto van je dak vanaf de straat, met de zoom van je telefoon, en als het kan een foto van de achterkant van een pan op zolder. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-23",
+  },
   // 20-12-2026: dakgoot schoonmaken, huurder of verhuurder (411 vertoningen op plek 29, 3 kliks; AI-overzichten 91 vertoningen, 1 klik). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
   "dakgoot-schoonmaken-huurder-of-verhuurder": {
     kop: "Huurder of verhuurder? Zo zit het met je goot meestal",
