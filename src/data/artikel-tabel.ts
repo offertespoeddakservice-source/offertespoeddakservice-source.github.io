@@ -932,6 +932,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ik ben geen verzekeraar, en elke polis is anders: of en hoeveel je verzekeraar vergoedt, beslist die zelf. Ik kijk waar het water echt binnenkomt en maak foto's van wat ik aantref en van de reparatie, met een korte omschrijving die je kunt meesturen. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-22",
   },
+  // 24-12-2026: vochtplek op je schoorsteen binnen (plek 19,2, 3 kliks; AI-overzichten 40 vertoningen, 0 kliks). Opnieuw tip 5 van 23-12, met cellen die elk een hele zin zijn. Zonder kap of afdekplaat als klus (niet bevestigd), aan de stenen werkt Rens niet. Eerst de dienst (les 223). Geen bedragen.
+  "vochtplek-schoorsteen-binnen": {
+    kop: "Vochtplek op je schoorsteen binnen? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "De plek wordt alleen nat na regen, en op zolder is de schoorsteen ook nat aan de kant van de pannen", b: "Vaak het lood of de loodvervanger rond de schoorsteen op het dak", c: "Los lood zet ik weer vast, gescheurd lood vervang ik, meestal met loodvervanger en op wens met echt lood.", link: "lood bij de schoorsteen repareren of vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Een vochtige of bruine plek een paar dagen na regen, op een schoorsteen waarin je niet meer stookt", b: "Regen die in het open kanaal valt en in de binnenkant van het kanaal trekt", c: "Ik kijk op het dak naar de bovenkant van het kanaal en zeg eerlijk wat ik zie.", link: "schoorsteen afdekken", href: "/kennisbank/schoorsteen-afdekken/" },
+      { a: "Gele of bruine vlekken, ook bij droog weer, vooral als je stookt, soms met een vieze lucht", b: "Condens en roet in het kanaal, geen lek", c: "Dat los je niet op het dak op: laat het kanaal nakijken door een schoorsteenveger of je installateur." },
+      { a: "De stenen of voegen van de schoorsteen boven het dak zien er poreus of open uit, en het wordt nat bij slagregen", b: "Water dat in de stenen of voegen trekt", c: "Aan de stenen en voegen werk ik niet, dat doet een metselaar. Zie ik dat het daar zit, dan zeg ik dat eerlijk." },
+      { a: "De schoorsteen staat op de muur tussen jou en de buren", b: "Het lood of het kanaal aan hun kant kan de oorzaak zijn", c: "Kijk dan ook aan de kant van de buren, en regel het samen.", link: "lekkage bij een gedeelde schoorsteen", href: "/kennisbank/lekkage-gedeelde-schoorsteen/" },
+      { a: "Het druppelt, of de plek zit bij een stopcontact of lamp", b: "Water en stroom bij elkaar", c: "Zet de groep uit en bel of app me met een foto.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "De plek droogt niet op, ook niet na een paar droge weken", b: "Vocht dat nog in de stenen zit, of condens en roet in het kanaal", c: "Wordt hij na regen weer natter, dan komt er nog water van buiten bij. Blijft hij gelijk of wordt hij bruiner als je stookt, laat dan het kanaal nakijken." },
+    ],
+    onder: "Verf de plek pas over als de oorzaak weg is en de muur droog is. Stuur een foto van de vochtplek en van de schoorsteen vanaf de straat via WhatsApp, en zeg erbij of je stookt. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-24",
+  },
   // 20-12-2026: hoe vaak dakgoot reinigen (2287 vertoningen op plek 64,5, 1 klik). Feiten uit het artikel en de vragen. Eerst de dienst (les 223). Geen bedragen.
   "hoe-vaak-dakgoot-reinigen": {
     kop: "Hoe vaak moet jouw goot leeg? Zo zie je het",
