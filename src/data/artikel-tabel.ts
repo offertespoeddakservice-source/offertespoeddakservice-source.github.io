@@ -186,6 +186,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Kit een bakgoot niet zelf dicht, want op nat of vuil zink hecht dat slecht. Stuur een foto van de natte plek binnen en van de dakrand vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-16",
   },
+  // 24-12-2026: kilgoot lekt (292 vertoningen op plek 28; dienst kilgoot repareren 30 AI-vertoningen, 0 kliks). Opnieuw tip 12 van 23-12, nu met cellen die elk een hele zin zijn. Feiten uit het artikel en de vragen. Eerst de kilgootdienst (les 223). Geen bedragen.
+  "kilgoot-lekt": {
+    kop: "Lekt het in de hoek, onder de kil? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een natte plek of bruine kring in de hoek waar de daken samenkomen, vooral bij een stortbui of in de herfst", b: "Blad of mos in de kil: het water komt hoger dan de rand van het lood of zink en loopt opzij onder de pannen door", c: "Ik maak de kil leeg en kijk of het water weer vrij weg kan.", link: "kilgoot repareren of vervangen", href: "/diensten/kilgoot-repareren/" },
+      { a: "Het blijft lekken, ook als de kil leeg is", b: "Het lood of zink is na veel jaren gescheurd of dun geworden", c: "Een scheur of gat is vaak goed te herstellen. Is de kil over een groot stuk op, dan vervang ik dat stuk.", link: "kilgoot repareren of vervangen", href: "/diensten/kilgoot-repareren/" },
+      { a: "Het lekt vooral bij harde wind, of sinds een storm", b: "Pannen langs de kil zijn verschoven, zodat de regen eronder waait", c: "Ik leg de pannen langs de kil weer goed.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Vanaf de straat zie je geen strook lood of zink, want de pannen van beide kanten liggen bijna tegen elkaar", b: "Een gesloten kil: blad, mos en losse specie blijven daar eerder steken, en je merkt het pas als het binnen nat wordt", c: "Laat zo'n kil na de bladval nakijken, tegelijk met je goten.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Na vorst of dooi een natte plek in de hoek", b: "IJs in de kil houdt het smeltwater tegen, en dat loopt opzij onder de pannen door", c: "Ga niet zelf de kil in om ijs weg te halen. Stuur me een foto." },
+      { a: "Je weet niet zeker of het de kil is", b: "Een natte plek binnen zit niet altijd recht onder het lek", c: "Hoe je zoekt waar het water echt binnenkomt, staat in een aparte uitleg.", link: "daklekkage opsporen", href: "/kennisbank/daklekkage-opsporen/" },
+    ],
+    onder: "Ga niet zelf het dak op: een kil ligt midden op een schuin dak en is glad als het nat is. Stuur een foto van de natte plek binnen en, als dat veilig kan, van het dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-24",
+  },
   // 17-12-2026: kan een dakdekker in de regen werken ('kan een dakdekker in de regen werken' 195 vertoningen op plek 51, artikel plek 23,8 met 2 kliks). Feiten uit het artikel zelf. Geen bedragen, geen beloftes.
   "lek-repareren-in-de-regen": {
     kop: "Kan het in de regen? Zo zie je wat nu kan en wat wacht op een droge dag",
