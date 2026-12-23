@@ -47,4 +47,23 @@ export const GOOT_WIJK_TABEL: Record<string, GootTabel> = {
     ],
     onder: ONDER,
   },
+  // 24-12-2026: Oss en Veghel ('dakgoot lekkage oss' plek 9,7 tot 16,2; gootpagina Veghel plek 9,5, 'dakgoot lekkage veghel' 260 vertoningen, 0 kliks). Alleen feiten uit de hook en de vragen van hun eigen pagina in matrix.ts. Oisterwijk en Sint-Michielsgestel blijven zonder tabel, als vergelijking.
+  oss: {
+    kop: "Welke goot heb je in Oss? Zo zie je waar hij vaak lekt",
+    rijen: [
+      { waar: "Ussen en andere naoorlogse wijken", goot: "Bij een deel van de rijtjeshuizen loopt de regenpijp niet buiten langs de gevel, maar binnen in de muur of door een kast naar beneden.", lek: "Bij de aansluiting van de uitloop op die pijp, of de uitloop zit vol blad. Buiten zie je niets, binnen wordt het nat bovenin de muur of in de kast op de overloop. Dat los ik boven bij de goot op. Lekt de pijp zelf verderop in de muur, dan heb je eerder een loodgieter nodig.", href: "/kennisbank/regenpijp-in-de-muur-lekt/", label: "Regenpijp in de muur lekt" },
+      { waar: "De Ruwaard en Schadewijk", goot: "Rijtjes waar de goot vaak doorloopt naar de buren.", lek: "Is alleen jouw stuk op, dan vervang ik dat stuk en sluit ik het netjes aan op de goot van de buren, zodat het op de grens niet gaat lekken.", href: "/kennisbank/gedeelde-dakgoot-lekt/", label: "Dakgoot met de buren lekt" },
+      { waar: "Berghem en Geffen", goot: "Vrijstaande huizen en twee-onder-een-kappers met naast het huis een garage of berging met een eigen, lagere goot.", lek: "Bij een naad of hoek van die lage goot, die vaak net zo oud is als de goot van het huis. Een naad in zink soldeer ik, bij kunststof vervang ik het hoek- of verbindingsstuk.", href: "/diensten/dakgoot-solderen/", label: "Dakgoot solderen" },
+    ],
+    onder: ONDER,
+  },
+  veghel: {
+    kop: "Welke goot heb je in Veghel? Zo zie je waar hij vaak lekt",
+    rijen: [
+      { waar: "Erp en Boerdonk", goot: "Langgevelboerderijen en oude woonboerderijen met een lange, lage goot over de hele voorgevel, en vaak een tweede goot aan de schuur of stal ernaast.", lek: "In het midden, waar zo'n goot na veel jaren tussen de haken door zakt en na een bui water blijft staan. Ik hang hem opnieuw op, met extra haken waar dat nodig is. Is hij op die plek dun of roestig, dan vervang ik dat stuk.", href: "/kennisbank/dakgoot-hangt-door/", label: "Dakgoot hangt door" },
+      { waar: "De nieuwere huizen in Veghel zelf", goot: "Vooral kunststof goten, die uitzetten als het warm is en krimpen bij vorst.", lek: "Na een paar jaar schiet een hoekstuk of eindstuk los. Vaak is het genoeg om de goot weer op afschot te hangen of één hoekstuk te vervangen.", href: "/kennisbank/kunststof-dakgoot-lekt/", label: "Kunststof dakgoot lekt" },
+      { waar: "Zinken goten en bakgoten die nog stevig hangen", goot: "Zink dat op een paar plekken dun is of kleine gaatjes heeft.", lek: "Lekt hij op één naad, dan soldeer ik die liever. Is hij op een paar plekken dun, dan kan ik hem van binnen coaten, op een droge dag als het niet vriest.", href: "/diensten/dakgoot-coaten/", label: "Dakgoot coaten" },
+    ],
+    onder: ONDER,
+  },
 };
