@@ -867,6 +867,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf de nok op: het is het hoogste en steilste stuk van je dak. Kijk vanaf de straat, maak een foto met de zoom van je telefoon en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 24-12-2026: wat kost nokvorsten repareren (586 vertoningen op plek 64,6; AI-overzichten 34 vertoningen, 0 kliks). De dienst nokvorsten staat nauwelijks in Search Console (les 330). Per rij eerst de nokdienst (les 223). Geen bedragen in de tabel; die staan alleen in de tekst via prijzen.ts.
+  "wat-kost-nokvorsten-repareren": {
+    kop: "Eén vorst, de hele nok of nieuwe vorsten? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Eén nokvorst ligt scheef of los, en de rest van de nok zit nog goed", b: "Een kleine reparatie", c: "Ik zet alleen die vorst weer vast.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Brokjes specie in je goot, of op veel plekken open voegen onder de vorsten", b: "De oude specie onder de nok is op", c: "Ik haal de oude specie weg en zet de vorsten opnieuw vast met dakmortel.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Een vorst is gebroken, of de nok is over de hele lengte op", b: "Dan moet er iets vervangen worden", c: "Een gebroken vorst vervang ik door een die past bij je pannen. Daarvoor hoor je vooraf een prijs voor jouw dak.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Je nok ligt droog, zonder specie, en er is één vorst losgeschoten", b: "Bij een droge nok zit elke vorst met een klem of schroef vast", c: "Dat is een kleine reparatie. Is de strook onder de vorsten gescheurd, dan is het meer werk.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Na een storm mist er een vorst en ligt de nok open", b: "Het hoogste punt van je dak ligt open", c: "Zet op zolder een emmer onder de nok als dat veilig kan, en ga niet zelf het dak op. Leg een gevonden vorst apart.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "Een nokvorst is bij een storm losgewaaid", b: "Dat valt vaak onder je opstalverzekering, maar specie die al jaren afbrokkelde zien verzekeraars eerder als onderhoud", c: "Ik maak foto's van wat ik aantref en van de reparatie, die je naar je verzekeraar kunt sturen.", link: "daklekkage en je verzekering", href: "/kennisbank/daklekkage-verzekering/" },
+    ],
+    onder: "Hoe het met je nok zit, zie ik vaak al op een foto vanaf de straat. Stuur die via WhatsApp, dan hoor je vooraf wat het kost. Extra werk doe ik pas als jij akkoord geeft.",
+    bijgewerkt: "2026-12-24",
+  },
   // 20-12-2026: wat kost dakgoot schoonmaken (3695 vertoningen op plek 72, 1 klik; prijsvragen over goten op plek 67 tot 81). Geen bedragen: het bedrag staat al in de tekst via prijzen.ts. Feiten uit het artikel en de vragen. Eerst de dienst (les 223).
   "wat-kost-dakgoot-schoonmaken": {
     kop: "Wat bepaalt wat je goot schoonmaken kost? Zo zie je het",
