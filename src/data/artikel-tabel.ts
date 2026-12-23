@@ -887,6 +887,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga voor een hoge goot niet zelf op de ladder staan. Als ik je goot leegmaak, haal ik ook het vuil onder een gaas of uit een borstel weg als ik erbij kan, en zeg ik eerlijk of een gaas bij jouw goot zin heeft. Stuur een foto van je goot vanaf de straat en zet erbij welke bomen er bij je huis staan. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-22",
   },
+  // 23-12-2026: zand of korrels in je dakgoot (161 vertoningen op plek 18,8, 1 klik). Feiten uit het artikel en de vragen. Eerst de dienst (les 223). Geen bedragen.
+  "zand-in-dakgoot": {
+    kop: "Wat ligt er in je goot? Zo zie je wat het zegt over je dak",
+    kolommen: ["Wat vind je in de goot?", "Waar komt het meestal vandaan?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een dun laagje zand of grijs gruis, onder een dak met betonpannen", b: "De kleurlaag van de betonpannen slijt, en het zand spoelt bij elke bui de goot in", c: "Een beetje is normaal. Ligt er elk jaar een flinke laag, laat dan je pannen nakijken.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Grijze of witte brokjes die op stukjes cement lijken", b: "Specie van de nok of de hoekkepers, die na jaren bros wordt", c: "Kijk vanaf de straat of de vorsten nog recht liggen. Wacht er niet te lang mee: een losse vorst kan bij een storm van het dak waaien.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Een scherf of een stuk pan", b: "Een gebroken pan, door vorst, een vallende tak of iemand die over het dak heeft gelopen", c: "Kijk met de zoom van je telefoon recht boven de plek waar je hem vond.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Dunne schilfers na een vorstperiode", b: "De bovenkant van gebakken pannen die afschilfert", c: "Stuur een paar foto's van je dak vanaf de straat.", link: "vorstschade aan dakpannen", href: "/kennisbank/vorstschade-dakpannen/" },
+      { a: "Zwarte, grijze of gekleurde korrels, zoals grof zand", b: "Steentjes uit de dakbedekking van een plat dak waarvan het water in deze goot loopt", c: "Een paar is normaal. Zie je veel korrels en kale plekken, stuur dan een foto van het platte dak vanuit een raam boven.", link: "plat dak onderhouden", href: "/kennisbank/plat-dak-onderhouden/" },
+      { a: "Proppen mos", b: "Mos van de pannen, vooral aan de noordkant en onder bomen", c: "Laat de goot en de uitloop naar de regenpijp leegmaken. Daken schoonmaken doe ik zelf niet.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+    ],
+    onder: "Spoel het zand of de korrels niet met de tuinslang de regenpijp in, want dan zakt het naar de bocht onderin en zet die dicht. Stuur een foto van wat je in de goot vond en van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-23",
+  },
   // 20-12-2026: lekkage bij een schotel of antenne, voor de winterstormen. Antenne weghalen en het dak dichtmaken bevestigd door Rens (03-11). Feiten uit het artikel. Eerst de dienst (les 223). Geen bedragen.
   "lekkage-bij-schotel-of-antenne": {
     kop: "Lekt het bij je schotel of antenne? Zo zie je waar het zit",
