@@ -585,6 +585,23 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Een vaste leeftijd is er niet: een goot waar elk jaar weken water en blad in blijft staan, slijt daar eerder dan de rest. Stuur een foto van je goot vanaf de straat via WhatsApp, dan zeg ik eerlijk of repareren nog loont, en je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 24-12-2026: dakgoot zink of kunststof (AI-overzichten 48 vertoningen, 0 kliks). Eerlijke vergelijking (ISS-idee 4), feiten uit het artikel en de vragen. Geen bedragen.
+  "dakgoot-zink-of-kunststof": {
+    kop: "Zink of kunststof? Zo zie je wat bij jouw huis past",
+    kolommen: ["Waar let je op?", "Zink", "Kunststof"],
+    rijen: [
+      { a: "Hoe de stukken vastzitten", b: "Aan elkaar gesoldeerd, zonder losse verbindingen met rubbers. Een naad die later lekt, is meestal opnieuw te solderen.", c: "Met verbindingsstukken, met een rubber of lijm erin. Na veel jaren in de zon kan een hoek- of eindstuk scheuren of een verbinding gaan lekken." },
+      { a: "Hoe lang hij meegaat", b: "Goed opgehangen en op tijd leeggemaakt houdt zink het meestal langer vol.", c: "Wordt na veel jaren in de zon stugger. Een goed opgehangen kunststof goot doet het ook lang." },
+      { a: "Uiterlijk en onderhoud", b: "Grijs en mat, en na een paar jaar donkerder. Een lange goot moet kunnen werken bij warmte en kou.", c: "Licht, roest niet en hoeft niet geschilderd te worden. Is er in grijs, wit, zwart en bruin." },
+      { a: "Bij welk huis", b: "Past vaak het best bij huizen van voor de oorlog en bij een monument.", c: "Past goed bij veel huizen van na de oorlog en bij nieuwbouw." },
+      { a: "De prijs", b: "Meestal duurder dan kunststof.", c: "Meestal voordeliger dan zink." },
+      { a: "De buren hebben iets anders", b: "Op de grens komt een overgangsstuk, en dat moet goed gemaakt worden.", c: "Zink en kunststof werken bij warmte en kou niet even veel, dus een slechte overgang laat na een paar jaar los.", link: "gedeelde dakgoot lekt", href: "/kennisbank/gedeelde-dakgoot-lekt/" },
+      { a: "Monument of beschermd stadsgezicht", b: "Hangt er nu zink, dan mag je niet zomaar iets anders kiezen.", c: "Vraag eerst bij de gemeente na of het mag." },
+      { a: "Moet hij er echt uit?", b: "Lekt hij op één naad of hoek en is de rest goed, dan is solderen meestal genoeg.", c: "Lekt hij op één verbinding of hoekstuk, dan vervang ik vaak alleen dat stuk.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+    ],
+    onder: "Twijfel je wat bij jouw huis past? Stuur een foto van je huis en dat van de buren vanaf de straat, met de goot en de regenpijp erop, via WhatsApp. Dan bespreek ik wat past, en je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-24",
+  },
   // 18-12-2026: dakpannen vastzetten tegen storm (539 vertoningen op plek 23,3, 2 kliks), voor de winterstormen. Eerst de dienst dakpannen (657 vertoningen op plek 66, 0 kliks).
   "dakpannen-vastzetten-tegen-storm": {
     kop: "Waar waaien je pannen het eerst los? Zo zie je wat er nodig is",
