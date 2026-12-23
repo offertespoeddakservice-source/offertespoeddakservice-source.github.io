@@ -141,6 +141,7 @@ export const ARTIKELEN_EXTRA_3: Artikel[] = [
       { v: `Sinds mijn dak is geïsoleerd zie ik zwarte plekjes op het hout of de platen. Is dat een lek?`, a: `Meestal niet. Zwarte puntjes verspreid over een groter stuk, ook op droge dagen, wijzen vaker op schimmel door condens: vocht uit je huis dat achter de isolatie of tegen het koude dak neerslaat. Dat gebeurt als de warme kant niet goed is afgesloten of als er te weinig ventilatie is, en daarvoor ga je terug naar het bedrijf dat heeft geïsoleerd. Zit er één natte plek met een kring eromheen, die na een bui groter wordt, dan is het eerder een lek. Stuur me dan een foto. Meer lees je in het artikel over schimmel op zolder.` },
     ],
   },
+  // 24-12-2026: zonder de belofte dat ik een kap of afdekplaat plaats (niet bevestigd door Rens, les 191), net als 'schoorsteen afdekken' op 06-12.
   {
     slug: `vochtplek-schoorsteen-binnen`,
     datum: `2026-11-12`,
@@ -169,10 +170,10 @@ export const ARTIKELEN_EXTRA_3: Artikel[] = [
         `Alleen nat na regen, of na regen met harde wind uit één richting? Dan zit het eerder in het lood, een open kanaal of de stenen. Ook nat of vlekkerig als het droog is, vooral als je stookt, en geel of bruin van kleur? Dan is het eerder condens of roet in het kanaal. Kijk ook op zolder: is de schoorsteen daar nat aan de kant van de pannen, dan komt het van buiten.`,
       ] },
       { kop: `Hoe ik het aanpak`, tekst: [
-        `Ik kijk op het dak naar het lood rond de schoorsteen, de pannen eromheen en de bovenkant van het kanaal, en op zolder waar de schoorsteen nat is. Los lood zet ik weer vast, gescheurd lood vervang ik, meestal met loodvervanger en op wens met echt lood. Staat een kanaal dat je niet meer gebruikt open, dan kan er een kap of afdekplaat op die het kanaal laat ademen. Zie <a href="/diensten/lood-vervangen/">lood vervangen</a>.`,
+        `Ik kijk op het dak naar het lood rond de schoorsteen, de pannen eromheen en de bovenkant van het kanaal, en op zolder waar de schoorsteen nat is. Los lood zet ik weer vast, gescheurd lood vervang ik, meestal met loodvervanger en op wens met echt lood. Staat een kanaal dat je niet meer gebruikt open, dan zeg ik eerlijk of er een kap of afdekplaat op moet, en wie die het beste kan plaatsen, als ik je schoorsteen heb gezien. Zie <a href="/diensten/lood-vervangen/">lood vervangen</a>.`,
       ] },
       { kop: `Wat kost het?`, tekst: [
-        `Dat hangt af van wat er mis is: lood vastzetten, nieuw lood of een kap op het kanaal. Stuur een foto van de schoorsteen vanaf de straat en van de plek binnen via WhatsApp, dan hoor je vooraf wat het kost.`,
+        `Dat hangt af van wat er mis is: lood vastzetten of nieuw lood. Stuur een foto van de schoorsteen vanaf de straat en van de plek binnen via WhatsApp, dan hoor je vooraf wat het kost.`,
       ] },
     ],
     dienst: { label: `Bekijk: lood vervangen`, href: `/diensten/lood-vervangen/` },
