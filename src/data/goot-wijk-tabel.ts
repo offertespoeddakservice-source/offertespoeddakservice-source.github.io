@@ -37,6 +37,26 @@ export const GOOT_WIJK_TABEL: Record<string, GootTabel> = {
     ],
     onder: ONDER,
   },
+  // 24-12-2026: Waalwijk en Uden (AI-overzichten 78 en 65 vertoningen, 0 kliks; 'dakgoot lekkage waalwijk' 239 vertoningen op plek 32). Alleen feiten uit de hook en de vragen van hun eigen pagina in matrix.ts, zonder wijk-ervaring.
+  waalwijk: {
+    kop: "Welke goot heb je in Waalwijk? Zo zie je waar hij vaak lekt",
+    rijen: [
+      { waar: "Oudere huizen in Besoyen en Baardwijk", goot: "De regenpijp loopt onderaan de gevel de grond in, en het water gaat onder de bestrating door naar het riool.", lek: "De goot loopt over bij de uitloop terwijl hij nergens lek is, omdat de aansluiting in de grond is gezakt of vol wortels of zand zit. Zit het vlak onder de tegels, dan kan ik hem vaak opnieuw aansluiten. Zit het dieper in het riool, dan heb je een rioolbedrijf nodig.", href: "/diensten/regenpijp-vervangen/", label: "Regenpijp vervangen of repareren" },
+      { waar: "Overal in Waalwijk, na een vorstperiode", goot: "Een goot waarin water bleef staan dat is bevroren.", lek: "IJs zet uit en duwt een naad of hoekstuk open, en dat zie je pas als het dooit. Dan herstel ik die plek en hang ik de goot weer op afschot, zodat er geen water meer in blijft staan.", href: "/kennisbank/dakgoot-lekt-na-vorst/", label: "Dakgoot lekt na de vorst" },
+      { waar: "De oude kernen van Sprang-Capelle en Waspik", goot: "Nog veel zinken goten, en aan boerderijen en vrijstaande huizen aan de rand van de dorpen vaak een lange goot met maar één regenpijp.", lek: "Lekt zo'n goot op één naad of hoek, dan herstel ik vaak alleen die plek.", href: "/diensten/dakgoot-solderen/", label: "Dakgoot solderen" },
+    ],
+    onder: ONDER,
+  },
+  uden: {
+    kop: "Welke goot heb je in Uden? Zo zie je waar hij vaak lekt",
+    rijen: [
+      { waar: "De woonwijken uit de jaren 70 en 80", goot: "Aan veel huizen hangt nog de eerste kunststof goot, met stukken die destijds aan elkaar zijn gelijmd.", lek: "Na zo'n veertig jaar zon en vorst wordt een lijmnaad bros, en dan lekt de goot bij een naad of hoek. Vaak is het genoeg om dat ene stuk te vervangen. Breekt het kunststof als je erop drukt, dan is een nieuwe goot slimmer.", href: "/kennisbank/kunststof-dakgoot-lekt/", label: "Kunststof dakgoot lekt" },
+      { waar: "Dezelfde wijken, waar de goot overloopt zonder dat hij vol zit", goot: "Een goot op een beugel die verbogen of doorgeroest is.", lek: "Op die plek zakt de goot een stukje, blijft het water staan en loopt het bij een flinke bui over de rand. Ik hang hem op nieuwe beugels weer op afschot naar de regenpijp.", href: "/kennisbank/dakgoot-hangt-door/", label: "Dakgoot hangt door" },
+      { waar: "Oudere panden rond de Markt", goot: "Nog zinken goten.", lek: "Bij een naad, een hoek of de uitloop. Is het zink verder stevig, dan soldeer ik de naad. Is het op meer plekken dun, dan kan de goot van binnen gecoat worden.", href: "/diensten/dakgoot-solderen/", label: "Dakgoot solderen" },
+      { waar: "Volkel en Odiliapeel", goot: "Meer vrijstaande huizen en boerderijen, vaak met een lange goot langs het huis of een schuur.", lek: "In de herfst raakt die lange goot vol blad en loopt hij bij een bui over. Leegmaken is dan vaak genoeg.", href: "/diensten/goten-reinigen/", label: "Dakgoot schoonmaken" },
+    ],
+    onder: ONDER,
+  },
   boxtel: {
     kop: "Welke goot heb je in Boxtel? Zo zie je waar hij vaak lekt",
     rijen: [
