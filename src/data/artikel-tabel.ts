@@ -508,6 +508,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Praat eerst met je buren, liefst met de foto erbij, en spreek vooraf af hoe jullie de kosten verdelen. Ik kijk naar beide kanten van de grens en zeg eerlijk aan wiens kant het lek zit. Maak vanaf de straat een foto waarop ook het stuk van de buren staat en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 24-12-2026: zakgoot lekt (AI-overzichten 58 vertoningen, 0 kliks). Feiten uit het artikel en de vragen. Eerst de gootdienst (les 223). Geen bedragen (gootreparatie, Rens 03-11).
+  "zakgoot-lekt": {
+    kop: "Lekt je zakgoot? Zo zie je wat er meestal mis is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een natte plek op het plafond of op zolder, midden in het huis of langs de muur waar twee daken samenkomen, vooral bij een stortbui of in de herfst", b: "De uitloop zit dicht met blad, mos of gruis, en de goot loopt over naar binnen", c: "Ik maak de goot leeg en de uitloop vrij, zodat het water weer weg kan.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Het druppelt ook bij een gewone bui, of het blijft druppelen als de bui voorbij is", b: "Een naad of hoek in het zink lekt, of het zink is dun op de plek waar water en vuil bleven staan", c: "Een lekke naad of hoek soldeer ik opnieuw, op een droge dag.", link: "dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Het zink is op meer plekken dun, maar de goot ligt nog goed", b: "Slijtage over een groter stuk", c: "Dan kan ik de goot van binnen coaten, zodat hij weer waterdicht is.", link: "dakgoot coaten", href: "/diensten/dakgoot-coaten/" },
+      { a: "Het zink is op, of het hout eronder voelt zacht", b: "De bak onder het zink is aangetast", c: "Dan zeg ik dat eerlijk, want solderen of coaten helpt dan niet lang.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Het water loopt naast de goot, langs de pannen of de muur", b: "De onderste pannen liggen niet ver genoeg over de goot, of de strook langs een muur is losgekomen", c: "Ik leg de pannen goed of zet de strook weer vast.", link: "lood vastzetten of vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Na vorst of dooi wordt het binnen nat", b: "De uitloop is bevroren, en het smeltwater zoekt een andere weg, vaak naar binnen", c: "Ga niet zelf naar de goot. Stuur me een foto van de natte plek." },
+      { a: "De goot ligt tussen jouw huis en dat van de buren", b: "Hij is vaak van jullie samen, en het water van beide daken komt erin", c: "Pak het dan het liefst samen aan.", link: "gedeelde dakgoot lekt", href: "/kennisbank/gedeelde-dakgoot-lekt/" },
+    ],
+    onder: "Ga niet zelf naar de goot: die ligt tussen twee daken, en daar kom je niet veilig bij. Stuur een foto van de natte plek en, als het kan, van de goot vanuit een raam boven via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-24",
+  },
   // 18-12-2026: dak fluit bij harde wind (tik op Bellen of WhatsApp; 375 vertoningen op plek 6,7, 6 kliks; AI-overzichten 109 vertoningen, 2 kliks). Wat onschuldig is en wat gemaakt moet worden.
   "dak-fluit-bij-harde-wind": {
     kop: "Fluit of giert het op zolder? Zo zie je waar het vandaan komt",
