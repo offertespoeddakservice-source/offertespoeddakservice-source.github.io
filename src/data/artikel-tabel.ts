@@ -110,6 +110,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Maak foto's van de natte isolatie voordat je iets weghaalt, ook voor je verzekeraar. Stuur ze via WhatsApp, samen met een foto van je dak vanaf de straat. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-15",
   },
+  // 25-12-2026: plafond drogen na een lekkage (plek 5,9, 65 vertoningen, 0 kliks). Feiten uit het artikel. Eerst het lek dicht (dienst). Geen bedragen.
+  "plafond-drogen-na-lekkage": {
+    kop: "Plafond nog nat na een lek? Zo zie je wat er nodig is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "De plek wordt na een flinke bui weer groter of natter", b: "Er zit nog een lek", c: "Eerst moet het lek dicht, pas dan heeft drogen zin.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Het plafond bolt op", b: "Er ligt water boven het plafond", c: "Ga er niet onder staan, en zet de groep van die kamer uit als er een lamp in zit.", link: "plafond bolt op door lekkage", href: "/kennisbank/plafond-bolt-op-door-lekkage/" },
+      { a: "Een kleine natte plek in een plafond van gipsplaat, en het lek is dicht", b: "Vaak binnen een paar weken droog", c: "Zet een raam op een kier en houd de kamer op een gewone temperatuur, zonder kachel of bouwdroger vlak onder het plafond." },
+      { a: "Een betonnen plafond met stucwerk, of ook de isolatie op zolder is nat geworden", b: "Drogen duurt dan langer, soms ruim een maand", c: "Wacht met schilderen tot de plek helemaal droog is.", link: "isolatie nat na een lek", href: "/kennisbank/isolatie-nat-na-lekkage/" },
+      { a: "Na het drogen blijft er een gele of bruine kring", b: "Vuil en kalk die het water heeft meegenomen", c: "Zet de vlek eerst in met een isolerende of vlekkendekkende grondverf en schilder daarna het hele plafond." },
+      { a: "Het stucwerk is los, de gipsplaat is zacht of doorgezakt, of er zitten scheuren in", b: "Dat stuk moet hersteld worden", c: "Dat is werk voor een stukadoor of een klusbedrijf." },
+      { a: "De vlek komt terug na koude dagen, terwijl het droog is geweest", b: "Dat kan condens zijn", c: "Let erop of hij ook na regen terugkomt.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+    ],
+    onder: "Maak foto's van de vlek en het plafond voordat je gaat schilderen of iets laat herstellen, en bewaar de rekeningen. Komt de vlek terug na een bui, stuur me dan een foto en zeg wanneer hij terugkwam. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-25",
+  },
   // 15-12-2026: golfplaten lekken (40 bezoeken in 28 dagen, 27 kliks op plek 13,9, 0 tikken). Eerst de asbestcheck, dan de dienst golfplaten vervangen.
   "golfplaten-lekken": {
     kop: "Waar lekt je golfplatendak? Zo zie je wat het meestal is",
