@@ -80,6 +80,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Stuur een foto van de goot vanaf de straat en van de natte muur via WhatsApp. Is het hout achter de goot al zacht, dan zeg ik dat eerlijk. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-15",
   },
+  // 25-12-2026: doorslaand vocht of een daklek (plek 13,8, 146 vertoningen, 0 kliks; AI-antwoorden 35 vertoningen, 0 kliks). Feiten uit het artikel. Aan de gevel zelf werkt Rens niet. Geen bedragen.
+  "doorslaand-vocht-of-daklek": {
+    kop: "Natte binnenmuur na regen? Zo zie je of het de gevel, de goot of het dak is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een natte plek bovenin de muur, vlak onder het plafond of onder de dakrand", b: "Vaak een goot die overloopt of lekt, water dat achter de goot langs loopt, of het lood boven een raam of aanbouw", c: "Kijk tijdens een bui of er water over de rand van de goot komt, en stuur daar een foto van.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het wordt nat bij elke flinke bui, ook zonder veel wind, vooral als de goot erboven volloopt", b: "Dan zit het vaker in de goot of het dak", c: "Stuur me een foto van de natte plek binnen en van de gevel en de goot erboven.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Groene strepen op de gevel, net onder de goot", b: "Water dat over of achter de goot langs loopt", c: "Laat de goot nakijken voordat je iets aan de muur doet.", link: "groene strepen op je gevel", href: "/kennisbank/groene-strepen-gevel-onder-dakgoot/" },
+      { a: "Een vlek midden op de muur die opkomt na regen met wind, en na een paar droge dagen wegtrekt", b: "Eerder doorslaand vocht door de stenen of de voegen van de gevel", c: "Daarvoor heb je een gevelspecialist nodig. Aan de stenen van een gevel werk ik niet." },
+      { a: "De gevel is daar nat en donker terwijl de goot erboven droog blijft, en je ziet open voegen of scheurtjes", b: "Doorslaand vocht is dan waarschijnlijker", c: "Laat de gevel niet meteen impregneren en schilder de binnenmuur niet over zolang je niet weet waar het water vandaan komt." },
+      { a: "Een natte plek onderin de muur, vlak boven de vloer", b: "Dat komt zelden van het dak", c: "Denk eerder aan vocht van onderen of aan een leiding." },
+      { a: "Het wordt ook nat na een week zonder regen", b: "Dan komt het meestal niet van buiten", c: "Bel dan eerder een loodgieter.", link: "dakdekker of loodgieter", href: "/kennisbank/lekkage-dakdekker-of-loodgieter/" },
+    ],
+    onder: "Stuur me een foto van de natte plek binnen en van de gevel en de goot erboven, het liefst tijdens of vlak na een bui. Zit het in de goot, het lood of de dakrand, dan maak ik het dicht. Zit het in de stenen of de voegen, dan zeg ik dat eerlijk. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-25",
+  },
   // 15-12-2026: natte isolatie na een daklek (712 vertoningen op plek 6,5, 13 kliks, 0 tikken). Eerst het lek dicht; isoleren doet Rens niet.
   "isolatie-nat-na-lekkage": {
     kop: "Hoe nat is je isolatie? Zo zie je wat er nodig is",
