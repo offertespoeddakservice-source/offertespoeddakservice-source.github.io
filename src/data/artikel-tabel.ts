@@ -1157,6 +1157,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Stuur een foto van de natte plek en van je dak vanaf de straat via WhatsApp, dan zeg ik eerlijk of het vandaag moet. Bij een lek is mijn eerste klus dat het binnen niet verder nat wordt, daarna volgt de nette reparatie. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-21",
   },
+  // 25-12-2026: plafond naar beneden door lekkage (316 vertoningen op plek 49,2; AI-antwoorden 39 vertoningen, 0 kliks). Feiten uit het artikel. Eerst spoed en de dienst. Geen bedragen.
+  "plafond-naar-beneden-door-lekkage": {
+    kop: "Plafond naar beneden gekomen? Zo zie je wat eerst moet",
+    kolommen: ["Wat zie je?", "Wat betekent het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Er ligt een stuk plafond op de vloer, met water, gips en isolatie", b: "Er kan nog meer loskomen, want nat gips en natte isolatie zijn zwaar", c: "Ga de kamer uit, houd kinderen en huisdieren weg en ga niet onder de rest van het plafond staan." },
+      { a: "Er zat een lamp of draad in het stuk dat naar beneden kwam", b: "Water en stroom bij elkaar", c: "Zet in de meterkast de groep van die kamer uit, of de hoofdschakelaar als je niet weet welke groep het is. Laat een installateur kijken voordat je hem weer aanzet." },
+      { a: "Je ruikt een brandlucht of ziet rook", b: "Kans op brand", c: "Bel 112." },
+      { a: "Er komt nog water naar beneden", b: "Het lek erboven is nog open", c: "Zet een emmer of bak eronder als dat kan zonder onder het plafond te staan, en bel of app me meteen.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Je wilt gaan opruimen", b: "Je verzekeraar wil zien wat er is gebeurd", c: "Maak eerst foto's en een kort filmpje van het gat, de vloer en wat nat is geworden, en gooi kapotte spullen nog niet weg.", link: "daklekkage en je verzekering", href: "/kennisbank/daklekkage-verzekering/" },
+      { a: "Het water is gestopt, maar het gat zit er nog", b: "Het lek zit vaak niet recht boven het gat, want het water loopt eerst over de folie of langs een balk", c: "Ik zoek waar het water binnenkomt en maak het dak of de goot dicht.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Het lek is dicht en je wilt een nieuw plafond", b: "Eerst moet alles erboven droog zijn, ook de isolatie", c: "Het plafond zelf herstelt een stukadoor of een afbouwbedrijf.", link: "isolatie nat na een lek", href: "/kennisbank/isolatie-nat-na-lekkage/" },
+    ],
+    onder: "Komt er nog water binnen, bel of app dan eerst mij, want de schade beperken gaat voor. Meld het daarna zo snel mogelijk bij je verzekeraar. Stuur een foto van het gat in het plafond en van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-25",
+  },
   // 23-12-2026: hoe lang kan een daklek wachten (191 vertoningen op plek 10,4, 2 kliks). Feiten uit het artikel en de vragen. Eerst spoed en de dienst (les 223). Geen bedragen, geen belofte over wanneer ik kom.
   "daklek-hoe-lang-wachten": {
     kop: "Kan je lek wachten? Zo zie je of het vandaag moet",
