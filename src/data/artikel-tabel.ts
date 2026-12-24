@@ -373,6 +373,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet op het dak van de serre staan: glas en kunststof platen kunnen breken. Stuur een foto van de natte plek binnen en een van de serre en de muur erboven via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-24",
   },
+  // 25-12-2026: plat dak lekt langs de rand (245 vertoningen op plek 21,6, 5 kliks; AI-antwoorden 71 vertoningen, 3 kliks). Feiten uit het artikel. Eerst de dienst. Geen bedragen.
+  "daktrim-lekt": {
+    kop: "Lekt je platte dak langs de rand? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een naad of hoek van de aluminium trim staat een stukje open", b: "Aluminium zet uit en krimpt, en na een paar jaar gaat een naad of hoekstuk open", c: "Ik maak die naad of hoek weer dicht.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "De dakbedekking is een stukje van de trim afgetrokken", b: "De bedekking is na veel jaren gekrompen of aan de rand losgeraakt", c: "Ik maak die aansluiting weer dicht.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Na een storm staat de trim omhoog of ligt er een stuk scheef", b: "De wind heeft de rand gepakt en de bedekking eronder een stukje opengeklapt", c: "Trek er niet aan, want dan scheurt de bedekking verder. Stuur een foto, dan zet ik de trim weer vast.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "Het lekt waar de afvoer door de rand gaat", b: "Die aansluiting gaat na jaren lekken, vooral als er vaak water blijft staan", c: "Kijk na een bui of er water bij de afvoer blijft staan.", link: "water blijft staan op je platte dak", href: "/kennisbank/water-blijft-staan-op-plat-dak/" },
+      { a: "Binnen een natte strook langs de buitenmuur van je aanbouw, garage of berging, en buiten een donkere of groene streep net onder de rand", b: "Het water loopt achter de trim langs de muur", c: "Maak vanuit een raam boven een foto van de rand van het dak.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "De natte plek zit langs de muur van het huis, waar het platte dak tegen de gevel komt", b: "Dan is het meestal de aansluiting op de muur en niet de trim", c: "Stuur een foto van die plek, binnen en buiten.", link: "lekkage bij de aanbouw", href: "/kennisbank/lekkage-bij-aanbouw/" },
+      { a: "Er zit kit op de naad van de trim", b: "Kit houdt daar maar kort, want door het uitzetten en krimpen scheurt het weer open", c: "Smeer er geen nieuwe laag kit op." },
+    ],
+    onder: "Ga niet zelf het platte dak op als het nat is of waait, ook niet als het een laag dak is. Is de bedekking langs de rand over een groter stuk versleten, dan zeg ik eerlijk dat vervangen slimmer is. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-25",
+  },
   // 17-12-2026: plat dak lekt bij de afvoer (372 vertoningen op plek 19,9, 13 kliks, 13 bezoeken, 0 tikken; dienstpagina 1864 vertoningen, 0 kliks). Feiten uit het artikel. Geen bedragen.
   "plat-dak-lekt-bij-afvoer": {
     kop: "Lekt je platte dak bij de afvoer? Zo zie je wat het meestal is",
