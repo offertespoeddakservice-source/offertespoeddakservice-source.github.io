@@ -680,6 +680,21 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Twijfel je? Stuur me een foto van de natte plek en zet erbij wanneer het nat wordt: bij regen, bij wind of ook als het droog is. Vaak kan ik dan al zeggen of het bij mij hoort of bij een loodgieter. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 25-12-2026: lekdetectie of dakdekker (535 vertoningen op plek 59,1, 1 klik). Feiten uit het artikel. Eerst de dienst. Geen bedragen.
+  "lekdetectie-daklek": {
+    kop: "Lekdetectie of een dakdekker? Zo zie je wie je nodig hebt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wie bel je?"],
+    rijen: [
+      { a: "Het wordt alleen nat tijdens of na regen", b: "Het water komt meestal van het dak, de goot of een regenpijp", c: "Bel een dakdekker. Meetapparatuur is dan meestal niet nodig.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Het wordt ook nat als het dagen droog is", b: "Een lek in een leiding is veel waarschijnlijker", c: "Bel een loodgieter of een lekdetectiebedrijf.", link: "dakdekker of loodgieter", href: "/kennisbank/lekkage-dakdekker-of-loodgieter/" },
+      { a: "Je watermeter draait terwijl alle kranen dicht zijn, of de druk van je cv-ketel zakt steeds", b: "Ook dan is een leiding veel waarschijnlijker", c: "Bel een loodgieter of een lekdetectiebedrijf." },
+      { a: "Een natte plek op het plafond onder een pannendak", b: "Het echte lek zit vaak een eind verderop, waar het water over de folie, de panlatten of een balk begint te lopen", c: "Ik volg op zolder het spoor van het water en kijk buiten naar de pannen, de nok, het lood en de pijpen door het dak.", link: "daklekkage opsporen", href: "/kennisbank/daklekkage-opsporen/" },
+      { a: "Een plat dak met isolatie onder de dakbedekking, en buiten is geen naad, scheur of losse rand te zien", b: "Het water kan een flink stuk onder de bedekking door lopen voordat het binnenkomt", c: "Dan kan gericht meetwerk helpen. Je hoort vooraf wat dat kost.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Iemand stelt bij een daklek een warmtecamera voor", b: "Die laat vooral zien waar het nat is, en dat is vaak de plek van de vlek en niet de plek waar het water binnenkomt", c: "Vraag vooraf of dat bedrijf het lek ook repareert, of alleen een rapport geeft." },
+    ],
+    onder: "Bij mij hoort het zoeken bij de reparatie: je hoort één vaste prijs voor het lek opsporen en dichtmaken. Stuur een foto van de natte plek en van die kant van je dak vanaf de straat, en zeg erbij wanneer het nat wordt. Dan zeg ik eerlijk of het bij mij hoort.",
+    bijgewerkt: "2026-12-25",
+  },
   // 23-12-2026: aardlekschakelaar slaat af bij regen (174 vertoningen op plek 18,6, 3 kliks). Feiten uit het artikel. De elektra is werk voor de installateur, het lek voor mij. Geen bedragen.
   "aardlekschakelaar-slaat-af-bij-regen": {
     kop: "Slaat je aardlek af als het regent? Zo zie je waar het water zit",
