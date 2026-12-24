@@ -249,6 +249,23 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Kit niet zelf tussen het lood en de muur. Maak een foto van de natte plek binnen en van de muur boven de aanbouw, en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 25-12-2026: EPDM-dak lekt (469 vertoningen op plek 37,8, 6 kliks; AI-antwoorden 101 vertoningen, 5 kliks). Feiten uit het artikel. Eerst de dienst. Geen bedragen.
+  "epdm-dak-lekt": {
+    kop: "Waar lekt je EPDM-dak? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Waar twee banen over elkaar liggen, staat een randje een beetje omhoog", b: "De tape van de naad laat los, vooral waar vaak water blijft staan", c: "Ik maak de naad schoon en droog en dicht hem met een stuk EPDM dat ruim over de plek valt.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Binnen een natte plek vlak langs de muur", b: "Het rubber of de strook bovenaan de opstand tegen de muur zit los", c: "Ik zet het rubber en de strook bovenaan weer goed vast.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "In een hoek staat het rubber strak of is het losgekomen", b: "EPDM kan na jaren een klein beetje krimpen en dan in een hoek inscheuren", c: "Stuur een foto van die hoek, vanuit een raam boven als dat kan." },
+      { a: "Het druppelt langs een pijp of bij de afvoer", b: "De rubberen kraag rond de pijp of de aansluiting op de afvoer laat los", c: "Een uitgedroogde kraag rond een pijp vervang ik.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Een gaatje of snee op een plek waar vaak iemand over het dak loopt, bijvoorbeeld naar zonnepanelen of een airco", b: "Een scherpe tak, gereedschap of een steentje onder een schoen", c: "Ik dicht het gaatje met een stuk EPDM dat ruim over de plek valt.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Een bobbel in het rubber", b: "Vaak lucht onder het rubber, en op zich geen lek", c: "Kijk wel of er een scheurtje in zit." },
+      { a: "Het druppelt vooral op koude ochtenden, ook na droge dagen", b: "Vaak condens en geen lek", c: "Dat los je niet op het dak op.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Het lekt langs de buitenmuur, vlak onder de rand van het dak", b: "Vaak bij de daktrim", c: "Kijk vanuit een raam boven of de rand ergens omhoog staat.", link: "plat dak lekt langs de rand", href: "/kennisbank/daktrim-lekt/" },
+    ],
+    onder: "Smeer geen bitumenkit of gewone kit op EPDM en plak er geen dakleer op, want dat moet er weer helemaal af voordat het lek goed gemaakt kan worden. Is het rubber op veel plekken los of gescheurd, dan zeg ik eerlijk dat een nieuwe bedekking beter is. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-25",
+  },
   // 17-12-2026: water uit je afzuigkap (611 vertoningen op plek 5,3, 16 kliks, 20 bezoeken, 1 tik). Feiten uit het artikel. Eerst de dienst dakdoorvoer (les 223). Geen bedragen.
   "afzuigkap-lekt-bij-regen": {
     kop: "Water uit je afzuigkap? Zo zie je waar het vandaan komt",
