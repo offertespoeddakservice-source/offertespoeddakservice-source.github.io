@@ -264,6 +264,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Schrijf op wanneer je het hoort en waar in huis, en stuur dat met een foto van het plafond en van die kant van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 25-12-2026: plafond bolt op door lekkage (plek 7,3, 52 vertoningen, 0 kliks). Feiten uit het artikel. Eerst spoed en de dienst (les 223). Geen bedragen.
+  "plafond-bolt-op-door-lekkage": {
+    kop: "Bolt je plafond op? Zo zie je wat je nu doet",
+    kolommen: ["Wat zie je?", "Wat betekent het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een bolling in het plafond, met een lamp of rookmelder in of vlak bij de natte plek", b: "Water en stroom bij elkaar", c: "Zet in de meterkast de groep van die kamer uit en ga niet onder de bolling staan.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Een kleine bolling in een gestuct plafond, waar je veilig bij kunt", b: "Er ligt water boven het plafond dat ergens heen moet", c: "Zet een emmer eronder. Met de stroom van die kamer eraf kun je er een klein gaatje in prikken, zonder er recht onder te staan." },
+      { a: "Het plafond hangt ver door, je ziet scheuren of je hoort het kraken", b: "Er kan zo een stuk naar beneden komen", c: "Prik dan niet, blijf er weg en bel of app me met een foto.", link: "plafond naar beneden door lekkage", href: "/kennisbank/plafond-naar-beneden-door-lekkage/" },
+      { a: "De bolling zit op de bovenste verdieping of onder de zolder, en kwam na regen", b: "Het water komt meestal van het dak, de goot of de aansluiting bij de schoorsteen of een dakraam", c: "Ik zoek waar het water binnenkomt en maak dat eerst dicht.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Er zit nog een verdieping boven, of het is al dagen droog", b: "Eerder een leiding of de badkamer erboven", c: "Dan is een loodgieter vaak de eerste die je belt.", link: "vochtplek in het plafond", href: "/kennisbank/vochtplek-plafond/" },
+      { a: "De bolling zit in het plafond van een aanbouw met een plat dak", b: "Het lek zit vaak een eind verderop dan de natte plek", c: "Stuur een foto van de natte plek en, als het kan, van het platte dak.", link: "lekkage bij de aanbouw", href: "/kennisbank/lekkage-bij-aanbouw/" },
+      { a: "Het lek is dicht, maar het plafond is nog nat of zacht", b: "Het moet eerst goed drogen, vaak een paar weken", c: "Zacht stucwerk of een zachte gipsplaat herstelt een stukadoor of klusbedrijf.", link: "plafond drogen na een lekkage", href: "/kennisbank/plafond-drogen-na-lekkage/" },
+    ],
+    onder: "Een plafond dat opbolt is spoed: er is al flink wat water binnen, en bij de volgende bui komt er meer bij. Maak foto's voor je verzekering, en stuur me een foto van het plafond en, als het veilig kan, van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-25",
+  },
   // 17-12-2026: condens of lekkage op zolder (24 bezoeken, 372 vertoningen op plek 13,2, 7 kliks, 0 tikken). Feiten uit het artikel en de vragen. Geen bedragen.
   "condens-of-lekkage-op-zolder": {
     kop: "Condens of een lek? Zo zie je het verschil",
