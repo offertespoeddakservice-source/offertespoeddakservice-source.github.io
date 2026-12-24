@@ -371,6 +371,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Prik niet met iets scherps in de afvoer en smeer er geen kit omheen. Maak na een bui vanuit een raam boven een foto van de afvoer en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 25-12-2026: water blijft staan op je platte dak (624 vertoningen op plek 30,9, 6 kliks; AI-antwoorden 86 vertoningen, 3 kliks). Feiten uit het artikel. Eerst de dienst platte daken. Geen bedragen.
+  "water-blijft-staan-op-plat-dak": {
+    kop: "Water op je platte dak? Zo zie je of het erg is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een paar ondiepe plasjes die binnen een dag of twee opdrogen", b: "Normaal, want een plat dak is nooit helemaal vlak", c: "Daar hoef je niets mee te doen." },
+      { a: "Na een paar droge dagen staat er nog steeds water, of de plas wordt elk jaar groter", b: "Het water loopt niet goed weg en zoekt elke kleine scheur en naad op", c: "Stuur een foto van de plas en de afvoer via WhatsApp.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "De plas staat bij de afvoer, en daar ligt blad, mos of zand", b: "Een afvoer die vol zit, en dat is meestal het makkelijkst op te lossen", c: "Kun je er veilig bij, haal het vuil dan weg. Lukt dat niet veilig, dan maak ik de afvoer vrij.", link: "plat dak lekt bij de afvoer", href: "/kennisbank/plat-dak-lekt-bij-afvoer/" },
+      { a: "Er zit een kuil in het dak waar het water niet uit kan", b: "Het dak is gaan doorhangen, bijvoorbeeld doordat het dakbeschot vocht heeft opgenomen", c: "Ga er niet op staan. Ik kijk of een gerichte reparatie genoeg is.", link: "rot dakbeschot vervangen", href: "/diensten/dakbeschot-vervangen/" },
+      { a: "Het water staat rond een lichtkoepel", b: "Het staat tegen de rand waar de koepel op de opstand zit, en daar lekt een plat dak vaak als eerste", c: "Kijk binnen of het langs de rand van de koepel druppelt.", link: "lichtkoepel lekt", href: "/kennisbank/lichtkoepel-lekt/" },
+      { a: "Het water staat tegen de muur van het huis, en binnen zie je een natte streep langs die muur", b: "De aansluiting van het platte dak op de gevel krijgt het zwaar te verduren", c: "Stuur een foto van de natte streep en van die plek op het dak.", link: "lekkage bij de aanbouw", href: "/kennisbank/lekkage-bij-aanbouw/" },
+      { a: "Er is een natte plek in het plafond van de uitbouw of garage", b: "Het lekt al, en het water komt vaak een eind verderop binnen dan waar het lek zit", c: "Zet een emmer onder de druppel en ga niet op het natte dak staan.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+    ],
+    onder: "Ga niet op een nat of glad dak staan en gebruik geen wankele ladder. Stuur een foto van de plas en de afvoer, vanuit een raam boven als dat kan, dan zeg ik wat ik zie. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-25",
+  },
   // 17-12-2026: dakraam lekt ('dakraam lekt bij harde regen' 60 vertoningen op plek 33, 1 klik). Eerst de dienst lekkend dakraam (les 223). Feiten uit het artikel. Geen bedragen.
   "dakraam-lekt": {
     kop: "Lekt je dakraam? Zo zie je waar het zit",
