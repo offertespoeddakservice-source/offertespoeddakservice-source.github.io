@@ -834,6 +834,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op, tijdens en vlak na een storm al helemaal niet. Maak foto's voor je verzekering, binnen en vanaf de straat. Ik lever foto's en een korte omschrijving van wat ik aantref en herstel. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-20",
   },
+  // 25-12-2026: noodreparatie aan je dak (626 vertoningen op plek 57,6, 1 klik; AI-antwoorden 37 vertoningen). Feiten uit het artikel. Eerst de dienst. Geen bedragen.
+  "noodreparatie-dak": {
+    kop: "Eerst dicht, later netjes? Zo zie je wat een noodreparatie is",
+    kolommen: ["Wat is er aan de hand?", "Wat gebeurt er eerst?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Er ligt een pan los of scheef en het druppelt binnen", b: "Ik leg de pan terug, en dan ligt hij weer zoals hij hoort", c: "Zet een emmer onder de druppel en ga niet zelf het dak op.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een pan is gebroken en er ligt geen passende pan klaar", b: "Ik leg er tijdelijk een andere pan in, tot er een pan is die past in vorm en kleur", c: "Stuur een foto van je dak vanaf de straat, dan weet ik welke pan ik moet zoeken.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Na een storm ligt er een open stuk in je dak", b: "Ik dek het af met folie of een zeil dat goed vastzit", c: "Leg zelf geen zeil op het dak. Vang het water binnen op en maak foto's.", link: "stormschade aan je dak", href: "/diensten/stormschade/" },
+      { a: "Het lood rond de schoorsteen of het dakraam zit los en het regent", b: "Ik maak de kier dicht, want lood, kit en dakbedekking hechten alleen op een droge, schone ondergrond", c: "De nette reparatie volgt dan op een droge dag.", link: "lood vastzetten of vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "De goot of de afvoer zit vol en het water loopt naar binnen", b: "Ik maak hem leeg, zodat het water weer weg kan", c: "Ga er niet zelf met een ladder bij staan.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "De nokvorsten moeten opnieuw aangesmeerd worden en het vriest", b: "Dakmortel moet uitharden zonder vorst, dus ik maak het eerst waterdicht", c: "Voor de nette reparatie spreken we samen een dag af.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Er ligt al een zeil of folie op je dak", b: "Dat is bedoeld voor dagen tot een paar weken, niet voor de hele winter", c: "Kijk na harde wind vanaf de straat of het nog goed ligt, en trek er zelf niet aan." },
+    ],
+    onder: "Vaak kan het lek meteen goed dicht, en dan doe ik dat ook. Laten het weer, het materiaal of de veiligheid dat niet toe, dan maak ik het eerst waterdicht en kom ik terug voor de nette reparatie. Bewaar de rekening van de noodreparatie voor je verzekeraar. Je hoort vooraf wat elke stap kost.",
+    bijgewerkt: "2026-12-25",
+  },
   // 22-12-2026: tak of boom op je dak ('boom gevallen op dak' 92 vertoningen op plek 3,4, 0 kliks; pagina 183 vertoningen op plek 9,9; AI-overzichten 65 vertoningen, 0 kliks), voor de winterstormen. Feiten uit het artikel en de vragen. Eerst spoed en de dienst (les 223). Geen bedragen, geen beloftes.
   "tak-of-boom-op-dak": {
     kop: "Tak of boom op je dak? Zo zie je wat je nu doet",
