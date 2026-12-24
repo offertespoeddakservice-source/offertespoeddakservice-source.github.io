@@ -1012,6 +1012,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Een prijs per meter noem ik niet: je hoort vooraf één vaste prijs voor de hele klus, en de troep gaat mee. Stuur een foto van je goot vanaf de straat via WhatsApp.",
     bijgewerkt: "2026-12-20",
   },
+  // 25-12-2026: wat kost daklekkage repareren (1944 vertoningen op plek 73,4, 0 kliks). Geen bedragen, geen toeslag, alleen feiten uit het artikel. Eerst de dienst (les 223).
+  "wat-kost-daklekkage-repareren": {
+    kop: "Wat bepaalt wat je lek repareren kost? Zo zie je het",
+    kolommen: ["Wat is er aan de hand?", "Wat voor klus is het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een losse of kapotte pan, of een nokvorst die is gaan schuiven", b: "Meestal een kleine reparatie", c: "Stuur een foto van je dak vanaf de straat.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Lood dat los zit bij de schoorsteen of het dakraam, een lekkende kilgoot of een naad in een plat dak", b: "Meestal een gerichte lekreparatie: eerst zoeken waar het water echt binnenkomt, dan dichtmaken", c: "Stuur een foto van de natte plek binnen en van die kant van je dak.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Het lood rond de hele schoorsteen is op, of een kilgoot moet over de hele lengte nieuw", b: "Meer werk dan een gerichte reparatie", c: "Dan kom ik eerst kijken en hoor je vooraf één vaste prijs voor de hele klus.", link: "lood vastzetten of vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Het hout onder de pannen is nat of rot geworden", b: "Meer werk dan het lek zelf", c: "Laat het niet liggen, want een klein lek wordt groter als je wacht.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Het water komt via de goot binnen en niet via het dak", b: "Een klus aan de goot", c: "Kijk tijdens een bui of de goot overloopt of druppelt, en stuur daar een foto van.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Je dak is hoog of slecht bereikbaar", b: "Hoogte en bereikbaarheid tellen mee, net als de soort dak", c: "Zet in je appje hoe hoog je dak is en waar een ladder kan staan." },
+      { a: "Je vraagt je af of er een vocht- of rookmeting nodig is", b: "Meestal niet: een controle van buiten en op zolder zit vaak bij de reparatie in", c: "Is meetwerk toch nodig, dan hoor je vooraf wat het kost.", link: "lekdetectie of dakdekker", href: "/kennisbank/lekdetectie-daklek/" },
+    ],
+    onder: "Je hoort één vaste prijs voordat ik begin, voor het zoeken en het dichtmaken samen. Een klein lek snel laten maken is meestal goedkoper dan wachten, want na een paar maanden zijn vaak ook het hout, de isolatie en je plafond nat.",
+    bijgewerkt: "2026-12-25",
+  },
   // 20-12-2026: gedeelde schoorsteen (848 vertoningen op plek 39, 5 kliks; AI-overzichten 91 vertoningen). Feiten uit het artikel. Zonder kap of afdekplaat als klus (niet bevestigd), aan de stenen werkt Rens niet. Eerst de dienst (les 223). Geen bedragen.
   "lekkage-gedeelde-schoorsteen": {
     kop: "Lekt de schoorsteen die je deelt? Zo zie je aan welke kant het zit",
