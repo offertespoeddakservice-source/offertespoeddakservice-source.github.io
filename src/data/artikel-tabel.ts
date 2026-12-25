@@ -821,6 +821,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op, en ook niet op een steiger die er nog van de buren staat. Lekt het nu en kan het niet wachten, dan maak ik het eerst waterdicht. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 26-12-2026: dakdekker failliet en je dak lekt (161 vertoningen op plek 10,9, 9 kliks; AI-antwoorden 20 vertoningen, 2 kliks; 0 tikken). Feiten uit het artikel en de vragen. Eerst spoed en de dienst. Geen bedragen, geen beloftes.
+  "dakdekker-failliet-dak-lekt": {
+    kop: "Je dakdekker bestaat niet meer en het lekt? Zo zie je wat je nu regelt",
+    kolommen: ["Wat speelt er?", "Wat betekent het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Het druppelt nu binnen", b: "De schade binnen beperken gaat voor, ook als het oude bedrijf er niet meer is", c: "Zet een emmer onder de druppel, zet bij een lamp of stopcontact de groep uit en bel of app me.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Het nummer van je dakdekker werkt niet meer of de website is weg", b: "Het bedrijf kan gestopt, uitgeschreven of failliet zijn", c: "Zoek de naam of het KvK-nummer op in het Handelsregister van de KvK. Het nummer staat vaak op je offerte of factuur." },
+      { a: "Het bedrijf staat in het Centraal Insolventieregister", b: "Het is failliet, en dan kun je het in de regel niet meer laten terugkomen", c: "Laat de curator weten dat je een klacht of vordering hebt, zodat die op papier staat." },
+      { a: "Het bedrijf is gewoon gestopt of onder een andere naam verder gegaan", b: "De vroegere eigenaar is soms nog aan te spreken", c: "Twijfel je over je rechten, vraag het dan na bij het Juridisch Loket." },
+      { a: "In je offerte of factuur staat een keurmerk of brancheorganisatie", b: "Soms was het werk via zo'n regeling verzekerd", c: "Meld je bij die regeling.", link: "keurmerk voor dakdekkers", href: "/kennisbank/keurmerk-dakdekker/" },
+      { a: "Je wilt dat een andere dakdekker het overneemt", b: "Die wil zien wat er toen is afgesproken en gedaan", c: "Maak foto's van de natte plek en van je dak vanaf de straat, en zoek de offerte en de factuur van toen op.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Er ligt nog een stuk dak open, of het werk is nooit afgemaakt", b: "Dan komt er bij elke bui water bij", c: "Laat de open plek eerst dichtmaken of afdekken.", link: "je dakdekker komt niet opdagen", href: "/kennisbank/dakdekker-komt-niet-opdagen/" },
+    ],
+    onder: "Ook als het eerdere werk door een ander is gedaan, kijk ik ernaar. Eerst maak ik het lek dicht, en van wat ik aantref maak ik foto's, die je ook aan de curator of je verzekeraar kunt laten zien. Stuur een foto van de natte plek en, als je die hebt, van de offerte of factuur van toen via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-26",
+  },
   // 19-12-2026: dakpan lijmen of kitten (683 vertoningen op plek 19,6, 2 kliks). Eerlijke vergelijking (ISS-idee 4), feiten uit het artikel. Eerst de dienst dakpannen (673 vertoningen op plek 66, 0 kliks). Geen bedragen.
   "dakpan-lijmen-of-kitten": {
     kop: "Lijmen, kitten of een nieuwe pan? Zo zie je wat je pan nodig heeft",
