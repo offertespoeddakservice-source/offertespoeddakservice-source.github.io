@@ -902,6 +902,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op om een pan te lijmen, zeker niet als het nat is of waait. Stuur een foto van je dak vanaf de straat via WhatsApp, dan zeg ik eerlijk hoe snel het moet. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 26-12-2026: poreuze dakpannen (161 vertoningen op plek 23,1, 3 kliks; AI-antwoorden 39 vertoningen, 2 kliks), voor de vorst in januari. Feiten uit het artikel. Geen bedragen, alleen diensten die Rens doet.
+  "poreuze-dakpannen": {
+    kop: "Nemen je pannen water op? Zo zie je hoe erg het is",
+    kolommen: ["Wat zie je?", "Wat betekent het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Na een bui blijven een paar pannen veel langer donker dan de rest", b: "Die pannen nemen water op en worden ouder", c: "Laat ze een keer nakijken, liefst voor de winter.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Veel mos of groene aanslag op dezelfde pannen", b: "Vaak een teken dat die pannen lang nat blijven", c: "Maak met de zoom van je telefoon een foto en stuur die via WhatsApp." },
+      { a: "Schilfers of stukjes pan in de goot", b: "Een pan schilfert af, vaak na vorst", c: "Stuur een foto van de goot en van je dak vanaf de straat.", link: "vorstschade aan dakpannen", href: "/kennisbank/vorstschade-dakpannen/" },
+      { a: "Een pan heeft een barst, of er is een stuk af", b: "Dan kan de regen onder de pannen lopen", c: "Ik vervang die pan door een pan die bij de rest past.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Op zolder zijn de onderkant van de pannen of de panlatten na een natte week donker of vochtig", b: "Er trekt water in de pannen", c: "Maak een foto van die plek op zolder en stuur die mee." },
+      { a: "Op veel plekken pannen die water opnemen, afbrokkelen of na elke vorst weer een barst hebben", b: "Dan blijf je repareren", c: "Dan is het vaak slimmer om dat dakvlak in één keer aan te pakken.", link: "dakrenovatie", href: "/diensten/dakrenovatie/" },
+      { a: "Je wilt het dak met een hogedrukspuit schoonspuiten", b: "Daarmee haal je de laatste harde laag van de pannen af, en je spuit water onder de pannen door", c: "Doe dat liever niet, en ga ook niet zelf op het dak lopen." },
+    ],
+    onder: "Een paar poreuze pannen tussen goede pannen is niet erg, die vervang ik los. Stuur een foto van je dak vanaf de straat, het liefst vlak na een bui, via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-26",
+  },
   // 19-12-2026: lekkage bij zonnepanelen (439 vertoningen op plek 18,1, 3 kliks; AI-overzichten 77 vertoningen, 3 kliks). Feiten uit het artikel; aan de panelen zelf werkt Rens niet (llms.txt). Geen bedragen.
   "lekkage-bij-zonnepanelen": {
     kop: "Lekt het sinds de zonnepanelen? Zo zie je waar het meestal zit",
