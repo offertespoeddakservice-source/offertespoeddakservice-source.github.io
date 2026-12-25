@@ -27,4 +27,15 @@ export const PANNEN_WIJK_TABEL: Record<string, PannenTabel> = {
     ],
     onder: ONDER,
   },
+  // 26-12-2026: Rosmalen (plaatspagina 139 AI-vertoningen, 0 kliks; 'daklekkage rosmalen' plek 41,9). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts, zonder dorpen van de gemeente Oss.
+  rosmalen: {
+    kop: "Welk pannendak heb je in Rosmalen? Zo zie je wat er vaak los of kapot gaat",
+    rijen: [
+      { waar: "Oudere huizen met een nieuwe warmtepomp of airco", dak: "Soms gaan de leidingen van de buitenunit door een pan waar een gat in is gemaakt.", wat: "Is die doorvoer niet goed afgewerkt, dan loopt de regen langs de leiding naar binnen, en dat zie je vaak pas weken later op zolder. Is de leiding net geplaatst, bel dan eerst de installateur. Anders vervang ik de pan door een passende doorvoerpan.", href: "/diensten/dakdoorvoer/", label: "Dakdoorvoer plaatsen of herstellen" },
+      { waar: "Hoekhuizen in Sparrenburg en Molenhoek", dak: "Een houten windveer langs de schuine zijkant van het dak.", wat: "Laat de windveer los of wordt het hout zacht, dan gaan de pannen erboven bij harde wind schuiven. Een goede windveer zet ik vast, een rotte vervang ik, en daarna zet ik de pannen weer vast.", href: "/diensten/windveer-vervangen/", label: "Windveer vervangen" },
+      { waar: "Rijtjes in Molenhoek en Sparrenburg", dak: "Op een deel ligt nog het eerste pannendak, met een nok in specie.", wat: "Een scheve pan bereik ik meestal met een ladder vanaf de voortuin of via een achterom. Komt er bij elke storm iets los of brokkelt de nok over de hele lengte af, dan zeg ik eerlijk of vernieuwen slimmer is.", href: "/diensten/dakrenovatie/", label: "Dakrenovatie" },
+      { waar: "De Groote Wielen", dak: "Een pannendak met zonnepanelen erop.", wat: "Ligt een pan naast de panelen of in de rij erboven of eronder, dan kan ik er meestal bij. Ligt hij echt onder een paneel, dan haalt je installateur dat paneel eerst los, want aan de panelen zelf werk ik niet.", href: "/kennisbank/lekkage-bij-zonnepanelen/", label: "Lekkage bij zonnepanelen" },
+    ],
+    onder: ONDER,
+  },
 };
