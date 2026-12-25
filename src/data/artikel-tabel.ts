@@ -794,6 +794,24 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Bij mij hoort het zoeken bij de reparatie: je hoort één vaste prijs voor het lek opsporen en dichtmaken. Stuur een foto van de natte plek en van die kant van je dak vanaf de straat, en zeg erbij wanneer het nat wordt. Dan zeg ik eerlijk of het bij mij hoort.",
     bijgewerkt: "2026-12-25",
   },
+  // 26-12-2026: betrouwbare dakdekker herkennen (244 vertoningen op plek 26,1, 2 kliks; AI-antwoorden 85 vertoningen, 2 kliks). Feiten uit het artikel en de vragen. Geen bedragen, geen beloftes.
+  "hoe-herken-je-een-betrouwbare-dakdekker": {
+    kop: "Klopt het wat de dakdekker zegt? Zo zie je waar je op let",
+    kolommen: ["Wat merk je?", "Wat betekent het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Je dak lekt nu en je zoekt snel iemand", b: "Dan is het verleidelijk om de eerste te nemen die kan", c: "Vang het water eerst op, en vraag ook dan om de prijs voordat het werk begint.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Na een storm belt iemand aan die schade aan je dak zegt te zien", b: "Soms is er echt iets, soms ook niet", c: "Laat niemand op je dak die je niet zelf hebt gebeld, en vraag om een foto van de schade.", link: "er belt een dakdekker aan", href: "/kennisbank/dakdekker-aan-de-deur/" },
+      { a: "Je krijgt alleen een mondelinge prijs, geen bedrag op papier", b: "De prijs kan achteraf oplopen", c: "Vraag om een schriftelijke offerte met een vaste prijs voordat het werk begint.", link: "offertes van dakdekkers vergelijken", href: "/kennisbank/offerte-dakdekker-vergelijken/" },
+      { a: "Je moet nu beslissen, want de prijs geldt alleen vandaag", b: "Druk om meteen ja te zeggen", c: "Neem de tijd. Een serieus bedrijf geeft je bedenktijd." },
+      { a: "Tijdens het werk komt er iets extra's bij", b: "Meerwerk", c: "Vraag eerst om een prijs op papier of in een appje, en geef pas daarna akkoord." },
+      { a: "Je kunt geen KvK-nummer vinden", b: "Je weet niet met wie je zaken doet", c: "Vraag naar het KvK-nummer en zoek het zelf op." },
+      { a: "Je weet niet of de dakdekker verzekerd is", b: "Bij schade tijdens het werk, zoals een pan op de auto van de buren, telt een bedrijfsaansprakelijkheidsverzekering", c: "Vraag het voordat het werk begint." },
+      { a: "Er staan nog weinig reviews", b: "Bij een net gestart bedrijf hoeft dat niet erg te zijn", c: "Vraag naar recent afgerond werk of foto's." },
+      { a: "Je denkt dat je bent opgelicht", b: "Bewaar alles: de offerte, betaalbewijzen, berichten en foto's", c: "Doe aangifte bij de politie, meld het bij de Fraudehelpdesk en laat het werk door een andere vakman bekijken voordat je nog iets betaalt." },
+    ],
+    onder: "Bij mij krijg je mij zelf aan de lijn. Zie ik tijdens het werk iets extra's dat nodig is, dan bespreken we het voordat ik het doe. Stuur een foto van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-26",
+  },
   // 23-12-2026: aardlekschakelaar slaat af bij regen (174 vertoningen op plek 18,6, 3 kliks). Feiten uit het artikel. De elektra is werk voor de installateur, het lek voor mij. Geen bedragen.
   "aardlekschakelaar-slaat-af-bij-regen": {
     kop: "Slaat je aardlek af als het regent? Zo zie je waar het water zit",
