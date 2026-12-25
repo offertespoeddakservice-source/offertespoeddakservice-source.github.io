@@ -344,6 +344,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Twijfel je? Maak een foto van de natte plek en van het hout eromheen en stuur die via WhatsApp. Vaak kan ik dan al zeggen of het condens is of een lek. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 26-12-2026: dakfolie kapot (110 vertoningen op plek 9,5, 4 kliks; AI-antwoorden 33 vertoningen, 1 klik). Beschermde pagina: alleen deze tabel en de knoppenrij erbij. Feiten uit het artikel. Geen bedragen.
+  "dakfolie-kapot": {
+    kop: "Folie kapot of nat? Zo zie je of het erg is",
+    kolommen: ["Wat zie je?", "Wat betekent het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "De folie hangt in flarden of is bros, maar op zolder blijft het droog", b: "Een oude folie, terwijl de pannen het meeste werk doen", c: "Meestal hoeft er nu niets te gebeuren. Laat je het dak ooit vernieuwen, dan kan er nieuwe folie onder.", link: "dakrenovatie", href: "/diensten/dakrenovatie/" },
+      { a: "Druppels op één plek van de folie, alleen na regen of harde wind", b: "Op die plek komt water onder de pannen, en het lek zit in de pannen erboven", c: "Stuur een foto van die plek op zolder en van je dak vanaf de straat.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Druppels verspreid over de hele folie, vooral na een koude nacht", b: "Vaak condens van binnen, geen lek", c: "Dan helpt een reparatie op het dak meestal niet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Onderaan komt de folie niet meer tot in de goot", b: "Het water kan dan achter de goot langs de muur lopen", c: "Ik zorg dat het water weer in de goot terechtkomt.", link: "water achter de dakgoot", href: "/kennisbank/water-achter-dakgoot/" },
+      { a: "Er druppelt water van de folie op je plafond, je isolatie of bij een stopcontact", b: "Dan kan het niet wachten", c: "Zet bij een stopcontact de groep uit en bel of app me met een foto.", link: "wat je nu zelf doet bij een lek", href: "/spoed/" },
+      { a: "Het hout onder de folie is nat geworden", b: "Er komt al langer water binnen", c: "Laat eerst kijken welke pan of welk stuk dak het water binnenlaat.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "Je wilt van binnen nieuw plastic of tape tegen de oude folie plakken", b: "Dan sluit je vocht op tussen twee lagen", c: "Doe dat liever niet, want dat kan juist natte plekken en schimmel op het hout geven." },
+    ],
+    onder: "Nieuwe folie over het hele dak kan alleen als de pannen en de panlatten eraf gaan, en dat gebeurt meestal bij een dakrenovatie. Stuur een foto van de folie op zolder en van je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-26",
+  },
   // 17-12-2026: nat achter het knieschot (230 vertoningen op plek 9,9, 13 kliks, 12 bezoeken, 0 tikken). Feiten uit het artikel. Geen bedragen.
   "nat-achter-knieschot": {
     kop: "Nat achter je knieschot? Zo zie je wat het meestal is",
