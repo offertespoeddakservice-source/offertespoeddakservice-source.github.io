@@ -203,6 +203,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Duw een pan niet zelf terug en plak een gebroken pan niet met kit of tape. Maak vanaf de overkant van de straat een paar foto's met de zoom van je telefoon en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-16",
   },
+  // 26-12-2026: welk soort dak heb ik (537 vertoningen op plek 21,6, 3 kliks; AI-antwoorden 55 vertoningen, 2 kliks). Per dakvorm waar het meestal lekt, eerst de dienst. Feiten uit het artikel. Geen bedragen.
+  "welk-soort-dak-heb-ik": {
+    kop: "Welk dak heb je? Zo zie je waar het het eerst lekt",
+    kolommen: ["Wat zie je vanaf de straat?", "Hoe heet het?", "Waar lekt het vaak, en wat doe je nu?"],
+    rijen: [
+      { a: "Twee schuine dakvlakken, en aan de korte kanten een rechte, driehoekige muur", b: "Een zadeldak", c: "Vaak bij de nok, de pannen langs de schuine zijkanten of de schoorsteen. Stuur een foto van de nok en de zijkant.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Vier schuine dakvlakken, ook aan de korte kanten", b: "Een schilddak", c: "Vaak bij de hoekvorsten op de schuine hoeken en bij de nok. Stuur een foto van de hoeken.", link: "lekkage bij de hoekkeper", href: "/kennisbank/hoekkeper-lekt/" },
+      { a: "Twee dakvlakken die in een hoek naar binnen toe samenkomen, bij een L-vorm of een aanbouw met een schuin dak", b: "Een dak met een kilgoot", c: "Vaak in de kil, waar blad blijft liggen. Stuur een foto van die hoek.", link: "kilgoot repareren", href: "/diensten/kilgoot-repareren/" },
+      { a: "Eén schuin vlak, met de hoge kant tegen de muur, vaak op een aanbouw of schuur", b: "Een lessenaarsdak", c: "Meestal bovenaan, bij de strook lood of loodvervanger tegen de muur. Stuur een foto van die strook.", link: "lood vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Onderaan een steil deel dat bijna rechtop staat, daarboven een flauwer deel", b: "Een mansardedak", c: "Vaak bij de knik, rond een raam in het steile deel of in de goot onderaan. Stuur een foto van de knik en de goot.", link: "mansardedak lekt", href: "/kennisbank/mansardedak-lekt/" },
+      { a: "Bijna vlak, op een aanbouw, garage, bungalow of nieuwer huis", b: "Een plat dak", c: "Vaak bij de afvoer, de rand of waar het dak tegen een muur omhoog loopt. Kijk na een bui vanuit een raam boven of er een plas blijft staan.", link: "platte daken", href: "/diensten/platte-daken/" },
+      { a: "Voor een schuin pannendak, achter een platte aanbouw", b: "Schuin en plat samen", c: "Vaak op de overgang, waar bij een flinke bui veel water samenkomt. Stuur een foto van de achterkant.", link: "lekkage waar je schuine dak overgaat in een plat dak", href: "/kennisbank/lekkage-overgang-schuin-plat-dak/" },
+    ],
+    onder: "Weet je het niet zeker? Maak vanaf de overkant van de straat een foto van je huis, en als het kan van de zijkant of de achterkant, en stuur die via WhatsApp. Dan zeg ik wat voor dak je hebt en waar ik bij een lek als eerste kijk. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-26",
+  },
   // 16-12-2026: bakgoot lekt (445 vertoningen op plek 58,5, 1 klik, 1 tik op Bellen of WhatsApp). Per situatie eerst de gootdienst (les 223). Feiten uit het artikel. Geen bedragen (gootreparatie, Rens 03-11).
   "bakgoot-lekt": {
     kop: "Lekt je bakgoot? Zo zie je wat het meestal is",
