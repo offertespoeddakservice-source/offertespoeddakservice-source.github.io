@@ -561,6 +561,24 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Bij een hangende goot valt een lek buiten, en dan kan het vaak een paar dagen wachten. Bij een bakgoot, verholen goot, zakgoot of kilgoot komt het water binnen, en dan wacht je beter niet. Twijfel je, stuur dan een foto van de onderkant van je dak en van de plek waar de regenpijp bovenaan uitkomt via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-23",
   },
+  // 26-12-2026: daktermen uitgelegd (597 vertoningen op plek 11, 0 kliks; AI-antwoorden 119 vertoningen, 0 kliks). Per onderdeel wat je ziet en welke klus erbij hoort, eerst de dienst. Feiten uit het artikel. Geen bedragen.
+  "daktermen-uitgelegd": {
+    kop: "Welk onderdeel van je dak is het? Zo zie je wie het herstelt",
+    kolommen: ["Wat zie je?", "Hoe heet het?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Bovenop het dak liggen de ronde of hoekige pannen scheef of los", b: "Nokvorsten op de nok", c: "Maak vanaf de straat een foto met de zoom van je telefoon en stuur die via WhatsApp.", link: "nokvorsten repareren of vervangen", href: "/diensten/nokvorsten-vervangen/" },
+      { a: "Op een dak dat aan vier kanten schuin afloopt, ligt een vorst op een schuine hoek los", b: "Hoekvorsten op de hoekkeper", c: "Stuur een foto van die hoek vanaf de straat.", link: "lekkage bij de hoekkeper", href: "/kennisbank/hoekkeper-lekt/" },
+      { a: "Langs de schuine zijkant van het dak ligt een pan scheef, of de plank eronder zit los", b: "Gevelpannen en de windveer", c: "Blijf bij harde wind weg van die kant van het huis en stuur een foto.", link: "windveer vervangen", href: "/diensten/windveer-vervangen/" },
+      { a: "Het wordt nat rond de schoorsteen, een dakraam of waar het dak tegen een muur komt", b: "Het lood of de loodvervanger", c: "Stuur een foto van die plek vanaf de straat en van de natte plek binnen.", link: "lood vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Het wordt nat langs een pijp die door het dak gaat, van de ventilatie of de ketel", b: "De dakdoorvoer", c: "Stuur een foto van de pijp op je dak en van de natte plek.", link: "dakdoorvoer plaatsen of herstellen", href: "/diensten/dakdoorvoer/" },
+      { a: "Het lekt in de hoek waar twee dakvlakken naar binnen toe samenkomen", b: "De kilgoot", c: "Stuur een foto van die hoek, liefst tijdens of vlak na een bui.", link: "kilgoot repareren", href: "/diensten/kilgoot-repareren/" },
+      { a: "De goot zit in de rand van het dak op de muur, en binnen wordt het nat bovenin de muur", b: "Een bakgoot", c: "Stuur een foto van de goot en van de natte plek binnen.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Na een bui blijft er water in de goot staan", b: "Te weinig afschot naar de regenpijp", c: "Maak een foto van de plek waar het water blijft staan.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Vogels kruipen onder de onderste rij pannen, vlak boven de goot", b: "De dakvoet zonder vogelwering", c: "Stuur een foto van de onderste rij pannen vanaf de straat.", link: "vogelwering", href: "/diensten/vogelwering/" },
+    ],
+    onder: "Weet je niet hoe het onderdeel heet waar het mis is? Dat hoeft ook niet. Maak vanaf de overkant van de straat een foto van je dak en stuur die via WhatsApp, of bel. Dan zeg ik wat ik zie en wie het herstelt. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-26",
+  },
   // 18-12-2026: ijspegels aan je dakgoot (409 vertoningen op plek 8,4, 4 kliks), voor de vorst. Per plek van de pegel de klus.
   "ijspegels-aan-dakgoot": {
     kop: "IJspegels aan je goot? Zo zie je wat ze zeggen",
