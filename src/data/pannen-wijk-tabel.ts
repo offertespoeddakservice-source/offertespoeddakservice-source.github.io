@@ -49,4 +49,16 @@ export const PANNEN_WIJK_TABEL: Record<string, PannenTabel> = {
     ],
     onder: ONDER,
   },
+  // 27-12-2026: Oisterwijk (pagina 399 vertoningen op plek 50, 0 kliks). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts, in eigen korte woorden.
+  oisterwijk: {
+    kop: "Welk pannendak heb je in Oisterwijk? Zo zie je wat er vaak los of kapot gaat",
+    rijen: [
+      { waar: "De lanen met hoge bomen vlak naast het dak", dak: "Pannen waar een tak overheen hangt.", wat: "De tak schuurt bij elke windvlaag, slijt de toplaag van de pannen weg of duwt ze uit de sluiting, en dan waait de regen eronder. Ik leg ze terug en vervang wat gebroken is. De boom laat je snoeien door een hovenier of boomverzorger.", href: "/kennisbank/tak-of-boom-op-dak/", label: "Tak of boom op je dak" },
+      { waar: "Oude villa's met klimop of wilde wingerd tegen de gevel", dak: "Ranken die over de dakrand onder de onderste pannen kruipen.", wat: "Ze tillen de pannen langzaam op. Ik haal de ranken eronder vandaan en leg de pannen weer goed. Trek ze er niet zelf vanaf de ladder uit, want dan trek je de pannen mee.", href: "/kennisbank/klimop-op-dak-of-in-dakgoot/", label: "Klimop op je dak of in je goot" },
+      { waar: "Daken in de schaduw", dak: "Oude pannen die na een bui lang vochtig blijven.", wat: "Na een nacht met vorst kan zo'n pan schilferen of een haarscheurtje krijgen. Een gebarsten pan vervang ik door een die in vorm en kleur past. Daken ontmossen doe ik niet.", href: "/kennisbank/vorstschade-dakpannen/", label: "Vorstschade aan dakpannen" },
+      { waar: "Boerderijen bij Haaren en Moergestel", dak: "Een groot pannendak in het open land, en een schuur waar de pannen vaak direct op de latten liggen.", wat: "De wind pakt vooral de nok en de pannen langs de rand. Op de schuur kijk ik of de latten onder een gebroken pan nog goed zijn. Golfplaten van voor 1994 laat je eerst op asbest onderzoeken.", href: "/diensten/nokvorsten-vervangen/", label: "Nokvorsten repareren of vervangen" },
+      { waar: "Huizen onder de bomen met een houten windveer", dak: "Een windveer die groen wordt en waarvan de verf loslaat.", wat: "Is het hout nog hard, dan is schilderen vaak genoeg. Brokkelt het af of hangt een plank los, dan vervang ik de windveer en zet ik de pannen langs de zijkant weer vast.", href: "/diensten/windveer-vervangen/", label: "Windveer vervangen" },
+    ],
+    onder: ONDER,
+  },
 };
