@@ -38,4 +38,15 @@ export const PANNEN_WIJK_TABEL: Record<string, PannenTabel> = {
     ],
     onder: ONDER,
   },
+  // 27-12-2026: Veghel (pagina 561 vertoningen op plek 57,5, 'dakreparatie veghel' 117 op plek 32,6, 0 kliks). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts, in eigen korte woorden, zonder zinnen letterlijk over te nemen. Vlijmen, Waalwijk, Oss en Boxtel blijven zonder tabel als vergelijking.
+  veghel: {
+    kop: "Welk pannendak heb je in Veghel? Zo zie je wat er vaak los of kapot gaat",
+    rijen: [
+      { waar: "Bolken en de andere woonwijken", dak: "Rijtjeshuizen met een pannendak, vaak zonder vogelwering onder de onderste rij.", wat: "Mussen en spreeuwen duwen met hun nest de onderste pannen omhoog, en dan waait de regen eronder. Buiten het broedseizoen leg ik de pannen weer goed en zet ik er kunststof vogelwering onder.", href: "/diensten/vogelwering/", label: "Vogelwering" },
+      { waar: "Rijen waar de buren hun dak al lieten vernieuwen", dak: "Op de grens twee soorten pannen naast elkaar, met een overgang die het water moet tegenhouden.", wat: "Die overgang gaat na een paar jaar nogal eens open. Ik kijk aan beide kanten, en zit het aan de kant van de buren, dan zeg ik dat eerlijk.", href: "/kennisbank/lekkage-na-dakwerk-buren/", label: "Lekt het sinds de buren hun dak lieten doen?" },
+      { waar: "Rijtjes en twee-onder-een-kappers", dak: "Een nok die nog in specie ligt.", wat: "Wordt de specie bros, dan zie je brokjes in de goot of ligt een nokvorst scheef. Ik leg losse vorsten opnieuw vast, of leg een droge nok met klemmen als dat beter past.", href: "/diensten/nokvorsten-vervangen/", label: "Nokvorsten repareren of vervangen" },
+      { waar: "Boerderijen en vrijstaande huizen in Erp, Eerde en Zijtaart", dak: "Vaak een groot dak.", wat: "Moet er elk jaar wel ergens een pan terug, dan kan een heel dakvlak vernieuwen slimmer zijn. Zulk werk plannen we ruim vooruit, en ik zeg eerst eerlijk of repareren nog genoeg is.", href: "/diensten/dakrenovatie/", label: "Dakrenovatie" },
+    ],
+    onder: ONDER,
+  },
 };
