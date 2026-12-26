@@ -9,6 +9,11 @@ import { PLAATSEN } from "../data/plaatsen.ts";
 import { MATRIX } from "../data/matrix.ts";
 import { ARTIKEL_CORRECTIES } from "../data/artikel-correcties.ts";
 import { ARTIKEL_TABEL } from "../data/artikel-tabel.ts";
+import { WIJK_TABEL } from "../data/wijk-tabel.ts";
+import { GOOT_WIJK_TABEL } from "../data/goot-wijk-tabel.ts";
+import { PANNEN_WIJK_TABEL } from "../data/pannen-wijk-tabel.ts";
+import { SCHOON_WIJK_TABEL } from "../data/schoon-wijk-tabel.ts";
+import { STORM_WIJK_TABEL } from "../data/storm-wijk-tabel.ts";
 
 const NIET = ["schoorsteen-na-storm"];
 const ANTWOORDEN = ARTIKELEN.filter((a) => !a.verborgen && !NIET.includes(a.slug) && KORT_ANTWOORD[a.slug] && !/\d/.test(KORT_ANTWOORD[a.slug]));
@@ -61,6 +66,23 @@ const TABEL_BLOKKEN = Object.entries(ARTIKEL_TABEL)
   .filter((x) => x.a)
   .map((x) => ({ a: x.a!, kop: x.t.kop, rijen: x.t.rijen.filter((r) => magMee({ v: r.a, a: `${r.b} ${r.c}` })) }))
   .filter((x) => x.rijen.length > 0);
+// 27-12-2026: tabellen per wijk ook in dit bestand, zoals llms.txt sinds 13, 23 en 26-12. Per rij één zin, gefilterd met magMee (geen cijfers en geen woorden uit WEG). Alleen pagina's die in MATRIX staan (bij WIJK_TABEL: de plaatspagina). Geen prijzen.
+const wijkNaam = (slug: string) => { const p = PLAATSEN.find((x) => x.slug === slug); return p ? (slug === "den-bosch" ? "'s-Hertogenbosch (Den Bosch)" : p.naam) : ""; };
+const inMatrix = (slug: string, dienst: string) => MATRIX.some((c) => c.plaats === slug && c.dienst === dienst) && DIENSTEN.some((d) => d.slug === dienst && !d.verborgen);
+const wijkRegels = <R extends { waar: string }>(tabel: Record<string, { rijen: R[] }>, dienst: string, tekst: (r: R) => string) =>
+  Object.entries(tabel).flatMap(([slug, t]) => {
+    const naam = wijkNaam(slug);
+    if (!naam || (dienst && !inMatrix(slug, dienst))) return [];
+    const pad = `${SITE.url}/werkgebied/${slug}/${dienst ? `${dienst}/` : ""}`;
+    return t.rijen.filter((r) => magMee({ v: r.waar, a: tekst(r) })).map((r) => `${naam}, ${r.waar}: ${tekst(r)} (${pad})`);
+  });
+const WIJK_REGELS = [
+  ...wijkRegels(WIJK_TABEL, "", (r) => `${r.huis} ${r.lek}`),
+  ...wijkRegels(GOOT_WIJK_TABEL, "dakgoot-vervangen", (r) => `${r.goot} ${r.lek}`),
+  ...wijkRegels(PANNEN_WIJK_TABEL, "dakreparatie", (r) => `${r.dak} ${r.wat}`),
+  ...wijkRegels(SCHOON_WIJK_TABEL, "goten-reinigen", (r) => `${r.inGoot} ${r.wanneer}`),
+  ...wijkRegels(STORM_WIJK_TABEL, "stormschade", (r) => `${r.dak} ${r.wat}`),
+];
 
 export const GET: APIRoute = () => {
   const regels = [
@@ -96,6 +118,7 @@ export const GET: APIRoute = () => {
     ...SPOED_VRAGEN.filter(magMee).flatMap((f) => [`Vraag: ${f.v}`, `Antwoord: ${f.a}`, ""]),
     `Meer: ${SITE.url}/spoed/`,
     ...(TABEL_BLOKKEN.length > 0 ? ["", "## Zo zie je wat het is: tabellen uit de uitleg", "", ...TABEL_BLOKKEN.flatMap((x) => [`### ${x.kop}`, ...x.rijen.map((r) => `- ${r.a}: ${r.b}. ${r.c}`), `Meer: ${SITE.url}/kennisbank/${x.a.slug}/#tabel`, ""])] : []),
+    ...(WIJK_REGELS.length > 0 ? ["", "## Per plaats: welk huis, welke goot en welk dak", "", ...WIJK_REGELS.map((r) => `- ${r}`), ""] : []),
     "",
     ...ANTWOORDEN.flatMap((a) => [
       `## ${a.titel}`,
