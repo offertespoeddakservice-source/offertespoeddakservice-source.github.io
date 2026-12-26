@@ -18,4 +18,17 @@ export const SCHOON_WIJK_TABEL: Record<string, SchoonTabel> = {
     ],
     onder: ONDER,
   },
+  // 27-12-2026: Vught ('dakgoot schoonmaken vught' 343 vertoningen op plek 44,9; pagina 471 op plek 37,9, 0 kliks). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts, in andere woorden dan de goottabel van Vught.
+  vught: {
+    kop: "Wat ligt er in je goot in Vught? Zo zie je wanneer hij leeg moet",
+    rijen: [
+      { waar: "Langs de lanen, onder eiken en beuken", inGoot: "Blad dat lang aan de bomen blijft, vaak tot in december.", wanneer: "Laat in het najaar. Laat je hem in oktober doen, dan ligt hij in januari vaak alweer vol.", href: "/kennisbank/hoe-vaak-dakgoot-reinigen/", label: "Hoe vaak je goot leeg moet" },
+      { waar: "Villa's met een kil tussen twee dakvlakken", inGoot: "Blad in de kil, die je vanaf de straat niet ziet.", wanneer: "Zeg het als je belt, dan neem ik de kil mee als ik er veilig bij kan en kijk ik of het lood erin nog heel is.", href: "/diensten/kilgoot-repareren/", label: "Kilgoot repareren" },
+      { waar: "De bosrand bij de IJzeren Man en de Vughtse Heide, en Helvoirt", inGoot: "Het hele jaar door wat naalden, die met zand en mos een vaste mat worden bij de uitloop.", wanneer: "Vaker dan één keer per jaar. Ik maak dan ook de uitloop en het bovenste stuk van de regenpijp vrij.", href: "/kennisbank/bladvanger-dakgoot/", label: "Bladvanger of gaas in je dakgoot" },
+      { waar: "Onder eiken en esdoorns", inGoot: "Eikels en zaadjes die in het natte blad wortel schieten.", wanneer: "Voordat het plantje groter wordt. Ik haal het met wortel en al weg en kijk of de goot daar nog dicht is.", href: "/kennisbank/planten-in-dakgoot/", label: "Planten in je dakgoot" },
+      { waar: "Kunststof goten onder veel bomen", inGoot: "Nat blad dat zo zwaar wordt dat de goot tussen twee beugels gaat hangen.", wanneer: "Eerst leeg, want dan zie je hoe hij echt hangt. Daarna zet ik een losse beugel goed en hang ik de goot weer op afschot.", href: "/kennisbank/dakgoot-hangt-door/", label: "Dakgoot hangt door" },
+      { waar: "Rijtjes in Vught-Noord", inGoot: "Blad in de voorgoot en in de achtergoot.", wanneer: "Bij de achtergoot kom ik vaak via een achterom of een poort. Een berging met een plat dak neem ik mee als je dat vraagt." },
+    ],
+    onder: ONDER,
+  },
 };
