@@ -31,4 +31,16 @@ export const SCHOON_WIJK_TABEL: Record<string, SchoonTabel> = {
     ],
     onder: ONDER,
   },
+  // 27-12-2026: Rosmalen (1 klik uit 10 vertoningen op plek 17,6, thuisbasis). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts.
+  rosmalen: {
+    kop: "Wat ligt er in je goot in Rosmalen? Zo zie je wanneer hij leeg moet",
+    rijen: [
+      { waar: "Molenhoek, Sparrenburg en de andere wijken uit de jaren 60 en 70", inGoot: "Grijze brokjes specie van de nok, die samen met blad bij de uitloop blijven hangen.", wanneer: "Na de bladval, en eerder als de goot bij een flinke bui al overloopt. Vind ik veel specie, dan kijk ik naar de nok en hoor je wat ik zie, maar ik doe niets zonder dat jij ja zegt.", href: "/diensten/nokvorsten-vervangen/", label: "Nokvorsten repareren of vervangen" },
+      { waar: "De Groote Wielen, bij een plat dak of een aanbouw", inGoot: "Blad en zand in de afvoer in de rand van het platte dak.", wanneer: "Kijk na een bui vanuit een raam of er een plas blijft staan. Zeg het als je belt, dan neem ik die afvoer mee.", href: "/kennisbank/water-blijft-staan-op-plat-dak/", label: "Water blijft staan op je platte dak" },
+      { waar: "De Groote Wielen, met zonnepanelen tot vlak boven de goot", inGoot: "Blad, en soms takjes en veren als er duiven onder de panelen zitten.", wanneer: "Ik werk vanaf de ladder langs de goot en ga niet op de panelen staan. Moet er een paneel los, dan is dat werk voor je installateur.", href: "/kennisbank/duiven-onder-zonnepanelen/", label: "Duiven onder je zonnepanelen" },
+      { waar: "Rijtjes in Molenhoek en Sparrenburg", inGoot: "Blad in een goot die in één lijn langs de hele rij loopt.", wanneer: "Ik maak jouw stuk leeg met de uitloop naar jouw regenpijp. Doen de buren mee, dan kan dat in dezelfde keer, en ieder hoort vooraf zijn eigen prijs." },
+      { waar: "Als het gaat vriezen", inGoot: "Specie en blad die bij de uitloop een prop worden.", wanneer: "Zolang de goot niet bevroren is, kan hij nog leeg. Zit hij al vast, dan kom ik als het weer ontdooid is. Wrik zo'n prop niet zelf los.", href: "/kennisbank/dakgoot-schoonmaken-in-de-winter/", label: "Dakgoot schoonmaken in de winter" },
+    ],
+    onder: ONDER,
+  },
 };
