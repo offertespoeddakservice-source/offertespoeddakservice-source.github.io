@@ -43,4 +43,15 @@ export const SCHOON_WIJK_TABEL: Record<string, SchoonTabel> = {
     ],
     onder: ONDER,
   },
+  // 27-12-2026: Veghel ('dakgoot schoonmaken veghel' 211 vertoningen op plek 30,1; pagina 500 op plek 45,9, 0 kliks). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts. Waalwijk, Boxtel, Oss en de rest blijven zonder tabel als vergelijking.
+  veghel: {
+    kop: "Wat ligt er in je goot in Veghel? Zo zie je wanneer hij leeg moet",
+    rijen: [
+      { waar: "Goten met een kunststof rooster of borstel over de hele lengte", inGoot: "Zaadjes, gruis van de pannen en mos die door het rooster zakken, terwijl het grove blad erbovenop blijft liggen.", wanneer: "Ook als de goot van beneden schoon lijkt. Ik haal het rooster of de borstel eruit, maak de goot eronder leeg en leg alles weer terug.", href: "/kennisbank/bladvanger-dakgoot/", label: "Bladvanger of gaas in je dakgoot" },
+      { waar: "Twee-onder-een-kappers en vrijstaande huizen in Mariaheide en de andere kerkdorpen", inGoot: "Blad in de lage goot van de garage of berging, waar soms de regenpijp van het grote dak op uitkomt.", wanneer: "Houd die goot goed leeg, zeker na de bladval, want hij krijgt bij een bui het water van twee daken. Ik neem hem mee als ik je goten leegmaak.", href: "/diensten/regenpijp-vervangen/", label: "Regenpijp vervangen of repareren" },
+      { waar: "Boerderijen in Erp, Zijtaart en Mariaheide", inGoot: "Blad van de bomen op het erf in een lange goot met soms maar één regenpijp, en in de goot van de schuur.", wanneer: "Na de herfst. Ik maak de goten van begin tot eind leeg en kijk of een lange goot nog goed afloopt. Zet in je bericht ook de goot van de schuur.", href: "/kennisbank/dakgoot-hangt-door/", label: "Dakgoot hangt door" },
+      { waar: "Zinken goten onder een rooster", inGoot: "Vuil dat er jaren onder bleef liggen, waardoor het zink op die plek dun wordt.", wanneer: "Zie ik onder het rooster een lek of een dunne plek, dan hoor je eerst wat ik zie en wat het kost. Eén naad soldeer ik, en is het zink op een paar plekken dun, dan kan de goot van binnen gecoat worden.", href: "/diensten/dakgoot-coaten/", label: "Dakgoot coaten" },
+    ],
+    onder: ONDER,
+  },
 };
