@@ -2,6 +2,8 @@
 export type StormRij = { waar: string; dak: string; wat: string; href?: string; label?: string };
 export type StormTabel = { kop: string; rijen: StormRij[]; onder: string };
 
+const ONDER = "Ligt er iets op straat of zit er een gat in je dak? Blijf beneden, ga niet zelf het dak op en maak vanaf de overkant van de straat een foto. Stuur die via WhatsApp of bel, dag en nacht. Een open plek dek ik eerst af, en je hoort vooraf wat het kost.";
+
 export const STORM_WIJK_TABEL: Record<string, StormTabel> = {
   // 27-12-2026: Den Bosch (stormschade na twee maanden nog niet in de paginalijst van Search Console). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts.
   "den-bosch": {
@@ -13,6 +15,17 @@ export const STORM_WIJK_TABEL: Record<string, StormTabel> = {
       { waar: "Bergingen en aanbouwen met een plat dak in Maaspoort en Empel", dak: "Een plat dak met dakbedekking en een rand of trim.", wat: "Is de dakbedekking losgewaaid, ga er dan niet op staan en leg er geen stenen of tegels op. Maak vanuit een raam boven een foto. Een open stuk dek ik eerst af, zodat het binnen droog blijft.", href: "/kennisbank/plat-dak-losgewaaid-na-storm/", label: "Plat dak losgewaaid na storm" },
       { waar: "Bij een dakraam", dak: "Een dakraam in het pannendak.", wat: "Klapt het raam bij een windstoot open, dan tilt de wind soms ook de pannen ernaast op. Is het glas stuk of zit een scharnier los, dan heb je de leverancier van het raam nodig. De pannen en het lood om het raam maak ik weer dicht.", href: "/diensten/dakraam-lekkage/", label: "Lekkend dakraam repareren" },
     ],
-    onder: "Ligt er iets op straat of zit er een gat in je dak? Blijf beneden, ga niet zelf het dak op en maak vanaf de overkant van de straat een foto. Stuur die via WhatsApp of bel, dag en nacht. Een open plek dek ik eerst af, en je hoort vooraf wat het kost.",
+    onder: ONDER,
+  },
+  // 27-12-2026: Veghel (stormpagina 256 vertoningen op plek 26, 0 kliks). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts.
+  veghel: {
+    kop: "Waar pakt de storm je dak in Veghel het eerst? Zo zie je waar je na een storm kijkt",
+    rijen: [
+      { waar: "Boerderijen en vrijstaande huizen in Eerde, Zijtaart en Keldonk", dak: "Een breed pannendak in het open land, zonder huizen eromheen die de wind breken.", wat: "Aan de gevelkant: de gevelpannen met hun omgezette rand en de windveer eronder, en bovenop de nokvorsten. Ik zet ze weer vast, vervang wat gebroken is en kijk of de windveer nog stevig is.", href: "/kennisbank/gevelpannen-los/", label: "Gevelpannen los na storm" },
+      { waar: "De woonwijken uit de jaren 70 en 80", dak: "Een ventilatiepijp die boven het dak uitsteekt.", wat: "Is de bovenkant van de pijp scheef gewaaid, dan kan de kraag rond de pijp zijn gescheurd, en dan loopt de regen langs de pijp naar binnen. Kijk op zolder bij de pijp of het hout of de folie nat is. De pijp en de kraag op het dak maak ik weer dicht.", href: "/diensten/dakdoorvoer/", label: "Dakdoorvoer plaatsen of herstellen" },
+      { waar: "Schuren en stallen op het erf", dak: "Golfplaten.", wat: "Trek niet aan een plaat die half los hangt en ga er niet op staan. Zijn de platen grijs en van voor 1994, raak de stukken dan niet aan, want daar kan asbest in zitten, en daar werk ik niet aan. Nieuwere platen dek ik eerst af en vervang ik daarna.", href: "/diensten/golfplaten-vervangen/", label: "Golfplaten vervangen" },
+      { waar: "Binnen droog, maar iets scheef op het dak", dak: "Elk soort huis.", wat: "Het hoeft vaak niet op de dag zelf. Zie je op zolder onder die plek daglicht, nat hout of natte folie, bel of app dan meteen. Is het daar droog, stuur dan een foto, en dan spreken we samen een dag af.", href: "/kennisbank/wachten-op-dakdekker-na-storm/", label: "Wachten op de dakdekker na een storm" },
+    ],
+    onder: ONDER,
   },
 };
