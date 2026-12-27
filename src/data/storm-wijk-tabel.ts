@@ -52,4 +52,15 @@ export const STORM_WIJK_TABEL: Record<string, StormTabel> = {
     ],
     onder: ONDER,
   },
+  // 28-12-2026: Vlijmen (plaats naast de thuisbasis; stormschade Vlijmen staat niet in de paginalijst van Search Console). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts, in eigen korte woorden.
+  vlijmen: {
+    kop: "Waar pakt de storm je dak in Vlijmen het eerst? Zo zie je waar je na een storm kijkt",
+    rijen: [
+      { waar: "Huizen met een berging of aanbouw met een plat dak erachter", dak: "Een plat dak dat je vanaf de straat niet ziet, vaak met een lichtkoepel.", wat: "Kijk na de storm vanuit een raam boven of de koepel nog recht en heel op zijn rand staat. Zie je een barst, zet dan binnen een emmer onder de koepel. Een kapotte koepel dek ik eerst af.", href: "/kennisbank/lichtkoepel-lekt/", label: "Lichtkoepel lekt" },
+      { waar: "De rand van datzelfde platte dak", dak: "Een aluminium strip, de daktrim, die de dakbedekking op zijn plek houdt.", wat: "Staat de strip omhoog, ga dan niet op het dakje staan en zet spullen bij die muur droog. Een losgewaaide trim zet ik weer vast. Is de bedekking eronder gescheurd, dan dek ik die plek eerst af.", href: "/kennisbank/daktrim-lekt/", label: "Plat dak lekt langs de rand" },
+      { waar: "Geerpark", dak: "Jonge daken met nokvorsten die met een klem vastzitten.", wat: "Een klem kan bij een harde windstoot verbuigen, of de strook onder de nok scheurt, en dan schuift een vorst. Kijk op zolder bovenin of het hout droog is. Ik zet de vorst vast met een nieuwe klem.", href: "/diensten/nokvorsten-vervangen/", label: "Nokvorsten repareren of vervangen" },
+      { waar: "Het pannendak van het huis zelf", dak: "Pannen en een nok die bij harde wind kunnen schuiven.", wat: "Kijk vanaf de overkant van de straat, met de zoom van je telefoon, of er een pan scheef ligt of mist. Een open plek maak ik eerst dicht, daarna volgt de nette reparatie.", href: "/diensten/stormschade/", label: "Stormschade aan je dak" },
+    ],
+    onder: ONDER,
+  },
 };
