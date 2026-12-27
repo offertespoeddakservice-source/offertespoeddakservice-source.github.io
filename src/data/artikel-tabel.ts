@@ -720,6 +720,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Praat eerst met je buren, liefst met de foto erbij, en spreek vooraf af hoe jullie de kosten verdelen. Ik kijk naar beide kanten van de grens en zeg eerlijk aan wiens kant het lek zit. Maak vanaf de straat een foto waarop ook het stuk van de buren staat en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 28-12-2026: nieuwe dakgoot aan je rijtjeshuis ('dakgoot vervangen rijtjeshuis' 205 vertoningen op plek 34,5; pagina 222 op plek 38,2, 3 kliks). Eerlijke keuzetabel (ISS-idee 4), feiten uit het artikel en de vragen. Eerst de dienst (les 223). Geen bedragen.
+  "dakgoot-vervangen-rijtjeshuis": {
+    kop: "Alleen jouw stuk goot of samen met de buren? Zo zie je wat past",
+    kolommen: ["Jouw situatie", "Wat past meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "De goot lekt op één naad, een hoek of bij de uitloop", b: "Repareren, de goot hoeft er dan vaak niet uit", c: "Laat die plek eerst maken voordat je aan een nieuwe goot denkt.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Het lekt precies op de grens met de buren", b: "De verbinding tussen jouw goot en die van de buren", c: "Laat het de buren weten en kijk samen wie welk stuk heeft.", link: "dakgoot met de buren lekt", href: "/kennisbank/gedeelde-dakgoot-lekt/" },
+      { a: "Jouw stuk is over een groot deel dun, gescheurd of bros, dat van de buren niet", b: "Alleen jouw stuk vervangen, met een verbinding op de grens", c: "Ik hang de nieuwe goot op dezelfde hoogte en op afschot naar de regenpijp, en maak de verbinding met de buren dicht.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De goot van de buren is net zo oud als die van jou", b: "Samen in één keer vernieuwen, zonder overgang tussen oud en nieuw", c: "Spreek vooraf af wie wat betaalt. Ieder hoort vooraf wat zijn eigen deel kost.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De regenpijp zit bij de buren", b: "Het water van jouw nieuwe stuk moet daar nog steeds heen kunnen", c: "Lukt dat niet goed, dan kan er vaak een eigen uitloop met een regenpijp aan jouw kant komen.", link: "regenpijp vervangen of repareren", href: "/diensten/regenpijp-vervangen/" },
+      { a: "Bij de buren hangt zink en jij wilt kunststof, of andersom", b: "Dat kan met een passend overgangsstuk, maar je ziet het verschil vanaf de straat", c: "Wil je dat de rij er hetzelfde uitziet, kies dan hetzelfde materiaal.", link: "dakgoot van zink of kunststof", href: "/kennisbank/dakgoot-zink-of-kunststof/" },
+      { a: "Je woont in een monument of een beschermd stadsgezicht", b: "Er kan een regel gelden voor het materiaal", c: "Vraag eerst bij de gemeente na wat mag.", link: "vergunning nodig voor je dak", href: "/kennisbank/vergunning-dak-vernieuwen/" },
+    ],
+    onder: "Stuur een foto van de hele rij vanaf de overkant van de straat, met jouw huis en dat van de buren aan beide kanten, via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-28",
+  },
   // 24-12-2026: zakgoot lekt (AI-overzichten 58 vertoningen, 0 kliks). Feiten uit het artikel en de vragen. Eerst de gootdienst (les 223). Geen bedragen (gootreparatie, Rens 03-11).
   "zakgoot-lekt": {
     kop: "Lekt je zakgoot? Zo zie je wat er meestal mis is",
