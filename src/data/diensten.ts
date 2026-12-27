@@ -443,7 +443,8 @@ export const DIENSTEN: Dienst[] = [
     // 11-12-2026 ronde 4: kop met 'noodreparatie', gelijk aan de titel voor Google ('noodreparatie dak' 331 vertoningen op plek 74, 'nood reparatie' 90 op plek 47; kop nooit aangepast). Titel, omschrijving, tekst en vragen blijven.
     h1: "Stormschade aan je dak: noodreparatie, daarna netjes herstellen",
     kort: "Weggewaaide pannen, losse delen of lekkage na storm? Snel actie.",
-    metaTitle: "Stormschade aan je dak: noodreparatie | Spoed Dak Service",
+    // 28-12-2026: titel met het zoekwoord letterlijk vooraan (ISS-idee 1; 'stormschade dak repareren' 92 vertoningen op plek 28,8, 'noodreparatie dak' 331 op plek 75; pagina 287 vertoningen op plek 60,9, 0 kliks). 'Noodreparatie' blijft. Kop, omschrijving, tekst en vragen blijven.
+    metaTitle: "Stormschade dak repareren: eerst een noodreparatie | Spoed Dak Service",
     // 30-11-2026 ronde 4: omschrijving zonder 'Regio Den Bosch', zodat stormschade in Den Bosch die plaats krijgt (0 vertoningen in 28 dagen).
     metaDescription:
       "Stormschade aan je dak: weggewaaide pannen, een losse nok of lekkage? Ik dek eerst af en herstel daarna netjes, met foto's voor je verzekering. Dag en nacht bereikbaar.",
