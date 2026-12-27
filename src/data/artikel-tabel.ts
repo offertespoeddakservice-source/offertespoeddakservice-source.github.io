@@ -843,6 +843,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Schilder pas over de plek als het lek gemaakt is en het plafond helemaal droog is. Twijfel je, stuur dan een foto via WhatsApp en zet erbij wanneer de plek groter wordt. Dan zeg ik eerlijk of het van het dak komt. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-19",
   },
+  // 28-12-2026: vochtplek in de hoek van je plafond (218 vertoningen op plek 12,9, 3 kliks, 1 tik op WhatsApp in 28 dagen). Feiten uit het artikel zelf. Eerst de dienst (les 223). Geen bedragen.
+  "vochtplek-hoek-plafond-buitenmuur": {
+    kop: "Vochtplek in de hoek van je plafond? Zo zie je of het van buiten komt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "De plek wordt natter of groter na regen, met een bruine of gele rand", b: "Water van buiten: van de goot, de dakrand of de onderste rij pannen", c: "Stuur een foto van de plek binnen en van die kant van je huis vanaf de straat.", link: "daklekkage opsporen en repareren", href: "/diensten/daklekkage/" },
+      { a: "De plek zit recht onder de goot, en buiten loopt de goot bij een bui over", b: "Een volle goot: het water trekt achter de goot langs de muur in", c: "Laat de goot leegmaken en kijk of de plek daarna opdroogt.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "De plek zit onder een regenpijp of bij een hoek van het dak, en het druppelt", b: "Een lek in de goot of in de uitloop naar de regenpijp", c: "Ik kijk naar de goot en de uitloop en maak dicht wat lekt.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Buiten ligt in de onderste rij een pan scheef", b: "De regen waait onder die pan door naar de muur", c: "Ik leg de pan terug of vervang hem door een die past.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een grijze waas of zwarte puntjes, vooral in de winter en ook na droge dagen", b: "Condens in een koude hoek, geen daklek", c: "Lucht elke dag kort, zet de roosters open en droog de was niet in die kamer. Blijft de hoek koud en nat, dan is een isolatiebedrijf de goede vakman.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "Je twijfelt: soms na regen, soms op koude dagen", b: "Het kan allebei zijn", c: "Trek met potlood een lijntje om de plek, zet de datum erbij en kijk na de volgende bui en na een paar droge, koude dagen of hij gegroeid is." },
+      { a: "Het druppelt nu uit de hoek", b: "Een lek dat nu actief is", c: "Zet er een bak onder en kijk wat je meteen kunt doen.", link: "spoed bij daklekkage", href: "/spoed/" },
+    ],
+    onder: "Twijfel je? Stuur een foto van de plek binnen en van die kant van je huis vanaf de straat via WhatsApp. Dan zeg ik eerlijk of het van het dak komt, en je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-28",
+  },
   // 23-12-2026: water in je meterkast als het regent (291 vertoningen op plek 27,2, 2 kliks). Feiten uit het artikel. De stroom is werk voor de installateur of netbeheerder, het lek van boven voor mij. Geen bedragen.
   "lekkage-meterkast-bij-regen": {
     kop: "Water in je meterkast? Zo zie je waar het vandaan komt",
