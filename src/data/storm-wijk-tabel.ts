@@ -29,6 +29,18 @@ export const STORM_WIJK_TABEL: Record<string, StormTabel> = {
     ],
     onder: ONDER,
   },
+  // 28-12-2026: Vught (thuisbasis; stormschade Vught staat niet in de paginalijst van Search Console, 'dakdekker vught' plek 37,6). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts, in eigen korte woorden.
+  vught: {
+    kop: "Waar pakt de storm je dak in Vught het eerst? Zo zie je waar je na een storm kijkt",
+    rijen: [
+      { waar: "De villawijken en de bosrand bij de IJzeren Man en de Vughtse Heide", dak: "Daken onder hoge eiken en dennen.", wat: "Kijk rustig rond of er een pan scheef ligt, de goot schuin hangt of er hout in de goot ligt. Zit een tak nog aan de boom of hangt er een boven je dak, laat die dan eerst weghalen door een boomverzorger.", href: "/kennisbank/tak-of-boom-op-dak/", label: "Tak of boom op je dak" },
+      { waar: "Villa's met een zinken bakgoot", dak: "Een bakgoot achter een houten lijst.", wat: "Ligt er een dikke tak op, trek hem er dan niet zelf vanaf een ladder af, want dan knik je het zink of trek je de lijst los. Ik haal hem eraf en kijk of het zink en de pannen erboven nog heel zijn.", href: "/diensten/bakgoot-repareren/", label: "Bakgoot repareren" },
+      { waar: "Villa's met een schilddak", dak: "Hoekvorsten op de schuine hoeken, op oudere daken nog in specie.", wat: "Kijk vanaf de overkant van de straat naar de hoeken, en op zolder of het hout daar droog is. Een open plek bij een hoek dek ik eerst af, daarna zet ik de vorsten vast of leg ik ze opnieuw.", href: "/diensten/nokvorsten-vervangen/", label: "Nokvorsten repareren of vervangen" },
+      { waar: "Rijtjes in Vught-Noord en de andere wijken van na de oorlog", dak: "Een pannendak waar de wind het eerst aan de onderste rij en de pannen langs de zijkant trekt.", wat: "Hoor je getik vlak boven de goot, dan is vaak een pan uit de onderste rij opgetild of zit een gootbeugel los. Kijk achter het knieschot of het droog is. Ik leg de pan terug en zet de beugel goed.", href: "/kennisbank/dakpannen-klapperen-bij-wind/", label: "Getik of geklapper op je dak" },
+      { waar: "Boerderijen en vrijstaande huizen in Cromvoirt", dak: "Een breed pannendak in het open veld, vaak met een schuur ernaast.", wat: "Kijk eerst aan de kant waar de wind vandaan kwam: de nok, de buitenste rij pannen en ook het dak van de schuur. Een gat maak ik eerst dicht, daarna herstel ik het netjes.", href: "/diensten/stormschade/", label: "Stormschade aan je dak" },
+    ],
+    onder: ONDER,
+  },
   // 27-12-2026: Veghel (stormpagina 256 vertoningen op plek 26, 0 kliks). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts.
   veghel: {
     kop: "Waar pakt de storm je dak in Veghel het eerst? Zo zie je waar je na een storm kijkt",
