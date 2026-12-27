@@ -1144,6 +1144,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet zelf het dak op om naar het lood te kijken, en duw het lood niet zelf terug: oud lood scheurt dan nog verder. Maak vanaf de straat een foto met de zoom van je telefoon en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-22",
   },
+  // 28-12-2026: lood rond je schoorsteen laten vervangen (1075 vertoningen op plek 42,3, 2 kliks; de dienst lood vervangen staat op plek 63,6 met 0 kliks, les 223). Elke loodrij wijst eerst naar de dienst. Geen kap of afdekplaat (niet bevestigd, les 364). Geen bedragen.
+  "lood-schoorsteen-vervangen": {
+    kop: "Vastzetten of nieuw lood? Zo zie je wat je schoorsteen nodig heeft",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Alleen de bovenrand van het lood staat uit de voeg", b: "Het lood is nog goed, het zit alleen niet meer vast", c: "Vaak kan ik het lood weer vastzetten.", link: "lood vervangen bij je schoorsteen", href: "/diensten/lood-vervangen/" },
+      { a: "Het lood is gescheurd, vooral in de hoeken, of er mist een stuk", b: "Het lood is op", c: "Er komen nieuwe stroken rond de voet, meestal loodvervanger en op wens echt lood.", link: "lood vervangen bij je schoorsteen", href: "/diensten/lood-vervangen/" },
+      { a: "Het lood is hard geworden en ligt niet meer tegen de stenen aan", b: "Het water loopt achter het lood langs naar binnen", c: "Ook dan komt er nieuw lood.", link: "lood vervangen bij je schoorsteen", href: "/diensten/lood-vervangen/" },
+      { a: "Naast de schoorsteen ligt een gebroken pan", b: "Dat geeft binnen hetzelfde beeld als lood dat lekt", c: "Ik kijk ook naar de pannen eromheen en vervang een gebroken pan.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "De stenen zijn kapot of de voegen vallen eruit", b: "Het lek zit in de schoorsteen zelf", c: "Aan de stenen en de voegen werk ik niet. Daar vraag je een metselaar voor." },
+      { a: "Het water komt van boven door het kanaal, terwijl het lood strak ligt", b: "Geen lek in het lood", c: "Dan helpt nieuw lood niet. Stuur een foto, dan kijken we eerst waar het binnenkomt.", link: "water in je open haard of kachel", href: "/kennisbank/schoorsteen-lekt-open-haard/" },
+      { a: "Het druppelt nu al binnen", b: "Een lek dat niet op een droge dag kan wachten", c: "Ik maak het eerst dicht en leg het nieuwe lood op een droge dag.", link: "noodreparatie aan je dak", href: "/kennisbank/noodreparatie-dak/" },
+    ],
+    onder: "Stuur een foto van je schoorsteen vanaf de straat, met de zoom van je telefoon, en van de natte plek binnen via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-28",
+  },
   // 20-12-2026: losse nokvorsten (226 vertoningen op plek 21,5). De dienstpagina nokvorsten staat niet in de paginalijst van Search Console; de nokvragen gaan naar de uitleg. Per rij eerst de nokdienst (les 223). Feiten uit het artikel. Geen bedragen.
   "nokvorsten-los": {
     kop: "Wat zie je aan je nok? Zo zie je wat er nodig is",
