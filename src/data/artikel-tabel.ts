@@ -390,6 +390,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Het knieschot hoeft er meestal niet uit: via het luikje zie ik vaak al genoeg. Stuur foto's van de natte plek, het hout erboven en je dak vanaf de straat via WhatsApp. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-17",
   },
+  // 28-12-2026: nat op zolder langs de zijmuur (plek 11,4, 95 vertoningen, 2 kliks). Feiten uit het artikel zelf. Windveer en lood bevestigd door Rens (03-11). Geen bedragen.
+  "zolder-nat-langs-zijmuur": {
+    kop: "Nat langs de zijmuur op zolder? Zo zie je waar het vandaan komt",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Nat bovenaan of langs de hele schuine kant, vooral na regen met wind", b: "Een gevelpan die los ligt, gebroken is of mist", c: "Ik zet de gevelpan weer vast of vervang hem door een die past.", link: "dakpannen repareren of vervangen", href: "/diensten/dakpannen-vervangen/" },
+      { a: "Een donkere streep op het hout onder de schuine kant, en buiten hangt de windveer los of is het hout zacht", b: "Een losse of rotte windveer, waardoor de gevelpannen niet meer goed aansluiten", c: "Een losse windveer zet ik vast, een rotte vervang ik, en daarna leg ik de pannen langs de rand weer goed.", link: "windveer vervangen", href: "/diensten/windveer-vervangen/" },
+      { a: "Een strook lood of zink op de muur die los zit", b: "Het water loopt onder de strook door", c: "Ik zet hem vast of vervang hem, meestal met loodvervanger en op wens met echt lood.", link: "lood vervangen", href: "/diensten/lood-vervangen/" },
+      { a: "Brokjes specie in de goot of in de tuin onder de zijkant", b: "De specie onder de pannen op de muur is gaan brokkelen", c: "Stuur een foto van de zijkant van het dak, dan zeg ik eerlijk wat er nodig is.", link: "dakreparatie", href: "/diensten/dakreparatie/" },
+      { a: "Nat onderaan, vlak bij de zoldervloer", b: "Het eindstuk van de goot lekt, of de goot loopt daar over", c: "Kijk tijdens een bui of het bij het uiteinde van de goot druppelt.", link: "dakgoot lekt aan het eind", href: "/kennisbank/dakgoot-lekt-aan-het-eind/" },
+      { a: "Nat dat lager in de muur begint, of een muur die na slagregen over een groot stuk vochtig is", b: "Water door open voegen of een scheur in de gevel", c: "Aan de stenen en de voegen werk ik niet, en dat zeg ik je dan eerlijk." },
+      { a: "Zwarte puntjes of een vochtige waas, ook na dagen zonder regen", b: "Condens tegen de koude buitenmuur", c: "Een reparatie aan het dak helpt dan niet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+    ],
+    onder: "Ga niet zelf het dak op en zet geen ladder tegen de zijgevel. Stuur een foto van de zijkant van je dak vanaf de overkant van de straat en van de natte plek op zolder via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-28",
+  },
   // 17-12-2026: veranda of overkapping lekt (580 vertoningen op plek 6,2, 9 kliks, 11 bezoeken, 0 tikken). Feiten uit het artikel. Geen bedragen.
   "veranda-of-overkapping-lekt": {
     kop: "Lekt je veranda of overkapping? Zo zie je waar het zit",
