@@ -484,6 +484,22 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Ga niet op een nat of glad dak staan en gebruik geen wankele ladder. Stuur een foto van de plas en de afvoer, vanuit een raam boven als dat kan, dan zeg ik wat ik zie. Je hoort vooraf wat het kost.",
     bijgewerkt: "2026-12-25",
   },
+  // 28-12-2026: lichtkoepel lekt (210 vertoningen op plek 22,9, 2 kliks). Feiten uit het artikel en de vragen. Eerst de dienst (les 223). Geen bedragen.
+  "lichtkoepel-lekt": {
+    kop: "Waar lekt je lichtkoepel? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Druppels langs de binnenkant van de opstand, alleen bij of na regen", b: "De aansluiting tussen de dakbedekking en de opstand is los of gescheurd", c: "Ik maak de aansluiting weer dicht, en de koepel kan blijven zitten.", link: "lekkend plat dak repareren", href: "/diensten/platte-daken/" },
+      { a: "Het druppelt uit het midden van de koepel of bij een schroefgat", b: "Een scheur in de koepel, vaak bij een oude kunststof koepel die bros en dof is geworden", c: "Ik zeg eerlijk of herstellen nog zin heeft of dat er een nieuwe koepel op moet.", link: "lekkend plat dak repareren", href: "/diensten/platte-daken/" },
+      { a: "Het lekt alleen bij harde regen", b: "Het water komt hoger op het dak te staan en bereikt een naad die anders droog blijft, vaak omdat de afvoer wat vol zit", c: "Kijk of de afvoer van je platte dak vrij is.", link: "water blijft staan op je platte dak", href: "/kennisbank/water-blijft-staan-op-plat-dak/" },
+      { a: "Na een bui blijft er een plas rond de koepel staan", b: "De aansluiting staat steeds onder water, en daar vindt het water een weg naar binnen", c: "Maak vanuit een raam boven een foto van de plas en stuur die op.", link: "water blijft staan op je platte dak", href: "/kennisbank/water-blijft-staan-op-plat-dak/" },
+      { a: "Druppels aan de binnenkant op koude ochtenden, ook als het droog is", b: "Condens, vooral bij een oude koepel met één laag boven een badkamer of keuken", c: "Een reparatie op het dak helpt dan niet.", link: "condens of lekkage op zolder", href: "/kennisbank/condens-of-lekkage-op-zolder/" },
+      { a: "De koepel is bij een storm of door hagel gebroken", b: "Een open plek waar het recht onder naar binnen regent", c: "Zet een emmer neer en bel of app met een foto. Een gebroken koepel dek ik eerst af.", link: "spoed bij daklekkage", href: "/spoed/" },
+      { a: "Je wilt zelf een rand kit rond de koepel smeren", b: "Op een natte of vuile ondergrond hecht kit slecht, en op de verkeerde plek houdt kit het water achter de dakbedekking vast", c: "Doe dat liever niet, en stuur een foto van de koepel vanuit een raam en van de natte plek binnen." },
+    ],
+    onder: "Ga niet op het platte dak als het nat of glad is, en stap nooit op de koepel. Stuur een foto van de koepel vanuit een raam en van de natte plek binnen via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-28",
+  },
   // 17-12-2026: dakraam lekt ('dakraam lekt bij harde regen' 60 vertoningen op plek 33, 1 klik). Eerst de dienst lekkend dakraam (les 223). Feiten uit het artikel. Geen bedragen.
   "dakraam-lekt": {
     kop: "Lekt je dakraam? Zo zie je waar het zit",
