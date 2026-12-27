@@ -657,6 +657,23 @@ export const ARTIKEL_TABEL: Record<string, ArtikelTabel> = {
     onder: "Smeer geen kit rond de uitloop en trek niet aan de pijp. Maak tijdens een bui een foto of filmpje van de plek waar het water naar buiten komt en stuur die via WhatsApp. Dan hoor je vooraf wat het kost.",
     bijgewerkt: "2026-12-18",
   },
+  // 28-12-2026: dakgoot lekt aan het eind (934 vertoningen, 2 kliks). Lezers met een gootprobleem tikken het vaakst (les 245). Feiten uit het artikel zelf. Eerst de gootdienst (les 223). Geen bedragen (Rens 03-11).
+  "dakgoot-lekt-aan-het-eind": {
+    kop: "Lekt je goot aan het eind? Zo zie je wat het meestal is",
+    kolommen: ["Wat zie je?", "Wat is het meestal?", "Wat doe je nu?"],
+    rijen: [
+      { a: "Een kunststof goot die precies onder het kapje aan het eind druppelt", b: "De lijm of het rubber van het eindstuk is op", c: "Ik zet een nieuw eindstuk op en maak het goed dicht.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Een zinken goot die onder de naad van het eindstuk druppelt", b: "De soldeernaad is gescheurd, door warmte, kou of ijs in de goot", c: "Ik soldeer de naad opnieuw.", link: "dakgoot solderen", href: "/diensten/dakgoot-solderen/" },
+      { a: "Het water loopt aan het eind over de rand, of staat er na een droge dag nog", b: "De goot loopt naar het eind af in plaats van naar de regenpijp, vaak door een gezakte beugel", c: "Ik hang de goot weer op afschot, anders gaat ook een nieuw eindstuk na een tijd weer lekken.", link: "dakgoot hangt door", href: "/kennisbank/dakgoot-hangt-door/" },
+      { a: "Bij het eind ligt een laag blad en mos", b: "Het vuil spoelt naar het eind en houdt het water daar vast", c: "Laat de goot leegmaken, ook bij de uitloop naar de regenpijp.", link: "dakgoot schoonmaken", href: "/diensten/goten-reinigen/" },
+      { a: "Het lekt sinds er een ladder tegen het eind stond of een tak ertegenaan sloeg", b: "Het kapje is losgeduwd of de naad is opengebogen", c: "Ik zet een nieuw eindstuk op of soldeer de naad.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "De goot is aan het eind over een groter stuk dun of doorgeroest", b: "Een nieuw eindstuk alleen houdt het dan niet", c: "Ik vervang dat stuk goot.", link: "dakgoot repareren of vervangen", href: "/diensten/dakgoot-vervangen/" },
+      { a: "Een natte plek bovenin de hoek van een kamer bij de zijgevel", b: "De kop van een bakgoot in de dakrand lekt", c: "Wacht daar niet mee, want onder het zink zit hout.", link: "bakgoot repareren", href: "/diensten/bakgoot-repareren/" },
+      { a: "Een groene of donkere streep op de zijgevel onder het eind", b: "Het lekt daar al een tijd", c: "Maak tijdens of vlak na een bui een foto van het uiteinde.", link: "groene strepen op de gevel onder de dakgoot", href: "/kennisbank/groene-strepen-gevel-onder-dakgoot/" },
+    ],
+    onder: "Ga niet met een ladder tegen de goot staan om het eindstuk vast te duwen. Maak tijdens of vlak na een bui een foto van het uiteinde vanaf de straat en stuur die via WhatsApp. Je hoort vooraf wat het kost.",
+    bijgewerkt: "2026-12-28",
+  },
   // 24-12-2026: regenpijp kapot door vorst (AI-overzichten 26 vertoningen, 0 kliks), voor de vorst in januari. Feiten uit het artikel en de vragen. Eerst de dienst (les 223). Geen bedragen.
   "regenpijp-kapot-door-vorst": {
     kop: "Regenpijp kapot na de vorst? Zo zie je wat er nodig is",
