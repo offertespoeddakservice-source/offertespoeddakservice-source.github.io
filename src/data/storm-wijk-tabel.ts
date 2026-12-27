@@ -5,6 +5,18 @@ export type StormTabel = { kop: string; rijen: StormRij[]; onder: string };
 const ONDER = "Ligt er iets op straat of zit er een gat in je dak? Blijf beneden, ga niet zelf het dak op en maak vanaf de overkant van de straat een foto. Stuur die via WhatsApp of bel, dag en nacht. Een open plek dek ik eerst af, en je hoort vooraf wat het kost.";
 
 export const STORM_WIJK_TABEL: Record<string, StormTabel> = {
+  // 28-12-2026: Rosmalen (thuisbasis; stormschade Rosmalen staat niet in de paginalijst van Search Console). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts, in eigen korte woorden. Oss, Berlicum, Drunen, Boxtel, Schijndel, Heusden, Sint-Michielsgestel, Oisterwijk en Waalwijk blijven zonder tabel als vergelijking.
+  rosmalen: {
+    kop: "Waar pakt de storm je dak in Rosmalen het eerst? Zo zie je waar je na een storm kijkt",
+    rijen: [
+      { waar: "Vrijstaande huizen en boerderijen bij de Maliskamp en Kruisstraat", dak: "Een pannendak tussen de weilanden, zonder iets eromheen dat de wind breekt.", wat: "Kijk eerst langs de zijkant van het dak, vanaf de grond en met de zoom van je telefoon, want daar komt de wind het eerst onder de pannen. Een open plek dek ik eerst af, daarna leg ik de pannen terug of vervang ik wat kapot is.", href: "/diensten/stormschade/", label: "Stormschade aan je dak" },
+      { waar: "De Groote Wielen, een pannendak met zonnepanelen", dak: "Pannen die deels onder de panelen liggen, met de dakhaken van de panelen ertussen.", wat: "Een pan bij een dakhaak kan breken zonder dat je het vanaf de straat ziet. Kijk bij de eerste flinke bui op zolder onder dat deel van het dak. Een los paneel is werk voor je installateur, de pannen eronder en eromheen maak ik.", href: "/kennisbank/lekkage-bij-zonnepanelen/", label: "Lekkage bij zonnepanelen" },
+      { waar: "De Groote Wielen, een plat dak met zonnepanelen", dak: "Een plat dak met een rand of daktrim, soms met grind of ballast.", wat: "Kijk vanuit een raam boven of de panelen nog recht liggen, of de rand nergens omhoog staat en of er geen grind naast het dak ligt. Staat de rand omhoog of is het binnen nat, dan kijk ik naar de dakbedekking en de rand.", href: "/kennisbank/plat-dak-losgewaaid-na-storm/", label: "Plat dak losgewaaid na storm" },
+      { waar: "Hoekhuizen in Molenhoek en Sparrenburg", dak: "Gevelpannen boven de kopgevel die over een houten windveer vallen, en vaak nog een nok in specie.", wat: "Ligt er een gevelpan hoger of scheef, mist er een, zit de windveer niet meer strak of ligt er een nokvorst scheef? Blijf dan weg onder die kant. Ik zet de pannen weer vast en vervang wat kapot is.", href: "/kennisbank/gevelpannen-los/", label: "Gevelpannen los na storm" },
+      { waar: "Rijtjes in Sparrenburg en Hondsberg", dak: "Een zinken goot op houten gootklossen.", wat: "Hangt de goot na de storm scheef, blijf er dan onder weg en trek er niet aan. Ik hang hem weer op afschot naar de regenpijp. Is een klos rot, dan hoor je eerst wat dat herstel kost.", href: "/diensten/dakgoot-vervangen/", label: "Dakgoot repareren of vervangen" },
+    ],
+    onder: ONDER,
+  },
   // 27-12-2026: Den Bosch (stormschade na twee maanden nog niet in de paginalijst van Search Console). Alleen feiten uit de hook en de vragen van die pagina in matrix.ts.
   "den-bosch": {
     kop: "Waar pakt de storm je dak in Den Bosch het eerst? Zo zie je waar je na een storm kijkt",
