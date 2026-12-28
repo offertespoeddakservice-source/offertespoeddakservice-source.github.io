@@ -17,7 +17,7 @@ export default defineConfig({
   integrations: [sitemap({
     // Advertentiepagina's (/ads/...) zijn alleen voor betaalde advertenties: noindex en niet in de sitemap.
     filter: (page) => !page.includes("/ads/") && !VERBORGEN.some((v) => page.endsWith(v)),
-    serialize: (item) => ({ ...item, lastmod: new Date().toISOString(), changefreq: "monthly", priority: item.url === SITE.url + "/" || item.url === SITE.url ? 1.0 : 0.7 }),
+    serialize: (item) => ({ ...item, changefreq: "monthly", priority: item.url === SITE.url + "/" || item.url === SITE.url ? 1.0 : 0.7 }),
   })],
   build: { inlineStylesheets: "auto" },
   prefetch: { prefetchAll: true, defaultStrategy: "hover" },

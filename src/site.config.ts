@@ -33,6 +33,10 @@ export const SITE = {
     aantal: 0,    // echt aantal GOOGLE-reviews — bij 0 geen sterren-schema (vul in zodra je Google-reviews hebt)
   },
 
+  // Google-score van echte klanten, alleen als gewone tekst (nooit als sterren-schema). Google toont 4,7 uit 6, maar één daarvan is
+  // een nepreview van een gokbedrijf; die telt hier niet mee. Bijwerken zodra er een review bij komt (28-12-2026).
+  google: { score: 4.6, aantal: 5, url: "https://g.page/r/CdIYfisQX73IEBM" },
+
   kvk: "64779890",
 
   // Werkspot-profiel, bron van de score hierboven.

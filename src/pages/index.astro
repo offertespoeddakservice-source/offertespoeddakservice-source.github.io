@@ -131,7 +131,7 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
     <div class="wrap">
       <div class="topline">
         <span class="kicker">Dakdekker · {SITE.regioOmschrijving}</span>
-        <span class="stars"><span class="ster">★★★★★</span> <b>{score}</b> <a class="bron" href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot</a></span>
+        <span class="stars"><span class="ster">★★★★★</span> <b>{score}</b> <a class="bron" href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot</a> · <b>{SITE.google.score.toString().replace(".", ",")}</b> <a class="bron" href={SITE.google.url} target="_blank" rel="noopener">op Google</a></span>
       </div>
       <h1>Dakdekker in Den Bosch:<br />vakkundig dakwerk door één vaste man</h1>
       <p class="lead" style="margin-bottom:12px;">Spoed Dak Service is een dakdekker uit 's-Hertogenbosch voor daklekkage, spoed dakreparatie, losse dakpannen en nokvorsten, lood en dakgoten, in de regio Den Bosch en verder in Brabant.</p>
@@ -221,7 +221,7 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
         <li><strong>Prijs:</strong> je hoort de vaste prijs voordat ik begin.</li>
         <li><strong>Betalen:</strong> een kleine klus, zoals een paar losse pannen of een goot leegmaken, betaal je als hij klaar is, via iDEAL. Bij groter werk spreken we vooraf af hoe en wanneer je betaalt.</li>
         <li><strong>Verzekerd:</strong> bedrijfsaansprakelijk verzekerd.</li>
-        <li><strong>Reviews:</strong> <a href={SITE.werkspotUrl} target="_blank" rel="noopener">{score} op Werkspot</a>{SITE.reviews.werkspotAantal > 0 ? ` (${SITE.reviews.werkspotAantal} reviews)` : ""}.</li>
+        <li><strong>Reviews:</strong> <a href={SITE.werkspotUrl} target="_blank" rel="noopener">{score} op Werkspot</a>{SITE.reviews.werkspotAantal > 0 ? ` (${SITE.reviews.werkspotAantal} reviews)` : ""} en <a href={SITE.google.url} target="_blank" rel="noopener">{SITE.google.score.toString().replace(".", ",")} op Google</a> ({SITE.google.aantal} klanten).</li>
       </ul>
     </div>
   </section>
@@ -273,7 +273,7 @@ const metBelLink = (tekst: string) => tekst.split(SITE.telefoonWeergave);
     <div class="wrap">
       <p class="eyebrow" style="color:#ffb486;">Wat klanten zeggen</p>
       <div class="stars" style="justify-content:center; margin-bottom:6px;">
-        <span class="ster" style="font-size:1.6rem;">★★★★★</span> <b style="font-size:1.9rem;">{score}</b> <a class="bron" style="font-size:1rem;" href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot ({SITE.reviews.werkspotAantal} reviews)</a>
+        <span class="ster" style="font-size:1.6rem;">★★★★★</span> <b style="font-size:1.9rem;">{score}</b> <a class="bron" style="font-size:1rem;" href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot ({SITE.reviews.werkspotAantal} reviews)</a> <span class="bron" style="font-size:1rem;">en</span> <b style="font-size:1.9rem;">{SITE.google.score.toString().replace(".", ",")}</b> <a class="bron" style="font-size:1rem;" href={SITE.google.url} target="_blank" rel="noopener">op Google ({SITE.google.aantal} klanten)</a>
       </div>
       <h2>Mensen kiezen voor een échte vakman uit de buurt</h2>
       <p class="lead" style="margin:0 auto 8px; color:#c2d2e3;">

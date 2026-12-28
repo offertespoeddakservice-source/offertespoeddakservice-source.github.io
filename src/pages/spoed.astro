@@ -135,7 +135,7 @@ const stappenSchema = {
     <div class="wrap">
       <div class="topline">
         <span class="kicker">Spoed · {SITE.regioOmschrijving}</span>
-        <span class="stars"><span class="ster">★★★★★</span> <b>{score}</b> <a class="bron" href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot</a></span>
+        <span class="stars"><span class="ster">★★★★★</span> <b>{score}</b> <a class="bron" href={SITE.werkspotUrl} target="_blank" rel="noopener">op Werkspot</a> · <b>{SITE.google.score.toString().replace(".", ",")}</b> <a class="bron" href={SITE.google.url} target="_blank" rel="noopener">op Google</a></span>
       </div>
       {/* 01-12-2026 ronde 5: kop met 'daklekkage', net als de titel voor Google sinds 22-11 ('daklekkage spoed' 265 vertoningen op plek 84,6; pagina 494 vertoningen, 0 kliks). 'Spoed dakdekker' blijft vooraan. */}
       <h1>Spoed dakdekker bij daklekkage of stormschade:<br />vaak dezelfde dag langs</h1>
@@ -338,7 +338,7 @@ const stappenSchema = {
         {/* 21-11-2026 ronde 4: regel Betalen, gelijk aan de vraag 'Hoe betaal ik?' op de homepage en llms.txt. */}
         <li><strong>Betalen:</strong> een kleine klus, zoals een paar losse pannen of een goot leegmaken, betaal je als hij klaar is, via iDEAL. Bij groter werk spreken we vooraf af hoe en wanneer je betaalt.</li>
         <li><strong>Verzekerd:</strong> bedrijfsaansprakelijk verzekerd. Ik maak foto's en een korte omschrijving die je naar je verzekeraar kunt sturen.</li>
-        <li><strong>Reviews:</strong> <a href={SITE.werkspotUrl} target="_blank" rel="noopener">{score} op Werkspot</a>{SITE.reviews.werkspotAantal > 0 ? ` (${SITE.reviews.werkspotAantal} reviews)` : ""}.</li>
+        <li><strong>Reviews:</strong> <a href={SITE.werkspotUrl} target="_blank" rel="noopener">{score} op Werkspot</a>{SITE.reviews.werkspotAantal > 0 ? ` (${SITE.reviews.werkspotAantal} reviews)` : ""} en <a href={SITE.google.url} target="_blank" rel="noopener">{SITE.google.score.toString().replace(".", ",")} op Google</a> ({SITE.google.aantal} klanten).</li>
       </ul>
     </div>
   </section>
